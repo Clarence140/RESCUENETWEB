@@ -23,6 +23,7 @@
 # misc
 .DS_Store
 *.pem
+/.flowbaby/daemon.lock/
 
 # debug
 npm-debug.log*

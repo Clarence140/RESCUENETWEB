@@ -1,0 +1,3901 @@
+{
+  "areas": [
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila"
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City"
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Caloocan"
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Las Piñas"
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati"
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Malabon"
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Mandaluyong"
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Marikina"
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Muntinlupa"
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Navotas"
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Parañaque"
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pasay"
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pasig"
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "San Juan"
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Taguig"
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Valenzuela"
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pateros"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Batac City"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Laoag City"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Adams"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Bacarra"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Badoc"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Bangui"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Banna"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Burgos"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Carasi"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Currimao"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Dingras"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Dumalneg"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Marcos"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Nueva Era"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Pagudpud"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Paoay"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Pasuquin"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Piddig"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Pinili"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "San Nicolas"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Sarrat"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Solsona"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Norte",
+      "locality": "Vintar"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Candon City"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Vigan City"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Bantay"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Banayoyo"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Burgos (Ilocos Sur)"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Cabugao"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Caoayan"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Cervantes"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Galimuyod"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Gregorio del Pilar"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Lidlidda"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Magsingal"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Narvacan"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Quirino (Angaki)"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Alilem"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Nagbukel"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Sigay"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Sugpon"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Salcedo"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "San Emilio"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "San Esteban"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "San Ildefonso"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "San Juan (Lapog)"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "San Vicente"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Santa"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Santa Catalina"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Santa Cruz"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Santa Lucia"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Santa Maria"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Santiago (Ilocos Sur)"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Suyo"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Tagudin"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Sinait"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Santo Domingo"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Agoo"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Aringay"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Bacnotan"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Bagulin"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Balaoan"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Bangar"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Bauang"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Burgos (La Union)"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Caba"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Luna"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Naguilian"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Pugo"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Rosario"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "San Fernando City (La Union)"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "San Gabriel"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "San Juan (La Union)"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Santol"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Santo Tomas"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Sudipen"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Tubao"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Alaminos City"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Dagupan City"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "San Carlos City"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Urdaneta City"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Agno"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Aguilar"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Alcala"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Anda"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Asingan"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Balungao"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Bani"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Basista"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Bautista"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Bayambang"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Binalonan"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Binmaley"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Bolinao"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Bugallon"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Burgos (Pangasinan)"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Calasiao"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Dasol"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Infanta (Pangasinan)"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Labrador"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Laoac"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Lingayen"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Mabini"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Malasiqui"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Manaoag"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Mangaldan"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Mangatarem"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Mapandan"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Natividad"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Pozorrubio"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Rosales"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "San Fabian"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "San Jacinto"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "San Manuel (Pangasinan)"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "San Nicolas (Pangasinan)"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "San Quintin"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Santa Barbara"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Santa Maria (Pangasinan)"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Santo Tomas (Pangasinan)"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Sison"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Sual"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Tayug"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Umingan"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Urbiztondo"
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Pangasinan",
+      "locality": "Villasis"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Batanes",
+      "locality": "Basco"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Batanes",
+      "locality": "Itbayat"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Batanes",
+      "locality": "Ivana"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Batanes",
+      "locality": "Mahatao"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Batanes",
+      "locality": "Sabtang"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Batanes",
+      "locality": "Uyugan"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Tuguegarao"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Abulug"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Alcala (Cagayan)"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Allacapan"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Amulung"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Aparri"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Baggao"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Ballesteros"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Buguey"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Calayan"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Camalaniugan"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Claveria"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Enrile"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Gattaran"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Gonzaga"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Iguig"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Lal-Lo"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Lasam"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Pamplona"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Peñablanca"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Piat"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Rizal (Cagayan)"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Sanchez Mira"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Santa Ana"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Santa Praxedes"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Santa Teresita"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Santo Niño"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Solana"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Tuao"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Cauayan"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Ilagan"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Santiago"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Cabagan"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Delfin Albano"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Divilacan"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Maconacon"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "San Pablo (Isabela)"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Santa Maria (Isabela)"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Santo Tomas (Isabela)"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Tumauini"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Benito Soliven"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Gamu"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Naguilian (Isabela)"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Palanan"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Reina Mercedes"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "San Mariano"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Alicia"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Angadanan"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Cabatuan"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Ramon"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "San Mateo"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Cordon"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Dinapigue"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Jones"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "San Agustin"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Aurora (Isabela)"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Burgos (Isabela)"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Luna (Isabela)"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Mallig"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Quezon (Isabela)"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Quirino (Isabela)"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Roxas"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "San Manuel"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "Echague"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "San Guillermo"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
+      "locality": "San Isidro"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Nueva Vizcaya",
+      "locality": "Alfonso Castañeda"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Nueva Vizcaya",
+      "locality": "Ambaguio"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Nueva Vizcaya",
+      "locality": "Aritao"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Nueva Vizcaya",
+      "locality": "Bagabag"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Nueva Vizcaya",
+      "locality": "Bambang"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Nueva Vizcaya",
+      "locality": "Bayombong"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Nueva Vizcaya",
+      "locality": "Diadi"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Nueva Vizcaya",
+      "locality": "Dupax del Norte"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Nueva Vizcaya",
+      "locality": "Dupax del Sur"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Nueva Vizcaya",
+      "locality": "Kasibu"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Nueva Vizcaya",
+      "locality": "Kayapa"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Nueva Vizcaya",
+      "locality": "Quezon (Nueva Vizcaya)"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Nueva Vizcaya",
+      "locality": "Santa Fe"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Nueva Vizcaya",
+      "locality": "Solano"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Nueva Vizcaya",
+      "locality": "Villaverde"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Quirino",
+      "locality": "Aglipay"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Quirino",
+      "locality": "Cabarroguis"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Quirino",
+      "locality": "Diffun"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Quirino",
+      "locality": "Maddela"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Quirino",
+      "locality": "Nagtipunan"
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Quirino",
+      "locality": "Saguday"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": ""
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "Baler"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "Casiguran"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "Dilasag"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "Dinalungan"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "Dingalan"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "Dipaculao"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "Maria Aurora"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "San Luis"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": ""
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": "Balanga City"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": "Abucay"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": "Bagac"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": "Dinalupihan"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": "Hermosa"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": "Limay"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": "Mariveles"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": "Morong"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": "Orani"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": "Orion"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": "Pilar"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": "Samal"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": ""
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Malolos City"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Meycauayan City"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "San Jose del Monte City"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Angat"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Balagtas"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Baliwag City"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Bocaue"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Bulakan"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Bustos"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Calumpit"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Doña Remedios Trinidad"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Guiguinto"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Hagonoy"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Marilao"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Norzagaray"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Obando"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Pandi"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Paombong"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Plaridel"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Pulilan"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "San Ildefonso (Bulacan)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "San Miguel"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "San Rafael"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bulacan",
+      "locality": "Santa Maria (Bulacan)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Cabanatuan City"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Gapan City"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "San Jose City"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Science City of Muñoz"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Palayan City"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Aliaga"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Bongabon"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Cabiao"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Carranglan"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Cuyapo"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Gabaldon"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "General Mamerto Natividad"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "General Tinio"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Guimba"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Jaen"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Laur"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Licab"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Llanera"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Lupao"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Nampicuan"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Pantabangan"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Peñaranda"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Quezon (Nueva Ecija)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Rizal (Nueva Ecija)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "San Antonio (Nueva Ecija)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "San Isidro (Nueva Ecija)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "San Leonardo"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Santa Rosa (Nueva Ecija)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Santo Domingo (Nueva Ecija)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Talavera"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Talugtug"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Zaragoza"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "San Fernando City"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Angeles City"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Mabalacat City"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Apalit"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Arayat"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Bacolor"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Candaba"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Floridablanca"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Guagua"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Lubao"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Macabebe"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Magalang"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Masantol"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Mexico"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Minalin"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Porac"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "San Luis (Pampanga)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "San Simon"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Santa Ana (Pampanga)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Santa Rita (Pampanga)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Santo Tomas (Pampanga)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Sasmuan"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "Tarlac City"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "Anao"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "Bamban"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "Camiling"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "Capas"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "Concepcion (Tarlac)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "Gerona"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "La Paz (Tarlac)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "Mayantoc"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "Moncada"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "Paniqui"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "Pura"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "Ramos"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "San Clemente"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "San Jose (Tarlac)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "San Manuel (Tarlac)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "Santa Ignacia"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "Victoria (Tarlac)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Zambales",
+      "locality": "Olongapo City"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Zambales",
+      "locality": "Botolan"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Zambales",
+      "locality": "Cabangan"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Zambales",
+      "locality": "Candelaria (Zambales)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Zambales",
+      "locality": "Castillejos"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Zambales",
+      "locality": "Iba"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Zambales",
+      "locality": "Masinloc"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Zambales",
+      "locality": "Palauig"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Zambales",
+      "locality": "San Antonio (Zambales)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Zambales",
+      "locality": "San Felipe (Zambales)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Zambales",
+      "locality": "San Marcelino"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Zambales",
+      "locality": "San Narciso (Zambales)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Zambales",
+      "locality": "Santa Cruz (Zambales)"
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Zambales",
+      "locality": "Subic"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": ""
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Cavite City"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Tagaytay"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Trece Martires"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Dasmariñas"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Bacoor"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Imus"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "General Trias"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Carmona"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Alfonso"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Amadeo"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "General Emilio Aguinaldo"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "General Mariano Alvarez"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Indang"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Kawit"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Magallanes (Cavite)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Maragondon"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Mendez"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Naic"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Noveleta"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Rosario (Cavite)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Silang"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Tanza"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Ternate"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": ""
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "San Pablo"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Santa Rosa"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Biñan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Cabuyao"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Calamba"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Alaminos (Laguna)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Bay"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Calauan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Cavinti"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Famy"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Kalayaan (Laguna)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Liliw"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Los Baños"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Luisiana"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Lumban"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Mabitac"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Magdalena"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Majayjay"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Nagcarlan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Paete"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Pagsanjan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Pakil"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Pangil"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Pila"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Rizal (Laguna)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Santa Cruz (Laguna)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Santa Maria (Laguna)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Siniloan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Victoria (Laguna)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "San Pedro"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": ""
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Batangas City"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Lipa"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Tanauan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Agoncillo"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Alitagtag"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Balayan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Balete (Batangas)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Bauan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Calatagan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Cuenca"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Ibaan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Laurel"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Lemery"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Lian"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Lobo"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Mabini (Batangas)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Malvar"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Mataasnakahoy"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Nasugbu"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Padre Garcia"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Rosario (Batangas)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "San Jose (Batangas)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "San Juan (Batangas)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "San Luis (Batangas)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "San Nicolas (Batangas)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "San Pascual (Batangas)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Santa Teresita (Batangas)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Taal"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Talisay (Batangas)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Taysan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Tingloy"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Tuy"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Calaca"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Santo Tomas (Batangas)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": ""
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Antipolo"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Angono"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Baras (Rizal)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Binangonan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Cainta"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Cardona"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Jalajala"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Morong (Rizal)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Pililla"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Rodriguez"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "San Mateo (Rizal)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Tanay"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Taytay (Rizal)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Teresa"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": ""
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Lucena"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Agdangan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Alabat"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Atimonan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Buenavista (Quezon)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Burdeos"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Calauag"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Candelaria (Quezon)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Catanauan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Dolores (Quezon)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "General Luna (Quezon)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "General Nakar"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Guinayangan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Gumaca"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Infanta (Quezon)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Jomalig"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Lopez"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Lucban"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Macalelon"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Mauban"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Mulanay"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Padre Burgos (Quezon)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Pagbilao"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Panukulan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Patnanungan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Perez"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Pitogo (Quezon)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Plaridel (Quezon)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Polillo"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Quezon (Quezon)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Real"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Sampaloc (Quezon)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "San Andres (Quezon)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "San Antonio (Quezon)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "San Francisco (Quezon)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "San Narciso (Quezon)"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Sariaya"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Tagkawayan"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Tayabas"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Tiaong"
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Unisan"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Occidental Mindoro",
+      "locality": "Mamburao"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Occidental Mindoro",
+      "locality": "Abra de Ilog"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Occidental Mindoro",
+      "locality": "Calintaan"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Occidental Mindoro",
+      "locality": "Looc (Occidental Mindoro)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Occidental Mindoro",
+      "locality": "Lubang"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Occidental Mindoro",
+      "locality": "Magsaysay (Occidental Mindoro)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Occidental Mindoro",
+      "locality": "Paluan"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Occidental Mindoro",
+      "locality": "Rizal (Occidental Mindoro)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Occidental Mindoro",
+      "locality": "Sablayan"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Occidental Mindoro",
+      "locality": "San Jose (Occidental Mindoro)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Occidental Mindoro",
+      "locality": "Santa Cruz (Occidental Mindoro)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Oriental Mindoro",
+      "locality": "Calapan City"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Oriental Mindoro",
+      "locality": "Baco"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Oriental Mindoro",
+      "locality": "Bansud"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Oriental Mindoro",
+      "locality": "Bongabong"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Oriental Mindoro",
+      "locality": "Bulalacao"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Oriental Mindoro",
+      "locality": "Gloria"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Oriental Mindoro",
+      "locality": "Mansalay"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Oriental Mindoro",
+      "locality": "Naujan"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Oriental Mindoro",
+      "locality": "Pinamalayan"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Oriental Mindoro",
+      "locality": "Pola"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Oriental Mindoro",
+      "locality": "Puerto Galera"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Oriental Mindoro",
+      "locality": "Roxas (Oriental Mindoro)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Oriental Mindoro",
+      "locality": "San Teodoro"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Oriental Mindoro",
+      "locality": "Socorro (Oriental Mindoro)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Oriental Mindoro",
+      "locality": "Victoria (Oriental Mindoro)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Marinduque",
+      "locality": "Boac"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Marinduque",
+      "locality": "Buenavista (Marinduque)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Marinduque",
+      "locality": "Gasan"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Marinduque",
+      "locality": "Mogpog"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Marinduque",
+      "locality": "Santa Cruz (Marinduque)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Marinduque",
+      "locality": "Torrijos"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "Romblon Town"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "Alcantara (Romblon)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "Banton"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "Cajidiocan"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "Calatrava (Romblon)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "Concepcion (Romblon)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "Corcuera"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "Ferrol"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "Looc (Romblon)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "Magdiwang"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "Odiongan"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "San Agustin (Romblon)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "San Andres (Romblon)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "San Fernando (Romblon)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "San Jose (Romblon)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "Santa Fe (Romblon)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Romblon",
+      "locality": "Santa Maria (Romblon)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Puerto Princesa City"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Aborlan"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Agutaya"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Araceli"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Balabac"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Bataraza"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Brooke's Point"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Busuanga"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Cagayancillo"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Coron"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Culion"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Cuyo"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Dumaran"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "El Nido"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Kalayaan (Palawan)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Linapacan"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Magsaysay (Palawan)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Narra"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Quezon (Palawan)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Rizal (Palawan)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Roxas (Palawan)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "San Vicente (Palawan)"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Sofronio Española"
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
+      "locality": "Taytay (Palawan)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Legazpi City"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Ligao City"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Tabaco City"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Bacacay"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Camalig"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Daraga"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Guinobatan"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Jovellar"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Libon"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Malilipot"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Malinao (Albay)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Manito"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Oas"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Pio Duran"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Polangui"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Rapu-Rapu"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Santo Domingo (Albay)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Tiwi"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Basud"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Capalonga"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Daet"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Jose Panganiban"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Labo"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Mercedes (Camarines Norte)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Paracale"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "San Lorenzo Ruiz"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "San Vicente (Camarines Norte)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Santa Elena (Camarines Norte)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Talisay (Camarines Norte)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Vinzons"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Naga City"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Iriga City"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Baao"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Balatan"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Bato (Camarines Sur)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Bombon"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Buhi"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Bula"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Cabusao"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Calabanga"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Camaligan"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Canaman"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Caramoan"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Del Gallego"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Gainza"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Garchitorena"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Goa"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Lagonoy"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Libmanan"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Lupi"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Magarao"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Milaor"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Minalabac"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Nabua"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Ocampo"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Pamplona (Camarines Sur)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Pasacao"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Pili"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Presentacion"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Ragay"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Sagñay"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "San Fernando (Camarines Sur)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "San Jose (Camarines Sur)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Sipocot"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Siruma"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Tigaon"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Sur",
+      "locality": "Tinambac"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Catanduanes",
+      "locality": "Bagamanoc"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Catanduanes",
+      "locality": "Baras (Catanduanes)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Catanduanes",
+      "locality": "Bato (Catanduanes)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Catanduanes",
+      "locality": "Caramoran"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Catanduanes",
+      "locality": "Gigmoto"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Catanduanes",
+      "locality": "Pandan (Catanduanes)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Catanduanes",
+      "locality": "Panganiban (Catanduanes)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Catanduanes",
+      "locality": "San Andres (Catanduanes)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Catanduanes",
+      "locality": "San Miguel (Catanduanes)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Catanduanes",
+      "locality": "Viga"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Catanduanes",
+      "locality": "Virac"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Masbate City"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Aroroy"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Baleno"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Balud"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Batuan (Masbate)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Cataingan"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Cawayan"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Claveria (Masbate)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Dimasalang"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Esperanza (Masbate)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Mandaon"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Milagros"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Mobo"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Monreal"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Palanas"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Pio V. Corpuz"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Placer (Masbate)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "San Fernando (Masbate)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "San Jacinto (Masbate)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "San Pascual (Masbate)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Masbate",
+      "locality": "Uson"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Sorsogon City"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Barcelona"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Bulan"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Bulusan"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Casiguran (Sorsogon)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Castilla"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Donsol"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Gubat"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Irosin"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Juban"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Magallanes (Sorsogon)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Matnog"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Pilar (Sorsogon)"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Prieto Diaz"
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Santa Magdalena"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Bangued"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Boliney"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Bucay"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Bucloc"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Daguioman"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Danglas"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Dolores (Abra)"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "La Paz (Abra)"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Lacub"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Lagangilang"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Lagayan"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Langiden"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Licuan-Baay"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Luba"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Malibcong"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Manabo"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Peñarrubia"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Pidigan"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Pilar (Abra)"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Sallapadan"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "San Isidro (Abra)"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "San Juan (Abra)"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "San Quintin (Abra)"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Tayum"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Tineg"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Tubo"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Villaviciosa"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Calanasan"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Conner"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Flora"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Kabugao"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Luna (Apayao)"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Pudtol"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Santa Marcela"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Baguio"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Atok"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Bakun"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Bokod"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Buguias"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Itogon"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Kabayan"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Kapangan"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Kibungan"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "La Trinidad"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Mankayan"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Sablan"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Tuba"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Tublay"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Aguinaldo"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Alfonso Lista"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Asipulo"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Banaue"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Hingyon"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Hungduan"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Kiangan"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Lagawe"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Lamut"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Mayoyao"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Tinoc"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Tabuk"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Balbalan"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Lubuagan"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Pasil"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Pinukpuk"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Rizal (Kalinga)"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Tanudan"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Tinglayan"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Barlig"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Bauko"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Besao"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Bontoc (Mountain Province)"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Natonin"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Paracelis"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Sabangan"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Sadanga"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Sagada"
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Tadian"
+    }
+  ],
+  "approved": false,
+  "records": []
+}
