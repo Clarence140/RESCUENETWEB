@@ -16,7 +16,7 @@ export default function HowItWorks() {
         <article className="card detail-card"><span className="icon-box"><Icon name="phone" /></span><h3>Calls and location sharing</h3><p>Opening a contact card’s call action takes you to the phone app. Place the call yourself and wait for an answer. Calls depend on your phone and network. In Tools, Share Location lets you choose where and with whom to share your location.</p></article>
         <article className="card detail-card"><span className="icon-box"><Icon name="sound" /></span><h3>Panic Alarm</h3><p>The alarm repeats a sound to get the attention of people nearby. Choose Sound 1, Sound 2, or Sound 3. You can also record up to 10 seconds or import an MP3, M4A, or WAV up to 15 seconds and 5 MB. Your custom sound stays on the phone. The alarm never calls or messages responders.</p></article>
       </section>
-      <div className="notice"><Icon name="shield" /><div><h2>Independent emergency reference</h2><p>RescueNet provides contacts and safety guides. It cannot dispatch responders, monitor your emergency, or confirm that a call or message was received.</p><p lang="tl">Sa agarang emerhensiya, direktang tumawag sa 911 o sa angkop na lokal na responder.</p><SourcesLink /></div></div>
+      <div className="notice"><Icon name="shield" /><div><h2>Independent emergency reference</h2><p>RescueNet provides contacts and safety guides. It cannot dispatch responders, monitor your emergency, or confirm that a call or message was received.</p><p lang="tl">Sa agarang emerhensiya, direktang tumawag sa angkop na lokal na responder.</p><SourcesLink /></div></div>
       <EmergencyStrip />
     </div>
   );

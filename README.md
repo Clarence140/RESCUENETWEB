@@ -11,15 +11,17 @@ Open the local URL printed by Next.js. To test the production build, run `npm ru
 
 ## Hotline data
 
-The checked-in preview coverage was generated from RescueNet Mobile commit `845ed1d1d344d0d2278d714edb414eb2af3aa327`. Local hotline records are pending the approved APK snapshot and final source checks. The national Unified 911 reference links to DILG directly.
+The location filters and online directory were generated from RescueNet Mobile commit `845ed1d1d344d0d2278d714edb414eb2af3aa327`. The directory includes local, provincial, and regional entries whose displayed numbers matched a reachable public citation in the mobile project’s 2025–2026 source review. It excludes national fallback listings and short codes. Each source shows its date when documented and the date its link was checked. Areas, services, and alternate numbers without a matching public citation are omitted from the results.
 
-Generate the preview coverage from a mobile checkout:
+To refresh the online directory, use a fresh private cache outside the website’s public directories. Python with `pdfplumber` is needed for the optional PhilHealth roster check.
 
 ```text
-node scripts/import-hotline-snapshot.mjs "<path to RescueNet Mobile>"
+node scripts/check-hotline-links.mjs "<path to RescueNet Mobile>" "<private audit directory>"
+python scripts/check-hotline-pdfs.py "<path to RescueNet Mobile>" "<private audit directory>"
+node scripts/import-hotline-snapshot.mjs "<path to RescueNet Mobile>" --online-audit "<private audit directory>"
 ```
 
-For release, use the exact clean mobile commit approved for the production APK. Supply an owner-approved manifest as the second argument:
+For an APK-aligned release snapshot, use the exact clean mobile commit approved for the production APK. Supply an owner-approved manifest as the second argument:
 
 ```text
 node scripts/import-hotline-snapshot.mjs "<path to RescueNet Mobile>" "<path to approved manifest.json>"

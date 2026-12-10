@@ -2,8 +2,6 @@ import Link from "next/link";
 import { Icon } from "./icons";
 import type { IconName } from "./icons";
 
-export const emergencySource = "https://ncr.dilg.gov.ph/dilg-leads-nationwide-campaign-for-unified-911-emergency-hotline/";
-
 export const steps: { icon: IconName; title: string; text: string }[] = [
   { icon: "pin", title: "Choose your location", text: "Pick an area manually or refresh your location for a suggestion. Confirm your district when prompted." },
   { icon: "list", title: "Select a service", text: "Choose the kind of help you need, such as fire, rescue, or medical emergency." },
@@ -27,8 +25,8 @@ export function EmergencyStrip() {
   return (
     <aside className="emergency-strip" aria-label="Immediate emergencies">
       <span className="icon-box"><Icon name="phone" /></span>
-      <div><strong>Need immediate help?</strong><p>Call 911 or the appropriate local responder directly.</p></div>
-      <a className="emergency-call" href="tel:911">Call 911 <Icon name="arrow" size={17} /></a>
+      <div><strong>Looking for a local responder?</strong><p>Check the service and location before using a listed number.</p></div>
+      <Link className="emergency-call" href="/hotline-sources">Find local hotlines <Icon name="arrow" size={17} /></Link>
     </aside>
   );
 }
