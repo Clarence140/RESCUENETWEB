@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -21,17 +21,37 @@ function Brand({ onClick }: { onClick?: () => void }) {
 export function Header() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const header = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const element = header.current;
+    if (!element) return;
+
+    const measureHeader = () => {
+      document.body.style.setProperty("--site-header-height", `${element.getBoundingClientRect().height}px`);
+    };
+    const observer = new ResizeObserver(measureHeader);
+    observer.observe(element, { box: "border-box" });
+    measureHeader();
+
+    return () => {
+      observer.disconnect();
+      document.body.style.removeProperty("--site-header-height");
+    };
+  }, []);
+
+  const closeMenu = () => setOpen(false);
 
   return (
-    <header className="site-header">
+    <header className="site-header" ref={header}>
       <div className="container header-inner">
-        <Brand onClick={() => setOpen(false)} />
+        <Brand onClick={closeMenu} />
         <button type="button" className="menu-button" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="main-navigation" onClick={() => setOpen(!open)}>
           <Icon name={open ? "close" : "menu"} />
         </button>
         <nav id="main-navigation" aria-label="Main navigation" className={open ? "nav open" : "nav"}>
-          {pages.map(([href, label]) => <Link key={href} href={href} aria-current={pathname === href ? "page" : undefined} onClick={() => setOpen(false)}>{label}</Link>)}
-          <Link href="/download" className="button button-primary nav-download" aria-current={pathname === "/download" ? "page" : undefined} onClick={() => setOpen(false)}><Icon name="download" size={17} /> Download</Link>
+          {pages.map(([href, label]) => <Link key={href} href={href} aria-current={pathname === href ? "page" : undefined} onClick={closeMenu}>{label}</Link>)}
+          <Link href="/download" className="button button-primary nav-download" aria-current={pathname === "/download" ? "page" : undefined} onClick={closeMenu}><Icon name="download" size={17} /> Download</Link>
         </nav>
       </div>
     </header>
