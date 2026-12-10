@@ -11,6 +11,7 @@ const paths = {
   sound: "M3 9v6h4l5 4V5L7 9H3Zm13 0a4 4 0 0 1 0 6m2-9a8 8 0 0 1 0 12",
   book: "M4 4h5a3 3 0 0 1 3 3v13a3 3 0 0 0-3-3H4V4Zm16 0h-5a3 3 0 0 0-3 3v13a3 3 0 0 1 3-3h5V4Z",
   search: "M19 19l-4-4m2-5a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z",
+  filter: "M4 6h16M7 12h10m-7 6h4",
   menu: "M4 6h16M4 12h16M4 18h16",
   close: "m6 6 12 12M18 6 6 18",
 } as const;

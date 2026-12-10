@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { Icon } from "../icons";
 
 type Area = { region: string; province: string; locality: string };
@@ -44,24 +44,27 @@ export function Directory({ areas, records }: { areas: Area[]; records: Hotline[
   const [filters, setFilters] = useState(initial);
   const [page, setPage] = useState(1);
   const [pageSize, setPageSize] = useState(24);
-  const searchBar = useRef<HTMLDivElement>(null);
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  const filtersId = useId();
+  const controls = useRef<HTMLDivElement>(null);
   const resultSummary = useRef<HTMLParagraphElement>(null);
   const tableScroll = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const bar = searchBar.current;
+    const bar = controls.current;
     const directory = bar?.parentElement;
     if (!bar || !directory) return;
 
-    const updateSearchHeight = () => {
-      directory.style.setProperty("--directory-search-height", `${bar.getBoundingClientRect().height}px`);
+    const updateControlsHeight = () => {
+      directory.style.setProperty("--directory-controls-height", `${bar.getBoundingClientRect().height}px`);
     };
-    const observer = new ResizeObserver(updateSearchHeight);
+    const observer = new ResizeObserver(updateControlsHeight);
     observer.observe(bar, { box: "border-box" });
-    updateSearchHeight();
+    updateControlsHeight();
     return () => observer.disconnect();
   }, []);
   const { region, province, locality, service, query } = filters;
+  const activeFilterCount = [region, province, locality, service].filter(Boolean).length;
   const regional = areas.filter((area) => area.region === region);
   const provinces = options(regional.map((area) => area.province));
   const localities = options(regional.filter((area) => area.province === province).map((area) => area.locality));
@@ -98,18 +101,30 @@ export function Directory({ areas, records }: { areas: Area[]; records: Hotline[
 
   return (
     <section className="directory" aria-label="Hotline directory">
-      <div className="card directory-tools directory-search-bar" ref={searchBar}>
-        <label className="directory-label directory-search">Search directory
-          <input type="search" value={query} placeholder="Search by agency, place, or phone number" onChange={(event) => update({ query: event.target.value })} />
-        </label>
-        <button type="button" className="button button-secondary" onClick={() => update(initial)}>Reset filters</button>
-      </div>
-      <div className="card directory-filter">
-        <div className="directory-selects">
-          <Select label="Region" value={region} items={options(areas.map((area) => area.region))} placeholder="All regions" onChange={(value) => update({ region: value, province: "", locality: "" })} />
-          <Select label="Province" value={province} items={provinces} disabled={!provinces.length} placeholder={region && !provinces.length ? "No province needed" : "All provinces"} onChange={(value) => update({ province: value, locality: "" })} />
-          <Select label="City or municipality" value={locality} items={localities} disabled={!localities.length} placeholder={region && provinces.length && !province ? "Select a province first" : "All cities and municipalities"} onChange={(value) => update({ locality: value })} />
-          <Select label="Emergency service" value={service} items={services} placeholder="All services" onChange={(value) => update({ service: value })} />
+      <div className="card directory-controls" ref={controls}>
+        <div className="directory-tools">
+          <label className="directory-label directory-search">Search directory
+            <input type="search" value={query} placeholder="Name, place, phone" onChange={(event) => update({ query: event.target.value })} />
+          </label>
+          <button type="button" className="button button-secondary directory-filter-toggle" aria-expanded={filtersOpen} aria-controls={filtersId} onClick={() => setFiltersOpen(!filtersOpen)}>
+            <Icon name="filter" size={17} /> Filters{activeFilterCount > 0 && ` (${activeFilterCount})`}
+          </button>
+        </div>
+        <div id={filtersId} className="directory-filter-panel" data-expanded={filtersOpen}>
+          <div className="directory-selects">
+            <Select label="Region" value={region} items={options(areas.map((area) => area.region))} placeholder="All regions" onChange={(value) => update({ region: value, province: "", locality: "" })} />
+            <Select label="Province" value={province} items={provinces} disabled={!provinces.length} placeholder={region && !provinces.length ? "No province needed" : "All provinces"} onChange={(value) => update({ province: value, locality: "" })} />
+            <Select label="City or municipality" value={locality} items={localities} disabled={!localities.length} placeholder={region && provinces.length && !province ? "Select a province first" : "All cities and municipalities"} onChange={(value) => update({ locality: value })} />
+            <Select label="Emergency service" value={service} items={services} placeholder="All services" onChange={(value) => update({ service: value })} />
+          </div>
+          <div className="directory-filter-actions">
+            <label className="directory-label directory-page-size">Rows per page
+              <select value={pageSize} onChange={(event) => changePageSize(Number(event.target.value))}>
+                {pageSizes.map((size) => <option key={size} value={size}>{size}</option>)}
+              </select>
+            </label>
+            <button type="button" className="button button-secondary directory-reset" onClick={() => update(initial)}>Reset filters</button>
+          </div>
         </div>
       </div>
       <div className="directory-results-bar">
@@ -117,14 +132,9 @@ export function Directory({ areas, records }: { areas: Area[]; records: Hotline[
           {matches.length.toLocaleString("en-PH")} {matches.length === 1 ? "result" : "results"}
           {pageCount > 1 && ` · Showing ${firstResult + 1}–${lastResult} · Page ${currentPage} of ${pageCount}`}
         </p>
-        <label className="directory-label directory-page-size">Rows per page
-          <select value={pageSize} onChange={(event) => changePageSize(Number(event.target.value))}>
-            {pageSizes.map((size) => <option key={size} value={size}>{size}</option>)}
-          </select>
-        </label>
       </div>
       {matches.length ? <>
-        <p className="table-scroll-hint">Scroll sideways to see all columns.</p>
+        <p className="table-scroll-hint">Scroll the table to see more columns.</p>
         <div className="card hotline-table-scroll" ref={tableScroll} role="region" aria-label="Hotline results" tabIndex={0}>
           <table className="hotline-table" aria-label="Published hotline contacts">
             <thead><tr>
@@ -152,7 +162,7 @@ export function Directory({ areas, records }: { areas: Area[]; records: Hotline[
                   <td><ul className="hotline-numbers" role="list" aria-label="Phone numbers">{record.numbers.map((number) => <li key={number}>{number}</li>)}</ul></td>
                   <td><ul className="hotline-source-list" role="list" aria-label="Published sources">{record.sources.map((source) => (
                     <li key={source.url}>
-                      <a href={source.url}>{source.label} <Icon name="external" size={13} /></a>
+                      <a href={source.url}>{source.label}</a>
                       {source.numbers && record.sources.length > 1 && <p>Lists {source.numbers.join(", ")}</p>}
                       <p>{source.publishedOn ? <time dateTime={source.publishedOn}>Source dated {source.publishedOn}</time> : "Publication date unavailable"}</p>
                       {source.checkedOn && <p><time dateTime={source.checkedOn}>Link checked {source.checkedOn}</time></p>}
@@ -179,8 +189,7 @@ export function Directory({ areas, records }: { areas: Area[]; records: Hotline[
         )}
       </> : (
         <div className="card directory-empty">
-          <span className="icon-box"><Icon name="search" /></span>
-          <h3>No matching published contacts</h3>
+          <h2>No matching published contacts</h2>
           <p>{service && !terms.length ? `There are no source-backed listings for ${service} in ${place} yet. Try a wider area or choose another service.` : "Try another search or clear the filters. Some areas and services do not have a matching online source yet."}</p>
         </div>
       )}
