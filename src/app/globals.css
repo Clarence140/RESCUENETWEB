@@ -166,8 +166,14 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
   .emergency-call { grid-column: auto; }
   .directory-selects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media (min-width: 905px) { .table-scroll-hint { display: none; } }
 @media (min-width: 760px) {
+  /* The search and column headers pin to the same scroll viewport. */
+  .table-scroll-hint { display: none; }
+  .hotline-table-scroll { max-height: none; overflow: clip; }
+  .hotline-table { min-width: 0; }
+  .hotline-table th, .hotline-table td { padding-inline: 8px; }
+  .hotline-table thead th { top: var(--directory-search-height, 100px); }
+  .directory-count { scroll-margin-block-start: calc(var(--directory-search-height, 100px) + 8px); }
   .header-inner { min-height: 76px; }
   .menu-button { display: none; }
   .nav, .nav.open { display: flex; align-items: center; position: static; padding: 0; border: 0; gap: clamp(14px, 2.5vw, 36px); box-shadow: none; }
@@ -184,6 +190,7 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
   .directory-selects { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (min-width: 1040px) {
+  .hotline-table th, .hotline-table td { padding-inline: 14px; }
   .hero { gap: 51px; }
   .hero-description { font-size: 16px; }
   .hero-actions .button { padding-inline: 17px; }

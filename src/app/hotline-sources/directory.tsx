@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Icon } from "../icons";
 
 type Area = { region: string; province: string; locality: string };
@@ -44,8 +44,23 @@ export function Directory({ areas, records }: { areas: Area[]; records: Hotline[
   const [filters, setFilters] = useState(initial);
   const [page, setPage] = useState(1);
   const [pageSize, setPageSize] = useState(24);
+  const searchBar = useRef<HTMLDivElement>(null);
   const resultSummary = useRef<HTMLParagraphElement>(null);
   const tableScroll = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const bar = searchBar.current;
+    const directory = bar?.parentElement;
+    if (!bar || !directory) return;
+
+    const updateSearchHeight = () => {
+      directory.style.setProperty("--directory-search-height", `${bar.getBoundingClientRect().height}px`);
+    };
+    const observer = new ResizeObserver(updateSearchHeight);
+    observer.observe(bar, { box: "border-box" });
+    updateSearchHeight();
+    return () => observer.disconnect();
+  }, []);
   const { region, province, locality, service, query } = filters;
   const regional = areas.filter((area) => area.region === region);
   const provinces = options(regional.map((area) => area.province));
@@ -83,7 +98,7 @@ export function Directory({ areas, records }: { areas: Area[]; records: Hotline[
 
   return (
     <section className="directory" aria-label="Hotline directory">
-      <div className="card directory-tools directory-search-bar">
+      <div className="card directory-tools directory-search-bar" ref={searchBar}>
         <label className="directory-label directory-search">Search directory
           <input type="search" value={query} placeholder="Search by agency, place, or phone number" onChange={(event) => update({ query: event.target.value })} />
         </label>
