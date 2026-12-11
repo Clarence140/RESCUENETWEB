@@ -19,9 +19,10 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  // Browser cursor tools can add attributes to both document elements before hydration.
   return (
-    <html lang="en" className={poppins.className}>
-      <body>
+    <html lang="en" className={poppins.className} suppressHydrationWarning>
+      <body suppressHydrationWarning>
         <a className="skip-link" href="#main">Skip to content</a>
         <Header />
         <main id="main" tabIndex={-1}>{children}</main>
