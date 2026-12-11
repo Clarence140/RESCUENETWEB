@@ -1,14 +1,325 @@
 [
   {
+    "city": "Caloocan",
+    "service": "Crime",
+    "name": "Caloocan City Police Department",
+    "numbers": [
+      "0253106528"
+    ],
+    "source": {
+      "url": "https://caloocancity.gov.ph/about-us/directory/",
+      "label": "Caloocan City official directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Caloocan",
+    "service": "Fire",
+    "name": "Caloocan City Fire Department",
+    "numbers": [
+      "0253106527"
+    ],
+    "source": {
+      "url": "https://caloocancity.gov.ph/about-us/directory/",
+      "label": "Caloocan City official directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Caloocan",
+    "service": "Rescue",
+    "name": "Caloocan Disaster Risk Reduction and Management Office (CDRRMO)",
+    "numbers": [
+      "0253107536"
+    ],
+    "source": {
+      "url": "https://caloocancity.gov.ph/about-us/directory/",
+      "label": "Caloocan City official directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Caloocan",
+    "service": "Rescue",
+    "name": "Caloocan Emergency Hotline (City-wide)",
+    "numbers": [
+      "0288825664",
+      "09088125664",
+      "09985125664"
+    ],
+    "source": {
+      "url": "https://mb.com.ph/2026/07/08/caloocan-valenzuela-lgus-order-billboard-removal-as-inday-nears",
+      "label": "Manila Bulletin Caloocan emergency advisory",
+      "publishedOn": "2026-07-08",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Caloocan",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Las Piñas",
+    "service": "Crime",
+    "name": "Las Piñas City Police Station",
+    "numbers": [
+      "0288087395",
+      "09985987928"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Las Piñas",
+    "service": "Fire",
+    "name": "BFP Fire (Main)",
+    "numbers": [
+      "0288746177"
+    ],
+    "source": {
+      "url": "https://laspinascity.gov.ph/directory",
+      "label": "Las Piñas City official directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Las Piñas",
+    "service": "Power & Utilities",
+    "name": "TPMO (Traffic)",
+    "numbers": [
+      "0286580983"
+    ],
+    "source": {
+      "url": "https://laspinascity.gov.ph/directory",
+      "label": "Las Piñas City official directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Las Piñas",
+    "service": "Rescue",
+    "name": "Las Piñas CDRRMO",
+    "numbers": [
+      "0282906500"
+    ],
+    "source": {
+      "url": "https://laspinascity.gov.ph/directory",
+      "label": "Las Piñas City official directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Las Piñas",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Makati",
+    "service": "Crime",
+    "name": "Makati Police HQs",
+    "numbers": [
+      "0288872484"
+    ],
+    "source": {
+      "url": "https://www.makati.gov.ph/city",
+      "label": "Makati City government directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Makati",
+    "service": "Crime",
+    "name": "Makati Police Station",
+    "numbers": [
+      "0288876642"
+    ],
+    "source": {
+      "url": "https://www.makati.gov.ph/city",
+      "label": "Makati City government directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Makati",
+    "service": "Fire",
+    "name": "Ayala Satellite Fire Station",
+    "numbers": [
+      "0277504840",
+      "09686900761"
+    ],
+    "source": {
+      "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+      "label": "Makati City fire station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Makati",
+    "service": "Fire",
+    "name": "Bel-Air Fire Sub-Station",
+    "numbers": [
+      "0288185150",
+      "09626673887"
+    ],
+    "source": {
+      "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+      "label": "Makati City fire station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Makati",
+    "service": "Fire",
+    "name": "Brgy. Bangkal Fire Station",
+    "numbers": [
+      "09686900753"
+    ],
+    "source": {
+      "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+      "label": "Makati City fire station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Makati",
+    "service": "Fire",
+    "name": "Brgy. Guadalupe Fire Station",
+    "numbers": [
+      "0289977407"
+    ],
+    "source": {
+      "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+      "label": "Makati City fire station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Makati",
+    "service": "Fire",
+    "name": "Brgy. La Paz Fire Station",
+    "numbers": [
+      "0288992225",
+      "09686900750"
+    ],
+    "source": {
+      "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+      "label": "Makati City fire station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Makati",
+    "service": "Fire",
+    "name": "Brgy. Palanan Fire Station",
+    "numbers": [
+      "09686900785"
+    ],
+    "source": {
+      "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+      "label": "Makati City fire station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Makati",
+    "service": "Fire",
+    "name": "Brgy. Pio Del Pilar Fire Station",
+    "numbers": [
+      "0288184868",
+      "09686900786"
+    ],
+    "source": {
+      "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+      "label": "Makati City fire station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Makati",
+    "service": "Fire",
+    "name": "Brgy. Poblacion Fire Station",
+    "numbers": [
+      "09682507966"
+    ],
+    "source": {
+      "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+      "label": "Makati City fire station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Makati",
+    "service": "Fire",
+    "name": "Brgy. Tejeros Fire Station",
+    "numbers": [
+      "0277991918",
+      "09686900778"
+    ],
+    "source": {
+      "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+      "label": "Makati City fire station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Makati",
+    "service": "Fire",
+    "name": "Brgy. Valenzuela Fire Station",
+    "numbers": [
+      "0288999035",
+      "09602092655"
+    ],
+    "source": {
+      "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+      "label": "Makati City fire station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
     "city": "Makati",
     "service": "Fire",
     "name": "Makati Central Fire Station",
     "numbers": [
-      "0288185150"
+      "0288185150",
+      "09466920319"
     ],
     "source": {
-      "label": "Makati City government directory",
-      "url": "https://www.makati.gov.ph/city",
+      "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+      "label": "Makati City fire station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Makati",
+    "service": "Medical Emergency",
+    "name": "Makati Medical Center Emergency Department",
+    "numbers": [
+      "0288888910"
+    ],
+    "source": {
+      "url": "https://www.makatimed.net.ph/service/emergency-department/",
+      "label": "Makati Medical Center Emergency Department",
       "checkedOn": "2026-12-11"
     }
   },
@@ -24,6 +335,47 @@
     "source": {
       "label": "Makati City government directory",
       "url": "https://www.makati.gov.ph/city",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Makati",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Makati",
+    "service": "Roadside",
+    "name": "Skyway & NAIAX Hotline",
+    "numbers": [
+      "0253188655"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2025-10-28"
+    }
+  },
+  {
+    "city": "Malabon",
+    "service": "Crime",
+    "name": "PNP Malabon Station",
+    "numbers": [
+      "0289326739",
+      "09985987864"
+    ],
+    "source": {
+      "url": "https://malabon.gov.ph/department-services-directory/",
+      "label": "Malabon City department directory",
       "checkedOn": "2026-12-11"
     }
   },
@@ -59,6 +411,19 @@
   },
   {
     "city": "Malabon",
+    "service": "Fire",
+    "name": "Potrero Fire Sub-station",
+    "numbers": [
+      "0270058538"
+    ],
+    "source": {
+      "url": "https://malabon.gov.ph/department-services-directory/",
+      "label": "Malabon City department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Malabon",
     "service": "Medical Emergency",
     "name": "Ospital ng Malabon",
     "numbers": [
@@ -69,6 +434,36 @@
       "url": "https://ncr.dswd.gov.ph/wp-content/uploads/2026/01/FO-NCR-CITIZENS-CHARTER-2025-2nd-Edition.pdf#page=175",
       "checkedOn": "2026-12-11",
       "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Malabon",
+    "service": "Rescue",
+    "name": "Malabon Central Command and Communications Center",
+    "numbers": [
+      "0289216009",
+      "0289216029",
+      "09423729891",
+      "09190625588"
+    ],
+    "source": {
+      "url": "https://pia.gov.ph/news/mayor-jeannie-assures-malabuenos-assistance-just-a-click-call-text-away/",
+      "label": "PIA Malabon Command Center advisory",
+      "publishedOn": "2026-08-20",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Malabon",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
+      "checkedOn": "2026-12-11"
     }
   },
   {
@@ -165,6 +560,59 @@
     }
   },
   {
+    "city": "Mandaluyong",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mandaluyong",
+    "service": "Roadside",
+    "name": "Skyway & NAIAX Hotline",
+    "numbers": [
+      "0253188655"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2025-10-28"
+    }
+  },
+  {
+    "city": "Manila",
+    "service": "Crime",
+    "name": "Manila Police District (MPD) Main Office",
+    "numbers": [
+      "0285234641"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025",
+      "label": "May 2025 PNP telephone directory (mirror)",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Manila",
+    "service": "Fire",
+    "name": "Manila Fire District (MFD) Command Center",
+    "numbers": [
+      "0253365138"
+    ],
+    "source": {
+      "url": "https://firealertph.com/hotlines",
+      "label": "Fire Alert PH Manila fire directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
     "city": "Manila",
     "service": "Medical Emergency",
     "name": "Ospital ng Maynila Medical Center (Hospital Contact)",
@@ -179,10 +627,126 @@
     }
   },
   {
+    "city": "Manila",
+    "service": "Medical Emergency",
+    "name": "Ospital ng Maynila Medical Center (Hospital Contact)",
+    "numbers": [
+      "0285255479"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=21",
+      "label": "PhilHealth hospital directory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Manila",
+    "service": "Medical Emergency",
+    "name": "Ospital ng Tondo (Hospital Contact)",
+    "numbers": [
+      "0282523942",
+      "0282519406"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=21",
+      "label": "PhilHealth hospital directory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Manila",
+    "service": "Rescue",
+    "name": "Manila City DRRM Emergency Dispatch",
+    "numbers": [
+      "0285686909",
+      "09326622322",
+      "09507003710"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/rizal-memorial-coliseum",
+      "label": "Department of Tourism Manila emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Manila",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Manila",
+    "service": "Roadside",
+    "name": "Skyway & NAIAX Hotline",
+    "numbers": [
+      "0253188655"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2025-10-28"
+    }
+  },
+  {
+    "city": "Marikina",
+    "service": "Crime",
+    "name": "Marikina City Police Station",
+    "numbers": [
+      "09279684311"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Marikina",
+    "service": "Fire",
+    "name": "Marikina Central Fire Station",
+    "numbers": [
+      "0286810233"
+    ],
+    "source": {
+      "url": "https://primer.ph/guide/living-life/post_20/",
+      "label": "Philippine Primer police and fire directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Marikina",
+    "service": "Medical Emergency",
+    "name": "Marikina Valley Medical Center Emergency",
+    "numbers": [
+      "09178100639",
+      "09985937169"
+    ],
+    "source": {
+      "url": "https://www.marikinavalley.net/contactus",
+      "label": "Marikina Valley Medical Center emergency contacts",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
     "city": "Marikina",
     "service": "Rescue",
     "name": "Marikina Rescue 161",
     "numbers": [
+      "0286462437",
+      "0286462438",
       "0286462436",
       "09175842168",
       "09285593341",
@@ -190,8 +754,47 @@
       "09985796435"
     ],
     "source": {
-      "label": "Marikina City rescue contact page",
       "url": "https://marikina.gov.ph/contact-us",
+      "label": "Marikina City rescue contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Marikina",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Muntinlupa",
+    "service": "Crime",
+    "name": "Muntinlupa City Police Headquarters",
+    "numbers": [
+      "0288622611"
+    ],
+    "source": {
+      "url": "https://www.greenmistproperty.com/wp-content/uploads/2026/07/0726_Spring-Residences-Primer.pdf#page=97",
+      "label": "Spring Residences 2026 emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Muntinlupa",
+    "service": "Fire",
+    "name": "Muntinlupa City Fire Station",
+    "numbers": [
+      "0288422201"
+    ],
+    "source": {
+      "url": "https://deped-muntinlupa.com/wp-content/uploads/2025/03/UN-2025-141.pdf#page=8",
+      "label": "DepEd Muntinlupa fire station memorandum",
       "checkedOn": "2026-12-11"
     }
   },
@@ -205,9 +808,8 @@
       "09272579322"
     ],
     "source": {
-      "label": "Muntinlupa City emergency advisory",
-      "url": "https://muntinlupacity.gov.ph/iwasan-ang-heat-stroke/",
-      "publishedOn": "2026-04-07",
+      "label": "Muntinlupa DDRM emergency medical transport",
+      "url": "https://ddrm.muntinlupacity.gov.ph/emergency-medical-transport-services/",
       "checkedOn": "2026-12-11"
     }
   },
@@ -221,9 +823,159 @@
       "09272579322"
     ],
     "source": {
-      "label": "Muntinlupa City emergency advisory",
-      "url": "https://muntinlupacity.gov.ph/iwasan-ang-heat-stroke/",
-      "publishedOn": "2026-04-07",
+      "label": "Muntinlupa DDRM emergency medical transport",
+      "url": "https://ddrm.muntinlupacity.gov.ph/emergency-medical-transport-services/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Muntinlupa",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Muntinlupa",
+    "service": "Roadside",
+    "name": "Skyway & NAIAX Hotline",
+    "numbers": [
+      "0253188655"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2025-10-28"
+    }
+  },
+  {
+    "city": "Muntinlupa",
+    "service": "Roadside",
+    "name": "SLEX Hotline",
+    "numbers": [
+      "09176877539"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2025-10-28"
+    }
+  },
+  {
+    "city": "Navotas",
+    "service": "Crime",
+    "name": "PNP Navotas Station",
+    "numbers": [
+      "0282819099"
+    ],
+    "source": {
+      "url": "https://primer.ph/guide/living-life/post_20/",
+      "label": "Philippine Primer police and fire directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Navotas",
+    "service": "Crime",
+    "name": "PNP Navotas Station",
+    "numbers": [
+      "09985987866"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Navotas",
+    "service": "Fire",
+    "name": "Navotas Fire Station",
+    "numbers": [
+      "0282810854"
+    ],
+    "source": {
+      "url": "https://primer.ph/guide/living-life/post_20/",
+      "label": "Philippine Primer police and fire directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Navotas",
+    "service": "Medical Emergency",
+    "name": "Navotas City Hospital (Hospital Contact)",
+    "numbers": [
+      "0283740135",
+      "0283743463"
+    ],
+    "source": {
+      "label": "PhilHealth hospital directory",
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=23",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Navotas",
+    "service": "Rescue",
+    "name": "Navotas Joint Rescue Team",
+    "numbers": [
+      "0282811111"
+    ],
+    "source": {
+      "url": "https://www.findglocal.com/PH/Manila/100563258377025/DepEd-San-Rafael-Technological-and-Vocational-High-School---Navotas-City",
+      "label": "DepEd San Rafael Navotas advisory (mirror)",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2026-08-27"
+    }
+  },
+  {
+    "city": "Navotas",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Parañaque",
+    "service": "Crime",
+    "name": "Parañaque City Police Station",
+    "numbers": [
+      "09985987926"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Parañaque",
+    "service": "Fire",
+    "name": "Parañaque City Fire Station",
+    "numbers": [
+      "0288269131"
+    ],
+    "source": {
+      "url": "https://www.govserv.org/PH/Para%C3%B1aque/112852780457851/BFP-Para%C3%B1aque-City",
+      "label": "Parañaque fire station notice (mirror)",
       "checkedOn": "2026-12-11"
     }
   },
@@ -242,6 +994,201 @@
     }
   },
   {
+    "city": "Parañaque",
+    "service": "Medical Emergency",
+    "name": "Ospital ng Parañaque - District I",
+    "numbers": [
+      "0285807350"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=23",
+      "label": "PhilHealth hospital directory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Parañaque",
+    "service": "Medical Emergency",
+    "name": "Ospital ng Parañaque - District II",
+    "numbers": [
+      "0282345459"
+    ],
+    "source": {
+      "label": "PhilHealth hospital directory",
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=23",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Parañaque",
+    "service": "Rescue",
+    "name": "Parañaque CDRRMO",
+    "numbers": [
+      "0288207783"
+    ],
+    "source": {
+      "url": "https://www.philstar.com/pang-masa/police-metro/2026/08/30/2552770/8-evacuation-centers-binuksan-sa-paraaque",
+      "label": "Pang Masa Parañaque emergency advisory",
+      "publishedOn": "2026-08-30",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Parañaque",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Parañaque",
+    "service": "Roadside",
+    "name": "Skyway & NAIAX Hotline",
+    "numbers": [
+      "0253188655"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2025-10-28"
+    }
+  },
+  {
+    "city": "Parañaque",
+    "service": "Roadside",
+    "name": "SLEX Hotline",
+    "numbers": [
+      "09176877539"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2025-10-28"
+    }
+  },
+  {
+    "city": "Pasay",
+    "service": "Fire",
+    "name": "Pasay Central Fire Station",
+    "numbers": [
+      "0288442120"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/sm-mall-of-asia-complex",
+      "label": "Department of Tourism Pasay emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pasay",
+    "service": "Medical Emergency",
+    "name": "Pasay City General Hospital",
+    "numbers": [
+      "0285510121"
+    ],
+    "source": {
+      "url": "https://pasay.gov.ph/",
+      "label": "Pasay City emergency directory",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Pasay",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pasay",
+    "service": "Roadside",
+    "name": "Pasay Traffic and Parking Management Office",
+    "numbers": [
+      "0288890218",
+      "0282523846"
+    ],
+    "source": {
+      "url": "https://pasay.gov.ph/pamahalaan/department-directory/",
+      "label": "Pasay City department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pasay",
+    "service": "Roadside",
+    "name": "Skyway & NAIAX Hotline",
+    "numbers": [
+      "0253188655"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2025-10-28"
+    }
+  },
+  {
+    "city": "Pasig",
+    "service": "Crime",
+    "name": "Pasig City Police (Citywide Hotline)",
+    "numbers": [
+      "0284777953"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025",
+      "label": "May 2025 PNP telephone directory (mirror)",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pasig",
+    "service": "Fire",
+    "name": "Pasig City Emergency Operations Center (Fire Dispatch)",
+    "numbers": [
+      "0286430000"
+    ],
+    "source": {
+      "url": "https://assets.pasigcity.gov.ph/storage/attachments/disaster_risk_reduction_and_management_office/6621d4a75413e1713493159English.pdf#page=27",
+      "label": "Pasig City Fire and Rescue Citizen’s Charter",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pasig",
+    "service": "Medical Emergency",
+    "name": "Pasig City General Hospital",
+    "numbers": [
+      "0286427379",
+      "0286427381"
+    ],
+    "source": {
+      "label": "PhilHealth hospital directory",
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=24",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
     "city": "Pasig",
     "service": "Rescue",
     "name": "Pasig City DRRMO Emergency Dispatch",
@@ -251,6 +1198,444 @@
     "source": {
       "label": "Pasig City DRRMO Citizen’s Charter",
       "url": "https://assets.pasigcity.gov.ph/storage/attachments/disaster_risk_reduction_and_management_office/647ff331b44d41686106929Filipino.pdf#page=17",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pasig",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pateros",
+    "service": "Crime",
+    "name": "Pateros Municipal Police Station",
+    "numbers": [
+      "0288758596",
+      "09985987934"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pateros",
+    "service": "Fire",
+    "name": "Pateros Municipal Fire Station",
+    "numbers": [
+      "0286411365",
+      "09171728577"
+    ],
+    "source": {
+      "url": "https://www.govern1.com/PH/Pateros/107772978751162/BFP-NCR-Pateros-Municipal-Fire-Station",
+      "label": "Pateros fire station notice (mirror)",
+      "publishedOn": "2026-11-09",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pateros",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "QCPD Police Station 1 (La Loma)",
+    "numbers": [
+      "0287318341",
+      "09985987942",
+      "09155038939"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "QCPD Police Station 10 (Kamuning)",
+    "numbers": [
+      "0289241025"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "QCPD Police Station 11 (Galas)",
+    "numbers": [
+      "0287515585",
+      "0283917734",
+      "09985987962",
+      "09454678193"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "QCPD Police Station 12 (Eastwood)",
+    "numbers": [
+      "0283767483",
+      "0284391669",
+      "09296311279",
+      "09985987964"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "QCPD Police Station 14 (Holy Spirit)",
+    "numbers": [
+      "09636865659"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "QCPD Police Station 15 (Bagong Pag-Asa / Project 6)",
+    "numbers": [
+      "09617919571",
+      "09531738791"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "QCPD Police Station 15 (Project 6)",
+    "numbers": [
+      "09617919571",
+      "09531738791"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "QCPD Police Station 16 (Pasong Putik)",
+    "numbers": [
+      "09633239364"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "QCPD Police Station 2 (Masambong)",
+    "numbers": [
+      "0283721725",
+      "0284112989",
+      "0284152590",
+      "09239613700"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "QCPD Police Station 3 (Talipapa)",
+    "numbers": [
+      "0289371703",
+      "0289396070",
+      "09613011376"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "QCPD Police Station 4 (Novaliches)",
+    "numbers": [
+      "0289363624",
+      "09985987948",
+      "09387142248"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "QCPD Police Station 5 (Fairview)",
+    "numbers": [
+      "0285260157",
+      "0286260157",
+      "09661691997",
+      "09985987950"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "QCPD Police Station 6 (Batasan)",
+    "numbers": [
+      "0289317870",
+      "0289316470",
+      "09985987952",
+      "09154912941"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "QCPD Police Station 7 (Cubao)",
+    "numbers": [
+      "0287230290",
+      "0284111612",
+      "09297241000"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "QCPD Police Station 8 (Project 4)",
+    "numbers": [
+      "0289139893",
+      "0289139895",
+      "09772352141",
+      "09985987956"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "QCPD Police Station 9 (Anonas)",
+    "numbers": [
+      "0286913210",
+      "0284343942",
+      "09153077519",
+      "09985987958"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Crime",
+    "name": "Quezon City Police District (QCPD) - Main Office",
+    "numbers": [
+      "0289258326",
+      "09178403925"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+      "label": "Quezon City Police District directory",
+      "publishedOn": "2026-09-29",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Fire",
+    "name": "BFP - Congress Fire Station",
+    "numbers": [
+      "0282855986"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+      "label": "Quezon City Fire District directory",
+      "publishedOn": "2026-12-07",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (BFP) - Central Fire Station",
+    "numbers": [
+      "0282875823"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+      "label": "Quezon City Fire District directory",
+      "publishedOn": "2026-12-07",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Medical Emergency",
+    "name": "Novaliches District Hospital (NDH)",
+    "numbers": [
+      "0289310307"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=25",
+      "label": "PhilHealth hospital directory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Medical Emergency",
+    "name": "Quezon City General Hospital (QCGH)",
+    "numbers": [
+      "0288630800"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=25",
+      "label": "PhilHealth hospital directory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Rescue",
+    "name": "Quezon City Disaster Risk Reduction and Management Office (QCDRRMO)",
+    "numbers": [
+      "0289284396"
+    ],
+    "source": {
+      "url": "https://quezoncity.gov.ph/quezon-city-government-directory/",
+      "label": "Quezon City government directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon City",
+    "service": "Roadside",
+    "name": "Skyway & NAIAX Hotline",
+    "numbers": [
+      "0253188655"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2025-10-28"
+    }
+  },
+  {
+    "city": "San Juan",
+    "service": "Crime",
+    "name": "San Juan Police",
+    "numbers": [
+      "0282987603",
+      "09985987884"
+    ],
+    "source": {
+      "url": "https://www.sanjuancity.gov.ph/Makabagong_SJ_Directory",
+      "label": "San Juan City police directory",
       "checkedOn": "2026-12-11"
     }
   },
@@ -266,6 +1651,33 @@
       "label": "San Juan City government directory",
       "url": "https://www.sanjuancity.gov.ph/Makabagong_SJ_Directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Juan",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Juan",
+    "service": "Roadside",
+    "name": "Skyway & NAIAX Hotline",
+    "numbers": [
+      "0253188655"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2025-10-28"
     }
   },
   {
@@ -311,6 +1723,21 @@
   },
   {
     "city": "Taguig",
+    "service": "Medical Emergency",
+    "name": "Taguig-Pateros District Hospital",
+    "numbers": [
+      "0288373022"
+    ],
+    "source": {
+      "label": "PhilHealth hospital directory",
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=26",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Taguig",
     "service": "Rescue",
     "name": "Taguig Command Center",
     "numbers": [
@@ -333,6 +1760,117 @@
     "source": {
       "label": "Barangay Pitogo emergency directory",
       "url": "https://brgypitogotaguig.com/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Taguig",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Taguig",
+    "service": "Roadside",
+    "name": "Skyway & NAIAX Hotline",
+    "numbers": [
+      "0253188655"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2025-10-28"
+    }
+  },
+  {
+    "city": "Taguig",
+    "service": "Roadside",
+    "name": "SLEX Hotline",
+    "numbers": [
+      "09176877539"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "checkedOn": "2026-12-11",
+      "publishedOn": "2025-10-28"
+    }
+  },
+  {
+    "city": "Valenzuela",
+    "service": "Crime",
+    "name": "Valenzuela City Police Station - Main Station",
+    "numbers": [
+      "0283524000",
+      "09985987868"
+    ],
+    "source": {
+      "url": "https://valenzuela.gov.ph/emergency-hotlines-numbers/",
+      "label": "Valenzuela City emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Valenzuela",
+    "service": "Fire",
+    "name": "Valenzuela City Fire Station",
+    "numbers": [
+      "0282923519"
+    ],
+    "source": {
+      "url": "https://valenzuela.gov.ph/emergency-hotlines-numbers/",
+      "label": "Valenzuela City emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Valenzuela",
+    "service": "Medical Emergency",
+    "name": "Valenzuela Medical Center (Facility Contact)",
+    "numbers": [
+      "0282946711"
+    ],
+    "source": {
+      "url": "https://valenzuela.gov.ph/emergency-hotlines-numbers/",
+      "label": "Valenzuela City emergency directory",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Valenzuela",
+    "service": "Rescue",
+    "name": "Valenzuela CDRRMO - ALERT Center",
+    "numbers": [
+      "0283525000",
+      "0282921405",
+      "09190094045",
+      "09178811639"
+    ],
+    "source": {
+      "url": "https://valenzuela.gov.ph/emergency-hotlines-numbers/",
+      "label": "Valenzuela City emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Valenzuela",
+    "service": "Roadside",
+    "name": "AAP Central Emergency Roadside Service",
+    "numbers": [
+      "0287230808"
+    ],
+    "source": {
+      "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+      "label": "AAP member roadside assistance",
       "checkedOn": "2026-12-11"
     }
   }

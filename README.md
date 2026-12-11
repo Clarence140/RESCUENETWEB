@@ -23,6 +23,8 @@ node scripts/import-hotline-snapshot.mjs "<path to RescueNet Mobile>" --online-a
 
 The online audit also uses `scripts/ncr-reviewed-sources.json` for Metro Manila numbers confirmed by hand against public sources, including pages that omit the `02` area code. Each entry identifies a locality, service, exact mobile card name, and the specific numbers supported by the link. Recheck these links when refreshing the directory. Record a publication date only when the source gives one.
 
+See the [NCR hotline audit](docs/ncr-hotline-audit.md) for coverage by locality and service and the contacts still awaiting confirmation.
+
 For an APK-aligned release snapshot, use the exact clean mobile commit approved for the production APK. Supply an owner-approved manifest as the second argument:
 
 ```text

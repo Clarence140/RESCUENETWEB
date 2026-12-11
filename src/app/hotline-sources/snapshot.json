@@ -3902,12 +3902,462 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Manila",
+      "id": "31a9ce4b3b104bf7453c",
+      "service": "Fire",
+      "district": "District 1",
+      "name": "Manila Fire District (MFD) Command Center",
+      "numbers": [
+        "02 5336-5138"
+      ],
+      "sources": [
+        {
+          "label": "Fire Alert PH Manila fire directory",
+          "url": "https://firealertph.com/hotlines",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5336-5138"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "50e0f1d1dc2fb4cc6a81",
+      "service": "Rescue",
+      "district": "District 1",
+      "name": "Manila City DRRM Emergency Dispatch",
+      "numbers": [
+        "02 8568-6909",
+        "0950-700-3710",
+        "0932-662-2322"
+      ],
+      "sources": [
+        {
+          "label": "Department of Tourism Manila emergency directory",
+          "url": "https://www.tourism.gov.ph/sports/venues/rizal-memorial-coliseum",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8568-6909",
+            "0950-700-3710",
+            "0932-662-2322"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "7ffe597cdd5be2570bb0",
+      "service": "Crime",
+      "district": "District 1",
+      "name": "Manila Police District (MPD) Main Office",
+      "numbers": [
+        "02 8523-4641"
+      ],
+      "sources": [
+        {
+          "label": "May 2025 PNP telephone directory (mirror)",
+          "url": "https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8523-4641"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "2eb9b7ae4c2aa2d19fef",
+      "service": "Medical Emergency",
+      "district": "District 1",
+      "name": "Ospital ng Tondo (Hospital Contact)",
+      "numbers": [
+        "02 8252-3942",
+        "02 8251-9406"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=21",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8252-3942",
+            "02 8251-9406"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "85534ea57d1fa030f43d",
+      "service": "Roadside",
+      "district": "",
+      "name": "Skyway & NAIAX Hotline",
+      "numbers": [
+        "02 5318-8655"
+      ],
+      "coverage": "Skyway (Stages 1, 2, 3) and NAIAX",
+      "sources": [
+        {
+          "label": "San Miguel tollway motorist advisory",
+          "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+          "publishedOn": "2025-10-28",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5318-8655"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "cc04a750537d1ba02138",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "1ef51d870eef0448f27a",
+      "service": "Fire",
+      "district": "District 2",
+      "name": "Manila Fire District (MFD) Command Center",
+      "numbers": [
+        "02 5336-5138"
+      ],
+      "sources": [
+        {
+          "label": "Fire Alert PH Manila fire directory",
+          "url": "https://firealertph.com/hotlines",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5336-5138"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "4a847c870335c456b482",
+      "service": "Rescue",
+      "district": "District 2",
+      "name": "Manila City DRRM Emergency Dispatch",
+      "numbers": [
+        "02 8568-6909",
+        "0950-700-3710",
+        "0932-662-2322"
+      ],
+      "sources": [
+        {
+          "label": "Department of Tourism Manila emergency directory",
+          "url": "https://www.tourism.gov.ph/sports/venues/rizal-memorial-coliseum",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8568-6909",
+            "0950-700-3710",
+            "0932-662-2322"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "ae3d1a8687010a603cb9",
+      "service": "Crime",
+      "district": "District 2",
+      "name": "Manila Police District (MPD) Main Office",
+      "numbers": [
+        "02 8523-4641"
+      ],
+      "sources": [
+        {
+          "label": "May 2025 PNP telephone directory (mirror)",
+          "url": "https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8523-4641"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "70b8b0efae5fdd436169",
+      "service": "Medical Emergency",
+      "district": "District 2",
+      "name": "Ospital ng Tondo (Hospital Contact)",
+      "numbers": [
+        "02 8252-3942",
+        "02 8251-9406"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=21",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8252-3942",
+            "02 8251-9406"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "007ede8b47c7fd48c9c6",
+      "service": "Fire",
+      "district": "District 3",
+      "name": "Manila Fire District (MFD) Command Center",
+      "numbers": [
+        "02 5336-5138"
+      ],
+      "sources": [
+        {
+          "label": "Fire Alert PH Manila fire directory",
+          "url": "https://firealertph.com/hotlines",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5336-5138"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "99c3c6595e9e31a7d65e",
+      "service": "Rescue",
+      "district": "District 3",
+      "name": "Manila City DRRM Emergency Dispatch",
+      "numbers": [
+        "02 8568-6909",
+        "0950-700-3710",
+        "0932-662-2322"
+      ],
+      "sources": [
+        {
+          "label": "Department of Tourism Manila emergency directory",
+          "url": "https://www.tourism.gov.ph/sports/venues/rizal-memorial-coliseum",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8568-6909",
+            "0950-700-3710",
+            "0932-662-2322"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "dce9bee2802568cdc7c6",
+      "service": "Crime",
+      "district": "District 3",
+      "name": "Manila Police District (MPD) Main Office",
+      "numbers": [
+        "02 8523-4641"
+      ],
+      "sources": [
+        {
+          "label": "May 2025 PNP telephone directory (mirror)",
+          "url": "https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8523-4641"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "e6fab5fa2139c7fabbd1",
+      "service": "Fire",
+      "district": "District 4",
+      "name": "Manila Fire District (MFD) Command Center",
+      "numbers": [
+        "02 5336-5138"
+      ],
+      "sources": [
+        {
+          "label": "Fire Alert PH Manila fire directory",
+          "url": "https://firealertph.com/hotlines",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5336-5138"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "d6f60f6a2f86c186c66b",
+      "service": "Rescue",
+      "district": "District 4",
+      "name": "Manila City DRRM Emergency Dispatch",
+      "numbers": [
+        "02 8568-6909",
+        "0950-700-3710",
+        "0932-662-2322"
+      ],
+      "sources": [
+        {
+          "label": "Department of Tourism Manila emergency directory",
+          "url": "https://www.tourism.gov.ph/sports/venues/rizal-memorial-coliseum",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8568-6909",
+            "0950-700-3710",
+            "0932-662-2322"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "ecf289114783d171652e",
+      "service": "Crime",
+      "district": "District 4",
+      "name": "Manila Police District (MPD) Main Office",
+      "numbers": [
+        "02 8523-4641"
+      ],
+      "sources": [
+        {
+          "label": "May 2025 PNP telephone directory (mirror)",
+          "url": "https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8523-4641"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "ad92e0e138635f01813c",
+      "service": "Fire",
+      "district": "District 5",
+      "name": "Manila Fire District (MFD) Command Center",
+      "numbers": [
+        "02 5336-5138"
+      ],
+      "sources": [
+        {
+          "label": "Fire Alert PH Manila fire directory",
+          "url": "https://firealertph.com/hotlines",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5336-5138"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "373b1754f5a3ddc4500c",
+      "service": "Rescue",
+      "district": "District 5",
+      "name": "Manila City DRRM Emergency Dispatch",
+      "numbers": [
+        "02 8568-6909",
+        "0950-700-3710",
+        "0932-662-2322"
+      ],
+      "sources": [
+        {
+          "label": "Department of Tourism Manila emergency directory",
+          "url": "https://www.tourism.gov.ph/sports/venues/rizal-memorial-coliseum",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8568-6909",
+            "0950-700-3710",
+            "0932-662-2322"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "4c96496007b72e9070f2",
+      "service": "Crime",
+      "district": "District 5",
+      "name": "Manila Police District (MPD) Main Office",
+      "numbers": [
+        "02 8523-4641"
+      ],
+      "sources": [
+        {
+          "label": "May 2025 PNP telephone directory (mirror)",
+          "url": "https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8523-4641"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
       "id": "aae6deb8c1fd905f780d",
       "service": "Medical Emergency",
       "district": "District 5",
       "name": "Ospital ng Maynila Medical Center (Hospital Contact)",
       "numbers": [
-        "02 8846-7629"
+        "02 8846-7629",
+        "02 8525-5479"
       ],
       "facilityDirectory": true,
       "sources": [
@@ -3917,6 +4367,108 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8846-7629"
+          ]
+        },
+        {
+          "label": "PhilHealth hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=21",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8525-5479"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "c00aefe9bddde38dab76",
+      "service": "Fire",
+      "district": "District 6",
+      "name": "Manila Fire District (MFD) Command Center",
+      "numbers": [
+        "02 5336-5138"
+      ],
+      "sources": [
+        {
+          "label": "Fire Alert PH Manila fire directory",
+          "url": "https://firealertph.com/hotlines",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5336-5138"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "deed7bfbfbb90cef4f93",
+      "service": "Rescue",
+      "district": "District 6",
+      "name": "Manila City DRRM Emergency Dispatch",
+      "numbers": [
+        "02 8568-6909",
+        "0950-700-3710",
+        "0932-662-2322"
+      ],
+      "sources": [
+        {
+          "label": "Department of Tourism Manila emergency directory",
+          "url": "https://www.tourism.gov.ph/sports/venues/rizal-memorial-coliseum",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8568-6909",
+            "0950-700-3710",
+            "0932-662-2322"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "c0612868bca38867bc2f",
+      "service": "Crime",
+      "district": "District 6",
+      "name": "Manila Police District (MPD) Main Office",
+      "numbers": [
+        "02 8523-4641"
+      ],
+      "sources": [
+        {
+          "label": "May 2025 PNP telephone directory (mirror)",
+          "url": "https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8523-4641"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "63c9b6cbc8ba1ab8d91f",
+      "service": "Fire",
+      "district": "District 1",
+      "name": "Bureau of Fire Protection (BFP) - Central Fire Station",
+      "numbers": [
+        "02 8287-5823"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Fire District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+          "publishedOn": "2026-12-07",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8287-5823"
           ]
         }
       ]
@@ -3930,16 +4482,215 @@
       "district": "District 1",
       "name": "Quezon City Police District (QCPD) - Main Office",
       "numbers": [
+        "02 8925-8326",
         "0917-840-3925"
       ],
       "sources": [
         {
-          "label": "Quezon City Police District",
+          "label": "Quezon City Police District directory",
           "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
-          "publishedOn": "2026-11-02",
-          "checkedOn": "2026-12-10",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
           "numbers": [
+            "02 8925-8326",
             "0917-840-3925"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "8dce3abcc82889e80a2f",
+      "service": "Crime",
+      "district": "District 1",
+      "name": "QCPD Police Station 1 (La Loma)",
+      "numbers": [
+        "02 8731-8341",
+        "0998-598-7942",
+        "0915-503-8939"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Police District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8731-8341",
+            "0998-598-7942",
+            "0915-503-8939"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "6e3f05814b37babb2608",
+      "service": "Crime",
+      "district": "District 1",
+      "name": "QCPD Police Station 2 (Masambong)",
+      "numbers": [
+        "02 8372-1725",
+        "02 8411-2989",
+        "02 8415-2590",
+        "0923-961-3700"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Police District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8372-1725",
+            "02 8411-2989",
+            "02 8415-2590",
+            "0923-961-3700"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "93dbebe48a3b0e0a7423",
+      "service": "Crime",
+      "district": "District 1",
+      "name": "QCPD Police Station 15 (Bagong Pag-Asa / Project 6)",
+      "numbers": [
+        "0961-791-9571",
+        "0953-173-8791"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Police District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0961-791-9571",
+            "0953-173-8791"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "1f7fdc92277fa864635c",
+      "service": "Medical Emergency",
+      "district": "District 1",
+      "name": "Quezon City General Hospital (QCGH)",
+      "numbers": [
+        "02 8863-0800"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=25",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8863-0800"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "abcfdd5eab595af061d1",
+      "service": "Roadside",
+      "district": "",
+      "name": "Skyway & NAIAX Hotline",
+      "numbers": [
+        "02 5318-8655"
+      ],
+      "coverage": "Skyway (Stages 1, 2, 3) and NAIAX",
+      "sources": [
+        {
+          "label": "San Miguel tollway motorist advisory",
+          "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+          "publishedOn": "2025-10-28",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5318-8655"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "29fba6134c951e4beb13",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "8a9baff04d4eaaa00604",
+      "service": "Fire",
+      "district": "District 2",
+      "name": "Bureau of Fire Protection (BFP) - Central Fire Station",
+      "numbers": [
+        "02 8287-5823"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Fire District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+          "publishedOn": "2026-12-07",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8287-5823"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "b07179f1a206e6d6d6a3",
+      "service": "Rescue",
+      "district": "District 2",
+      "name": "Quezon City Disaster Risk Reduction and Management Office (QCDRRMO)",
+      "numbers": [
+        "02 8928-4396"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City government directory",
+          "url": "https://quezoncity.gov.ph/quezon-city-government-directory/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8928-4396"
           ]
         }
       ]
@@ -3953,16 +4704,76 @@
       "district": "District 2",
       "name": "Quezon City Police District (QCPD) - Main Office",
       "numbers": [
+        "02 8925-8326",
         "0917-840-3925"
       ],
       "sources": [
         {
-          "label": "Quezon City Police District",
+          "label": "Quezon City Police District directory",
           "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
-          "publishedOn": "2026-11-02",
-          "checkedOn": "2026-12-10",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
           "numbers": [
+            "02 8925-8326",
             "0917-840-3925"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "fde6b1fccb7dcca93ad4",
+      "service": "Crime",
+      "district": "District 2",
+      "name": "QCPD Police Station 5 (Fairview)",
+      "numbers": [
+        "02 8526-0157",
+        "02 8626-0157",
+        "0966-169-1997",
+        "0998-598-7950"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Police District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8526-0157",
+            "02 8626-0157",
+            "0966-169-1997",
+            "0998-598-7950"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "6673e9f8e338a6f5af6a",
+      "service": "Crime",
+      "district": "District 2",
+      "name": "QCPD Police Station 6 (Batasan)",
+      "numbers": [
+        "02 8931-7870",
+        "02 8931-6470",
+        "0998-598-7952",
+        "0915-491-2941"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Police District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8931-7870",
+            "02 8931-6470",
+            "0998-598-7952",
+            "0915-491-2941"
           ]
         }
       ]
@@ -3980,12 +4791,81 @@
       ],
       "sources": [
         {
-          "label": "Quezon City Police District",
+          "label": "Quezon City Police District directory",
           "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
-          "publishedOn": "2026-11-02",
-          "checkedOn": "2026-12-10",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
           "numbers": [
             "0963-686-5659"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "58919185f479e6cbfc08",
+      "service": "Medical Emergency",
+      "district": "District 2",
+      "name": "Novaliches District Hospital (NDH)",
+      "numbers": [
+        "02 8931-0307"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=25",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8931-0307"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "d78c406adf992cacc223",
+      "service": "Fire",
+      "district": "District 3",
+      "name": "Bureau of Fire Protection (BFP) - Central Fire Station",
+      "numbers": [
+        "02 8287-5823"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Fire District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+          "publishedOn": "2026-12-07",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8287-5823"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "7e1e8f4763b3a98a8f0d",
+      "service": "Rescue",
+      "district": "District 3",
+      "name": "Quezon City Disaster Risk Reduction and Management Office (QCDRRMO)",
+      "numbers": [
+        "02 8928-4396"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City government directory",
+          "url": "https://quezoncity.gov.ph/quezon-city-government-directory/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8928-4396"
           ]
         }
       ]
@@ -3999,16 +4879,148 @@
       "district": "District 3",
       "name": "Quezon City Police District (QCPD) - Main Office",
       "numbers": [
+        "02 8925-8326",
         "0917-840-3925"
       ],
       "sources": [
         {
-          "label": "Quezon City Police District",
+          "label": "Quezon City Police District directory",
           "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
-          "publishedOn": "2026-11-02",
-          "checkedOn": "2026-12-10",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
           "numbers": [
+            "02 8925-8326",
             "0917-840-3925"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "55119fc050e8ddd1f913",
+      "service": "Crime",
+      "district": "District 3",
+      "name": "QCPD Police Station 7 (Cubao)",
+      "numbers": [
+        "02 8723-0290",
+        "02 8411-1612",
+        "0929-724-1000"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Police District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0290",
+            "02 8411-1612",
+            "0929-724-1000"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "e7c623d9de25c2353e9e",
+      "service": "Crime",
+      "district": "District 3",
+      "name": "QCPD Police Station 8 (Project 4)",
+      "numbers": [
+        "02 8913-9893",
+        "02 8913-9895",
+        "0977-235-2141",
+        "0998-598-7956"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Police District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8913-9893",
+            "02 8913-9895",
+            "0977-235-2141",
+            "0998-598-7956"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "d58622d392d1fc4ab0c5",
+      "service": "Crime",
+      "district": "District 3",
+      "name": "QCPD Police Station 9 (Anonas)",
+      "numbers": [
+        "02 8691-3210",
+        "02 8434-3942",
+        "0915-307-7519",
+        "0998-598-7958"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Police District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8691-3210",
+            "02 8434-3942",
+            "0915-307-7519",
+            "0998-598-7958"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "a5088f0ba3b953ff7fe3",
+      "service": "Fire",
+      "district": "District 4",
+      "name": "Bureau of Fire Protection (BFP) - Central Fire Station",
+      "numbers": [
+        "02 8287-5823"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Fire District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+          "publishedOn": "2026-12-07",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8287-5823"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "171a302224cf4e1ca920",
+      "service": "Rescue",
+      "district": "District 4",
+      "name": "Quezon City Disaster Risk Reduction and Management Office (QCDRRMO)",
+      "numbers": [
+        "02 8928-4396"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City government directory",
+          "url": "https://quezoncity.gov.ph/quezon-city-government-directory/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8928-4396"
           ]
         }
       ]
@@ -4022,16 +5034,194 @@
       "district": "District 4",
       "name": "Quezon City Police District (QCPD) - Main Office",
       "numbers": [
+        "02 8925-8326",
         "0917-840-3925"
       ],
       "sources": [
         {
-          "label": "Quezon City Police District",
+          "label": "Quezon City Police District directory",
           "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
-          "publishedOn": "2026-11-02",
-          "checkedOn": "2026-12-10",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
           "numbers": [
+            "02 8925-8326",
             "0917-840-3925"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "5ba142c5aff402f499fb",
+      "service": "Crime",
+      "district": "District 4",
+      "name": "QCPD Police Station 4 (Novaliches)",
+      "numbers": [
+        "02 8936-3624",
+        "0998-598-7948",
+        "0938-714-2248"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Police District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8936-3624",
+            "0998-598-7948",
+            "0938-714-2248"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "59937abc4df87d49f229",
+      "service": "Crime",
+      "district": "District 4",
+      "name": "QCPD Police Station 11 (Galas)",
+      "numbers": [
+        "02 8751-5585",
+        "02 8391-7734",
+        "0998-598-7962",
+        "0945-467-8193"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Police District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8751-5585",
+            "02 8391-7734",
+            "0998-598-7962",
+            "0945-467-8193"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "fdcaf7fe03da8497371f",
+      "service": "Crime",
+      "district": "District 4",
+      "name": "QCPD Police Station 10 (Kamuning)",
+      "numbers": [
+        "02 8924-1025"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Police District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8924-1025"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "3693e499c1aeb00d6cea",
+      "service": "Crime",
+      "district": "District 4",
+      "name": "QCPD Police Station 12 (Eastwood)",
+      "numbers": [
+        "02 8376-7483",
+        "02 8439-1669",
+        "0929-631-1279",
+        "0998-598-7964"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Police District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8376-7483",
+            "02 8439-1669",
+            "0929-631-1279",
+            "0998-598-7964"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "ea5dd2f4dfb09b141146",
+      "service": "Fire",
+      "district": "District 5",
+      "name": "Bureau of Fire Protection (BFP) - Central Fire Station",
+      "numbers": [
+        "02 8287-5823"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Fire District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+          "publishedOn": "2026-12-07",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8287-5823"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "4570eae88d31565195c4",
+      "service": "Fire",
+      "district": "District 5",
+      "name": "BFP - Congress Fire Station",
+      "numbers": [
+        "02 8285-5986"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Fire District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+          "publishedOn": "2026-12-07",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8285-5986"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "106733a73c24fd404413",
+      "service": "Rescue",
+      "district": "District 5",
+      "name": "Quezon City Disaster Risk Reduction and Management Office (QCDRRMO)",
+      "numbers": [
+        "02 8928-4396"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City government directory",
+          "url": "https://quezoncity.gov.ph/quezon-city-government-directory/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8928-4396"
           ]
         }
       ]
@@ -4045,16 +5235,45 @@
       "district": "District 5",
       "name": "Quezon City Police District (QCPD) - Main Office",
       "numbers": [
+        "02 8925-8326",
         "0917-840-3925"
       ],
       "sources": [
         {
-          "label": "Quezon City Police District",
+          "label": "Quezon City Police District directory",
           "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
-          "publishedOn": "2026-11-02",
-          "checkedOn": "2026-12-10",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
           "numbers": [
+            "02 8925-8326",
             "0917-840-3925"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "e3f84387776982b51c8b",
+      "service": "Crime",
+      "district": "District 5",
+      "name": "QCPD Police Station 4 (Novaliches)",
+      "numbers": [
+        "02 8936-3624",
+        "0998-598-7948",
+        "0938-714-2248"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Police District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8936-3624",
+            "0998-598-7948",
+            "0938-714-2248"
           ]
         }
       ]
@@ -4072,12 +5291,81 @@
       ],
       "sources": [
         {
-          "label": "Quezon City Police District",
+          "label": "Quezon City Police District directory",
           "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
-          "publishedOn": "2026-11-02",
-          "checkedOn": "2026-12-10",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
           "numbers": [
             "0963-323-9364"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "dc8e8c4d7294cc37fdb2",
+      "service": "Medical Emergency",
+      "district": "District 5",
+      "name": "Novaliches District Hospital (NDH)",
+      "numbers": [
+        "02 8931-0307"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=25",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8931-0307"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "b8a5152b32f05a6ad714",
+      "service": "Fire",
+      "district": "District 6",
+      "name": "Bureau of Fire Protection (BFP) - Central Fire Station",
+      "numbers": [
+        "02 8287-5823"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Fire District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+          "publishedOn": "2026-12-07",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8287-5823"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "e43284a11e90572dca82",
+      "service": "Rescue",
+      "district": "District 6",
+      "name": "Quezon City Disaster Risk Reduction and Management Office (QCDRRMO)",
+      "numbers": [
+        "02 8928-4396"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City government directory",
+          "url": "https://quezoncity.gov.ph/quezon-city-government-directory/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8928-4396"
           ]
         }
       ]
@@ -4091,16 +5379,70 @@
       "district": "District 6",
       "name": "Quezon City Police District (QCPD) - Main Office",
       "numbers": [
+        "02 8925-8326",
         "0917-840-3925"
       ],
       "sources": [
         {
-          "label": "Quezon City Police District",
+          "label": "Quezon City Police District directory",
           "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
-          "publishedOn": "2026-11-02",
-          "checkedOn": "2026-12-10",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
           "numbers": [
+            "02 8925-8326",
             "0917-840-3925"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "81357ab3a505ec864ec9",
+      "service": "Crime",
+      "district": "District 6",
+      "name": "QCPD Police Station 3 (Talipapa)",
+      "numbers": [
+        "02 8937-1703",
+        "02 8939-6070",
+        "0961-301-1376"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Police District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8937-1703",
+            "02 8939-6070",
+            "0961-301-1376"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "d62ed7ed71ba5dc7a3c0",
+      "service": "Crime",
+      "district": "District 6",
+      "name": "QCPD Police Station 15 (Project 6)",
+      "numbers": [
+        "0961-791-9571",
+        "0953-173-8791"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Police District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0961-791-9571",
+            "0953-173-8791"
           ]
         }
       ]
@@ -4118,12 +5460,201 @@
       ],
       "sources": [
         {
-          "label": "Quezon City Police District",
+          "label": "Quezon City Police District directory",
           "url": "https://quezoncity.gov.ph/departments/quezon-city-police-district/",
-          "publishedOn": "2026-11-02",
-          "checkedOn": "2026-12-10",
+          "publishedOn": "2026-09-29",
+          "checkedOn": "2026-12-11",
           "numbers": [
             "0963-323-9364"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "8188829df20705a4fa8a",
+      "service": "Medical Emergency",
+      "district": "District 6",
+      "name": "Quezon City General Hospital (QCGH)",
+      "numbers": [
+        "02 8863-0800"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=25",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8863-0800"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Caloocan",
+      "id": "855ddab4d3c75f655780",
+      "service": "Crime",
+      "district": "South Caloocan",
+      "name": "Caloocan City Police Department",
+      "numbers": [
+        "02 5310-6528"
+      ],
+      "sources": [
+        {
+          "label": "Caloocan City official directory",
+          "url": "https://caloocancity.gov.ph/about-us/directory/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5310-6528"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Caloocan",
+      "id": "3db5083b3ea65442feba",
+      "service": "Rescue",
+      "district": "South Caloocan",
+      "name": "Caloocan Emergency Hotline (City-wide)",
+      "numbers": [
+        "02 8882-5664",
+        "0908-812-5664",
+        "0998-512-5664"
+      ],
+      "sources": [
+        {
+          "label": "Manila Bulletin Caloocan emergency advisory",
+          "url": "https://mb.com.ph/2026/07/08/caloocan-valenzuela-lgus-order-billboard-removal-as-inday-nears",
+          "publishedOn": "2026-07-08",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8882-5664",
+            "0908-812-5664",
+            "0998-512-5664"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Caloocan",
+      "id": "05a601d0dc4330c5b25a",
+      "service": "Rescue",
+      "district": "South Caloocan",
+      "name": "Caloocan Disaster Risk Reduction and Management Office (CDRRMO)",
+      "numbers": [
+        "02 5310-7536"
+      ],
+      "sources": [
+        {
+          "label": "Caloocan City official directory",
+          "url": "https://caloocancity.gov.ph/about-us/directory/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5310-7536"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Caloocan",
+      "id": "40004bf0a0a460b4896e",
+      "service": "Fire",
+      "district": "South Caloocan",
+      "name": "Caloocan City Fire Department",
+      "numbers": [
+        "02 5310-6527"
+      ],
+      "sources": [
+        {
+          "label": "Caloocan City official directory",
+          "url": "https://caloocancity.gov.ph/about-us/directory/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5310-6527"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Caloocan",
+      "id": "5e1e23dcc5350bb32e25",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Caloocan",
+      "id": "607718c158d8e41795a6",
+      "service": "Crime",
+      "district": "North Caloocan",
+      "name": "Caloocan City Police Department",
+      "numbers": [
+        "02 5310-6528"
+      ],
+      "sources": [
+        {
+          "label": "Caloocan City official directory",
+          "url": "https://caloocancity.gov.ph/about-us/directory/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5310-6528"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Caloocan",
+      "id": "4cd10c496e5265c6f8eb",
+      "service": "Rescue",
+      "district": "North Caloocan",
+      "name": "Caloocan Emergency Hotline (City-wide)",
+      "numbers": [
+        "02 8882-5664",
+        "0908-812-5664",
+        "0998-512-5664"
+      ],
+      "sources": [
+        {
+          "label": "Manila Bulletin Caloocan emergency advisory",
+          "url": "https://mb.com.ph/2026/07/08/caloocan-valenzuela-lgus-order-billboard-removal-as-inday-nears",
+          "publishedOn": "2026-07-08",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8882-5664",
+            "0908-812-5664",
+            "0998-512-5664"
           ]
         }
       ]
@@ -4156,6 +5687,211 @@
     {
       "region": "National Capital Region (NCR)",
       "province": "",
+      "locality": "Caloocan",
+      "id": "51c2985fa57372188f9a",
+      "service": "Fire",
+      "district": "North Caloocan",
+      "name": "Caloocan City Fire Department",
+      "numbers": [
+        "02 5310-6527"
+      ],
+      "sources": [
+        {
+          "label": "Caloocan City official directory",
+          "url": "https://caloocancity.gov.ph/about-us/directory/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5310-6527"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Las Piñas",
+      "id": "a7e135e87ad5e1dd9882",
+      "service": "Fire",
+      "district": "Las Piñas (Lone District of Las Piñas–Muntinlupa)",
+      "name": "BFP Fire (Main)",
+      "numbers": [
+        "02 8874-6177"
+      ],
+      "sources": [
+        {
+          "label": "Las Piñas City official directory",
+          "url": "https://laspinascity.gov.ph/directory",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8874-6177"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Las Piñas",
+      "id": "a5b1a8f90e419057c169",
+      "service": "Rescue",
+      "district": "Las Piñas (Lone District of Las Piñas–Muntinlupa)",
+      "name": "Las Piñas CDRRMO",
+      "numbers": [
+        "02 8290-6500"
+      ],
+      "sources": [
+        {
+          "label": "Las Piñas City official directory",
+          "url": "https://laspinascity.gov.ph/directory",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8290-6500"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Las Piñas",
+      "id": "507aaa9ac66cca33a632",
+      "service": "Crime",
+      "district": "Las Piñas (Lone District of Las Piñas–Muntinlupa)",
+      "name": "Las Piñas City Police Station",
+      "numbers": [
+        "02 8808-7395",
+        "0998-598-7928"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8808-7395",
+            "0998-598-7928"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Las Piñas",
+      "id": "8643fdfda582e0f68c94",
+      "service": "Power & Utilities",
+      "district": "Las Piñas (Lone District of Las Piñas–Muntinlupa)",
+      "name": "TPMO (Traffic)",
+      "numbers": [
+        "02 8658-0983"
+      ],
+      "sources": [
+        {
+          "label": "Las Piñas City official directory",
+          "url": "https://laspinascity.gov.ph/directory",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8658-0983"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Las Piñas",
+      "id": "4bfb75a8c57c7513915f",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Las Piñas",
+      "id": "10eb13f5ee7ea96591ff",
+      "service": "Fire",
+      "district": "Muntinlupa (Lone District of Las Piñas–Muntinlupa)",
+      "name": "BFP Fire (Main)",
+      "numbers": [
+        "02 8874-6177"
+      ],
+      "sources": [
+        {
+          "label": "Las Piñas City official directory",
+          "url": "https://laspinascity.gov.ph/directory",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8874-6177"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Las Piñas",
+      "id": "66c419d8aa380a6d5b02",
+      "service": "Rescue",
+      "district": "Muntinlupa (Lone District of Las Piñas–Muntinlupa)",
+      "name": "Las Piñas CDRRMO",
+      "numbers": [
+        "02 8290-6500"
+      ],
+      "sources": [
+        {
+          "label": "Las Piñas City official directory",
+          "url": "https://laspinascity.gov.ph/directory",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8290-6500"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Las Piñas",
+      "id": "97b404fcdada34092bc1",
+      "service": "Crime",
+      "district": "Muntinlupa (Lone District of Las Piñas–Muntinlupa)",
+      "name": "Las Piñas City Police Station",
+      "numbers": [
+        "02 8808-7395",
+        "0998-598-7928"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8808-7395",
+            "0998-598-7928"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
       "locality": "Las Piñas",
       "id": "f014cca6be41e76cb0d7",
       "service": "Medical Emergency",
@@ -4180,21 +5916,255 @@
     {
       "region": "National Capital Region (NCR)",
       "province": "",
+      "locality": "Las Piñas",
+      "id": "edf42a93c897f00ba5ff",
+      "service": "Power & Utilities",
+      "district": "Muntinlupa (Lone District of Las Piñas–Muntinlupa)",
+      "name": "TPMO (Traffic)",
+      "numbers": [
+        "02 8658-0983"
+      ],
+      "sources": [
+        {
+          "label": "Las Piñas City official directory",
+          "url": "https://laspinascity.gov.ph/directory",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8658-0983"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
       "locality": "Makati",
       "id": "142e75f229fb18e9334c",
       "service": "Fire",
       "district": "District 1",
       "name": "Makati Central Fire Station",
       "numbers": [
-        "02 8818-5150"
+        "02 8818-5150",
+        "0946-692-0319"
       ],
       "sources": [
         {
-          "label": "Makati City government directory",
-          "url": "https://www.makati.gov.ph/city",
+          "label": "Makati City fire station directory",
+          "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
           "checkedOn": "2026-12-11",
           "numbers": [
-            "02 8818-5150"
+            "02 8818-5150",
+            "0946-692-0319"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "679da9b77831c52fc14b",
+      "service": "Fire",
+      "district": "District 1",
+      "name": "Brgy. Poblacion Fire Station",
+      "numbers": [
+        "0968-250-7966"
+      ],
+      "sources": [
+        {
+          "label": "Makati City fire station directory",
+          "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0968-250-7966"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "e5eff38a6e33322dc045",
+      "service": "Fire",
+      "district": "District 1",
+      "name": "Ayala Satellite Fire Station",
+      "numbers": [
+        "02 7750-4840",
+        "0968-690-0761"
+      ],
+      "sources": [
+        {
+          "label": "Makati City fire station directory",
+          "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 7750-4840",
+            "0968-690-0761"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "59491374b2ad8589e050",
+      "service": "Fire",
+      "district": "District 1",
+      "name": "Brgy. Bangkal Fire Station",
+      "numbers": [
+        "0968-690-0753"
+      ],
+      "sources": [
+        {
+          "label": "Makati City fire station directory",
+          "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0968-690-0753"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "6eae16220b004dd99da5",
+      "service": "Fire",
+      "district": "District 1",
+      "name": "Brgy. La Paz Fire Station",
+      "numbers": [
+        "02 8899-2225",
+        "0968-690-0750"
+      ],
+      "sources": [
+        {
+          "label": "Makati City fire station directory",
+          "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8899-2225",
+            "0968-690-0750"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "41b7b5d45281adcf12fe",
+      "service": "Fire",
+      "district": "District 1",
+      "name": "Brgy. Pio Del Pilar Fire Station",
+      "numbers": [
+        "02 8818-4868",
+        "0968-690-0786"
+      ],
+      "sources": [
+        {
+          "label": "Makati City fire station directory",
+          "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8818-4868",
+            "0968-690-0786"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "17f1e1503ae1f3705ef3",
+      "service": "Fire",
+      "district": "District 1",
+      "name": "Brgy. Tejeros Fire Station",
+      "numbers": [
+        "02 7799-1918",
+        "0968-690-0778"
+      ],
+      "sources": [
+        {
+          "label": "Makati City fire station directory",
+          "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 7799-1918",
+            "0968-690-0778"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "1ee0cc9ff5f78ccd8cbe",
+      "service": "Fire",
+      "district": "District 1",
+      "name": "Brgy. Palanan Fire Station",
+      "numbers": [
+        "0968-690-0785"
+      ],
+      "sources": [
+        {
+          "label": "Makati City fire station directory",
+          "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0968-690-0785"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "571136bde82f39fafac4",
+      "service": "Fire",
+      "district": "District 1",
+      "name": "Brgy. Valenzuela Fire Station",
+      "numbers": [
+        "02 8899-9035",
+        "0960-209-2655"
+      ],
+      "sources": [
+        {
+          "label": "Makati City fire station directory",
+          "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8899-9035",
+            "0960-209-2655"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "7e96b706c4a62a29f09c",
+      "service": "Fire",
+      "district": "District 1",
+      "name": "Bel-Air Fire Sub-Station",
+      "numbers": [
+        "02 8818-5150",
+        "0962-667-3887"
+      ],
+      "sources": [
+        {
+          "label": "Makati City fire station directory",
+          "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8818-5150",
+            "0962-667-3887"
           ]
         }
       ]
@@ -4229,6 +6199,141 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Makati",
+      "id": "d5ab416c7bda1e3a1dfb",
+      "service": "Crime",
+      "district": "District 1",
+      "name": "Makati Police Station",
+      "numbers": [
+        "02 8887-6642"
+      ],
+      "sources": [
+        {
+          "label": "Makati City government directory",
+          "url": "https://www.makati.gov.ph/city",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8887-6642"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "bf93d027d66954a2daff",
+      "service": "Crime",
+      "district": "District 1",
+      "name": "Makati Police HQs",
+      "numbers": [
+        "02 8887-2484"
+      ],
+      "sources": [
+        {
+          "label": "Makati City government directory",
+          "url": "https://www.makati.gov.ph/city",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8887-2484"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "70ecfb628e936e17c37d",
+      "service": "Medical Emergency",
+      "district": "District 1",
+      "name": "Makati Medical Center Emergency Department",
+      "numbers": [
+        "02 8888-8910"
+      ],
+      "sources": [
+        {
+          "label": "Makati Medical Center Emergency Department",
+          "url": "https://www.makatimed.net.ph/service/emergency-department/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8888-8910"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "3228d5f6559bbd21728a",
+      "service": "Roadside",
+      "district": "",
+      "name": "Skyway & NAIAX Hotline",
+      "numbers": [
+        "02 5318-8655"
+      ],
+      "coverage": "Skyway (Stages 1, 2, 3) and NAIAX",
+      "sources": [
+        {
+          "label": "San Miguel tollway motorist advisory",
+          "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+          "publishedOn": "2025-10-28",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5318-8655"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "0e6ae3fc9d84db2636dc",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "f41994e22e91d5dbe6a0",
+      "service": "Fire",
+      "district": "District 2",
+      "name": "Brgy. Guadalupe Fire Station",
+      "numbers": [
+        "02 8997-7407"
+      ],
+      "sources": [
+        {
+          "label": "Makati City fire station directory",
+          "url": "https://www.makati.gov.ph/content/makati-hotlines-firestations",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8997-7407"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
       "id": "a1590f38e2922bb6f44a",
       "service": "Rescue",
       "district": "District 2",
@@ -4254,17 +6359,72 @@
     {
       "region": "National Capital Region (NCR)",
       "province": "",
+      "locality": "Makati",
+      "id": "f2e6c380da933e4a266e",
+      "service": "Crime",
+      "district": "District 2",
+      "name": "Makati Police Station",
+      "numbers": [
+        "02 8887-6642"
+      ],
+      "sources": [
+        {
+          "label": "Makati City government directory",
+          "url": "https://www.makati.gov.ph/city",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8887-6642"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "d73dd764ce71a905a21f",
+      "service": "Crime",
+      "district": "District 2",
+      "name": "Makati Police HQs",
+      "numbers": [
+        "02 8887-2484"
+      ],
+      "sources": [
+        {
+          "label": "Makati City government directory",
+          "url": "https://www.makati.gov.ph/city",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8887-2484"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
       "locality": "Malabon",
       "id": "a65f39ac45b88fcd2d35",
       "service": "Crime",
       "district": "Malabon (Lone District of Malabon–Navotas)",
       "name": "PNP Malabon Station",
       "numbers": [
+        "02 8932-6739",
         "02 8281-1133",
         "02 8281-1137",
-        "02 8288-3895"
+        "02 8288-3895",
+        "0998-598-7864"
       ],
       "sources": [
+        {
+          "label": "Malabon City department directory",
+          "url": "https://malabon.gov.ph/department-services-directory/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8932-6739",
+            "0998-598-7864"
+          ]
+        },
         {
           "label": "Malabon City emergency hotlines",
           "url": "https://malabon.gov.ph/emergency-hotlines/",
@@ -4273,6 +6433,35 @@
             "02 8281-1133",
             "02 8281-1137",
             "02 8288-3895"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Malabon",
+      "id": "8b7d20addec04db20d9f",
+      "service": "Rescue",
+      "district": "Malabon (Lone District of Malabon–Navotas)",
+      "name": "Malabon Central Command and Communications Center",
+      "numbers": [
+        "02 8921-6009",
+        "02 8921-6029",
+        "0942-372-9891",
+        "0919-062-5588"
+      ],
+      "sources": [
+        {
+          "label": "PIA Malabon Command Center advisory",
+          "url": "https://pia.gov.ph/news/mayor-jeannie-assures-malabuenos-assistance-just-a-click-call-text-away/",
+          "publishedOn": "2026-08-20",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8921-6009",
+            "02 8921-6029",
+            "0942-372-9891",
+            "0919-062-5588"
           ]
         }
       ]
@@ -4307,6 +6496,28 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Malabon",
+      "id": "a9b1f92d6cc8c8132cb5",
+      "service": "Fire",
+      "district": "Malabon (Lone District of Malabon–Navotas)",
+      "name": "Potrero Fire Sub-station",
+      "numbers": [
+        "02 7005-8538"
+      ],
+      "sources": [
+        {
+          "label": "Malabon City department directory",
+          "url": "https://malabon.gov.ph/department-services-directory/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 7005-8538"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Malabon",
       "id": "90b3fec3cfb3ac5ef3dd",
       "service": "Medical Emergency",
       "district": "Malabon (Lone District of Malabon–Navotas)",
@@ -4322,6 +6533,29 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8518-8602"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Malabon",
+      "id": "bf7f9a64d2808b3851b0",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
           ]
         }
       ]
@@ -4465,6 +6699,53 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Mandaluyong",
+      "id": "2665b0cf233642ba063a",
+      "service": "Roadside",
+      "district": "",
+      "name": "Skyway & NAIAX Hotline",
+      "numbers": [
+        "02 5318-8655"
+      ],
+      "coverage": "Skyway (Stages 1, 2, 3) and NAIAX",
+      "sources": [
+        {
+          "label": "San Miguel tollway motorist advisory",
+          "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+          "publishedOn": "2025-10-28",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5318-8655"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Mandaluyong",
+      "id": "2c74e2e0ae65d028c546",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Mandaluyong",
       "id": "e8a51939d20488469876",
       "service": "Crime",
       "district": "San Juan (Lone District of San Juan–Mandaluyong)",
@@ -4578,12 +6859,37 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Marikina",
+      "id": "f8669cd75145653ee1df",
+      "service": "Crime",
+      "district": "Marikina (1st District)",
+      "name": "Marikina City Police Station",
+      "numbers": [
+        "0927-968-4311"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0927-968-4311"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Marikina",
       "id": "b46c5f732fa170de56fd",
       "service": "Rescue",
       "district": "Marikina (1st District)",
       "name": "Marikina Rescue 161",
       "numbers": [
         "02 8646-2436",
+        "02 8646-2437",
+        "02 8646-2438",
         "0917-584-2168",
         "0928-559-3341",
         "0998-997-0115",
@@ -4596,10 +6902,104 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8646-2436",
+            "02 8646-2437",
+            "02 8646-2438",
             "0917-584-2168",
             "0928-559-3341",
             "0998-997-0115",
             "0998-579-6435"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Marikina",
+      "id": "9bb3ac541d9d73b9ee16",
+      "service": "Fire",
+      "district": "Marikina (1st District)",
+      "name": "Marikina Central Fire Station",
+      "numbers": [
+        "02 8681-0233"
+      ],
+      "sources": [
+        {
+          "label": "Philippine Primer police and fire directory",
+          "url": "https://primer.ph/guide/living-life/post_20/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8681-0233"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Marikina",
+      "id": "8899ce762072099e49f2",
+      "service": "Medical Emergency",
+      "district": "Marikina (1st District)",
+      "name": "Marikina Valley Medical Center Emergency",
+      "numbers": [
+        "0917-810-0639",
+        "0998-593-7169"
+      ],
+      "sources": [
+        {
+          "label": "Marikina Valley Medical Center emergency contacts",
+          "url": "https://www.marikinavalley.net/contactus",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0917-810-0639",
+            "0998-593-7169"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Marikina",
+      "id": "cfc3d5cde75f70f2a629",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Marikina",
+      "id": "74f6dcc1e87b5c8e61bc",
+      "service": "Crime",
+      "district": "Marikina (2nd District)",
+      "name": "Marikina City Police Station",
+      "numbers": [
+        "0927-968-4311"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0927-968-4311"
           ]
         }
       ]
@@ -4614,6 +7014,8 @@
       "name": "Marikina Rescue 161",
       "numbers": [
         "02 8646-2436",
+        "02 8646-2437",
+        "02 8646-2438",
         "0917-584-2168",
         "0928-559-3341",
         "0998-997-0115",
@@ -4626,10 +7028,80 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8646-2436",
+            "02 8646-2437",
+            "02 8646-2438",
             "0917-584-2168",
             "0928-559-3341",
             "0998-997-0115",
             "0998-579-6435"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Marikina",
+      "id": "96d71eda211c620ac779",
+      "service": "Fire",
+      "district": "Marikina (2nd District)",
+      "name": "Marikina Central Fire Station",
+      "numbers": [
+        "02 8681-0233"
+      ],
+      "sources": [
+        {
+          "label": "Philippine Primer police and fire directory",
+          "url": "https://primer.ph/guide/living-life/post_20/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8681-0233"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Marikina",
+      "id": "d68134c4b09f3facb8f5",
+      "service": "Medical Emergency",
+      "district": "Marikina (2nd District)",
+      "name": "Marikina Valley Medical Center Emergency",
+      "numbers": [
+        "0917-810-0639",
+        "0998-593-7169"
+      ],
+      "sources": [
+        {
+          "label": "Marikina Valley Medical Center emergency contacts",
+          "url": "https://www.marikinavalley.net/contactus",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0917-810-0639",
+            "0998-593-7169"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Muntinlupa",
+      "id": "9c73be9bffa1449e8c42",
+      "service": "Crime",
+      "district": "Las Piñas (Lone District of Las Piñas–Muntinlupa)",
+      "name": "Muntinlupa City Police Headquarters",
+      "numbers": [
+        "02 8862-2611"
+      ],
+      "sources": [
+        {
+          "label": "Spring Residences 2026 emergency directory",
+          "url": "https://www.greenmistproperty.com/wp-content/uploads/2026/07/0726_Spring-Residences-Primer.pdf#page=97",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8862-2611"
           ]
         }
       ]
@@ -4649,14 +7121,35 @@
       ],
       "sources": [
         {
-          "label": "Muntinlupa City emergency advisory",
-          "url": "https://muntinlupacity.gov.ph/iwasan-ang-heat-stroke/",
-          "publishedOn": "2026-04-07",
+          "label": "Muntinlupa DDRM emergency medical transport",
+          "url": "https://ddrm.muntinlupacity.gov.ph/emergency-medical-transport-services/",
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8373-5165",
             "0921-542-7123",
             "0927-257-9322"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Muntinlupa",
+      "id": "57e3455e302e09353719",
+      "service": "Fire",
+      "district": "Las Piñas (Lone District of Las Piñas–Muntinlupa)",
+      "name": "Muntinlupa City Fire Station",
+      "numbers": [
+        "02 8842-2201"
+      ],
+      "sources": [
+        {
+          "label": "DepEd Muntinlupa fire station memorandum",
+          "url": "https://deped-muntinlupa.com/wp-content/uploads/2025/03/UN-2025-141.pdf#page=8",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8842-2201"
           ]
         }
       ]
@@ -4676,14 +7169,106 @@
       ],
       "sources": [
         {
-          "label": "Muntinlupa City emergency advisory",
-          "url": "https://muntinlupacity.gov.ph/iwasan-ang-heat-stroke/",
-          "publishedOn": "2026-04-07",
+          "label": "Muntinlupa DDRM emergency medical transport",
+          "url": "https://ddrm.muntinlupacity.gov.ph/emergency-medical-transport-services/",
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8373-5165",
             "0921-542-7123",
             "0927-257-9322"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Muntinlupa",
+      "id": "b6e5ee1feb2f03f68e0c",
+      "service": "Roadside",
+      "district": "",
+      "name": "Skyway & NAIAX Hotline",
+      "numbers": [
+        "02 5318-8655"
+      ],
+      "coverage": "Skyway (Stages 1, 2, 3) and NAIAX",
+      "sources": [
+        {
+          "label": "San Miguel tollway motorist advisory",
+          "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+          "publishedOn": "2025-10-28",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5318-8655"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Muntinlupa",
+      "id": "17adcb33f83d2ecbe630",
+      "service": "Roadside",
+      "district": "",
+      "name": "SLEX Hotline",
+      "numbers": [
+        "0917-687-7539"
+      ],
+      "coverage": "SLEX (South Luzon Expressway)",
+      "sources": [
+        {
+          "label": "San Miguel tollway motorist advisory",
+          "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+          "publishedOn": "2025-10-28",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0917-687-7539"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Muntinlupa",
+      "id": "53568cd49873682d80e4",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Muntinlupa",
+      "id": "42ee33fa80a74d3c1f18",
+      "service": "Crime",
+      "district": "Muntinlupa (Lone District of Las Piñas–Muntinlupa)",
+      "name": "Muntinlupa City Police Headquarters",
+      "numbers": [
+        "02 8862-2611"
+      ],
+      "sources": [
+        {
+          "label": "Spring Residences 2026 emergency directory",
+          "url": "https://www.greenmistproperty.com/wp-content/uploads/2026/07/0726_Spring-Residences-Primer.pdf#page=97",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8862-2611"
           ]
         }
       ]
@@ -4703,14 +7288,35 @@
       ],
       "sources": [
         {
-          "label": "Muntinlupa City emergency advisory",
-          "url": "https://muntinlupacity.gov.ph/iwasan-ang-heat-stroke/",
-          "publishedOn": "2026-04-07",
+          "label": "Muntinlupa DDRM emergency medical transport",
+          "url": "https://ddrm.muntinlupacity.gov.ph/emergency-medical-transport-services/",
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8373-5165",
             "0921-542-7123",
             "0927-257-9322"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Muntinlupa",
+      "id": "f355753696e206df1acc",
+      "service": "Fire",
+      "district": "Muntinlupa (Lone District of Las Piñas–Muntinlupa)",
+      "name": "Muntinlupa City Fire Station",
+      "numbers": [
+        "02 8842-2201"
+      ],
+      "sources": [
+        {
+          "label": "DepEd Muntinlupa fire station memorandum",
+          "url": "https://deped-muntinlupa.com/wp-content/uploads/2025/03/UN-2025-141.pdf#page=8",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8842-2201"
           ]
         }
       ]
@@ -4730,14 +7336,207 @@
       ],
       "sources": [
         {
-          "label": "Muntinlupa City emergency advisory",
-          "url": "https://muntinlupacity.gov.ph/iwasan-ang-heat-stroke/",
-          "publishedOn": "2026-04-07",
+          "label": "Muntinlupa DDRM emergency medical transport",
+          "url": "https://ddrm.muntinlupacity.gov.ph/emergency-medical-transport-services/",
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8373-5165",
             "0921-542-7123",
             "0927-257-9322"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Navotas",
+      "id": "6cad1e0017483e17fb84",
+      "service": "Crime",
+      "district": "Navotas (Lone District of Malabon–Navotas)",
+      "name": "PNP Navotas Station",
+      "numbers": [
+        "02 8281-9099",
+        "0998-598-7866"
+      ],
+      "sources": [
+        {
+          "label": "Philippine Primer police and fire directory",
+          "url": "https://primer.ph/guide/living-life/post_20/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8281-9099"
+          ]
+        },
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0998-598-7866"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Navotas",
+      "id": "bf646abef5a84188255f",
+      "service": "Rescue",
+      "district": "Navotas (Lone District of Malabon–Navotas)",
+      "name": "Navotas Joint Rescue Team",
+      "numbers": [
+        "02 8281-1111"
+      ],
+      "sources": [
+        {
+          "label": "DepEd San Rafael Navotas advisory (mirror)",
+          "url": "https://www.findglocal.com/PH/Manila/100563258377025/DepEd-San-Rafael-Technological-and-Vocational-High-School---Navotas-City",
+          "publishedOn": "2026-08-27",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8281-1111"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Navotas",
+      "id": "70ce92669c5272e7dbed",
+      "service": "Fire",
+      "district": "Navotas (Lone District of Malabon–Navotas)",
+      "name": "Navotas Fire Station",
+      "numbers": [
+        "02 8281-0854"
+      ],
+      "sources": [
+        {
+          "label": "Philippine Primer police and fire directory",
+          "url": "https://primer.ph/guide/living-life/post_20/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8281-0854"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Navotas",
+      "id": "665b3ae0f0fd1004a2ed",
+      "service": "Medical Emergency",
+      "district": "Navotas (Lone District of Malabon–Navotas)",
+      "name": "Navotas City Hospital (Hospital Contact)",
+      "numbers": [
+        "02 8374-0135",
+        "02 8374-3463"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=23",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8374-0135",
+            "02 8374-3463"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Navotas",
+      "id": "85a6033fb56e521ce22f",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Parañaque",
+      "id": "b62356d67af732195ebc",
+      "service": "Crime",
+      "district": "Parañaque (Lone District)",
+      "name": "Parañaque City Police Station",
+      "numbers": [
+        "0998-598-7926"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0998-598-7926"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Parañaque",
+      "id": "4905ec64973effbaa5a9",
+      "service": "Rescue",
+      "district": "Parañaque (Lone District)",
+      "name": "Parañaque CDRRMO",
+      "numbers": [
+        "02 8820-7783"
+      ],
+      "sources": [
+        {
+          "label": "Pang Masa Parañaque emergency advisory",
+          "url": "https://www.philstar.com/pang-masa/police-metro/2026/08/30/2552770/8-evacuation-centers-binuksan-sa-paraaque",
+          "publishedOn": "2026-08-30",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8820-7783"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Parañaque",
+      "id": "5c215da81bf1b0f57a12",
+      "service": "Fire",
+      "district": "Parañaque (Lone District)",
+      "name": "Parañaque City Fire Station",
+      "numbers": [
+        "02 8826-9131"
+      ],
+      "sources": [
+        {
+          "label": "Parañaque fire station notice (mirror)",
+          "url": "https://www.govserv.org/PH/Para%C3%B1aque/112852780457851/BFP-Para%C3%B1aque-City",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8826-9131"
           ]
         }
       ]
@@ -4751,7 +7550,8 @@
       "district": "Parañaque (Lone District)",
       "name": "Ospital ng Parañaque - District I",
       "numbers": [
-        "02 8825-4902"
+        "02 8825-4902",
+        "02 8580-7350"
       ],
       "facilityDirectory": true,
       "sources": [
@@ -4761,6 +7561,156 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8825-4902"
+          ]
+        },
+        {
+          "label": "PhilHealth hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=23",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8580-7350"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Parañaque",
+      "id": "adc8f2eb4e847683780d",
+      "service": "Roadside",
+      "district": "",
+      "name": "Skyway & NAIAX Hotline",
+      "numbers": [
+        "02 5318-8655"
+      ],
+      "coverage": "Skyway (Stages 1, 2, 3) and NAIAX",
+      "sources": [
+        {
+          "label": "San Miguel tollway motorist advisory",
+          "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+          "publishedOn": "2025-10-28",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5318-8655"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Parañaque",
+      "id": "49b109ee630338a4cc4f",
+      "service": "Roadside",
+      "district": "",
+      "name": "SLEX Hotline",
+      "numbers": [
+        "0917-687-7539"
+      ],
+      "coverage": "SLEX (South Luzon Expressway)",
+      "sources": [
+        {
+          "label": "San Miguel tollway motorist advisory",
+          "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+          "publishedOn": "2025-10-28",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0917-687-7539"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Parañaque",
+      "id": "26be3d176d56f5e99e4a",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Parañaque",
+      "id": "a1f2feda26fbd8c92c5c",
+      "service": "Crime",
+      "district": "District 2",
+      "name": "Parañaque City Police Station",
+      "numbers": [
+        "0998-598-7926"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0998-598-7926"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Parañaque",
+      "id": "98b13410c90d050c17de",
+      "service": "Rescue",
+      "district": "District 2",
+      "name": "Parañaque CDRRMO",
+      "numbers": [
+        "02 8820-7783"
+      ],
+      "sources": [
+        {
+          "label": "Pang Masa Parañaque emergency advisory",
+          "url": "https://www.philstar.com/pang-masa/police-metro/2026/08/30/2552770/8-evacuation-centers-binuksan-sa-paraaque",
+          "publishedOn": "2026-08-30",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8820-7783"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Parañaque",
+      "id": "feee1e9c7303e9952333",
+      "service": "Medical Emergency",
+      "district": "District 2",
+      "name": "Ospital ng Parañaque - District II",
+      "numbers": [
+        "02 8234-5459"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=23",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8234-5459"
           ]
         }
       ]
@@ -4774,7 +7724,8 @@
       "district": "District 2",
       "name": "Ospital ng Parañaque - District I",
       "numbers": [
-        "02 8825-4902"
+        "02 8825-4902",
+        "02 8580-7350"
       ],
       "facilityDirectory": true,
       "sources": [
@@ -4784,6 +7735,15 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8825-4902"
+          ]
+        },
+        {
+          "label": "PhilHealth hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=23",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8580-7350"
           ]
         }
       ]
@@ -4840,6 +7800,100 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Pasay",
+      "id": "8ff3725b87f73cbb3f6c",
+      "service": "Fire",
+      "district": "Pasay (Lone District)",
+      "name": "Pasay Central Fire Station",
+      "numbers": [
+        "02 8844-2120"
+      ],
+      "sources": [
+        {
+          "label": "Department of Tourism Pasay emergency directory",
+          "url": "https://www.tourism.gov.ph/sports/venues/sm-mall-of-asia-complex",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8844-2120"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pasay",
+      "id": "95ce1e571c10312ec091",
+      "service": "Roadside",
+      "district": "",
+      "name": "Skyway & NAIAX Hotline",
+      "numbers": [
+        "02 5318-8655"
+      ],
+      "coverage": "Skyway (Stages 1, 2, 3) and NAIAX",
+      "sources": [
+        {
+          "label": "San Miguel tollway motorist advisory",
+          "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+          "publishedOn": "2025-10-28",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5318-8655"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pasay",
+      "id": "8fdeaa9d9be6f013f1f8",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pasay",
+      "id": "2da98afb34d390ad4aac",
+      "service": "Roadside",
+      "district": "",
+      "name": "Pasay Traffic and Parking Management Office",
+      "numbers": [
+        "02 8889-0218",
+        "02 8252-3846"
+      ],
+      "coverage": "Local traffic inquiries in Pasay City",
+      "sources": [
+        {
+          "label": "Pasay City department directory",
+          "url": "https://pasay.gov.ph/pamahalaan/department-directory/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8889-0218",
+            "02 8252-3846"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pasay",
       "id": "4d8a0b0ad8645e521284",
       "service": "Crime",
       "district": "District 2",
@@ -4887,6 +7941,73 @@
     {
       "region": "National Capital Region (NCR)",
       "province": "",
+      "locality": "Pasay",
+      "id": "8a123144f7c434215e7d",
+      "service": "Fire",
+      "district": "District 2",
+      "name": "Pasay Central Fire Station",
+      "numbers": [
+        "02 8844-2120"
+      ],
+      "sources": [
+        {
+          "label": "Department of Tourism Pasay emergency directory",
+          "url": "https://www.tourism.gov.ph/sports/venues/sm-mall-of-asia-complex",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8844-2120"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pasay",
+      "id": "2dacd906d1ab5b35dc47",
+      "service": "Medical Emergency",
+      "district": "District 2",
+      "name": "Pasay City General Hospital",
+      "numbers": [
+        "02 8551-0121"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "Pasay City emergency directory",
+          "url": "https://pasay.gov.ph/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8551-0121"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pasig",
+      "id": "c14e47b4c086a3be4315",
+      "service": "Crime",
+      "district": "Pasig (Lone District)",
+      "name": "Pasig City Police (Citywide Hotline)",
+      "numbers": [
+        "02 8477-7953"
+      ],
+      "sources": [
+        {
+          "label": "May 2025 PNP telephone directory (mirror)",
+          "url": "https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8477-7953"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
       "locality": "Pasig",
       "id": "76567c44b6fa1f2318e6",
       "service": "Rescue",
@@ -4902,6 +8023,99 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8643-0000"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pasig",
+      "id": "ad9deb2287d10ba3c7fa",
+      "service": "Fire",
+      "district": "Pasig (Lone District)",
+      "name": "Pasig City Emergency Operations Center (Fire Dispatch)",
+      "numbers": [
+        "02 8643-0000"
+      ],
+      "sources": [
+        {
+          "label": "Pasig City Fire and Rescue Citizen’s Charter",
+          "url": "https://assets.pasigcity.gov.ph/storage/attachments/disaster_risk_reduction_and_management_office/6621d4a75413e1713493159English.pdf#page=27",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8643-0000"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pasig",
+      "id": "f490751805473964362e",
+      "service": "Medical Emergency",
+      "district": "Pasig (Lone District)",
+      "name": "Pasig City General Hospital",
+      "numbers": [
+        "02 8642-7379",
+        "02 8642-7381"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=24",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8642-7379",
+            "02 8642-7381"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pasig",
+      "id": "8d650b8a0ec07582c7c1",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pasig",
+      "id": "2fbf70ab39663d1e3b06",
+      "service": "Crime",
+      "district": "District 2",
+      "name": "Pasig City Police (Citywide Hotline)",
+      "numbers": [
+        "02 8477-7953"
+      ],
+      "sources": [
+        {
+          "label": "May 2025 PNP telephone directory (mirror)",
+          "url": "https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8477-7953"
           ]
         }
       ]
@@ -4931,6 +8145,78 @@
     {
       "region": "National Capital Region (NCR)",
       "province": "",
+      "locality": "Pasig",
+      "id": "8e600a03a200b0455ae5",
+      "service": "Fire",
+      "district": "District 2",
+      "name": "Pasig City Emergency Operations Center (Fire Dispatch)",
+      "numbers": [
+        "02 8643-0000"
+      ],
+      "sources": [
+        {
+          "label": "Pasig City Fire and Rescue Citizen’s Charter",
+          "url": "https://assets.pasigcity.gov.ph/storage/attachments/disaster_risk_reduction_and_management_office/6621d4a75413e1713493159English.pdf#page=27",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8643-0000"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pasig",
+      "id": "4f00d8c6fc0c5a06fa68",
+      "service": "Medical Emergency",
+      "district": "District 2",
+      "name": "Pasig City General Hospital",
+      "numbers": [
+        "02 8642-7379",
+        "02 8642-7381"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=24",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8642-7379",
+            "02 8642-7381"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "San Juan",
+      "id": "bc8ecf83e2e1a8511bf8",
+      "service": "Crime",
+      "district": "San Juan (Lone District of San Juan–Mandaluyong)",
+      "name": "San Juan Police",
+      "numbers": [
+        "02 8298-7603",
+        "0998-598-7884"
+      ],
+      "sources": [
+        {
+          "label": "San Juan City police directory",
+          "url": "https://www.sanjuancity.gov.ph/Makabagong_SJ_Directory",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8298-7603",
+            "0998-598-7884"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
       "locality": "San Juan",
       "id": "1293c15d1c0c2ea35637",
       "service": "Fire",
@@ -4948,6 +8234,53 @@
           "numbers": [
             "02 8725-2079",
             "02 8725-8044"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "San Juan",
+      "id": "2893fab059746946598c",
+      "service": "Roadside",
+      "district": "",
+      "name": "Skyway & NAIAX Hotline",
+      "numbers": [
+        "02 5318-8655"
+      ],
+      "coverage": "Skyway (Stages 1, 2, 3) and NAIAX",
+      "sources": [
+        {
+          "label": "San Miguel tollway motorist advisory",
+          "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+          "publishedOn": "2025-10-28",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5318-8655"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "San Juan",
+      "id": "7e5720a2cd975c48ed87",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
           ]
         }
       ]
@@ -5042,6 +8375,101 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0919-079-9112"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Taguig",
+      "id": "2d0a01d2e2f8a3432bbb",
+      "service": "Medical Emergency",
+      "district": "Pateros (Lone District of Pateros–Taguig)",
+      "name": "Taguig-Pateros District Hospital",
+      "numbers": [
+        "02 8837-3022"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=26",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8837-3022"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Taguig",
+      "id": "06d17fa7afee8bff5737",
+      "service": "Roadside",
+      "district": "",
+      "name": "Skyway & NAIAX Hotline",
+      "numbers": [
+        "02 5318-8655"
+      ],
+      "coverage": "Skyway (Stages 1, 2, 3) and NAIAX",
+      "sources": [
+        {
+          "label": "San Miguel tollway motorist advisory",
+          "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+          "publishedOn": "2025-10-28",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 5318-8655"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Taguig",
+      "id": "bb0c2e75955cac8120bc",
+      "service": "Roadside",
+      "district": "",
+      "name": "SLEX Hotline",
+      "numbers": [
+        "0917-687-7539"
+      ],
+      "coverage": "SLEX (South Luzon Expressway)",
+      "sources": [
+        {
+          "label": "San Miguel tollway motorist advisory",
+          "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+          "publishedOn": "2025-10-28",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0917-687-7539"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Taguig",
+      "id": "6549667e02faf56ebfab",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
           ]
         }
       ]
@@ -5171,15 +8599,115 @@
       "district": "Valenzuela (1st District)",
       "name": "Valenzuela City Police Station - Main Station",
       "numbers": [
-        "0906-419-7676"
+        "02 8352-4000",
+        "0906-419-7676",
+        "0998-598-7868"
       ],
       "sources": [
         {
-          "label": "City emergency list",
+          "label": "Valenzuela City emergency directory",
           "url": "https://valenzuela.gov.ph/emergency-hotlines-numbers/",
-          "checkedOn": "2026-12-10",
+          "checkedOn": "2026-12-11",
           "numbers": [
-            "0906-419-7676"
+            "02 8352-4000",
+            "0906-419-7676",
+            "0998-598-7868"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Valenzuela",
+      "id": "31d9c96237c450df0133",
+      "service": "Rescue",
+      "district": "Valenzuela (1st District)",
+      "name": "Valenzuela CDRRMO - ALERT Center",
+      "numbers": [
+        "02 8352-5000",
+        "02 8292-1405",
+        "0919-009-4045",
+        "0917-881-1639"
+      ],
+      "sources": [
+        {
+          "label": "Valenzuela City emergency directory",
+          "url": "https://valenzuela.gov.ph/emergency-hotlines-numbers/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8352-5000",
+            "02 8292-1405",
+            "0919-009-4045",
+            "0917-881-1639"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Valenzuela",
+      "id": "cb722a16c8a9541f054e",
+      "service": "Fire",
+      "district": "Valenzuela (1st District)",
+      "name": "Valenzuela City Fire Station",
+      "numbers": [
+        "02 8292-3519"
+      ],
+      "sources": [
+        {
+          "label": "Valenzuela City emergency directory",
+          "url": "https://valenzuela.gov.ph/emergency-hotlines-numbers/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8292-3519"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Valenzuela",
+      "id": "4574832017c5069573d6",
+      "service": "Medical Emergency",
+      "district": "Valenzuela (1st District)",
+      "name": "Valenzuela Medical Center (Facility Contact)",
+      "numbers": [
+        "02 8294-6711"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "Valenzuela City emergency directory",
+          "url": "https://valenzuela.gov.ph/emergency-hotlines-numbers/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8294-6711"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Valenzuela",
+      "id": "78c6b1bf8c95228c1e65",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
           ]
         }
       ]
@@ -5193,15 +8721,165 @@
       "district": "Valenzuela (2nd District)",
       "name": "Valenzuela City Police Station - Main Station",
       "numbers": [
-        "0906-419-7676"
+        "02 8352-4000",
+        "0906-419-7676",
+        "0998-598-7868"
       ],
       "sources": [
         {
-          "label": "City emergency list",
+          "label": "Valenzuela City emergency directory",
           "url": "https://valenzuela.gov.ph/emergency-hotlines-numbers/",
-          "checkedOn": "2026-12-10",
+          "checkedOn": "2026-12-11",
           "numbers": [
-            "0906-419-7676"
+            "02 8352-4000",
+            "0906-419-7676",
+            "0998-598-7868"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Valenzuela",
+      "id": "f948daac0730b46d36bd",
+      "service": "Rescue",
+      "district": "Valenzuela (2nd District)",
+      "name": "Valenzuela CDRRMO - ALERT Center",
+      "numbers": [
+        "02 8352-5000",
+        "02 8292-1405",
+        "0919-009-4045",
+        "0917-881-1639"
+      ],
+      "sources": [
+        {
+          "label": "Valenzuela City emergency directory",
+          "url": "https://valenzuela.gov.ph/emergency-hotlines-numbers/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8352-5000",
+            "02 8292-1405",
+            "0919-009-4045",
+            "0917-881-1639"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Valenzuela",
+      "id": "0b1cc49aa1b2aea05994",
+      "service": "Fire",
+      "district": "Valenzuela (2nd District)",
+      "name": "Valenzuela City Fire Station",
+      "numbers": [
+        "02 8292-3519"
+      ],
+      "sources": [
+        {
+          "label": "Valenzuela City emergency directory",
+          "url": "https://valenzuela.gov.ph/emergency-hotlines-numbers/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8292-3519"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Valenzuela",
+      "id": "097150db42b7bca11ccf",
+      "service": "Medical Emergency",
+      "district": "Valenzuela (2nd District)",
+      "name": "Valenzuela Medical Center (Facility Contact)",
+      "numbers": [
+        "02 8294-6711"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "Valenzuela City emergency directory",
+          "url": "https://valenzuela.gov.ph/emergency-hotlines-numbers/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8294-6711"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pateros",
+      "id": "5c56a270af57a2f10021",
+      "service": "Fire",
+      "district": "Pateros - City-wide",
+      "name": "Pateros Municipal Fire Station",
+      "numbers": [
+        "02 8641-1365",
+        "0917-172-8577"
+      ],
+      "sources": [
+        {
+          "label": "Pateros fire station notice (mirror)",
+          "url": "https://www.govern1.com/PH/Pateros/107772978751162/BFP-NCR-Pateros-Municipal-Fire-Station",
+          "publishedOn": "2026-11-09",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8641-1365",
+            "0917-172-8577"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pateros",
+      "id": "ccfdf5bdd8872b00927d",
+      "service": "Crime",
+      "district": "Pateros - City-wide",
+      "name": "Pateros Municipal Police Station",
+      "numbers": [
+        "02 8875-8596",
+        "0998-598-7934"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8875-8596",
+            "0998-598-7934"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pateros",
+      "id": "6b1a33e2800387e2613d",
+      "service": "Roadside",
+      "district": "",
+      "name": "AAP Central Emergency Roadside Service",
+      "numbers": [
+        "02 8723-0808"
+      ],
+      "coverage": "Roadside assistance for AAP members in supported areas",
+      "sources": [
+        {
+          "label": "AAP member roadside assistance",
+          "url": "https://www.aap.org.ph/pdf/aq/AQ17.2.pdf#page=47",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8723-0808"
           ]
         }
       ]

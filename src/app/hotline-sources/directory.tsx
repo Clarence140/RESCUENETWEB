@@ -154,7 +154,7 @@ export function Directory({ areas, records }: { areas: Area[]; records: Hotline[
                   <td>
                     <strong>{record.locality || record.province || record.region}</strong>
                     <p>{[record.locality && record.province, (record.locality || record.province) && record.region].filter(Boolean).join(" · ")}</p>
-                    <p>{record.district}</p>
+                    {record.district && <p>{record.district}</p>}
                     {record.address && <p><strong>Address</strong> {record.address}</p>}
                     {record.coverage && <p><strong>Service area</strong> {record.coverage}</p>}
                   </td>

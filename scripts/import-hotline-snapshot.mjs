@@ -107,11 +107,14 @@ if (onlineReview) {
   const evidence = loadPublicEvidence(auditPath, ledgerRoot);
   const reviewed = new Map();
   const unmatched = new Set();
+  const isNcr = (area) => area?.region === "National Capital Region (NCR)";
   const evidenceKey = (city, service, name, number) => JSON.stringify([city, service, name, number.replace(/\D/g, "")]);
   for (const { city, service, name, numbers, source } of readJson(new URL("./ncr-reviewed-sources.json", import.meta.url))) {
     const link = new URL(source.url);
-    if (link.protocol !== "https:" || link.username || link.password || !publicName(link.href) ||
-        !source.label?.trim() || !publicName(source.label) || !/^\d{4}-\d{2}-\d{2}$/.test(source.checkedOn)) {
+    if (!isNcr(areaByCity.get(city)) || !numbers.length || !numbers.every(isLocalNumber) ||
+        link.protocol !== "https:" || link.username || link.password || !publicName(link.href) ||
+        !source.label?.trim() || !publicName(source.label) || !/^\d{4}-\d{2}-\d{2}$/.test(source.checkedOn) ||
+        (source.publishedOn && !/^202[56]-\d{2}-\d{2}$/.test(source.publishedOn))) {
       throw new Error(`Invalid reviewed source for ${city}: ${name}`);
     }
     for (const number of numbers) {
@@ -125,9 +128,11 @@ if (onlineReview) {
   const eligible = new Set();
   for (const [city, area] of areaByCity) {
     const roadside = getFilteredRoadsideHotlines(getRegionForCity(city), "both", city);
-    for (const { district, hotlines } of loadDistricts(city)) {
+    for (const { district: runtimeDistrict, hotlines } of loadDistricts(city)) {
       const groups = [...hotlines.filter(({ concern }) => concern !== "Roadside"), { concern: "Roadside", services: roadside }];
       for (const { concern: service, services } of groups) {
+        // Roadside operators use city and route coverage regardless of the selected NCR district.
+        const district = isNcr(area) && service === "Roadside" ? "" : runtimeDistrict;
         for (const contact of services) {
           if (!contact.name || !publicName(contact.name) || nationalFallback.test(contact.name) || research.isEvidenceD(contact)) continue;
           const candidates = numbersFor(contact);
@@ -143,7 +148,7 @@ if (onlineReview) {
             const key = evidenceKey(city, service, contact.name, number);
             const reviewedSource = reviewed.get(key);
             if (reviewedSource) unmatched.delete(key);
-            const hit = evidence(area, service, contact, number) ?? reviewedSource;
+            const hit = reviewedSource ?? evidence(area, service, contact, number);
             if (!hit || !publicName(hit.url)) continue;
             numbers.push(number);
             if (hit.addressSupported && publicName(contact.address)) address = contact.address;
