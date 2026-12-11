@@ -3901,6 +3901,29 @@
     {
       "region": "National Capital Region (NCR)",
       "province": "",
+      "locality": "Manila",
+      "id": "aae6deb8c1fd905f780d",
+      "service": "Medical Emergency",
+      "district": "District 5",
+      "name": "Ospital ng Maynila Medical Center (Hospital Contact)",
+      "numbers": [
+        "02 8846-7629"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "Ospital ng Maynila Medical Center contact page",
+          "url": "https://www.ommc.manila.gov.ph/contact",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8846-7629"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
       "locality": "Quezon City",
       "id": "8770628e8b9df3d04c61",
       "service": "Crime",
@@ -4157,6 +4180,617 @@
     {
       "region": "National Capital Region (NCR)",
       "province": "",
+      "locality": "Makati",
+      "id": "142e75f229fb18e9334c",
+      "service": "Fire",
+      "district": "District 1",
+      "name": "Makati Central Fire Station",
+      "numbers": [
+        "02 8818-5150"
+      ],
+      "sources": [
+        {
+          "label": "Makati City government directory",
+          "url": "https://www.makati.gov.ph/city",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8818-5150"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "73658ffbfb1d84f43b2c",
+      "service": "Rescue",
+      "district": "District 1",
+      "name": "Makati Rescue (C3)",
+      "numbers": [
+        "02 8895-8243",
+        "02 8899-8928",
+        "02 8896-2828"
+      ],
+      "sources": [
+        {
+          "label": "Makati City government directory",
+          "url": "https://www.makati.gov.ph/city",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8895-8243",
+            "02 8899-8928",
+            "02 8896-2828"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "a1590f38e2922bb6f44a",
+      "service": "Rescue",
+      "district": "District 2",
+      "name": "Makati Rescue (C3)",
+      "numbers": [
+        "02 8895-8243",
+        "02 8899-8928",
+        "02 8896-2828"
+      ],
+      "sources": [
+        {
+          "label": "Makati City government directory",
+          "url": "https://www.makati.gov.ph/city",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8895-8243",
+            "02 8899-8928",
+            "02 8896-2828"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Malabon",
+      "id": "a65f39ac45b88fcd2d35",
+      "service": "Crime",
+      "district": "Malabon (Lone District of Malabon–Navotas)",
+      "name": "PNP Malabon Station",
+      "numbers": [
+        "02 8281-1133",
+        "02 8281-1137",
+        "02 8288-3895"
+      ],
+      "sources": [
+        {
+          "label": "Malabon City emergency hotlines",
+          "url": "https://malabon.gov.ph/emergency-hotlines/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8281-1133",
+            "02 8281-1137",
+            "02 8288-3895"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Malabon",
+      "id": "53e254f95312c6eeef80",
+      "service": "Fire",
+      "district": "Malabon (Lone District of Malabon–Navotas)",
+      "name": "Malabon Main Fire",
+      "numbers": [
+        "02 8361-9712",
+        "02 8281-1141",
+        "02 8281-4607"
+      ],
+      "sources": [
+        {
+          "label": "Malabon City emergency hotlines",
+          "url": "https://malabon.gov.ph/emergency-hotlines/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8361-9712",
+            "02 8281-1141",
+            "02 8281-4607"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Malabon",
+      "id": "90b3fec3cfb3ac5ef3dd",
+      "service": "Medical Emergency",
+      "district": "Malabon (Lone District of Malabon–Navotas)",
+      "name": "Ospital ng Malabon",
+      "numbers": [
+        "02 8518-8602"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "DSWD NCR 2025 Citizen’s Charter",
+          "url": "https://ncr.dswd.gov.ph/wp-content/uploads/2026/01/FO-NCR-CITIZENS-CHARTER-2025-2nd-Edition.pdf#page=175",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8518-8602"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Mandaluyong",
+      "id": "7f86e72a9ea8005cb4fc",
+      "service": "Crime",
+      "district": "Mandaluyong (Lone District of San Juan–Mandaluyong)",
+      "name": "Mandaluyong City Police Headquarters",
+      "numbers": [
+        "02 8532-2145"
+      ],
+      "sources": [
+        {
+          "label": "Mandaluyong City hotline list",
+          "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8532-2145"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Mandaluyong",
+      "id": "89c4ea247433596bd203",
+      "service": "Fire",
+      "district": "Mandaluyong (Lone District of San Juan–Mandaluyong)",
+      "name": "Mandaluyong City Fire Station",
+      "numbers": [
+        "02 8532-2189",
+        "02 8532-2402"
+      ],
+      "sources": [
+        {
+          "label": "Mandaluyong fire station directory",
+          "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8532-2189",
+            "02 8532-2402"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Mandaluyong",
+      "id": "44d65075fe9a31b6efc0",
+      "service": "Fire",
+      "district": "Mandaluyong (Lone District of San Juan–Mandaluyong)",
+      "name": "Greenfield Sub-station",
+      "numbers": [
+        "02 8634-2070"
+      ],
+      "sources": [
+        {
+          "label": "Mandaluyong fire station directory",
+          "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8634-2070"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Mandaluyong",
+      "id": "cd3ad31ecbf9798245c7",
+      "service": "Fire",
+      "district": "Mandaluyong (Lone District of San Juan–Mandaluyong)",
+      "name": "Kalentong Sub-station",
+      "numbers": [
+        "02 8531-7476"
+      ],
+      "sources": [
+        {
+          "label": "Mandaluyong fire station directory",
+          "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8531-7476"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Mandaluyong",
+      "id": "acfbe1ace33adf3cf423",
+      "service": "Medical Emergency",
+      "district": "Mandaluyong (Lone District of San Juan–Mandaluyong)",
+      "name": "Mandaluyong City Medical Center (Hospital Contact)",
+      "numbers": [
+        "02 8539-5500"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "Mandaluyong City hotline list",
+          "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8539-5500"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Mandaluyong",
+      "id": "24ece847d1bdc66da04c",
+      "service": "Rescue",
+      "district": "Mandaluyong (Lone District of San Juan–Mandaluyong)",
+      "name": "Mandaluyong CDRRMO - Disaster and Rescue",
+      "numbers": [
+        "02 8533-2225"
+      ],
+      "sources": [
+        {
+          "label": "Mandaluyong City hotline list",
+          "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8533-2225"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Mandaluyong",
+      "id": "e8a51939d20488469876",
+      "service": "Crime",
+      "district": "San Juan (Lone District of San Juan–Mandaluyong)",
+      "name": "Mandaluyong City Police Headquarters",
+      "numbers": [
+        "02 8532-2145"
+      ],
+      "sources": [
+        {
+          "label": "Mandaluyong City hotline list",
+          "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8532-2145"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Mandaluyong",
+      "id": "1a665c34413a432eaa08",
+      "service": "Rescue",
+      "district": "San Juan (Lone District of San Juan–Mandaluyong)",
+      "name": "Mandaluyong CDRRMO - Disaster and Rescue",
+      "numbers": [
+        "02 8533-2225"
+      ],
+      "sources": [
+        {
+          "label": "Mandaluyong City hotline list",
+          "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8533-2225"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Mandaluyong",
+      "id": "18ee249b97f536298602",
+      "service": "Fire",
+      "district": "San Juan (Lone District of San Juan–Mandaluyong)",
+      "name": "Hulo Fire Sub-station",
+      "numbers": [
+        "02 8534-7450"
+      ],
+      "sources": [
+        {
+          "label": "Mandaluyong fire station directory",
+          "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8534-7450"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Mandaluyong",
+      "id": "cac3a12e1712a464104d",
+      "service": "Fire",
+      "district": "San Juan (Lone District of San Juan–Mandaluyong)",
+      "name": "Mandaluyong City Fire Station",
+      "numbers": [
+        "02 8532-2189",
+        "02 8532-2402"
+      ],
+      "sources": [
+        {
+          "label": "Mandaluyong fire station directory",
+          "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8532-2189",
+            "02 8532-2402"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Mandaluyong",
+      "id": "7cbac2e449963bea2d71",
+      "service": "Medical Emergency",
+      "district": "San Juan (Lone District of San Juan–Mandaluyong)",
+      "name": "Mandaluyong City Medical Center (Hospital Contact)",
+      "numbers": [
+        "02 8539-5500"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "Mandaluyong City hotline list",
+          "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8539-5500"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Marikina",
+      "id": "b46c5f732fa170de56fd",
+      "service": "Rescue",
+      "district": "Marikina (1st District)",
+      "name": "Marikina Rescue 161",
+      "numbers": [
+        "02 8646-2436",
+        "0917-584-2168",
+        "0928-559-3341",
+        "0998-997-0115",
+        "0998-579-6435"
+      ],
+      "sources": [
+        {
+          "label": "Marikina City rescue contact page",
+          "url": "https://marikina.gov.ph/contact-us",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8646-2436",
+            "0917-584-2168",
+            "0928-559-3341",
+            "0998-997-0115",
+            "0998-579-6435"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Marikina",
+      "id": "a0ee6f45393914abcfb9",
+      "service": "Rescue",
+      "district": "Marikina (2nd District)",
+      "name": "Marikina Rescue 161",
+      "numbers": [
+        "02 8646-2436",
+        "0917-584-2168",
+        "0928-559-3341",
+        "0998-997-0115",
+        "0998-579-6435"
+      ],
+      "sources": [
+        {
+          "label": "Marikina City rescue contact page",
+          "url": "https://marikina.gov.ph/contact-us",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8646-2436",
+            "0917-584-2168",
+            "0928-559-3341",
+            "0998-997-0115",
+            "0998-579-6435"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Muntinlupa",
+      "id": "56c70e906bc1656c2383",
+      "service": "Rescue",
+      "district": "Las Piñas (Lone District of Las Piñas–Muntinlupa)",
+      "name": "Muntinlupa DDRM Operations Center",
+      "numbers": [
+        "02 8373-5165",
+        "0921-542-7123",
+        "0927-257-9322"
+      ],
+      "sources": [
+        {
+          "label": "Muntinlupa City emergency advisory",
+          "url": "https://muntinlupacity.gov.ph/iwasan-ang-heat-stroke/",
+          "publishedOn": "2026-04-07",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8373-5165",
+            "0921-542-7123",
+            "0927-257-9322"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Muntinlupa",
+      "id": "e5b2ed7bc053ba68cd42",
+      "service": "Medical Emergency",
+      "district": "Las Piñas (Lone District of Las Piñas–Muntinlupa)",
+      "name": "Muntinlupa DDRM Operations Center",
+      "numbers": [
+        "02 8373-5165",
+        "0921-542-7123",
+        "0927-257-9322"
+      ],
+      "sources": [
+        {
+          "label": "Muntinlupa City emergency advisory",
+          "url": "https://muntinlupacity.gov.ph/iwasan-ang-heat-stroke/",
+          "publishedOn": "2026-04-07",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8373-5165",
+            "0921-542-7123",
+            "0927-257-9322"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Muntinlupa",
+      "id": "bbd406c296cc3d35a5d0",
+      "service": "Rescue",
+      "district": "Muntinlupa (Lone District of Las Piñas–Muntinlupa)",
+      "name": "Muntinlupa DDRM Operations Center",
+      "numbers": [
+        "02 8373-5165",
+        "0921-542-7123",
+        "0927-257-9322"
+      ],
+      "sources": [
+        {
+          "label": "Muntinlupa City emergency advisory",
+          "url": "https://muntinlupacity.gov.ph/iwasan-ang-heat-stroke/",
+          "publishedOn": "2026-04-07",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8373-5165",
+            "0921-542-7123",
+            "0927-257-9322"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Muntinlupa",
+      "id": "88f56ffffe23a180cd1a",
+      "service": "Medical Emergency",
+      "district": "Muntinlupa (Lone District of Las Piñas–Muntinlupa)",
+      "name": "Muntinlupa DDRM Operations Center",
+      "numbers": [
+        "02 8373-5165",
+        "0921-542-7123",
+        "0927-257-9322"
+      ],
+      "sources": [
+        {
+          "label": "Muntinlupa City emergency advisory",
+          "url": "https://muntinlupacity.gov.ph/iwasan-ang-heat-stroke/",
+          "publishedOn": "2026-04-07",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8373-5165",
+            "0921-542-7123",
+            "0927-257-9322"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Parañaque",
+      "id": "0f2ccfafc261e00aac4e",
+      "service": "Medical Emergency",
+      "district": "Parañaque (Lone District)",
+      "name": "Ospital ng Parañaque - District I",
+      "numbers": [
+        "02 8825-4902"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "DSWD NCR 2025 Citizen’s Charter",
+          "url": "https://ncr.dswd.gov.ph/wp-content/uploads/2026/01/FO-NCR-CITIZENS-CHARTER-2025-2nd-Edition.pdf#page=175",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8825-4902"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Parañaque",
+      "id": "d299c63baa48eb3b4050",
+      "service": "Medical Emergency",
+      "district": "District 2",
+      "name": "Ospital ng Parañaque - District I",
+      "numbers": [
+        "02 8825-4902"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "DSWD NCR 2025 Citizen’s Charter",
+          "url": "https://ncr.dswd.gov.ph/wp-content/uploads/2026/01/FO-NCR-CITIZENS-CHARTER-2025-2nd-Edition.pdf#page=175",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8825-4902"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
       "locality": "Pasay",
       "id": "45e15ec87ec59934f101",
       "service": "Crime",
@@ -4246,6 +4880,284 @@
           "checkedOn": "2026-12-10",
           "numbers": [
             "0917-867-2263"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pasig",
+      "id": "76567c44b6fa1f2318e6",
+      "service": "Rescue",
+      "district": "Pasig (Lone District)",
+      "name": "Pasig City DRRMO Emergency Dispatch",
+      "numbers": [
+        "02 8643-0000"
+      ],
+      "sources": [
+        {
+          "label": "Pasig City DRRMO Citizen’s Charter",
+          "url": "https://assets.pasigcity.gov.ph/storage/attachments/disaster_risk_reduction_and_management_office/647ff331b44d41686106929Filipino.pdf#page=17",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8643-0000"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pasig",
+      "id": "8caca80dab01948c8a98",
+      "service": "Rescue",
+      "district": "District 2",
+      "name": "Pasig City DRRMO Emergency Dispatch",
+      "numbers": [
+        "02 8643-0000"
+      ],
+      "sources": [
+        {
+          "label": "Pasig City DRRMO Citizen’s Charter",
+          "url": "https://assets.pasigcity.gov.ph/storage/attachments/disaster_risk_reduction_and_management_office/647ff331b44d41686106929Filipino.pdf#page=17",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8643-0000"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "San Juan",
+      "id": "1293c15d1c0c2ea35637",
+      "service": "Fire",
+      "district": "San Juan (Lone District of San Juan–Mandaluyong)",
+      "name": "San Juan Fire",
+      "numbers": [
+        "02 8725-2079",
+        "02 8725-8044"
+      ],
+      "sources": [
+        {
+          "label": "San Juan City government directory",
+          "url": "https://www.sanjuancity.gov.ph/Makabagong_SJ_Directory",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8725-2079",
+            "02 8725-8044"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Taguig",
+      "id": "ae8a876f19fcdbd96fc7",
+      "service": "Crime",
+      "district": "Pateros (Lone District of Pateros–Taguig)",
+      "name": "Taguig City Police Station",
+      "numbers": [
+        "02 8642-3582",
+        "0998-598-7932"
+      ],
+      "sources": [
+        {
+          "label": "Barangay Pitogo emergency directory",
+          "url": "https://brgypitogotaguig.com/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8642-3582",
+            "0998-598-7932"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Taguig",
+      "id": "767fc00d8132beea028b",
+      "service": "Rescue",
+      "district": "Pateros (Lone District of Pateros–Taguig)",
+      "name": "Taguig Rescue",
+      "numbers": [
+        "0919-070-3112",
+        "0917-550-3727"
+      ],
+      "sources": [
+        {
+          "label": "Barangay Pitogo emergency directory",
+          "url": "https://brgypitogotaguig.com/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0919-070-3112",
+            "0917-550-3727"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Taguig",
+      "id": "51cccf74b8dcac05aeb4",
+      "service": "Fire",
+      "district": "Pateros (Lone District of Pateros–Taguig)",
+      "name": "Taguig Central Fire",
+      "numbers": [
+        "02 8837-4496",
+        "0906-211-0919"
+      ],
+      "sources": [
+        {
+          "label": "Barangay Pitogo emergency directory",
+          "url": "https://brgypitogotaguig.com/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8837-4496",
+            "0906-211-0919"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Taguig",
+      "id": "b3115c480507c8b6bd0a",
+      "service": "Medical Emergency",
+      "district": "Pateros (Lone District of Pateros–Taguig)",
+      "name": "Taguig Doctor-on-Call",
+      "numbers": [
+        "0919-079-9112"
+      ],
+      "sources": [
+        {
+          "label": "Barangay Pitogo emergency directory",
+          "url": "https://brgypitogotaguig.com/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0919-079-9112"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Taguig",
+      "id": "a5f2bdf69db19eb79d4c",
+      "service": "Crime",
+      "district": "Taguig (Lone District of Pateros–Taguig)",
+      "name": "Taguig City Police Station",
+      "numbers": [
+        "02 8642-3582",
+        "0998-598-7932"
+      ],
+      "sources": [
+        {
+          "label": "Barangay Pitogo emergency directory",
+          "url": "https://brgypitogotaguig.com/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8642-3582",
+            "0998-598-7932"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Taguig",
+      "id": "eee5741c44af9a1036e0",
+      "service": "Rescue",
+      "district": "Taguig (Lone District of Pateros–Taguig)",
+      "name": "Taguig Command Center",
+      "numbers": [
+        "02 8789-3200"
+      ],
+      "sources": [
+        {
+          "label": "Barangay Pitogo emergency directory",
+          "url": "https://brgypitogotaguig.com/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8789-3200"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Taguig",
+      "id": "c84081b051b084fab232",
+      "service": "Rescue",
+      "district": "Taguig (Lone District of Pateros–Taguig)",
+      "name": "Taguig Rescue",
+      "numbers": [
+        "0919-070-3112",
+        "0917-550-3727"
+      ],
+      "sources": [
+        {
+          "label": "Barangay Pitogo emergency directory",
+          "url": "https://brgypitogotaguig.com/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0919-070-3112",
+            "0917-550-3727"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Taguig",
+      "id": "4db4a8310c19c0c34d44",
+      "service": "Fire",
+      "district": "Taguig (Lone District of Pateros–Taguig)",
+      "name": "Taguig Central Fire",
+      "numbers": [
+        "02 8837-4496",
+        "0906-211-0919"
+      ],
+      "sources": [
+        {
+          "label": "Barangay Pitogo emergency directory",
+          "url": "https://brgypitogotaguig.com/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "02 8837-4496",
+            "0906-211-0919"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Taguig",
+      "id": "8174b5869cd0d30afe69",
+      "service": "Medical Emergency",
+      "district": "Taguig (Lone District of Pateros–Taguig)",
+      "name": "Taguig Doctor-on-Call",
+      "numbers": [
+        "0919-079-9112"
+      ],
+      "sources": [
+        {
+          "label": "Barangay Pitogo emergency directory",
+          "url": "https://brgypitogotaguig.com/",
+          "checkedOn": "2026-12-11",
+          "numbers": [
+            "0919-079-9112"
           ]
         }
       ]

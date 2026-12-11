@@ -1,0 +1,339 @@
+[
+  {
+    "city": "Makati",
+    "service": "Fire",
+    "name": "Makati Central Fire Station",
+    "numbers": [
+      "0288185150"
+    ],
+    "source": {
+      "label": "Makati City government directory",
+      "url": "https://www.makati.gov.ph/city",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Makati",
+    "service": "Rescue",
+    "name": "Makati Rescue (C3)",
+    "numbers": [
+      "0288958243",
+      "0288998928",
+      "0288962828"
+    ],
+    "source": {
+      "label": "Makati City government directory",
+      "url": "https://www.makati.gov.ph/city",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Malabon",
+    "service": "Crime",
+    "name": "PNP Malabon Station",
+    "numbers": [
+      "0282811133",
+      "0282811137",
+      "0282883895"
+    ],
+    "source": {
+      "label": "Malabon City emergency hotlines",
+      "url": "https://malabon.gov.ph/emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Malabon",
+    "service": "Fire",
+    "name": "Malabon Main Fire",
+    "numbers": [
+      "0283619712",
+      "0282811141",
+      "0282814607"
+    ],
+    "source": {
+      "label": "Malabon City emergency hotlines",
+      "url": "https://malabon.gov.ph/emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Malabon",
+    "service": "Medical Emergency",
+    "name": "Ospital ng Malabon",
+    "numbers": [
+      "0285188602"
+    ],
+    "source": {
+      "label": "DSWD NCR 2025 Citizen’s Charter",
+      "url": "https://ncr.dswd.gov.ph/wp-content/uploads/2026/01/FO-NCR-CITIZENS-CHARTER-2025-2nd-Edition.pdf#page=175",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Mandaluyong",
+    "service": "Crime",
+    "name": "Mandaluyong City Police Headquarters",
+    "numbers": [
+      "0285322145"
+    ],
+    "source": {
+      "label": "Mandaluyong City hotline list",
+      "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mandaluyong",
+    "service": "Fire",
+    "name": "Greenfield Sub-station",
+    "numbers": [
+      "0286342070"
+    ],
+    "source": {
+      "label": "Mandaluyong fire station directory",
+      "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mandaluyong",
+    "service": "Fire",
+    "name": "Hulo Fire Sub-station",
+    "numbers": [
+      "0285347450"
+    ],
+    "source": {
+      "label": "Mandaluyong fire station directory",
+      "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mandaluyong",
+    "service": "Fire",
+    "name": "Kalentong Sub-station",
+    "numbers": [
+      "0285317476"
+    ],
+    "source": {
+      "label": "Mandaluyong fire station directory",
+      "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mandaluyong",
+    "service": "Fire",
+    "name": "Mandaluyong City Fire Station",
+    "numbers": [
+      "0285322189",
+      "0285322402"
+    ],
+    "source": {
+      "label": "Mandaluyong fire station directory",
+      "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mandaluyong",
+    "service": "Medical Emergency",
+    "name": "Mandaluyong City Medical Center (Hospital Contact)",
+    "numbers": [
+      "0285395500"
+    ],
+    "source": {
+      "label": "Mandaluyong City hotline list",
+      "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Mandaluyong",
+    "service": "Rescue",
+    "name": "Mandaluyong CDRRMO - Disaster and Rescue",
+    "numbers": [
+      "0285332225"
+    ],
+    "source": {
+      "label": "Mandaluyong City hotline list",
+      "url": "https://mandaluyong.gov.ph/government/fire-protection/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Manila",
+    "service": "Medical Emergency",
+    "name": "Ospital ng Maynila Medical Center (Hospital Contact)",
+    "numbers": [
+      "0288467629"
+    ],
+    "source": {
+      "label": "Ospital ng Maynila Medical Center contact page",
+      "url": "https://www.ommc.manila.gov.ph/contact",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Marikina",
+    "service": "Rescue",
+    "name": "Marikina Rescue 161",
+    "numbers": [
+      "0286462436",
+      "09175842168",
+      "09285593341",
+      "09989970115",
+      "09985796435"
+    ],
+    "source": {
+      "label": "Marikina City rescue contact page",
+      "url": "https://marikina.gov.ph/contact-us",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Muntinlupa",
+    "service": "Medical Emergency",
+    "name": "Muntinlupa DDRM Operations Center",
+    "numbers": [
+      "0283735165",
+      "09215427123",
+      "09272579322"
+    ],
+    "source": {
+      "label": "Muntinlupa City emergency advisory",
+      "url": "https://muntinlupacity.gov.ph/iwasan-ang-heat-stroke/",
+      "publishedOn": "2026-04-07",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Muntinlupa",
+    "service": "Rescue",
+    "name": "Muntinlupa DDRM Operations Center",
+    "numbers": [
+      "0283735165",
+      "09215427123",
+      "09272579322"
+    ],
+    "source": {
+      "label": "Muntinlupa City emergency advisory",
+      "url": "https://muntinlupacity.gov.ph/iwasan-ang-heat-stroke/",
+      "publishedOn": "2026-04-07",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Parañaque",
+    "service": "Medical Emergency",
+    "name": "Ospital ng Parañaque - District I",
+    "numbers": [
+      "0288254902"
+    ],
+    "source": {
+      "label": "DSWD NCR 2025 Citizen’s Charter",
+      "url": "https://ncr.dswd.gov.ph/wp-content/uploads/2026/01/FO-NCR-CITIZENS-CHARTER-2025-2nd-Edition.pdf#page=175",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Pasig",
+    "service": "Rescue",
+    "name": "Pasig City DRRMO Emergency Dispatch",
+    "numbers": [
+      "0286430000"
+    ],
+    "source": {
+      "label": "Pasig City DRRMO Citizen’s Charter",
+      "url": "https://assets.pasigcity.gov.ph/storage/attachments/disaster_risk_reduction_and_management_office/647ff331b44d41686106929Filipino.pdf#page=17",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Juan",
+    "service": "Fire",
+    "name": "San Juan Fire",
+    "numbers": [
+      "0287252079",
+      "0287258044"
+    ],
+    "source": {
+      "label": "San Juan City government directory",
+      "url": "https://www.sanjuancity.gov.ph/Makabagong_SJ_Directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Taguig",
+    "service": "Crime",
+    "name": "Taguig City Police Station",
+    "numbers": [
+      "0286423582",
+      "09985987932"
+    ],
+    "source": {
+      "label": "Barangay Pitogo emergency directory",
+      "url": "https://brgypitogotaguig.com/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Taguig",
+    "service": "Fire",
+    "name": "Taguig Central Fire",
+    "numbers": [
+      "0288374496",
+      "09062110919"
+    ],
+    "source": {
+      "label": "Barangay Pitogo emergency directory",
+      "url": "https://brgypitogotaguig.com/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Taguig",
+    "service": "Medical Emergency",
+    "name": "Taguig Doctor-on-Call",
+    "numbers": [
+      "09190799112"
+    ],
+    "source": {
+      "label": "Barangay Pitogo emergency directory",
+      "url": "https://brgypitogotaguig.com/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Taguig",
+    "service": "Rescue",
+    "name": "Taguig Command Center",
+    "numbers": [
+      "0287893200"
+    ],
+    "source": {
+      "label": "Barangay Pitogo emergency directory",
+      "url": "https://brgypitogotaguig.com/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Taguig",
+    "service": "Rescue",
+    "name": "Taguig Rescue",
+    "numbers": [
+      "09190703112",
+      "09175503727"
+    ],
+    "source": {
+      "label": "Barangay Pitogo emergency directory",
+      "url": "https://brgypitogotaguig.com/",
+      "checkedOn": "2026-12-11"
+    }
+  }
+]

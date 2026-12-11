@@ -105,6 +105,22 @@ function loadDistricts(city) {
 
 if (onlineReview) {
   const evidence = loadPublicEvidence(auditPath, ledgerRoot);
+  const reviewed = new Map();
+  const unmatched = new Set();
+  const evidenceKey = (city, service, name, number) => JSON.stringify([city, service, name, number.replace(/\D/g, "")]);
+  for (const { city, service, name, numbers, source } of readJson(new URL("./ncr-reviewed-sources.json", import.meta.url))) {
+    const link = new URL(source.url);
+    if (link.protocol !== "https:" || link.username || link.password || !publicName(link.href) ||
+        !source.label?.trim() || !publicName(source.label) || !/^\d{4}-\d{2}-\d{2}$/.test(source.checkedOn)) {
+      throw new Error(`Invalid reviewed source for ${city}: ${name}`);
+    }
+    for (const number of numbers) {
+      const key = evidenceKey(city, service, name, number);
+      if (reviewed.has(key)) throw new Error(`Duplicate reviewed number: ${key}`);
+      reviewed.set(key, source);
+      unmatched.add(key);
+    }
+  }
   const covered = new Set();
   const eligible = new Set();
   for (const [city, area] of areaByCity) {
@@ -124,7 +140,10 @@ if (onlineReview) {
           let address;
           let facilityDirectory = false;
           for (const number of candidates) {
-            const hit = evidence(area, service, contact, number);
+            const key = evidenceKey(city, service, contact.name, number);
+            const reviewedSource = reviewed.get(key);
+            if (reviewedSource) unmatched.delete(key);
+            const hit = evidence(area, service, contact, number) ?? reviewedSource;
             if (!hit || !publicName(hit.url)) continue;
             numbers.push(number);
             if (hit.addressSupported && publicName(contact.address)) address = contact.address;
@@ -142,6 +161,7 @@ if (onlineReview) {
       }
     }
   }
+  if (unmatched.size) throw new Error(`Reviewed numbers missing from the mobile runtime:\n${[...unmatched].join("\n")}`);
   console.log(`Matched ${records.length} of ${eligible.size} eligible runtime cards across ${covered.size} location routes.`);
 }
 
