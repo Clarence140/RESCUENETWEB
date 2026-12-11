@@ -111,7 +111,9 @@ if (onlineReview) {
   const reviews = [
     ["National Capital Region (NCR)", "./ncr-reviewed-sources.json"],
     ["CALABARZON", "./calabarzon-reviewed-sources.json"],
+    ["Central Luzon", "./central-luzon-reviewed-sources.json"],
   ];
+  const citywideRoadsideRegions = new Set(["National Capital Region (NCR)", "CALABARZON"]);
   for (const [region, path] of reviews) {
     for (const { city, service, name, numbers, source } of readJson(new URL(path, import.meta.url))) {
       const link = new URL(source.url);
@@ -133,12 +135,11 @@ if (onlineReview) {
   const eligible = new Set();
   for (const [city, area] of areaByCity) {
     const roadside = getFilteredRoadsideHotlines(getRegionForCity(city), "both", city);
-    const reviewedRegion = reviews.some(([region]) => area.region === region);
     for (const { district: runtimeDistrict, hotlines } of loadDistricts(city)) {
       const groups = [...hotlines.filter(({ concern }) => concern !== "Roadside"), { concern: "Roadside", services: roadside }];
       for (const { concern: service, services } of groups) {
         // Roadside operators use city and route coverage regardless of the selected district.
-        const district = service === "Roadside" && reviewedRegion ? "" : runtimeDistrict;
+        const district = service === "Roadside" && citywideRoadsideRegions.has(area.region) ? "" : runtimeDistrict;
         for (const contact of services) {
           if (!contact.name || !publicName(contact.name) || nationalFallback.test(contact.name) || research.isEvidenceD(contact)) continue;
           const candidates = numbersFor(contact);

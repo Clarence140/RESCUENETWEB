@@ -1,0 +1,6307 @@
+[
+  {
+    "city": "Abucay",
+    "service": "Crime",
+    "name": "Abucay Municipal Police Station",
+    "numbers": [
+      "09985985354"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Abucay",
+    "service": "Fire",
+    "name": "Abucay Fire Station",
+    "numbers": [
+      "09509294437"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Abucay",
+    "service": "Power & Utilities",
+    "name": "PENELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0472373512"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=66",
+      "label": "DOE distribution plan PENELCO contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Abucay",
+    "service": "Rescue",
+    "name": "Bataan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09095077158"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/disaster-risk-reduction-and-management/provincial-disaster-risk-reduction-and-management-office-hotline-services/",
+      "label": "Bataan PDRRMO hotline services",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Abucay",
+    "service": "Roadside",
+    "name": "Metro Bataan Development Office (Stranded Vehicle Assistance)",
+    "numbers": [
+      "0476138888"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/development-authority/stranded-vehicle-assistance/",
+      "label": "Bataan stranded vehicle assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Aliaga",
+    "service": "Crime",
+    "name": "Aliaga Municipal Police Station",
+    "numbers": [
+      "09985985405"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Aliaga",
+    "service": "Fire",
+    "name": "Aliaga Fire Station",
+    "numbers": [
+      "0449580114",
+      "09234828019"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Anao",
+    "service": "Crime",
+    "name": "Anao Municipal Police Station",
+    "numbers": [
+      "09985985478"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Anao",
+    "service": "Fire",
+    "name": "Anao Fire Station",
+    "numbers": [
+      "09423536068"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Anao",
+    "service": "Power & Utilities",
+    "name": "TARELCO I (Electric Cooperative Helpdesk)",
+    "numbers": [
+      "0459311000",
+      "09479930551"
+    ],
+    "source": {
+      "url": "https://tarelco1ph.com/contact-us",
+      "label": "Tarlac I Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Anao",
+    "service": "Rescue",
+    "name": "Anao Municipal Emergency Contact",
+    "numbers": [
+      "09393490551"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Anao",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Angat",
+    "service": "Crime",
+    "name": "Angat Municipal Police Station",
+    "numbers": [
+      "09985985373"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Angat",
+    "service": "Fire",
+    "name": "Angat Fire Station",
+    "numbers": [
+      "0443081421"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Angat",
+    "service": "Power & Utilities",
+    "name": "Angat Water District",
+    "numbers": [
+      "0446711204"
+    ],
+    "source": {
+      "url": "https://www.angatwaterdistrict.com/",
+      "label": "Angat Water District contacts",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Angat",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Angat",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Angeles City",
+    "service": "Fire",
+    "name": "Angeles City Central Fire Station",
+    "numbers": [
+      "0453222333"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Angeles City",
+    "service": "Rescue",
+    "name": "Angeles City DRRMO (ACDRRMO)",
+    "numbers": [
+      "09178519581",
+      "09988427746"
+    ],
+    "source": {
+      "url": "https://www.angelescitydrt.org/",
+      "label": "Angeles City DRT emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Apalit",
+    "service": "Crime",
+    "name": "Apalit Municipal Police Station",
+    "numbers": [
+      "09985985449"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Apalit",
+    "service": "Fire",
+    "name": "Apalit Fire Station",
+    "numbers": [
+      "0456520206"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Apalit",
+    "service": "Rescue",
+    "name": "Apalit Municipal Emergency Hotline",
+    "numbers": [
+      "09981809077"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Apalit",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Arayat",
+    "service": "Crime",
+    "name": "Arayat Municipal Police Station",
+    "numbers": [
+      "09985985450"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Arayat",
+    "service": "Rescue",
+    "name": "Arayat Municipal Emergency Hotline",
+    "numbers": [
+      "09988693927"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Arayat",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Aurora",
+    "service": "Crime",
+    "name": "Baler Municipal Police Station",
+    "numbers": [
+      "09985985340"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Aurora",
+    "service": "Fire",
+    "name": "Baler Fire Station",
+    "numbers": [
+      "09227424163",
+      "09778047898"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Aurora",
+    "service": "Rescue",
+    "name": "Baler MDRRMO - Emergency Response",
+    "numbers": [
+      "09205941906"
+    ],
+    "source": {
+      "url": "https://www.betterbaler.org/",
+      "label": "Better Baler community emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bacolor",
+    "service": "Crime",
+    "name": "Bacolor Municipal Police Station",
+    "numbers": [
+      "09985985451"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bacolor",
+    "service": "Fire",
+    "name": "Bacolor Fire Station",
+    "numbers": [
+      "0454361828"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bacolor",
+    "service": "Power & Utilities",
+    "name": "PELCO II (Customer Service)",
+    "numbers": [
+      "0459000423",
+      "09190590423"
+    ],
+    "source": {
+      "url": "https://pelco2.com/index.php/contact-us",
+      "label": "Pampanga II Electric Cooperative customer service",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bacolor",
+    "service": "Rescue",
+    "name": "Bacolor Municipal Emergency Hotline",
+    "numbers": [
+      "09661365586"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bacolor",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bagac",
+    "service": "Crime",
+    "name": "Bagac Municipal Police Station",
+    "numbers": [
+      "09985985356"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bagac",
+    "service": "Fire",
+    "name": "Bagac Fire Station",
+    "numbers": [
+      "09494054058"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bagac",
+    "service": "Power & Utilities",
+    "name": "PENELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0472373512"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=66",
+      "label": "DOE distribution plan PENELCO contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bagac",
+    "service": "Rescue",
+    "name": "Bataan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09095077158"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/disaster-risk-reduction-and-management/provincial-disaster-risk-reduction-and-management-office-hotline-services/",
+      "label": "Bataan PDRRMO hotline services",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bagac",
+    "service": "Roadside",
+    "name": "Metro Bataan Development Office (Stranded Vehicle Assistance)",
+    "numbers": [
+      "0476138888"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/development-authority/stranded-vehicle-assistance/",
+      "label": "Bataan stranded vehicle assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Balagtas",
+    "service": "Crime",
+    "name": "Balagtas Municipal Police Station",
+    "numbers": [
+      "09985985374"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Balagtas",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Balagtas",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Balanga City",
+    "service": "Fire",
+    "name": "BFP Balanga Fire Station",
+    "numbers": [
+      "09616945781"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Balanga City",
+    "service": "Power & Utilities",
+    "name": "PENELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0472373512"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=66",
+      "label": "DOE distribution plan PENELCO contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Balanga City",
+    "service": "Roadside",
+    "name": "Metro Bataan Development Office (Stranded Vehicle Assistance)",
+    "numbers": [
+      "0476138888"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/development-authority/stranded-vehicle-assistance/",
+      "label": "Bataan stranded vehicle assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Baler",
+    "service": "Crime",
+    "name": "Baler Municipal Police Station",
+    "numbers": [
+      "09985985340"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Baler",
+    "service": "Fire",
+    "name": "Baler Fire Station",
+    "numbers": [
+      "09227424163",
+      "09778047898"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Baler",
+    "service": "Rescue",
+    "name": "Baler MDRRMO Emergency Response",
+    "numbers": [
+      "09205941906"
+    ],
+    "source": {
+      "url": "https://www.betterbaler.org/",
+      "label": "Better Baler community emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Baliwag City",
+    "service": "Crime",
+    "name": "Baliwag City Police Station",
+    "numbers": [
+      "09985985375"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Baliwag City",
+    "service": "Fire",
+    "name": "Baliwag City Fire Station",
+    "numbers": [
+      "0447647658"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Baliwag City",
+    "service": "Power & Utilities",
+    "name": "Baliwag Water District",
+    "numbers": [
+      "0447662618"
+    ],
+    "source": {
+      "url": "https://baliwagwd.com.ph/customer-care/",
+      "label": "Baliwag Water District customer care",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Baliwag City",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Baliwag City",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bamban",
+    "service": "Crime",
+    "name": "Bamban Municipal Police Station",
+    "numbers": [
+      "09985985479"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bamban",
+    "service": "Fire",
+    "name": "Bamban Fire Station",
+    "numbers": [
+      "09431376354"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bamban",
+    "service": "Power & Utilities",
+    "name": "TARELCO II (Electric Cooperative Main Office)",
+    "numbers": [
+      "0459231000",
+      "09190561000"
+    ],
+    "source": {
+      "url": "https://tarelco2.com/contact-us",
+      "label": "Tarlac II Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bamban",
+    "service": "Rescue",
+    "name": "Bamban Municipal Emergency Contact",
+    "numbers": [
+      "09338199485"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bamban",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bataan",
+    "service": "Fire",
+    "name": "BFP Bataan Provincial Office",
+    "numbers": [
+      "09420930192"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bataan",
+    "service": "Power & Utilities",
+    "name": "PENELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0472373512"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=66",
+      "label": "DOE distribution plan PENELCO contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bataan",
+    "service": "Rescue",
+    "name": "PDRRMO Hotline",
+    "numbers": [
+      "09095077158"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/disaster-risk-reduction-and-management/provincial-disaster-risk-reduction-and-management-office-hotline-services/",
+      "label": "Bataan PDRRMO hotline services",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bataan",
+    "service": "Roadside",
+    "name": "Metro Bataan Development Office (Stranded Vehicle Assistance)",
+    "numbers": [
+      "0476138888"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/development-authority/stranded-vehicle-assistance/",
+      "label": "Bataan stranded vehicle assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bocaue",
+    "service": "Crime",
+    "name": "Bocaue Municipal Police Station",
+    "numbers": [
+      "09985985376"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bocaue",
+    "service": "Fire",
+    "name": "Bocaue Fire Station",
+    "numbers": [
+      "0442446332"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bocaue",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bocaue",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bongabon",
+    "service": "Crime",
+    "name": "Bongabon Municipal Police Station",
+    "numbers": [
+      "09985985424"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bongabon",
+    "service": "Fire",
+    "name": "Bongabon Fire Station",
+    "numbers": [
+      "09485893392"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Botolan",
+    "service": "Crime",
+    "name": "Botolan Municipal Police Station",
+    "numbers": [
+      "09985985512"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Botolan",
+    "service": "Fire",
+    "name": "Botolan Fire Station",
+    "numbers": [
+      "09089412913"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Botolan",
+    "service": "Power & Utilities",
+    "name": "ZAMECO I (Main Office and 24-Hour Hotline)",
+    "numbers": [
+      "0476030858",
+      "09083800859"
+    ],
+    "source": {
+      "url": "https://zameco1.com/wp/wp-content/uploads/2026/05/New_Connection_ZAMECO_I.pdf#page=2",
+      "label": "ZAMECO I membership form office contacts",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bulacan",
+    "service": "Fire",
+    "name": "BFP Bulacan Provincial Office",
+    "numbers": [
+      "0447947157"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bulacan",
+    "service": "Power & Utilities",
+    "name": "Angat Water District",
+    "numbers": [
+      "0446711204"
+    ],
+    "source": {
+      "url": "https://www.angatwaterdistrict.com/",
+      "label": "Angat Water District contacts",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bulacan",
+    "service": "Power & Utilities",
+    "name": "Baliwag Water District",
+    "numbers": [
+      "0447662618"
+    ],
+    "source": {
+      "url": "https://baliwagwd.com.ph/customer-care/",
+      "label": "Baliwag Water District customer care",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bulacan",
+    "service": "Power & Utilities",
+    "name": "Calumpit Water District",
+    "numbers": [
+      "0449130079",
+      "0449130080",
+      "0448152584"
+    ],
+    "source": {
+      "url": "https://calumpitwd.gov.ph/contact-us/",
+      "label": "Calumpit Water District office contacts",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bulacan",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO Emergency Hotline",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bulacan",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bulakan",
+    "service": "Crime",
+    "name": "Bulakan Municipal Police Station",
+    "numbers": [
+      "09985985378"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bulakan",
+    "service": "Fire",
+    "name": "Bulakan Fire Station",
+    "numbers": [
+      "0447921407"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bulakan",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bulakan",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bustos",
+    "service": "Crime",
+    "name": "Bustos Municipal Police Station",
+    "numbers": [
+      "09985985377"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bustos",
+    "service": "Fire",
+    "name": "Bustos Fire Station",
+    "numbers": [
+      "0446171066"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bustos",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bustos",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cabanatuan City",
+    "service": "Fire",
+    "name": "Cabanatuan City Fire Station",
+    "numbers": [
+      "0449583701",
+      "09433034279"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cabangan",
+    "service": "Crime",
+    "name": "Cabangan Municipal Police Station",
+    "numbers": [
+      "09985985510"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cabangan",
+    "service": "Fire",
+    "name": "Cabangan Fire Station",
+    "numbers": [
+      "09510172199"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cabangan",
+    "service": "Power & Utilities",
+    "name": "ZAMECO II (Electric Cooperative Main Office)",
+    "numbers": [
+      "0476022401",
+      "0476022402"
+    ],
+    "source": {
+      "url": "https://zameco2.com/",
+      "label": "ZAMECO II cooperative contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cabiao",
+    "service": "Fire",
+    "name": "Cabiao Fire Station",
+    "numbers": [
+      "09338555114"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calumpit",
+    "service": "Crime",
+    "name": "Calumpit Municipal Police Station",
+    "numbers": [
+      "09985985380"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calumpit",
+    "service": "Fire",
+    "name": "Calumpit Fire Station",
+    "numbers": [
+      "0449137289"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calumpit",
+    "service": "Medical Emergency",
+    "name": "Calumpit District Hospital (Facility Contact)",
+    "numbers": [
+      "0448028988"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=13",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Calumpit",
+    "service": "Power & Utilities",
+    "name": "Calumpit Water District",
+    "numbers": [
+      "0449130079",
+      "0449130080",
+      "0448152584"
+    ],
+    "source": {
+      "url": "https://calumpitwd.gov.ph/contact-us/",
+      "label": "Calumpit Water District office contacts",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calumpit",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calumpit",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Camiling",
+    "service": "Crime",
+    "name": "Camiling Municipal Police Station",
+    "numbers": [
+      "09985985480"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Camiling",
+    "service": "Fire",
+    "name": "Camiling Fire Station",
+    "numbers": [
+      "09468864624"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Camiling",
+    "service": "Power & Utilities",
+    "name": "TARELCO I (Electric Cooperative Helpdesk)",
+    "numbers": [
+      "0459311000",
+      "09479930551"
+    ],
+    "source": {
+      "url": "https://tarelco1ph.com/contact-us",
+      "label": "Tarlac I Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Camiling",
+    "service": "Rescue",
+    "name": "Camiling Municipal Emergency Contact",
+    "numbers": [
+      "09391173553"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Camiling",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Candaba",
+    "service": "Crime",
+    "name": "Candaba Municipal Police Station",
+    "numbers": [
+      "09985985452"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Candaba",
+    "service": "Rescue",
+    "name": "Candaba Municipal Emergency Hotline",
+    "numbers": [
+      "09151106306"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Candaba",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Candelaria (Zambales)",
+    "service": "Crime",
+    "name": "Candelaria Municipal Police Station",
+    "numbers": [
+      "09985985517"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Candelaria (Zambales)",
+    "service": "Fire",
+    "name": "Candelaria Fire Station",
+    "numbers": [
+      "09614605472"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Candelaria (Zambales)",
+    "service": "Medical Emergency",
+    "name": "Candelaria District Hospital (Facility Contact)",
+    "numbers": [
+      "09473045204"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=19",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Candelaria (Zambales)",
+    "service": "Power & Utilities",
+    "name": "ZAMECO I (Main Office and 24-Hour Hotline)",
+    "numbers": [
+      "0476030858",
+      "09083800859"
+    ],
+    "source": {
+      "url": "https://zameco1.com/wp/wp-content/uploads/2026/05/New_Connection_ZAMECO_I.pdf#page=2",
+      "label": "ZAMECO I membership form office contacts",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Capas",
+    "service": "Crime",
+    "name": "Capas Municipal Police Station",
+    "numbers": [
+      "09985985481"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Capas",
+    "service": "Fire",
+    "name": "Capas Fire Station",
+    "numbers": [
+      "09232808254"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Capas",
+    "service": "Power & Utilities",
+    "name": "TARELCO II (Electric Cooperative Main Office)",
+    "numbers": [
+      "0459231000",
+      "09190561000"
+    ],
+    "source": {
+      "url": "https://tarelco2.com/contact-us",
+      "label": "Tarlac II Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Capas",
+    "service": "Rescue",
+    "name": "Capas Municipal Emergency Contact",
+    "numbers": [
+      "09511279465"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Capas",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Carranglan",
+    "service": "Crime",
+    "name": "Carranglan Municipal Police Station",
+    "numbers": [
+      "09985985414"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Carranglan",
+    "service": "Fire",
+    "name": "Carranglan Fire Station",
+    "numbers": [
+      "09336454155"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Casiguran",
+    "service": "Crime",
+    "name": "Casiguran Municipal Police Station",
+    "numbers": [
+      "09985985341"
+    ],
+    "source": {
+      "url": "https://casiguran-aurora.gov.ph/contact-us/",
+      "label": "Casiguran emergency contacts",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Casiguran",
+    "service": "Fire",
+    "name": "Casiguran Fire Station",
+    "numbers": [
+      "09508129212"
+    ],
+    "source": {
+      "url": "https://casiguran-aurora.gov.ph/contact-us/",
+      "label": "Casiguran emergency contacts",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Casiguran",
+    "service": "Fire",
+    "name": "Casiguran Fire Station",
+    "numbers": [
+      "09777002129"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Casiguran",
+    "service": "Medical Emergency",
+    "name": "Casiguran District Hospital (Facility Contact)",
+    "numbers": [
+      "09669431901"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=12",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Casiguran",
+    "service": "Rescue",
+    "name": "Casiguran MDRRMO",
+    "numbers": [
+      "09217601240"
+    ],
+    "source": {
+      "url": "https://casiguran-aurora.gov.ph/contact-us/",
+      "label": "Casiguran emergency contacts",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Castillejos",
+    "service": "Crime",
+    "name": "Castillejos Municipal Police Station",
+    "numbers": [
+      "09989673298"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Castillejos",
+    "service": "Fire",
+    "name": "Castillejos Fire Station",
+    "numbers": [
+      "09082432825"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Castillejos",
+    "service": "Power & Utilities",
+    "name": "ZAMECO II (Electric Cooperative Main Office)",
+    "numbers": [
+      "0476022401",
+      "0476022402"
+    ],
+    "source": {
+      "url": "https://zameco2.com/",
+      "label": "ZAMECO II cooperative contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Concepcion (Tarlac)",
+    "service": "Crime",
+    "name": "Concepcion Municipal Police Station",
+    "numbers": [
+      "09985985482"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Concepcion (Tarlac)",
+    "service": "Fire",
+    "name": "Concepcion Fire Station",
+    "numbers": [
+      "09436788407"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Concepcion (Tarlac)",
+    "service": "Medical Emergency",
+    "name": "Concepcion District Hospital (Facility Contact)",
+    "numbers": [
+      "09989664380"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=18",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Concepcion (Tarlac)",
+    "service": "Power & Utilities",
+    "name": "TARELCO II (Electric Cooperative Main Office)",
+    "numbers": [
+      "0459231000",
+      "09190561000"
+    ],
+    "source": {
+      "url": "https://tarelco2.com/contact-us",
+      "label": "Tarlac II Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Concepcion (Tarlac)",
+    "service": "Rescue",
+    "name": "Concepcion Municipal Emergency Contact",
+    "numbers": [
+      "09178905652"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Concepcion (Tarlac)",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cuyapo",
+    "service": "Fire",
+    "name": "Cuyapo Fire Station",
+    "numbers": [
+      "09222366719"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dilasag",
+    "service": "Crime",
+    "name": "Dilasag Municipal Police Station",
+    "numbers": [
+      "09985985342"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dilasag",
+    "service": "Fire",
+    "name": "Dilasag Fire Station",
+    "numbers": [
+      "09126927270"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dinalungan",
+    "service": "Crime",
+    "name": "Dinalungan Municipal Police Station",
+    "numbers": [
+      "09985985343"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dinalungan",
+    "service": "Fire",
+    "name": "Dinalungan Fire Station",
+    "numbers": [
+      "09474456056"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dinalupihan",
+    "service": "Crime",
+    "name": "Dinalupihan Municipal Police Station",
+    "numbers": [
+      "09985985359"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dinalupihan",
+    "service": "Fire",
+    "name": "Dinalupihan Fire Station",
+    "numbers": [
+      "09335507373"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dinalupihan",
+    "service": "Power & Utilities",
+    "name": "PENELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0472373512"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=66",
+      "label": "DOE distribution plan PENELCO contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dinalupihan",
+    "service": "Rescue",
+    "name": "Bataan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09095077158"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/disaster-risk-reduction-and-management/provincial-disaster-risk-reduction-and-management-office-hotline-services/",
+      "label": "Bataan PDRRMO hotline services",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dinalupihan",
+    "service": "Roadside",
+    "name": "Metro Bataan Development Office (Stranded Vehicle Assistance)",
+    "numbers": [
+      "0476138888"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/development-authority/stranded-vehicle-assistance/",
+      "label": "Bataan stranded vehicle assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dingalan",
+    "service": "Crime",
+    "name": "Dingalan Municipal Police Station",
+    "numbers": [
+      "09985985344"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dingalan",
+    "service": "Fire",
+    "name": "Dingalan Fire Station",
+    "numbers": [
+      "09482018844"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dingalan",
+    "service": "Rescue",
+    "name": "Dingalan MDRRMO",
+    "numbers": [
+      "09381396494"
+    ],
+    "source": {
+      "url": "https://dingalan.gov.ph/office-of-the-municipal-disaster-risk-reduction-management/",
+      "label": "Dingalan Municipal DRRM Office",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dipaculao",
+    "service": "Crime",
+    "name": "Dipaculao Municipal Police Station",
+    "numbers": [
+      "09985985345"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dipaculao",
+    "service": "Fire",
+    "name": "Dipaculao Fire Station",
+    "numbers": [
+      "09473986287"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Doña Remedios Trinidad",
+    "service": "Crime",
+    "name": "Doña Remedios Trinidad Municipal Police Station",
+    "numbers": [
+      "09985985379"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Doña Remedios Trinidad",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Doña Remedios Trinidad",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Floridablanca",
+    "service": "Crime",
+    "name": "Floridablanca Municipal Police Station",
+    "numbers": [
+      "09985985453"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Floridablanca",
+    "service": "Fire",
+    "name": "Floridablanca Fire Station",
+    "numbers": [
+      "0459701182"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Floridablanca",
+    "service": "Rescue",
+    "name": "Floridablanca Municipal Emergency Hotline",
+    "numbers": [
+      "09621266282"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Floridablanca",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Gabaldon",
+    "service": "Crime",
+    "name": "Gabaldon Municipal Police Station",
+    "numbers": [
+      "09985985427"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Gabaldon",
+    "service": "Fire",
+    "name": "Gabaldon Fire Station",
+    "numbers": [
+      "09427152383"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Gapan City",
+    "service": "Fire",
+    "name": "Gapan City Fire Station",
+    "numbers": [
+      "09331113640"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Mamerto Natividad",
+    "service": "Crime",
+    "name": "General Mamerto Natividad Municipal Police Station",
+    "numbers": [
+      "09985985428"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Tinio",
+    "service": "Crime",
+    "name": "General Tinio Municipal Police Station",
+    "numbers": [
+      "09985985436"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Tinio",
+    "service": "Fire",
+    "name": "General Tinio Fire Station",
+    "numbers": [
+      "0446110884",
+      "09422904498"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Gerona",
+    "service": "Crime",
+    "name": "Gerona Municipal Police Station",
+    "numbers": [
+      "09985985483"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Gerona",
+    "service": "Fire",
+    "name": "Gerona Fire Station",
+    "numbers": [
+      "09321339523"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Gerona",
+    "service": "Power & Utilities",
+    "name": "TARELCO I (Electric Cooperative Helpdesk)",
+    "numbers": [
+      "0459311000",
+      "09479930551"
+    ],
+    "source": {
+      "url": "https://tarelco1ph.com/contact-us",
+      "label": "Tarlac I Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Gerona",
+    "service": "Rescue",
+    "name": "Gerona Municipal Emergency Contact",
+    "numbers": [
+      "09219240035"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Gerona",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Guagua",
+    "service": "Crime",
+    "name": "Guagua Municipal Police Station",
+    "numbers": [
+      "09985985456"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Guagua",
+    "service": "Fire",
+    "name": "Guagua Fire Station",
+    "numbers": [
+      "0454581988"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Guagua",
+    "service": "Medical Emergency",
+    "name": "Diosdado P. Macapagal Memorial Hospital (Facility Contact)",
+    "numbers": [
+      "0459002734"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=17",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Guagua",
+    "service": "Power & Utilities",
+    "name": "PELCO II (Customer Service)",
+    "numbers": [
+      "0459000423",
+      "09190590423"
+    ],
+    "source": {
+      "url": "https://pelco2.com/index.php/contact-us",
+      "label": "Pampanga II Electric Cooperative customer service",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Guagua",
+    "service": "Rescue",
+    "name": "Guagua Municipal Emergency Hotline",
+    "numbers": [
+      "09998050357"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Guagua",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Guiguinto",
+    "service": "Crime",
+    "name": "Guiguinto Municipal Police Station",
+    "numbers": [
+      "09985985381"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Guiguinto",
+    "service": "Fire",
+    "name": "Guiguinto Fire Station",
+    "numbers": [
+      "0447949037"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Guiguinto",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Guiguinto",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Guimba",
+    "service": "Crime",
+    "name": "Guimba Municipal Police Station",
+    "numbers": [
+      "09985985407"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Guimba",
+    "service": "Fire",
+    "name": "Guimba Fire Station",
+    "numbers": [
+      "09425544980"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Hagonoy",
+    "service": "Crime",
+    "name": "Hagonoy Municipal Police Station",
+    "numbers": [
+      "09985985382"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Hagonoy",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Hagonoy",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Hermosa",
+    "service": "Crime",
+    "name": "Hermosa Municipal Police Station",
+    "numbers": [
+      "09985985360"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Hermosa",
+    "service": "Fire",
+    "name": "Hermosa Fire Station",
+    "numbers": [
+      "09432244643"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Hermosa",
+    "service": "Power & Utilities",
+    "name": "PENELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0472373512"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=66",
+      "label": "DOE distribution plan PENELCO contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Hermosa",
+    "service": "Rescue",
+    "name": "Bataan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09095077158"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/disaster-risk-reduction-and-management/provincial-disaster-risk-reduction-and-management-office-hotline-services/",
+      "label": "Bataan PDRRMO hotline services",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Hermosa",
+    "service": "Roadside",
+    "name": "Metro Bataan Development Office (Stranded Vehicle Assistance)",
+    "numbers": [
+      "0476138888"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/development-authority/stranded-vehicle-assistance/",
+      "label": "Bataan stranded vehicle assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Iba",
+    "service": "Crime",
+    "name": "Iba Municipal Police Station",
+    "numbers": [
+      "09985985513"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Iba",
+    "service": "Fire",
+    "name": "Iba Fire Station",
+    "numbers": [
+      "09991777660"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Iba",
+    "service": "Power & Utilities",
+    "name": "ZAMECO I (Main Office and 24-Hour Hotline)",
+    "numbers": [
+      "0476030858",
+      "09083800859"
+    ],
+    "source": {
+      "url": "https://zameco1.com/wp/wp-content/uploads/2026/05/New_Connection_ZAMECO_I.pdf#page=2",
+      "label": "ZAMECO I membership form office contacts",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Jaen",
+    "service": "Crime",
+    "name": "Jaen Municipal Police Station",
+    "numbers": [
+      "09985985437"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Jaen",
+    "service": "Fire",
+    "name": "Jaen Fire Station",
+    "numbers": [
+      "09235304800"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "La Paz (Tarlac)",
+    "service": "Crime",
+    "name": "La Paz Municipal Police Station",
+    "numbers": [
+      "09985985484"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "La Paz (Tarlac)",
+    "service": "Fire",
+    "name": "La Paz Fire Station",
+    "numbers": [
+      "09258121725"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "La Paz (Tarlac)",
+    "service": "Power & Utilities",
+    "name": "TARELCO II (Electric Cooperative Main Office)",
+    "numbers": [
+      "0459231000",
+      "09190561000"
+    ],
+    "source": {
+      "url": "https://tarelco2.com/contact-us",
+      "label": "Tarlac II Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "La Paz (Tarlac)",
+    "service": "Rescue",
+    "name": "La Paz Municipal Emergency Contact",
+    "numbers": [
+      "09984146421"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "La Paz (Tarlac)",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laur",
+    "service": "Crime",
+    "name": "Laur Municipal Police Station",
+    "numbers": [
+      "09985985429"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laur",
+    "service": "Fire",
+    "name": "Laur Fire Station",
+    "numbers": [
+      "09425516197",
+      "09455248207"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Licab",
+    "service": "Crime",
+    "name": "Licab Municipal Police Station",
+    "numbers": [
+      "09985985408"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Licab",
+    "service": "Fire",
+    "name": "Licab Fire Station",
+    "numbers": [
+      "09424554940"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Limay",
+    "service": "Crime",
+    "name": "Limay Municipal Police Station",
+    "numbers": [
+      "09985985361"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Limay",
+    "service": "Fire",
+    "name": "Limay Fire Station",
+    "numbers": [
+      "09995793288"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Limay",
+    "service": "Power & Utilities",
+    "name": "PENELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0472373512"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=66",
+      "label": "DOE distribution plan PENELCO contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Limay",
+    "service": "Rescue",
+    "name": "Bataan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09095077158"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/disaster-risk-reduction-and-management/provincial-disaster-risk-reduction-and-management-office-hotline-services/",
+      "label": "Bataan PDRRMO hotline services",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Limay",
+    "service": "Roadside",
+    "name": "Metro Bataan Development Office (Stranded Vehicle Assistance)",
+    "numbers": [
+      "0476138888"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/development-authority/stranded-vehicle-assistance/",
+      "label": "Bataan stranded vehicle assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Llanera",
+    "service": "Crime",
+    "name": "Llanera Municipal Police Station",
+    "numbers": [
+      "09985985415"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Llanera",
+    "service": "Fire",
+    "name": "Llanera Fire Station",
+    "numbers": [
+      "09223640030"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lubao",
+    "service": "Crime",
+    "name": "Lubao Municipal Police Station",
+    "numbers": [
+      "09985985457"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lubao",
+    "service": "Power & Utilities",
+    "name": "PELCO II (Customer Service)",
+    "numbers": [
+      "0459000423",
+      "09190590423"
+    ],
+    "source": {
+      "url": "https://pelco2.com/index.php/contact-us",
+      "label": "Pampanga II Electric Cooperative customer service",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lubao",
+    "service": "Rescue",
+    "name": "Lubao Municipal Emergency Hotline",
+    "numbers": [
+      "09338250590"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lubao",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lupao",
+    "service": "Fire",
+    "name": "Lupao Fire Station",
+    "numbers": [
+      "09435608116"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mabalacat City",
+    "service": "Crime",
+    "name": "Mabalacat City Police Station",
+    "numbers": [
+      "09985985458"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Macabebe",
+    "service": "Crime",
+    "name": "Macabebe Municipal Police Station",
+    "numbers": [
+      "09985985459"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Macabebe",
+    "service": "Fire",
+    "name": "Macabebe Fire Station",
+    "numbers": [
+      "0454351968"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Macabebe",
+    "service": "Rescue",
+    "name": "Macabebe Municipal Emergency Hotline",
+    "numbers": [
+      "09176086038"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Macabebe",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Magalang",
+    "service": "Crime",
+    "name": "Magalang Municipal Police Station",
+    "numbers": [
+      "09985985460"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Magalang",
+    "service": "Rescue",
+    "name": "Magalang Municipal Emergency Hotline",
+    "numbers": [
+      "09171469432"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Magalang",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Malolos City",
+    "service": "Crime",
+    "name": "Malolos City Police Station",
+    "numbers": [
+      "09985985383"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Malolos City",
+    "service": "Fire",
+    "name": "BFP Malolos City Fire Station",
+    "numbers": [
+      "0447916129"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Malolos City",
+    "service": "Medical Emergency",
+    "name": "Malolos San Vicente Hospital",
+    "numbers": [
+      "0447942994"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=14",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Malolos City",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Maria Aurora",
+    "service": "Crime",
+    "name": "Maria Aurora Municipal Police Station",
+    "numbers": [
+      "09985985346"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Maria Aurora",
+    "service": "Fire",
+    "name": "Maria Aurora Fire Station",
+    "numbers": [
+      "09995568761"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Marilao",
+    "service": "Crime",
+    "name": "Marilao Municipal Police Station",
+    "numbers": [
+      "09985985385"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Marilao",
+    "service": "Fire",
+    "name": "Marilao Fire Station",
+    "numbers": [
+      "0442489167"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Marilao",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Marilao",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mariveles",
+    "service": "Crime",
+    "name": "Mariveles Municipal Police Station",
+    "numbers": [
+      "09985985362"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mariveles",
+    "service": "Fire",
+    "name": "Mariveles Fire Station",
+    "numbers": [
+      "09672656657",
+      "09984826065"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mariveles",
+    "service": "Power & Utilities",
+    "name": "PENELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0472373512"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=66",
+      "label": "DOE distribution plan PENELCO contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mariveles",
+    "service": "Rescue",
+    "name": "Bataan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09095077158"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/disaster-risk-reduction-and-management/provincial-disaster-risk-reduction-and-management-office-hotline-services/",
+      "label": "Bataan PDRRMO hotline services",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mariveles",
+    "service": "Roadside",
+    "name": "Metro Bataan Development Office (Stranded Vehicle Assistance)",
+    "numbers": [
+      "0476138888"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/development-authority/stranded-vehicle-assistance/",
+      "label": "Bataan stranded vehicle assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Masantol",
+    "service": "Crime",
+    "name": "Masantol Municipal Police Station",
+    "numbers": [
+      "09985985461"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Masantol",
+    "service": "Rescue",
+    "name": "Masantol Municipal Emergency Hotline",
+    "numbers": [
+      "09061893021"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Masantol",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Masinloc",
+    "service": "Fire",
+    "name": "Masinloc Fire Station",
+    "numbers": [
+      "09614600793"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Masinloc",
+    "service": "Power & Utilities",
+    "name": "ZAMECO I (Masinloc District and Main Office)",
+    "numbers": [
+      "0476030858",
+      "09083800859"
+    ],
+    "source": {
+      "url": "https://zameco1.com/wp/wp-content/uploads/2026/05/New_Connection_ZAMECO_I.pdf#page=2",
+      "label": "ZAMECO I membership form office contacts",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mayantoc",
+    "service": "Crime",
+    "name": "Mayantoc Municipal Police Station",
+    "numbers": [
+      "09985985485"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mayantoc",
+    "service": "Fire",
+    "name": "Mayantoc Fire Station",
+    "numbers": [
+      "09422002143"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mayantoc",
+    "service": "Power & Utilities",
+    "name": "TARELCO I (Electric Cooperative Helpdesk)",
+    "numbers": [
+      "0459311000",
+      "09479930551"
+    ],
+    "source": {
+      "url": "https://tarelco1ph.com/contact-us",
+      "label": "Tarlac I Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mayantoc",
+    "service": "Rescue",
+    "name": "Mayantoc Municipal Emergency Contact",
+    "numbers": [
+      "09660084699"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mayantoc",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mexico",
+    "service": "Crime",
+    "name": "Mexico Municipal Police Station",
+    "numbers": [
+      "09985985462"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mexico",
+    "service": "Fire",
+    "name": "Mexico Fire Station",
+    "numbers": [
+      "0459663292"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mexico",
+    "service": "Rescue",
+    "name": "Mexico Municipal Emergency Hotline",
+    "numbers": [
+      "09708248622",
+      "09059187574",
+      "0454354405"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mexico",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Meycauayan City",
+    "service": "Crime",
+    "name": "Meycauayan City Police Station",
+    "numbers": [
+      "09985985386"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Meycauayan City",
+    "service": "Fire",
+    "name": "BFP Meycauayan City Fire Station",
+    "numbers": [
+      "0442289167"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Meycauayan City",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Minalin",
+    "service": "Crime",
+    "name": "Minalin Municipal Police Station",
+    "numbers": [
+      "09985985463"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Minalin",
+    "service": "Fire",
+    "name": "Minalin Fire Station",
+    "numbers": [
+      "0453010600"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Minalin",
+    "service": "Rescue",
+    "name": "Minalin Municipal Emergency Hotline",
+    "numbers": [
+      "09265002119",
+      "09269665285"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Minalin",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Moncada",
+    "service": "Fire",
+    "name": "Moncada Fire Station",
+    "numbers": [
+      "09121435338"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Moncada",
+    "service": "Power & Utilities",
+    "name": "TARELCO I (Moncada Area Office and Main Helpdesk)",
+    "numbers": [
+      "0459311000",
+      "09479930551",
+      "0456065324",
+      "09479946436"
+    ],
+    "source": {
+      "url": "https://tarelco1ph.com/contact-us",
+      "label": "Tarlac I Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Moncada",
+    "service": "Rescue",
+    "name": "Moncada Municipal Emergency Contact",
+    "numbers": [
+      "09691566151"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Moncada",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Morong",
+    "service": "Crime",
+    "name": "Morong Municipal Police Station",
+    "numbers": [
+      "09985985363"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Morong",
+    "service": "Fire",
+    "name": "Morong Fire Station",
+    "numbers": [
+      "09182015230"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Morong",
+    "service": "Power & Utilities",
+    "name": "PENELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0472373512"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=66",
+      "label": "DOE distribution plan PENELCO contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Morong",
+    "service": "Rescue",
+    "name": "Bataan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09095077158"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/disaster-risk-reduction-and-management/provincial-disaster-risk-reduction-and-management-office-hotline-services/",
+      "label": "Bataan PDRRMO hotline services",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Morong",
+    "service": "Roadside",
+    "name": "Metro Bataan Development Office (Stranded Vehicle Assistance)",
+    "numbers": [
+      "0476138888"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/development-authority/stranded-vehicle-assistance/",
+      "label": "Bataan stranded vehicle assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Nampicuan",
+    "service": "Crime",
+    "name": "Nampicuan Municipal Police Station",
+    "numbers": [
+      "09985985409"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Nampicuan",
+    "service": "Fire",
+    "name": "Nampicuan Fire Station",
+    "numbers": [
+      "09676390490"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Norzagaray",
+    "service": "Crime",
+    "name": "Norzagaray Municipal Police Station",
+    "numbers": [
+      "09985985388"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Norzagaray",
+    "service": "Fire",
+    "name": "Norzagaray Fire Station",
+    "numbers": [
+      "0442344657"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Norzagaray",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Norzagaray",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Obando",
+    "service": "Crime",
+    "name": "Obando Municipal Police Station",
+    "numbers": [
+      "09985985389"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Obando",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Obando",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Olongapo City",
+    "service": "Fire",
+    "name": "Olongapo City Fire Station",
+    "numbers": [
+      "0472231415"
+    ],
+    "source": {
+      "url": "https://olongapocity.gov.ph/emergency-hotlines/",
+      "label": "Olongapo City emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Olongapo City",
+    "service": "Fire",
+    "name": "Olongapo City Fire Station",
+    "numbers": [
+      "09512779025"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Olongapo City",
+    "service": "Rescue",
+    "name": "Olongapo City CDRRMO Rescue",
+    "numbers": [
+      "09985937446"
+    ],
+    "source": {
+      "url": "https://olongapocity.gov.ph/emergency-hotlines/",
+      "label": "Olongapo City emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Orani",
+    "service": "Crime",
+    "name": "Orani Municipal Police Station",
+    "numbers": [
+      "09985985364"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Orani",
+    "service": "Fire",
+    "name": "Orani Fire Station",
+    "numbers": [
+      "09223885123"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Orani",
+    "service": "Power & Utilities",
+    "name": "PENELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0472373512"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=66",
+      "label": "DOE distribution plan PENELCO contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Orani",
+    "service": "Rescue",
+    "name": "Bataan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09095077158"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/disaster-risk-reduction-and-management/provincial-disaster-risk-reduction-and-management-office-hotline-services/",
+      "label": "Bataan PDRRMO hotline services",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Orani",
+    "service": "Roadside",
+    "name": "Metro Bataan Development Office (Stranded Vehicle Assistance)",
+    "numbers": [
+      "0476138888"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/development-authority/stranded-vehicle-assistance/",
+      "label": "Bataan stranded vehicle assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Orion",
+    "service": "Crime",
+    "name": "Orion Municipal Police Station",
+    "numbers": [
+      "09985985365"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Orion",
+    "service": "Fire",
+    "name": "Orion Fire Station",
+    "numbers": [
+      "09560545834",
+      "09380700619"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Orion",
+    "service": "Power & Utilities",
+    "name": "PENELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0472373512"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=66",
+      "label": "DOE distribution plan PENELCO contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Orion",
+    "service": "Rescue",
+    "name": "Bataan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09095077158"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/disaster-risk-reduction-and-management/provincial-disaster-risk-reduction-and-management-office-hotline-services/",
+      "label": "Bataan PDRRMO hotline services",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Orion",
+    "service": "Roadside",
+    "name": "Metro Bataan Development Office (Stranded Vehicle Assistance)",
+    "numbers": [
+      "0476138888"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/development-authority/stranded-vehicle-assistance/",
+      "label": "Bataan stranded vehicle assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Palauig",
+    "service": "Crime",
+    "name": "Palauig Municipal Police Station",
+    "numbers": [
+      "09985985514"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Palauig",
+    "service": "Fire",
+    "name": "Palauig Fire Station",
+    "numbers": [
+      "09500714394"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Palauig",
+    "service": "Power & Utilities",
+    "name": "ZAMECO I (Main Office and 24-Hour Hotline)",
+    "numbers": [
+      "0476030858",
+      "09083800859"
+    ],
+    "source": {
+      "url": "https://zameco1.com/wp/wp-content/uploads/2026/05/New_Connection_ZAMECO_I.pdf#page=2",
+      "label": "ZAMECO I membership form office contacts",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Palayan City",
+    "service": "Crime",
+    "name": "Palayan City Police Station",
+    "numbers": [
+      "09556832498"
+    ],
+    "source": {
+      "url": "https://cityofpalayan.gov.ph/2026/08/03/palayan-city-suspends-tourism-activities/",
+      "label": "Palayan City emergency advisory",
+      "publishedOn": "2026-08-03",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Palayan City",
+    "service": "Crime",
+    "name": "Palayan City Police Station",
+    "numbers": [
+      "09985985430"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Palayan City",
+    "service": "Fire",
+    "name": "Palayan City Fire Station",
+    "numbers": [
+      "0443308629",
+      "09430669962"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Palayan City",
+    "service": "Medical Emergency",
+    "name": "Palayan City Hospital",
+    "numbers": [
+      "09178018247"
+    ],
+    "source": {
+      "url": "https://cityofpalayan.gov.ph/2026/08/03/palayan-city-suspends-tourism-activities/",
+      "label": "Palayan City emergency advisory",
+      "publishedOn": "2026-08-03",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Palayan City",
+    "service": "Power & Utilities",
+    "name": "Nueva Ecija Electric Cooperative (Palayan City)",
+    "numbers": [
+      "09328893447",
+      "09328893348"
+    ],
+    "source": {
+      "url": "https://cityofpalayan.gov.ph/2026/08/03/palayan-city-suspends-tourism-activities/",
+      "label": "Palayan City emergency advisory",
+      "publishedOn": "2026-08-03",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Palayan City",
+    "service": "Rescue",
+    "name": "Palayan City CDRRMO Response Center",
+    "numbers": [
+      "09205741581",
+      "09669109674"
+    ],
+    "source": {
+      "url": "https://cityofpalayan.gov.ph/2026/08/03/palayan-city-suspends-tourism-activities/",
+      "label": "Palayan City emergency advisory",
+      "publishedOn": "2026-08-03",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pandi",
+    "service": "Crime",
+    "name": "Pandi Municipal Police Station",
+    "numbers": [
+      "09985985391"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pandi",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pandi",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Paniqui",
+    "service": "Crime",
+    "name": "Paniqui Municipal Police Station",
+    "numbers": [
+      "09985985487"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Paniqui",
+    "service": "Fire",
+    "name": "Paniqui Fire Station",
+    "numbers": [
+      "09231357153"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Paniqui",
+    "service": "Medical Emergency",
+    "name": "Paniqui General Hospital (Facility Contact)",
+    "numbers": [
+      "09178709110"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=19",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Paniqui",
+    "service": "Power & Utilities",
+    "name": "TARELCO I (Electric Cooperative Helpdesk)",
+    "numbers": [
+      "0459311000",
+      "09479930551"
+    ],
+    "source": {
+      "url": "https://tarelco1ph.com/contact-us",
+      "label": "Tarlac I Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Paniqui",
+    "service": "Rescue",
+    "name": "Paniqui Municipal Emergency Contact",
+    "numbers": [
+      "09488675614"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Paniqui",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pantabangan",
+    "service": "Crime",
+    "name": "Pantabangan Municipal Police Station",
+    "numbers": [
+      "09985985419"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pantabangan",
+    "service": "Fire",
+    "name": "Pantabangan Fire Station",
+    "numbers": [
+      "09227503246"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Paombong",
+    "service": "Crime",
+    "name": "Paombong Municipal Police Station",
+    "numbers": [
+      "09985985390"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Paombong",
+    "service": "Fire",
+    "name": "Paombong Fire Station",
+    "numbers": [
+      "0448025015"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Paombong",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Paombong",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Peñaranda",
+    "service": "Crime",
+    "name": "Peñaranda Municipal Police Station",
+    "numbers": [
+      "09985985438"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Peñaranda",
+    "service": "Fire",
+    "name": "Peñaranda Fire Station",
+    "numbers": [
+      "09232817733"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pilar",
+    "service": "Crime",
+    "name": "Pilar Municipal Police Station",
+    "numbers": [
+      "09985985366"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pilar",
+    "service": "Fire",
+    "name": "Pilar Fire Station",
+    "numbers": [
+      "09325180215"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pilar",
+    "service": "Power & Utilities",
+    "name": "PENELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0472373512"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=66",
+      "label": "DOE distribution plan PENELCO contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pilar",
+    "service": "Rescue",
+    "name": "Bataan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09095077158"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/disaster-risk-reduction-and-management/provincial-disaster-risk-reduction-and-management-office-hotline-services/",
+      "label": "Bataan PDRRMO hotline services",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pilar",
+    "service": "Roadside",
+    "name": "Metro Bataan Development Office (Stranded Vehicle Assistance)",
+    "numbers": [
+      "0476138888"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/development-authority/stranded-vehicle-assistance/",
+      "label": "Bataan stranded vehicle assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Plaridel",
+    "service": "Crime",
+    "name": "Plaridel Municipal Police Station",
+    "numbers": [
+      "09985985392"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Plaridel",
+    "service": "Fire",
+    "name": "Plaridel Fire Station",
+    "numbers": [
+      "0448125805"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Plaridel",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Plaridel",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Porac",
+    "service": "Crime",
+    "name": "Porac Municipal Police Station",
+    "numbers": [
+      "09985985464"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Porac",
+    "service": "Fire",
+    "name": "Porac Fire Station",
+    "numbers": [
+      "0453292110"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Porac",
+    "service": "Power & Utilities",
+    "name": "PELCO II (Customer Service)",
+    "numbers": [
+      "0459000423",
+      "09190590423"
+    ],
+    "source": {
+      "url": "https://pelco2.com/index.php/contact-us",
+      "label": "Pampanga II Electric Cooperative customer service",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Porac",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Porac",
+    "service": "Rescue",
+    "name": "Porac Municipal Emergency Hotline",
+    "numbers": [
+      "09294416188",
+      "09608468671"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pulilan",
+    "service": "Crime",
+    "name": "Pulilan Municipal Police Station",
+    "numbers": [
+      "09985985393"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pulilan",
+    "service": "Fire",
+    "name": "Pulilan Fire Station",
+    "numbers": [
+      "0447201092"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pulilan",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pulilan",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pura",
+    "service": "Crime",
+    "name": "Pura Municipal Police Station",
+    "numbers": [
+      "09985985488"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pura",
+    "service": "Fire",
+    "name": "Pura Fire Station",
+    "numbers": [
+      "09326351008"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pura",
+    "service": "Power & Utilities",
+    "name": "TARELCO I (Electric Cooperative Helpdesk)",
+    "numbers": [
+      "0459311000",
+      "09479930551"
+    ],
+    "source": {
+      "url": "https://tarelco1ph.com/contact-us",
+      "label": "Tarlac I Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pura",
+    "service": "Rescue",
+    "name": "Pura Municipal Emergency Contact",
+    "numbers": [
+      "09100451895"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pura",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon (Nueva Ecija)",
+    "service": "Crime",
+    "name": "Quezon Municipal Police Station",
+    "numbers": [
+      "09985985410"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon (Nueva Ecija)",
+    "service": "Fire",
+    "name": "Quezon Fire Station",
+    "numbers": [
+      "09334833560"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Ramos",
+    "service": "Crime",
+    "name": "Ramos Municipal Police Station",
+    "numbers": [
+      "09985985489"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Ramos",
+    "service": "Power & Utilities",
+    "name": "TARELCO I (Electric Cooperative Helpdesk)",
+    "numbers": [
+      "0459311000",
+      "09479930551"
+    ],
+    "source": {
+      "url": "https://tarelco1ph.com/contact-us",
+      "label": "Tarlac I Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Ramos",
+    "service": "Rescue",
+    "name": "Ramos Municipal Emergency Contact",
+    "numbers": [
+      "09668718289"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Ramos",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Rizal (Nueva Ecija)",
+    "service": "Crime",
+    "name": "Rizal Municipal Police Station",
+    "numbers": [
+      "09985985420"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Rizal (Nueva Ecija)",
+    "service": "Fire",
+    "name": "Rizal Fire Station",
+    "numbers": [
+      "0449580850",
+      "09326065772"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Samal",
+    "service": "Crime",
+    "name": "Samal Municipal Police Station",
+    "numbers": [
+      "09985985367"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Samal",
+    "service": "Fire",
+    "name": "Samal Fire Station",
+    "numbers": [
+      "09122184050"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Samal",
+    "service": "Power & Utilities",
+    "name": "PENELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0472373512"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=66",
+      "label": "DOE distribution plan PENELCO contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Samal",
+    "service": "Rescue",
+    "name": "Bataan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09095077158"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/disaster-risk-reduction-and-management/provincial-disaster-risk-reduction-and-management-office-hotline-services/",
+      "label": "Bataan PDRRMO hotline services",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Samal",
+    "service": "Roadside",
+    "name": "Metro Bataan Development Office (Stranded Vehicle Assistance)",
+    "numbers": [
+      "0476138888"
+    ],
+    "source": {
+      "url": "https://bataan.gov.ph/services/development-authority/stranded-vehicle-assistance/",
+      "label": "Bataan stranded vehicle assistance",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Antonio (Nueva Ecija)",
+    "service": "Crime",
+    "name": "San Antonio Municipal Police Station",
+    "numbers": [
+      "09985985439"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Antonio (Nueva Ecija)",
+    "service": "Fire",
+    "name": "San Antonio Fire Station",
+    "numbers": [
+      "09327392791"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Antonio (Zambales)",
+    "service": "Crime",
+    "name": "San Antonio Municipal Police Station",
+    "numbers": [
+      "09985985507"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Antonio (Zambales)",
+    "service": "Fire",
+    "name": "San Antonio Fire Station",
+    "numbers": [
+      "09296835810"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Antonio (Zambales)",
+    "service": "Power & Utilities",
+    "name": "ZAMECO II (Electric Cooperative Main Office)",
+    "numbers": [
+      "0476022401",
+      "0476022402"
+    ],
+    "source": {
+      "url": "https://zameco2.com/",
+      "label": "ZAMECO II cooperative contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Clemente",
+    "service": "Crime",
+    "name": "San Clemente Municipal Police Station",
+    "numbers": [
+      "09985985490"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Clemente",
+    "service": "Fire",
+    "name": "San Clemente Fire Station",
+    "numbers": [
+      "09324822087"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Clemente",
+    "service": "Power & Utilities",
+    "name": "TARELCO I (Electric Cooperative Helpdesk)",
+    "numbers": [
+      "0459311000",
+      "09479930551"
+    ],
+    "source": {
+      "url": "https://tarelco1ph.com/contact-us",
+      "label": "Tarlac I Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Clemente",
+    "service": "Rescue",
+    "name": "San Clemente Municipal Emergency Contact",
+    "numbers": [
+      "09705331733"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Clemente",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Felipe (Zambales)",
+    "service": "Crime",
+    "name": "San Felipe Municipal Police Station",
+    "numbers": [
+      "09985985509"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Felipe (Zambales)",
+    "service": "Fire",
+    "name": "San Felipe Fire Station",
+    "numbers": [
+      "09464512121"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Felipe (Zambales)",
+    "service": "Power & Utilities",
+    "name": "ZAMECO II (Electric Cooperative Main Office)",
+    "numbers": [
+      "0476022401",
+      "0476022402"
+    ],
+    "source": {
+      "url": "https://zameco2.com/",
+      "label": "ZAMECO II cooperative contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Fernando City",
+    "service": "Crime",
+    "name": "San Fernando City Police Station",
+    "numbers": [
+      "09985985465"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Fernando City",
+    "service": "Rescue",
+    "name": "City of San Fernando CDRRMO Command and Control Center",
+    "numbers": [
+      "09399362423",
+      "0459614357"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Ildefonso (Bulacan)",
+    "service": "Crime",
+    "name": "San Ildefonso Municipal Police Station",
+    "numbers": [
+      "09985985394"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Ildefonso (Bulacan)",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Ildefonso (Bulacan)",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Isidro (Nueva Ecija)",
+    "service": "Crime",
+    "name": "San Isidro Municipal Police Station",
+    "numbers": [
+      "09985985440"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Isidro (Nueva Ecija)",
+    "service": "Fire",
+    "name": "San Isidro Fire Station",
+    "numbers": [
+      "0449405419",
+      "09224326371"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Jose (Tarlac)",
+    "service": "Crime",
+    "name": "San Jose Municipal Police Station",
+    "numbers": [
+      "09985985491"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Jose (Tarlac)",
+    "service": "Fire",
+    "name": "San Jose Fire Station",
+    "numbers": [
+      "09298245437"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Jose (Tarlac)",
+    "service": "Power & Utilities",
+    "name": "TARELCO I (Electric Cooperative Helpdesk)",
+    "numbers": [
+      "0459311000",
+      "09479930551"
+    ],
+    "source": {
+      "url": "https://tarelco1ph.com/contact-us",
+      "label": "Tarlac I Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Jose (Tarlac)",
+    "service": "Rescue",
+    "name": "San Jose Municipal Emergency Contact",
+    "numbers": [
+      "09985599682"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Jose (Tarlac)",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Jose City",
+    "service": "Crime",
+    "name": "San Jose City Police Station",
+    "numbers": [
+      "0446047954",
+      "09985985421"
+    ],
+    "source": {
+      "url": "https://www.sjc.gov.ph/public/",
+      "label": "San Jose City official emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Jose City",
+    "service": "Fire",
+    "name": "San Jose City Fire Station",
+    "numbers": [
+      "0449405258",
+      "09254530777"
+    ],
+    "source": {
+      "url": "https://www.sjc.gov.ph/public/",
+      "label": "San Jose City official emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Jose City",
+    "service": "Medical Emergency",
+    "name": "Ospital ng Lungsod ng San Jose",
+    "numbers": [
+      "0444566671"
+    ],
+    "source": {
+      "url": "https://www.sjc.gov.ph/public/",
+      "label": "San Jose City official emergency directory",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Jose City",
+    "service": "Power & Utilities",
+    "name": "San Jose City Electric Cooperative (SAJELCO)",
+    "numbers": [
+      "0449405818"
+    ],
+    "source": {
+      "url": "https://www.sjc.gov.ph/public/",
+      "label": "San Jose City official emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Jose City",
+    "service": "Rescue",
+    "name": "San Jose City DRRMO Rescue",
+    "numbers": [
+      "09151689878"
+    ],
+    "source": {
+      "url": "https://www.sjc.gov.ph/public/",
+      "label": "San Jose City official emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Jose del Monte City",
+    "service": "Crime",
+    "name": "SJDM City Police Station",
+    "numbers": [
+      "09985985395"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Jose del Monte City",
+    "service": "Fire",
+    "name": "BFP San Jose del Monte",
+    "numbers": [
+      "0443073503"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Jose del Monte City",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Leonardo",
+    "service": "Crime",
+    "name": "San Leonardo Municipal Police Station",
+    "numbers": [
+      "09985985441"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Leonardo",
+    "service": "Fire",
+    "name": "San Leonardo Fire Station",
+    "numbers": [
+      "09223588737"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Luis",
+    "service": "Crime",
+    "name": "San Luis Municipal Police Station",
+    "numbers": [
+      "09985985347"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Luis",
+    "service": "Fire",
+    "name": "San Luis Fire Station",
+    "numbers": [
+      "09999909884"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Luis (Pampanga)",
+    "service": "Crime",
+    "name": "San Luis Municipal Police Station",
+    "numbers": [
+      "09985985467"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Luis (Pampanga)",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Luis (Pampanga)",
+    "service": "Rescue",
+    "name": "San Luis Municipal Emergency Hotline",
+    "numbers": [
+      "09489938163",
+      "09350491036"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Manuel (Tarlac)",
+    "service": "Crime",
+    "name": "San Manuel Municipal Police Station",
+    "numbers": [
+      "09985985492"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Manuel (Tarlac)",
+    "service": "Fire",
+    "name": "San Manuel Fire Station",
+    "numbers": [
+      "09234228868"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Manuel (Tarlac)",
+    "service": "Power & Utilities",
+    "name": "TARELCO I (Electric Cooperative Helpdesk)",
+    "numbers": [
+      "0459311000",
+      "09479930551"
+    ],
+    "source": {
+      "url": "https://tarelco1ph.com/contact-us",
+      "label": "Tarlac I Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Manuel (Tarlac)",
+    "service": "Rescue",
+    "name": "San Manuel Municipal Emergency Contact",
+    "numbers": [
+      "09958366638"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Manuel (Tarlac)",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Marcelino",
+    "service": "Power & Utilities",
+    "name": "ZAMECO II (Electric Cooperative Main Office)",
+    "numbers": [
+      "0476022401",
+      "0476022402"
+    ],
+    "source": {
+      "url": "https://zameco2.com/",
+      "label": "ZAMECO II cooperative contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Miguel",
+    "service": "Crime",
+    "name": "San Miguel Municipal Police Station",
+    "numbers": [
+      "09985985398"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Miguel",
+    "service": "Fire",
+    "name": "San Miguel Fire Station",
+    "numbers": [
+      "0447620038"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Miguel",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Miguel",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Narciso (Zambales)",
+    "service": "Crime",
+    "name": "San Narciso Municipal Police Station",
+    "numbers": [
+      "09985985508"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Narciso (Zambales)",
+    "service": "Fire",
+    "name": "San Narciso Fire Station",
+    "numbers": [
+      "09612863884"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Narciso (Zambales)",
+    "service": "Power & Utilities",
+    "name": "ZAMECO II (Electric Cooperative Main Office)",
+    "numbers": [
+      "0476022401",
+      "0476022402"
+    ],
+    "source": {
+      "url": "https://zameco2.com/",
+      "label": "ZAMECO II cooperative contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Rafael",
+    "service": "Crime",
+    "name": "San Rafael Municipal Police Station",
+    "numbers": [
+      "09985985397"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Rafael",
+    "service": "Fire",
+    "name": "San Rafael Fire Station",
+    "numbers": [
+      "0447615562"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/government/offices/",
+      "label": "Bulacan Province municipal emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Rafael",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Rafael",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Simon",
+    "service": "Crime",
+    "name": "San Simon Municipal Police Station",
+    "numbers": [
+      "09985985468"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Simon",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Simon",
+    "service": "Rescue",
+    "name": "San Simon Municipal Emergency Hotline",
+    "numbers": [
+      "09942455764"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Ana (Pampanga)",
+    "service": "Crime",
+    "name": "Santa Ana Municipal Police Station",
+    "numbers": [
+      "09985985470"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Ana (Pampanga)",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Ana (Pampanga)",
+    "service": "Rescue",
+    "name": "Santa Ana Municipal Emergency Hotline",
+    "numbers": [
+      "09156401656"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Cruz (Zambales)",
+    "service": "Crime",
+    "name": "Santa Cruz Municipal Police Station",
+    "numbers": [
+      "09985985518"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Cruz (Zambales)",
+    "service": "Fire",
+    "name": "Santa Cruz Fire Station",
+    "numbers": [
+      "09194437592"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Cruz (Zambales)",
+    "service": "Power & Utilities",
+    "name": "ZAMECO I (Main Office and 24-Hour Hotline)",
+    "numbers": [
+      "0476030858",
+      "09083800859"
+    ],
+    "source": {
+      "url": "https://zameco1.com/wp/wp-content/uploads/2026/05/New_Connection_ZAMECO_I.pdf#page=2",
+      "label": "ZAMECO I membership form office contacts",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Ignacia",
+    "service": "Crime",
+    "name": "Santa Ignacia Municipal Police Station",
+    "numbers": [
+      "09985985493"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Ignacia",
+    "service": "Fire",
+    "name": "Santa Ignacia Fire Station",
+    "numbers": [
+      "09324627200"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Ignacia",
+    "service": "Power & Utilities",
+    "name": "TARELCO I (Electric Cooperative Helpdesk)",
+    "numbers": [
+      "0459311000",
+      "09479930551"
+    ],
+    "source": {
+      "url": "https://tarelco1ph.com/contact-us",
+      "label": "Tarlac I Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Ignacia",
+    "service": "Rescue",
+    "name": "Santa Ignacia Municipal Emergency Contact",
+    "numbers": [
+      "09062010503"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Ignacia",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Maria (Bulacan)",
+    "service": "Crime",
+    "name": "Santa Maria Municipal Police Station",
+    "numbers": [
+      "09985985399"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Maria (Bulacan)",
+    "service": "Fire",
+    "name": "Santa Maria Fire Station",
+    "numbers": [
+      "0443282107",
+      "09323797359"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Maria (Bulacan)",
+    "service": "Rescue",
+    "name": "Bulacan PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0447910566",
+      "09053333319",
+      "09423671455"
+    ],
+    "source": {
+      "url": "https://pdrrmo.bulacan.gov.ph/the-24-7-operation-center/",
+      "label": "Bulacan PDRRMO operations center",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Maria (Bulacan)",
+    "service": "Roadside",
+    "name": "Bulacan Provincial Engineer's Office",
+    "numbers": [
+      "0447918122",
+      "0447918123"
+    ],
+    "source": {
+      "url": "https://bulacan.gov.ph/contact-us/",
+      "label": "Bulacan Provincial Engineer’s Office directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Rita (Pampanga)",
+    "service": "Crime",
+    "name": "Santa Rita Municipal Police Station",
+    "numbers": [
+      "09985985471"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Rita (Pampanga)",
+    "service": "Fire",
+    "name": "Santa Rita Fire Station",
+    "numbers": [
+      "0454970250"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Rita (Pampanga)",
+    "service": "Power & Utilities",
+    "name": "PELCO II (Customer Service)",
+    "numbers": [
+      "0459000423",
+      "09190590423"
+    ],
+    "source": {
+      "url": "https://pelco2.com/index.php/contact-us",
+      "label": "Pampanga II Electric Cooperative customer service",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Rita (Pampanga)",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Rita (Pampanga)",
+    "service": "Rescue",
+    "name": "Santa Rita Municipal Emergency Hotline",
+    "numbers": [
+      "09603412399"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Rosa (Nueva Ecija)",
+    "service": "Fire",
+    "name": "Santa Rosa Fire Station",
+    "numbers": [
+      "0449402779",
+      "09435957710"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santo Domingo (Nueva Ecija)",
+    "service": "Crime",
+    "name": "Santo Domingo Municipal Police Station",
+    "numbers": [
+      "09985985411"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santo Domingo (Nueva Ecija)",
+    "service": "Fire",
+    "name": "Santo Domingo Fire Station",
+    "numbers": [
+      "0449603396",
+      "09231633087"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santo Tomas (Pampanga)",
+    "service": "Crime",
+    "name": "Santo Tomas Municipal Police Station",
+    "numbers": [
+      "09985985472"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santo Tomas (Pampanga)",
+    "service": "Fire",
+    "name": "Santo Tomas Fire Station",
+    "numbers": [
+      "0458600901"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santo Tomas (Pampanga)",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santo Tomas (Pampanga)",
+    "service": "Rescue",
+    "name": "Santo Tomas Municipal Emergency Hotline",
+    "numbers": [
+      "09175059197"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Sasmuan",
+    "service": "Crime",
+    "name": "Sasmuan Municipal Police Station",
+    "numbers": [
+      "09985985469"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Sasmuan",
+    "service": "Power & Utilities",
+    "name": "PELCO II (Customer Service)",
+    "numbers": [
+      "0459000423",
+      "09190590423"
+    ],
+    "source": {
+      "url": "https://pelco2.com/index.php/contact-us",
+      "label": "Pampanga II Electric Cooperative customer service",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Sasmuan",
+    "service": "Rescue",
+    "name": "Pampanga PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "0454550278",
+      "09616458886"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Sasmuan",
+    "service": "Rescue",
+    "name": "Sasmuan Municipal Emergency Hotline",
+    "numbers": [
+      "09616456149"
+    ],
+    "source": {
+      "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
+      "label": "DILG Pampanga emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Science City of Muñoz",
+    "service": "Fire",
+    "name": "BFP Science City of Muñoz Station",
+    "numbers": [
+      "0444565893",
+      "09227359848"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Science City of Muñoz",
+    "service": "Medical Emergency",
+    "name": "Ospital ng Lungsod Agham ng Muñoz (OsLAM)",
+    "numbers": [
+      "0445116234"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=16",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Science City of Muñoz",
+    "service": "Power & Utilities",
+    "name": "NEECO II Area I",
+    "numbers": [
+      "09150816960"
+    ],
+    "source": {
+      "url": "https://sciencecityofmunoz.gov.ph/contact-us/",
+      "label": "Science City of Muñoz contact directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Subic",
+    "service": "Crime",
+    "name": "Subic Municipal Police Station",
+    "numbers": [
+      "09985985503"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Subic",
+    "service": "Fire",
+    "name": "Subic Fire Station",
+    "numbers": [
+      "09993687858"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Subic",
+    "service": "Power & Utilities",
+    "name": "ZAMECO II (Electric Cooperative Main Office)",
+    "numbers": [
+      "0476022401",
+      "0476022402"
+    ],
+    "source": {
+      "url": "https://zameco2.com/",
+      "label": "ZAMECO II cooperative contact",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Talavera",
+    "service": "Crime",
+    "name": "Talavera Municipal Police Station",
+    "numbers": [
+      "09985985412"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Talavera",
+    "service": "Fire",
+    "name": "Talavera Fire Station",
+    "numbers": [
+      "09324675515"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Talavera",
+    "service": "Medical Emergency",
+    "name": "Talavera General Hospital (Facility Contact)",
+    "numbers": [
+      "0449407136"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=17",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Talugtug",
+    "service": "Crime",
+    "name": "Talugtug Municipal Police Station",
+    "numbers": [
+      "09985985423"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Talugtug",
+    "service": "Fire",
+    "name": "Talugtug Fire Station",
+    "numbers": [
+      "09433020684"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tarlac City",
+    "service": "Fire",
+    "name": "Tarlac City Fire Station",
+    "numbers": [
+      "09682149184"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tarlac City",
+    "service": "Power & Utilities",
+    "name": "TARELCO I (Electric Cooperative Helpdesk)",
+    "numbers": [
+      "0459311000",
+      "09479930551"
+    ],
+    "source": {
+      "url": "https://tarelco1ph.com/contact-us",
+      "label": "Tarlac I Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tarlac City",
+    "service": "Rescue",
+    "name": "Tarlac City CDRRMO - Emergency Operations Center",
+    "numbers": [
+      "09219300047"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tarlac City",
+    "service": "Rescue",
+    "name": "Tarlac Provincial DRRMO",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Victoria (Tarlac)",
+    "service": "Crime",
+    "name": "Victoria Municipal Police Station",
+    "numbers": [
+      "09985985496"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Victoria (Tarlac)",
+    "service": "Fire",
+    "name": "Victoria Fire Station",
+    "numbers": [
+      "09254914746"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Victoria (Tarlac)",
+    "service": "Power & Utilities",
+    "name": "TARELCO I (Electric Cooperative Helpdesk)",
+    "numbers": [
+      "0459311000",
+      "09479930551"
+    ],
+    "source": {
+      "url": "https://tarelco1ph.com/contact-us",
+      "label": "Tarlac I Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Victoria (Tarlac)",
+    "service": "Rescue",
+    "name": "Tarlac PDRRMO (Provincial Rescue)",
+    "numbers": [
+      "09088872339",
+      "09178069276"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Victoria (Tarlac)",
+    "service": "Rescue",
+    "name": "Victoria Municipal Emergency Contact",
+    "numbers": [
+      "09773289562"
+    ],
+    "source": {
+      "url": "https://moncadatarlac.gov.ph/tarlac-province-emergency-hotlines/",
+      "label": "Moncada Tarlac emergency advisory",
+      "publishedOn": "2025-07-22",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Zaragoza",
+    "service": "Crime",
+    "name": "Zaragoza Municipal Police Station",
+    "numbers": [
+      "09985985413"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Zaragoza",
+    "service": "Fire",
+    "name": "Zaragoza Fire Station",
+    "numbers": [
+      "0443308792",
+      "09424656259"
+    ],
+    "source": {
+      "url": "https://region3.bfp.gov.ph/contact-us/",
+      "label": "Bureau of Fire Protection Region III station directory",
+      "checkedOn": "2026-12-11"
+    }
+  }
+]

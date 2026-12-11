@@ -21,9 +21,9 @@ python scripts/check-hotline-pdfs.py "<path to RescueNet Mobile>" "<private audi
 node scripts/import-hotline-snapshot.mjs "<path to RescueNet Mobile>" --online-audit "<private audit directory>"
 ```
 
-The online audit also uses `scripts/ncr-reviewed-sources.json` and `scripts/calabarzon-reviewed-sources.json` for numbers confirmed against public sources, including pages that omit local area codes. Each entry identifies a locality or province route, service, exact mobile card name, and the specific numbers supported by the link. Recheck these links when refreshing the directory. Record a publication date only when the source gives one.
+The online audit uses the regional `scripts/*-reviewed-sources.json` files for numbers confirmed against public sources, including pages that omit local area codes. Each entry identifies a locality or province route, service, exact mobile card name, and the specific numbers supported by the link. Recheck these links when refreshing the directory. Record a publication date only when the source gives one.
 
-See the [NCR hotline audit](docs/ncr-hotline-audit.md) and [CALABARZON hotline audit](docs/calabarzon-hotline-audit.md) for coverage and contacts still awaiting confirmation.
+See the [NCR](docs/ncr-hotline-audit.md), [CALABARZON](docs/calabarzon-hotline-audit.md), and [Central Luzon](docs/central-luzon-hotline-audit.md) audits for coverage and contacts still awaiting confirmation.
 
 For an APK-aligned release snapshot, use the exact clean mobile commit approved for the production APK. Supply an owner-approved manifest as the second argument:
 
