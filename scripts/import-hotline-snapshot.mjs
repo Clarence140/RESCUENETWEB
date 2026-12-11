@@ -107,32 +107,38 @@ if (onlineReview) {
   const evidence = loadPublicEvidence(auditPath, ledgerRoot);
   const reviewed = new Map();
   const unmatched = new Set();
-  const isNcr = (area) => area?.region === "National Capital Region (NCR)";
   const evidenceKey = (city, service, name, number) => JSON.stringify([city, service, name, number.replace(/\D/g, "")]);
-  for (const { city, service, name, numbers, source } of readJson(new URL("./ncr-reviewed-sources.json", import.meta.url))) {
-    const link = new URL(source.url);
-    if (!isNcr(areaByCity.get(city)) || !numbers.length || !numbers.every(isLocalNumber) ||
-        link.protocol !== "https:" || link.username || link.password || !publicName(link.href) ||
-        !source.label?.trim() || !publicName(source.label) || !/^\d{4}-\d{2}-\d{2}$/.test(source.checkedOn) ||
-        (source.publishedOn && !/^202[56]-\d{2}-\d{2}$/.test(source.publishedOn))) {
-      throw new Error(`Invalid reviewed source for ${city}: ${name}`);
-    }
-    for (const number of numbers) {
-      const key = evidenceKey(city, service, name, number);
-      if (reviewed.has(key)) throw new Error(`Duplicate reviewed number: ${key}`);
-      reviewed.set(key, source);
-      unmatched.add(key);
+  const reviews = [
+    ["National Capital Region (NCR)", "./ncr-reviewed-sources.json"],
+    ["CALABARZON", "./calabarzon-reviewed-sources.json"],
+  ];
+  for (const [region, path] of reviews) {
+    for (const { city, service, name, numbers, source } of readJson(new URL(path, import.meta.url))) {
+      const link = new URL(source.url);
+      if (areaByCity.get(city)?.region !== region || !numbers.length || !numbers.every(isLocalNumber) ||
+          link.protocol !== "https:" || link.username || link.password || !publicName(link.href) ||
+          !source.label?.trim() || !publicName(source.label) || !/^\d{4}-\d{2}-\d{2}$/.test(source.checkedOn) ||
+          (source.publishedOn && !/^202[56]-\d{2}-\d{2}$/.test(source.publishedOn))) {
+        throw new Error(`Invalid reviewed source for ${city}: ${name}`);
+      }
+      for (const number of numbers) {
+        const key = evidenceKey(city, service, name, number);
+        if (reviewed.has(key)) throw new Error(`Duplicate reviewed number: ${key}`);
+        reviewed.set(key, source);
+        unmatched.add(key);
+      }
     }
   }
   const covered = new Set();
   const eligible = new Set();
   for (const [city, area] of areaByCity) {
     const roadside = getFilteredRoadsideHotlines(getRegionForCity(city), "both", city);
+    const reviewedRegion = reviews.some(([region]) => area.region === region);
     for (const { district: runtimeDistrict, hotlines } of loadDistricts(city)) {
       const groups = [...hotlines.filter(({ concern }) => concern !== "Roadside"), { concern: "Roadside", services: roadside }];
       for (const { concern: service, services } of groups) {
-        // Roadside operators use city and route coverage regardless of the selected NCR district.
-        const district = isNcr(area) && service === "Roadside" ? "" : runtimeDistrict;
+        // Roadside operators use city and route coverage regardless of the selected district.
+        const district = service === "Roadside" && reviewedRegion ? "" : runtimeDistrict;
         for (const contact of services) {
           if (!contact.name || !publicName(contact.name) || nationalFallback.test(contact.name) || research.isEvidenceD(contact)) continue;
           const candidates = numbersFor(contact);

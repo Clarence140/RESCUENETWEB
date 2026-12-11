@@ -1,0 +1,5917 @@
+[
+  {
+    "city": "Agdangan",
+    "service": "Crime",
+    "name": "Agdangan Municipal Police Station",
+    "numbers": [
+      "09985985741"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Agdangan",
+    "service": "Rescue",
+    "name": "Agdangan MDRRMO",
+    "numbers": [
+      "09636430045"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Agdangan",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Agoncillo",
+    "service": "Crime",
+    "name": "Agoncillo Municipal Police Station",
+    "numbers": [
+      "09985985681"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Agoncillo",
+    "name": "Agoncillo Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "09814805828"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Agoncillo",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Alabat",
+    "service": "Crime",
+    "name": "Alabat Municipal Police Station",
+    "numbers": [
+      "09985985742"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Alabat",
+    "service": "Rescue",
+    "name": "Alabat MDRRMO",
+    "numbers": [
+      "09517418429"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Alabat",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Alaminos (Laguna)",
+    "name": "Alaminos Municipal Police Station",
+    "service": "Crime",
+    "numbers": [
+      "0495210166",
+      "09985985641"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Alfonso",
+    "service": "Crime",
+    "name": "Alfonso Municipal Police Station",
+    "numbers": [
+      "0464042200",
+      "09985985614"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Alfonso",
+    "name": "Alfonso Municipal Emergency Hotlines",
+    "service": "Rescue",
+    "numbers": [
+      "0468906598",
+      "09178330206",
+      "09618667777",
+      "09171093024"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Alfonso",
+    "name": "Cavite PDRRMO (Provincial Rescue)",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Alitagtag",
+    "service": "Crime",
+    "name": "Alitagtag Municipal Police Station",
+    "numbers": [
+      "0437723058",
+      "09985985682"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Alitagtag",
+    "name": "Alitagtag Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0437740331",
+      "09816854771"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Alitagtag",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Amadeo",
+    "service": "Crime",
+    "name": "Amadeo Municipal Police Station",
+    "numbers": [
+      "0464833022",
+      "09985985615"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Amadeo",
+    "name": "Amadeo Municipal Emergency Hotlines",
+    "service": "Rescue",
+    "numbers": [
+      "0464301410",
+      "09171677419"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Amadeo",
+    "name": "Cavite PDRRMO (Provincial Rescue)",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Angono",
+    "service": "Crime",
+    "name": "Angono Municipal Police Station",
+    "numbers": [
+      "0286510061",
+      "09985985719"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Angono",
+    "service": "Fire",
+    "name": "Angono Fire Station",
+    "numbers": [
+      "09173263399"
+    ],
+    "source": {
+      "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
+      "label": "Angono government agencies directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Angono",
+    "service": "Rescue",
+    "name": "Rizal Provincial DRRMO",
+    "numbers": [
+      "0285714375"
+    ],
+    "source": {
+      "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
+      "label": "Rizal 2025 Citizen’s Charter",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Antipolo",
+    "service": "Crime",
+    "name": "Antipolo City Police Station",
+    "numbers": [
+      "09985985717"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Antipolo",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection - Antipolo",
+    "numbers": [
+      "0288712865"
+    ],
+    "source": {
+      "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
+      "label": "Angono government agencies directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Antipolo",
+    "service": "Rescue",
+    "name": "Antipolo City DRRMO",
+    "numbers": [
+      "0286894564",
+      "0286894576",
+      "09277559911"
+    ],
+    "source": {
+      "url": "https://camps.ph/emergency",
+      "label": "Camps PH Antipolo emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Antipolo",
+    "service": "Rescue",
+    "name": "Rizal Provincial DRRMO",
+    "numbers": [
+      "0285714375"
+    ],
+    "source": {
+      "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
+      "label": "Rizal 2025 Citizen’s Charter",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Atimonan",
+    "service": "Rescue",
+    "name": "Atimonan MDRRMO",
+    "numbers": [
+      "09089832111"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Atimonan",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bacoor",
+    "service": "Crime",
+    "name": "PNP Bacoor City",
+    "numbers": [
+      "09777520819"
+    ],
+    "source": {
+      "url": "https://hotlines.bacoor.gov.ph/",
+      "label": "City of Bacoor emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bacoor",
+    "service": "Crime",
+    "name": "PNP Bacoor City",
+    "numbers": [
+      "0464176366",
+      "09985985593"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bacoor",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection - Bacoor City",
+    "numbers": [
+      "09666959711"
+    ],
+    "source": {
+      "url": "https://hotlines.bacoor.gov.ph/",
+      "label": "City of Bacoor emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bacoor",
+    "service": "Rescue",
+    "name": "Bacoor Emergency (BDRRMO)",
+    "numbers": [
+      "0464170727"
+    ],
+    "source": {
+      "url": "https://hotlines.bacoor.gov.ph/",
+      "label": "City of Bacoor emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Balayan",
+    "service": "Crime",
+    "name": "Balayan Municipal Police Station",
+    "numbers": [
+      "09985985683"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Balayan",
+    "name": "Balayan Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0434073512",
+      "09156022053"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Balayan",
+    "service": "Medical Emergency",
+    "name": "Don Manuel Lopez Memorial District Hospital (Facility Contact)",
+    "numbers": [
+      "0437276134"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=35",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Balayan",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Balete (Batangas)",
+    "name": "Balete Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "09271321913",
+      "09981803476"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Balete (Batangas)",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Baras (Rizal)",
+    "service": "Fire",
+    "name": "Baras Fire Station",
+    "numbers": [
+      "09682487517"
+    ],
+    "source": {
+      "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
+      "label": "Angono government agencies directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Baras (Rizal)",
+    "service": "Rescue",
+    "name": "Rizal Provincial DRRMO",
+    "numbers": [
+      "0285714375"
+    ],
+    "source": {
+      "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
+      "label": "Rizal 2025 Citizen’s Charter",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Batangas",
+    "service": "Crime",
+    "name": "Calaca Police Station",
+    "numbers": [
+      "0432235048",
+      "09985985686"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Batangas",
+    "service": "Crime",
+    "name": "Santo Tomas Component City Police Station",
+    "numbers": [
+      "0437781610",
+      "09985985706"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Batangas",
+    "name": "Calaca City Fire Station (BFP)",
+    "service": "Fire",
+    "numbers": [
+      "0434241410",
+      "0432235514",
+      "09955130700"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Batangas",
+    "name": "Santo Tomas City Fire Station (BFP)",
+    "service": "Fire",
+    "numbers": [
+      "0437783243",
+      "09156021987"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Batangas",
+    "service": "Roadside",
+    "name": "STAR Tollway Hotline",
+    "numbers": [
+      "0437567870",
+      "09175117827"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "publishedOn": "2025-10-28",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Batangas City",
+    "service": "Crime",
+    "name": "Batangas City Police Station",
+    "numbers": [
+      "0437232030",
+      "09164291515",
+      "09996946805"
+    ],
+    "source": {
+      "url": "https://batangascity.gov.ph/web/about-the-city/general-information/emergency-numbers",
+      "label": "Batangas City emergency directory",
+      "publishedOn": "2026-05-19",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Batangas City",
+    "service": "Crime",
+    "name": "Batangas City Police Station",
+    "numbers": [
+      "0437232476"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Batangas City",
+    "service": "Fire",
+    "name": "BFP Batangas City (Main)",
+    "numbers": [
+      "0434257163",
+      "09156021984"
+    ],
+    "source": {
+      "url": "https://batangascity.gov.ph/web/about-the-city/general-information/emergency-numbers",
+      "label": "Batangas City emergency directory",
+      "publishedOn": "2026-05-19",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Batangas City",
+    "service": "Rescue",
+    "name": "Batangas City CDRRMO",
+    "numbers": [
+      "0437023902"
+    ],
+    "source": {
+      "url": "https://batangascity.gov.ph/web/about-the-city/general-information/emergency-numbers",
+      "label": "Batangas City emergency directory",
+      "publishedOn": "2026-05-19",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Batangas City",
+    "service": "Roadside",
+    "name": "STAR Tollway Hotline",
+    "numbers": [
+      "0437567870",
+      "09175117827"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "publishedOn": "2025-10-28",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bauan",
+    "service": "Crime",
+    "name": "Bauan Municipal Police Station",
+    "numbers": [
+      "09164620308"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bauan",
+    "name": "Bauan Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0437271140",
+      "09184993938"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bauan",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Bay",
+    "service": "Medical Emergency",
+    "name": "Bay District Hospital (Facility Contact)",
+    "numbers": [
+      "0495576393"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=32",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Bay",
+    "service": "Medical Emergency",
+    "name": "Global Care Medical Center of Bay (Facility Contact)",
+    "numbers": [
+      "0495596145"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=31",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Biñan",
+    "service": "Crime",
+    "name": "Biñan City Police Station (PNP)",
+    "numbers": [
+      "0495135111"
+    ],
+    "source": {
+      "url": "https://www.binan.gov.ph/",
+      "label": "Biñan City emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Biñan",
+    "service": "Fire",
+    "name": "Biñan City Bureau of Fire Protection (BFP)",
+    "numbers": [
+      "0495119111"
+    ],
+    "source": {
+      "url": "https://www.binan.gov.ph/",
+      "label": "Biñan City emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Biñan",
+    "service": "Rescue",
+    "name": "Biñan City CDRRMO",
+    "numbers": [
+      "0495139111",
+      "09171208911",
+      "09088919711"
+    ],
+    "source": {
+      "url": "https://www.binan.gov.ph/",
+      "label": "Biñan City emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Biñan",
+    "service": "Roadside",
+    "name": "SLEX Hotline",
+    "numbers": [
+      "09176877539"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "publishedOn": "2025-10-28",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Binangonan",
+    "service": "Fire",
+    "name": "Binangonan Fire Station",
+    "numbers": [
+      "0286525796",
+      "09669577505"
+    ],
+    "source": {
+      "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
+      "label": "Angono government agencies directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Binangonan",
+    "service": "Rescue",
+    "name": "Rizal Provincial DRRMO",
+    "numbers": [
+      "0285714375"
+    ],
+    "source": {
+      "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
+      "label": "Rizal 2025 Citizen’s Charter",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Buenavista (Quezon)",
+    "service": "Rescue",
+    "name": "Buenavista MDRRMO",
+    "numbers": [
+      "09991005869"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Buenavista (Quezon)",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Burdeos",
+    "service": "Crime",
+    "name": "Burdeos Municipal Police Station",
+    "numbers": [
+      "09985985745"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Burdeos",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cabuyao",
+    "service": "Crime",
+    "name": "Cabuyao City Police Station (PNP)",
+    "numbers": [
+      "09497456048"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cabuyao",
+    "service": "Fire",
+    "name": "Cabuyao City Bureau of Fire Protection (BFP)",
+    "numbers": [
+      "09327411457"
+    ],
+    "source": {
+      "url": "https://www.barangayuno.com/kiosk",
+      "label": "Barangay Uno Cabuyao emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cabuyao",
+    "service": "Rescue",
+    "name": "Cabuyao Rescue / CDRRMO",
+    "numbers": [
+      "09666907561"
+    ],
+    "source": {
+      "url": "https://www.barangayuno.com/kiosk",
+      "label": "Barangay Uno Cabuyao emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cabuyao",
+    "service": "Roadside",
+    "name": "SLEX Hotline",
+    "numbers": [
+      "09176877539"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "publishedOn": "2025-10-28",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cainta",
+    "service": "Crime",
+    "name": "Cainta Municipal Police Station",
+    "numbers": [
+      "09985985722"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cainta",
+    "service": "Fire",
+    "name": "Cainta Fire Station",
+    "numbers": [
+      "0286962616",
+      "09455719109"
+    ],
+    "source": {
+      "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
+      "label": "Angono government agencies directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cainta",
+    "service": "Rescue",
+    "name": "Cainta MDRRMO",
+    "numbers": [
+      "0286962601"
+    ],
+    "source": {
+      "url": "https://www.onecaintaligtas.com/emergency-hotlines",
+      "label": "OneCaintaLigtas emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cainta",
+    "service": "Rescue",
+    "name": "Rizal Provincial DRRMO",
+    "numbers": [
+      "0285714375"
+    ],
+    "source": {
+      "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
+      "label": "Rizal 2025 Citizen’s Charter",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calaca",
+    "service": "Crime",
+    "name": "Calaca Police Station",
+    "numbers": [
+      "0432235048",
+      "09985985686"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calaca",
+    "name": "Calaca City Fire Station (BFP)",
+    "service": "Fire",
+    "numbers": [
+      "0434241410",
+      "0432235514",
+      "09955130700"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calaca",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calamba",
+    "service": "Crime",
+    "name": "Calamba City Police Station (PNP)",
+    "numbers": [
+      "0495451694",
+      "09985985635"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calamba",
+    "service": "Medical Emergency",
+    "name": "Calamba Doctors' Hospital",
+    "numbers": [
+      "0495434660"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=31",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Calamba",
+    "service": "Medical Emergency",
+    "name": "Dr. Jose P. Rizal Memorial District Hospital (Facility Contact)",
+    "numbers": [
+      "09328644323"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=31",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Calamba",
+    "service": "Roadside",
+    "name": "SLEX Hotline",
+    "numbers": [
+      "09176877539"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "publishedOn": "2025-10-28",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calatagan",
+    "service": "Crime",
+    "name": "Calatagan Municipal Police Station",
+    "numbers": [
+      "0434190259",
+      "09985985687"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calatagan",
+    "name": "Calatagan Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "09264084359",
+      "09098769720"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calatagan",
+    "service": "Medical Emergency",
+    "name": "Calatagan Medicare Hospital (Facility Contact)",
+    "numbers": [
+      "0434190160"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=34",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Calatagan",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calauag",
+    "service": "Crime",
+    "name": "Calauag Municipal Police Station",
+    "numbers": [
+      "0427884592",
+      "09985985746"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calauag",
+    "service": "Rescue",
+    "name": "Calauag MDRRMO",
+    "numbers": [
+      "09383606838"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calauag",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Calauan",
+    "service": "Crime",
+    "name": "Calauan Municipal Police Station",
+    "numbers": [
+      "0495666296",
+      "09985985643"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Candelaria (Quezon)",
+    "service": "Rescue",
+    "name": "Candelaria MDRRMO",
+    "numbers": [
+      "09202097070"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Candelaria (Quezon)",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cardona",
+    "service": "Crime",
+    "name": "Cardona Municipal Police Station",
+    "numbers": [
+      "09985985723"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cardona",
+    "service": "Fire",
+    "name": "Cardona Fire Station",
+    "numbers": [
+      "09708764046"
+    ],
+    "source": {
+      "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
+      "label": "Angono government agencies directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cardona",
+    "service": "Rescue",
+    "name": "Rizal Provincial DRRMO",
+    "numbers": [
+      "0285714375"
+    ],
+    "source": {
+      "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
+      "label": "Rizal 2025 Citizen’s Charter",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Carmona",
+    "service": "Crime",
+    "name": "Carmona City Police Station (PNP)",
+    "numbers": [
+      "09985985610"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Carmona",
+    "service": "Medical Emergency",
+    "name": "Pagamutang Bayan ng Carmona",
+    "numbers": [
+      "0464301644",
+      "09177045498"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=30",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Carmona",
+    "service": "Roadside",
+    "name": "SLEX Hotline",
+    "numbers": [
+      "09176877539"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "publishedOn": "2025-10-28",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Catanauan",
+    "service": "Crime",
+    "name": "Catanauan Municipal Police Station",
+    "numbers": [
+      "09985985748"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Catanauan",
+    "service": "Rescue",
+    "name": "Catanauan MDRRMO",
+    "numbers": [
+      "09649557902"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Catanauan",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cavinti",
+    "service": "Crime",
+    "name": "Cavinti Municipal Police Station",
+    "numbers": [
+      "0495233813",
+      "09985985644"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cavite",
+    "service": "Crime",
+    "name": "Cavite City Police Station",
+    "numbers": [
+      "0464312292"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cavite",
+    "service": "Rescue",
+    "name": "Cavite City CDRRMO",
+    "numbers": [
+      "0464849600",
+      "0468522967",
+      "09485150632"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cavite",
+    "name": "Cavite PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cavite",
+    "service": "Roadside",
+    "name": "SLEX Hotline",
+    "numbers": [
+      "09176877539"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "publishedOn": "2025-10-28",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cavite City",
+    "service": "Crime",
+    "name": "PNP Cavite City Police Station",
+    "numbers": [
+      "0464312292"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cavite City",
+    "service": "Medical Emergency",
+    "name": "Cavite Medical Center",
+    "numbers": [
+      "0464319988"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=29",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Cavite City",
+    "service": "Rescue",
+    "name": "CDRRMO (City Disaster Risk Reduction Management Office)",
+    "numbers": [
+      "0464849600",
+      "0468522967",
+      "09485150632"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cuenca",
+    "service": "Crime",
+    "name": "Cuenca Municipal Police Station",
+    "numbers": [
+      "09985985688"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cuenca",
+    "name": "Cuenca Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0437406367",
+      "09666934161"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cuenca",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dasmariñas",
+    "service": "Crime",
+    "name": "Dasmariñas City Police Station",
+    "numbers": [
+      "09985985598"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dasmariñas",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection - Dasmariñas",
+    "numbers": [
+      "0464160875",
+      "09953369534"
+    ],
+    "source": {
+      "url": "https://cavitebizhub.com/cavite-emergency-hotlines",
+      "label": "Cavite Biz Hub emergency directory",
+      "publishedOn": "2026-07-20",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dasmariñas",
+    "service": "Medical Emergency",
+    "name": "De La Salle University Medical Center",
+    "numbers": [
+      "0464818000"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=29",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Dasmariñas",
+    "service": "Rescue",
+    "name": "Dasmariñas City DRRMO",
+    "numbers": [
+      "0465131766",
+      "09088185555",
+      "09177218825"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dolores (Quezon)",
+    "service": "Rescue",
+    "name": "Dolores MDRRMO",
+    "numbers": [
+      "09198078999"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dolores (Quezon)",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Famy",
+    "service": "Crime",
+    "name": "Famy Municipal Police Station",
+    "numbers": [
+      "0495013590",
+      "09985985645"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Famy",
+    "service": "Medical Emergency",
+    "name": "Eastern Laguna Medical Hospital (Facility Contact)",
+    "numbers": [
+      "09682329769"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=31",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "General Emilio Aguinaldo",
+    "service": "Crime",
+    "name": "General Emilio Aguinaldo Municipal Police Station",
+    "numbers": [
+      "09985985616"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Emilio Aguinaldo",
+    "name": "Cavite PDRRMO (Provincial Rescue)",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Emilio Aguinaldo",
+    "name": "General Emilio Aguinaldo Municipal Emergency Hotlines",
+    "service": "Rescue",
+    "numbers": [
+      "0468961003",
+      "0468946535",
+      "09989803912",
+      "09171455642"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Luna (Quezon)",
+    "service": "Rescue",
+    "name": "General Luna MDRRMO",
+    "numbers": [
+      "09122711874"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Luna (Quezon)",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Mariano Alvarez",
+    "service": "Power & Utilities",
+    "name": "General Mariano Alvarez Water District (Customer Service)",
+    "numbers": [
+      "0464604176"
+    ],
+    "source": {
+      "url": "https://gmawaterdistrict.gov.ph/contact-us/",
+      "label": "General Mariano Alvarez Water District contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Mariano Alvarez",
+    "name": "Cavite PDRRMO (Provincial Rescue)",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Mariano Alvarez",
+    "name": "General Mariano Alvarez Municipal Emergency Hotlines",
+    "service": "Rescue",
+    "numbers": [
+      "0464439839",
+      "09171165487"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Nakar",
+    "service": "Crime",
+    "name": "General Nakar Municipal Police Station",
+    "numbers": [
+      "09985985751"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Nakar",
+    "service": "Rescue",
+    "name": "General Nakar MDRRMO",
+    "numbers": [
+      "09386681883"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Nakar",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Trias",
+    "service": "Crime",
+    "name": "General Trias Police Station (PNP)",
+    "numbers": [
+      "0464377306",
+      "09167265908"
+    ],
+    "source": {
+      "url": "https://generaltrias.gov.ph/about/directory-of-offices",
+      "label": "General Trias City hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Trias",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection - General Trias",
+    "numbers": [
+      "09674290363",
+      "09169504237"
+    ],
+    "source": {
+      "url": "https://generaltrias.gov.ph/about/directory-of-offices",
+      "label": "General Trias City hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Trias",
+    "service": "Rescue",
+    "name": "General Trias CDRRMO (Rescue)",
+    "numbers": [
+      "0464097303"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Guinayangan",
+    "service": "Medical Emergency",
+    "name": "Quezon Provincial Hospital Network - Guinayangan (Facility Contact)",
+    "numbers": [
+      "09701697311"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/contact/",
+      "label": "Quezon Province hospital directory",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Guinayangan",
+    "service": "Medical Emergency",
+    "name": "Quezon Provincial Hospital Network - Guinayangan (Facility Contact)",
+    "numbers": [
+      "0427176035"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=33",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Guinayangan",
+    "service": "Rescue",
+    "name": "Guinayangan MDRRMO",
+    "numbers": [
+      "09811673185"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Guinayangan",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Gumaca",
+    "service": "Crime",
+    "name": "Gumaca Municipal Police Station",
+    "numbers": [
+      "0423177700",
+      "09985985753"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Gumaca",
+    "service": "Rescue",
+    "name": "Gumaca MDRRMO",
+    "numbers": [
+      "09463333911"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Gumaca",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Ibaan",
+    "service": "Crime",
+    "name": "Ibaan Municipal Police Station",
+    "numbers": [
+      "0437220635",
+      "09985985689"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Ibaan",
+    "name": "Ibaan Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0433218880",
+      "09304689030"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Ibaan",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Ibaan",
+    "service": "Roadside",
+    "name": "STAR Tollway Hotline",
+    "numbers": [
+      "0437567870",
+      "09175117827"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "publishedOn": "2025-10-28",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Imus",
+    "service": "Crime",
+    "name": "Imus City Police Station",
+    "numbers": [
+      "09985985601"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Imus",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection - Imus City",
+    "numbers": [
+      "0469705161"
+    ],
+    "source": {
+      "url": "https://cavitebizhub.com/cavite-emergency-hotlines",
+      "label": "Cavite Biz Hub emergency directory",
+      "publishedOn": "2026-07-20",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Indang",
+    "service": "Crime",
+    "name": "Indang Municipal Police Station",
+    "numbers": [
+      "0464604827",
+      "09985985617"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Indang",
+    "service": "Power & Utilities",
+    "name": "Indang Water District (Office Contact)",
+    "numbers": [
+      "0464150318"
+    ],
+    "source": {
+      "url": "https://indangwd.com/",
+      "label": "Indang Water District contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Indang",
+    "name": "Cavite PDRRMO (Provincial Rescue)",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Indang",
+    "name": "Indang Municipal Emergency Hotlines",
+    "service": "Rescue",
+    "numbers": [
+      "0464040183",
+      "09526529267",
+      "09695187504",
+      "09750316822"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Infanta (Quezon)",
+    "service": "Rescue",
+    "name": "Infanta MDRRMO",
+    "numbers": [
+      "09183953839"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Infanta (Quezon)",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Jalajala",
+    "service": "Crime",
+    "name": "Jalajala Municipal Police Station",
+    "numbers": [
+      "0287225797"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Jalajala",
+    "service": "Fire",
+    "name": "Jalajala Fire Station",
+    "numbers": [
+      "0282730083",
+      "09451708280"
+    ],
+    "source": {
+      "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
+      "label": "Angono government agencies directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Jalajala",
+    "service": "Rescue",
+    "name": "Rizal Provincial DRRMO",
+    "numbers": [
+      "0285714375"
+    ],
+    "source": {
+      "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
+      "label": "Rizal 2025 Citizen’s Charter",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Jomalig",
+    "service": "Crime",
+    "name": "Jomalig Municipal Police Station",
+    "numbers": [
+      "09985985756"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Jomalig",
+    "service": "Rescue",
+    "name": "Jomalig MDRRMO",
+    "numbers": [
+      "09568420357"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Jomalig",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Kalayaan (Laguna)",
+    "name": "Kalayaan Municipal Police Station",
+    "service": "Crime",
+    "numbers": [
+      "0495231815",
+      "09985985646",
+      "09676304240"
+    ],
+    "source": {
+      "url": "https://kalayaanlaguna.gov.ph/legislative",
+      "label": "Kalayaan municipal emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Kalayaan (Laguna)",
+    "name": "Kalayaan Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0495233752",
+      "09107661443"
+    ],
+    "source": {
+      "url": "https://kalayaanlaguna.gov.ph/legislative",
+      "label": "Kalayaan municipal emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Kalayaan (Laguna)",
+    "name": "Kalayaan MDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0495233780",
+      "09169049459"
+    ],
+    "source": {
+      "url": "https://kalayaanlaguna.gov.ph/legislative",
+      "label": "Kalayaan municipal emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Kawit",
+    "service": "Crime",
+    "name": "Kawit Municipal Police Station",
+    "numbers": [
+      "09985985607"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Kawit",
+    "name": "Cavite PDRRMO (Provincial Rescue)",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Kawit",
+    "name": "Kawit Municipal Emergency Hotlines",
+    "service": "Rescue",
+    "numbers": [
+      "0464400722",
+      "09358432745",
+      "09977689212"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Alaminos Municipal Police Station",
+    "numbers": [
+      "0495210166",
+      "09985985641"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Cabuyao City Police Station (PNP)",
+    "numbers": [
+      "09497456048"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Calamba City Police",
+    "numbers": [
+      "0495451694"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Calauan Municipal Police Station",
+    "numbers": [
+      "0495666296",
+      "09985985643"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Cavinti Municipal Police Station",
+    "numbers": [
+      "0495233813",
+      "09985985644"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Famy Municipal Police Station",
+    "numbers": [
+      "0495013590",
+      "09985985645"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Kalayaan Municipal Police Station",
+    "numbers": [
+      "0495231815",
+      "09985985646",
+      "09676304240"
+    ],
+    "source": {
+      "url": "https://kalayaanlaguna.gov.ph/legislative",
+      "label": "Kalayaan municipal emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Liliw Municipal Police Station",
+    "numbers": [
+      "0495631114",
+      "09985985647"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Los Baños Municipal Police Station",
+    "numbers": [
+      "0495345631"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Luisiana Municipal Police Station",
+    "numbers": [
+      "0495553366",
+      "09983108839"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Lumban Municipal Police Station",
+    "numbers": [
+      "09985985651",
+      "09634201016"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Mabitac Municipal Police Station",
+    "numbers": [
+      "0495239615"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Magdalena Municipal Police Station",
+    "numbers": [
+      "09985985653"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Majayjay Municipal Police Station",
+    "numbers": [
+      "09985985654"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Nagcarlan PNP",
+    "numbers": [
+      "09985985657"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Paete Municipal Police Station",
+    "numbers": [
+      "0495017382",
+      "09985985658"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Pakil Municipal Police Station",
+    "numbers": [
+      "0495571819"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Pangil Municipal Police Station",
+    "numbers": [
+      "0493001322",
+      "09985985661"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Pila Municipal Police Station",
+    "numbers": [
+      "0495239568",
+      "09985985662"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "San Pablo City Police Station (PNP)",
+    "numbers": [
+      "0495210610"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Santa Cruz Municipal Police Station",
+    "numbers": [
+      "0495015971",
+      "09985985667"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Santa Maria Municipal Police Station",
+    "numbers": [
+      "0495012050",
+      "09127373005"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Crime",
+    "name": "Victoria Municipal Police Station",
+    "numbers": [
+      "09985985648"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Fire",
+    "name": "BFP Biñan",
+    "numbers": [
+      "0495119111"
+    ],
+    "source": {
+      "url": "https://www.binan.gov.ph/",
+      "label": "Biñan City emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Fire",
+    "name": "BFP San Pedro",
+    "numbers": [
+      "0288080617",
+      "09364702158"
+    ],
+    "source": {
+      "url": "https://bfpsanpedro.wixsite.com/website",
+      "label": "San Pedro BFP contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Fire",
+    "name": "Cabuyao City Bureau of Fire Protection (BFP)",
+    "numbers": [
+      "09327411457"
+    ],
+    "source": {
+      "url": "https://www.barangayuno.com/kiosk",
+      "label": "Barangay Uno Cabuyao emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Fire",
+    "name": "Kalayaan Fire Station",
+    "numbers": [
+      "0495233752",
+      "09107661443"
+    ],
+    "source": {
+      "url": "https://kalayaanlaguna.gov.ph/legislative",
+      "label": "Kalayaan municipal emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Rescue",
+    "name": "Biñan City CDRRMO",
+    "numbers": [
+      "0495139111",
+      "09171208911",
+      "09088919711"
+    ],
+    "source": {
+      "url": "https://www.binan.gov.ph/",
+      "label": "Biñan City emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Rescue",
+    "name": "Cabuyao Rescue / CDRRMO",
+    "numbers": [
+      "09666907561"
+    ],
+    "source": {
+      "url": "https://www.barangayuno.com/kiosk",
+      "label": "Barangay Uno Cabuyao emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Rescue",
+    "name": "Kalayaan MDRRMO",
+    "numbers": [
+      "0495233780",
+      "09169049459"
+    ],
+    "source": {
+      "url": "https://kalayaanlaguna.gov.ph/legislative",
+      "label": "Kalayaan municipal emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laguna",
+    "service": "Roadside",
+    "name": "SLEX Hotline",
+    "numbers": [
+      "09176877539"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "publishedOn": "2025-10-28",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laurel",
+    "service": "Crime",
+    "name": "Laurel Municipal Police Station",
+    "numbers": [
+      "0437401650",
+      "09985985690"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laurel",
+    "name": "Laurel Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "09156034225"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Laurel",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lemery",
+    "service": "Crime",
+    "name": "Lemery Municipal Police Station",
+    "numbers": [
+      "09985985691"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lemery",
+    "name": "Lemery Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0437402987",
+      "09952713376"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lemery",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lian",
+    "service": "Crime",
+    "name": "Lian Municipal Police Station",
+    "numbers": [
+      "09985985692"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lian",
+    "name": "Lian Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0437276745",
+      "09561824272"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lian",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Liliw",
+    "service": "Crime",
+    "name": "Liliw Municipal Police Station",
+    "numbers": [
+      "0495631114",
+      "09985985647"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lipa",
+    "service": "Crime",
+    "name": "Lipa City Police (PNP)",
+    "numbers": [
+      "0437023832"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lipa",
+    "name": "Lipa Bureau of Fire (BFP)",
+    "service": "Fire",
+    "numbers": [
+      "0437574618",
+      "09275758065"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lipa",
+    "service": "Medical Emergency",
+    "name": "Mary Mediatrix Medical Center",
+    "numbers": [
+      "0437736800",
+      "0437849999"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=35",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Lipa",
+    "service": "Roadside",
+    "name": "STAR Tollway Hotline",
+    "numbers": [
+      "0437567870",
+      "09175117827"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "publishedOn": "2025-10-28",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lobo",
+    "service": "Crime",
+    "name": "Lobo Municipal Police Station",
+    "numbers": [
+      "09985985693"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lobo",
+    "name": "Lobo Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "09156022046"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lobo",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lopez",
+    "service": "Crime",
+    "name": "Lopez Municipal Police Station",
+    "numbers": [
+      "09985985758"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lopez",
+    "service": "Rescue",
+    "name": "Lopez MDRRMO",
+    "numbers": [
+      "09093410636"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lopez",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Los Baños",
+    "service": "Crime",
+    "name": "Los Baños Municipal Police Station",
+    "numbers": [
+      "0495345631"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lucban",
+    "service": "Crime",
+    "name": "Lucban Municipal Police Station",
+    "numbers": [
+      "09985985759"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lucban",
+    "service": "Rescue",
+    "name": "Lucban MDRRMO",
+    "numbers": [
+      "09175204211"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lucban",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lucena",
+    "name": "Quezon Police Provincial Office",
+    "service": "Crime",
+    "numbers": [
+      "09157893115"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lucena",
+    "name": "BFP Quezon Provincial Office (Lucena)",
+    "service": "Fire",
+    "numbers": [
+      "0427972320",
+      "0427100110"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/contact/",
+      "label": "Quezon Province fire directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lucena",
+    "service": "Medical Emergency",
+    "name": "Lucena MMG General Hospital",
+    "numbers": [
+      "0423735925"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=33",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Lucena",
+    "service": "Medical Emergency",
+    "name": "Mount Carmel Diocesan General Hospital",
+    "numbers": [
+      "0427102576"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=33",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Lucena",
+    "name": "Quezon Medical Center (QMC)",
+    "service": "Medical Emergency",
+    "numbers": [
+      "0427176323"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/contact/",
+      "label": "Quezon Province hospital directory",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Lucena",
+    "service": "Rescue",
+    "name": "Lucena City CDRRMO",
+    "numbers": [
+      "09701285078"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Lucena",
+    "service": "Rescue",
+    "name": "PDRRMO Quezon (Main)",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Luisiana",
+    "service": "Crime",
+    "name": "Luisiana Municipal Police Station",
+    "numbers": [
+      "0495553366",
+      "09983108839"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Luisiana",
+    "service": "Medical Emergency",
+    "name": "Luisiana District Hospital (Facility Contact)",
+    "numbers": [
+      "0495036250"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=32",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Lumban",
+    "service": "Crime",
+    "name": "Lumban Municipal Police Station",
+    "numbers": [
+      "09985985651",
+      "09634201016"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mabini (Batangas)",
+    "name": "Mabini Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0434253890",
+      "09266211953"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mabini (Batangas)",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mabitac",
+    "service": "Crime",
+    "name": "Mabitac Municipal Police Station",
+    "numbers": [
+      "0495239615"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Macalelon",
+    "service": "Crime",
+    "name": "Macalelon Municipal Police Station",
+    "numbers": [
+      "09398087177"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Macalelon",
+    "service": "Rescue",
+    "name": "Macalelon MDRRMO",
+    "numbers": [
+      "09610552988"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Macalelon",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Magallanes (Cavite)",
+    "name": "Magallanes Municipal Police Station",
+    "service": "Crime",
+    "numbers": [
+      "09985985618"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Magallanes (Cavite)",
+    "name": "Cavite PDRRMO (Provincial Rescue)",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Magallanes (Cavite)",
+    "name": "Magallanes Municipal Emergency Hotlines",
+    "service": "Rescue",
+    "numbers": [
+      "09178197315"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Magdalena",
+    "service": "Crime",
+    "name": "Magdalena Municipal Police Station",
+    "numbers": [
+      "09985985653"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Majayjay",
+    "service": "Crime",
+    "name": "Majayjay Municipal Police Station",
+    "numbers": [
+      "09985985654"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Majayjay",
+    "service": "Medical Emergency",
+    "name": "Majayjay District Hospital (Facility Contact)",
+    "numbers": [
+      "0495392991"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=32",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Malvar",
+    "service": "Crime",
+    "name": "Malvar Municipal Police Station",
+    "numbers": [
+      "0433416770",
+      "09985985695"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Malvar",
+    "name": "Malvar Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0437848297",
+      "09364228755",
+      "09498339974"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Malvar",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Malvar",
+    "service": "Roadside",
+    "name": "STAR Tollway Hotline",
+    "numbers": [
+      "0437567870",
+      "09175117827"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "publishedOn": "2025-10-28",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Maragondon",
+    "service": "Crime",
+    "name": "Maragondon Municipal Police Station",
+    "numbers": [
+      "0464121161",
+      "09985985619"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Maragondon",
+    "name": "Cavite PDRRMO (Provincial Rescue)",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Maragondon",
+    "name": "Maragondon Municipal Emergency Hotlines",
+    "service": "Rescue",
+    "numbers": [
+      "09656825414",
+      "09176049696",
+      "09566685003",
+      "09812793541"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mataasnakahoy",
+    "name": "Mataasnakahoy Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0437027545",
+      "09311818435"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mataasnakahoy",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mauban",
+    "service": "Crime",
+    "name": "Mauban Municipal Police Station",
+    "numbers": [
+      "0427850212",
+      "09985985761"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mauban",
+    "service": "Rescue",
+    "name": "Mauban MDRRMO",
+    "numbers": [
+      "09399166123"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mauban",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mendez",
+    "service": "Crime",
+    "name": "Mendez Municipal Police Station",
+    "numbers": [
+      "09985985620"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mendez",
+    "name": "Cavite PDRRMO (Provincial Rescue)",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mendez",
+    "name": "Mendez Municipal Emergency Hotlines",
+    "service": "Rescue",
+    "numbers": [
+      "0464330209",
+      "09670164654",
+      "09568820987"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Morong (Rizal)",
+    "service": "Fire",
+    "name": "Morong Fire Station",
+    "numbers": [
+      "09084417754"
+    ],
+    "source": {
+      "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
+      "label": "Angono government agencies directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Morong (Rizal)",
+    "service": "Rescue",
+    "name": "Rizal Provincial DRRMO",
+    "numbers": [
+      "0285714375"
+    ],
+    "source": {
+      "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
+      "label": "Rizal 2025 Citizen’s Charter",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mulanay",
+    "service": "Crime",
+    "name": "Mulanay Municipal Police Station",
+    "numbers": [
+      "09985985762"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mulanay",
+    "service": "Rescue",
+    "name": "Mulanay MDRRMO",
+    "numbers": [
+      "09466999998"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Mulanay",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Nagcarlan",
+    "service": "Crime",
+    "name": "Nagcarlan Municipal Police Station",
+    "numbers": [
+      "0495306885",
+      "09985985657"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Nagcarlan",
+    "service": "Medical Emergency",
+    "name": "Nagcarlan District Hospital (Facility Contact)",
+    "numbers": [
+      "0495631014"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=32",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Naic",
+    "service": "Crime",
+    "name": "Naic Municipal Police Station",
+    "numbers": [
+      "0464120250",
+      "09985985621"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Naic",
+    "name": "Cavite PDRRMO (Provincial Rescue)",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Naic",
+    "name": "Naic Municipal Emergency Hotlines",
+    "service": "Rescue",
+    "numbers": [
+      "0464105725",
+      "09189679825",
+      "09178128187"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Nasugbu",
+    "service": "Crime",
+    "name": "Nasugbu Municipal Police Station",
+    "numbers": [
+      "0432769643",
+      "09985985697"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Nasugbu",
+    "name": "Nasugbu Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0434160125",
+      "09954465073"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Nasugbu",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Noveleta",
+    "service": "Crime",
+    "name": "Noveleta Municipal Police Station",
+    "numbers": [
+      "09985985608"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Noveleta",
+    "name": "Cavite PDRRMO (Provincial Rescue)",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Noveleta",
+    "name": "Noveleta Municipal Emergency Hotlines",
+    "service": "Rescue",
+    "numbers": [
+      "0464342564",
+      "09161274207"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Padre Burgos (Quezon)",
+    "service": "Rescue",
+    "name": "Padre Burgos MDRRMO",
+    "numbers": [
+      "09817339500"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Padre Burgos (Quezon)",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Padre Garcia",
+    "service": "Crime",
+    "name": "Padre Garcia Municipal Police Station",
+    "numbers": [
+      "0435159209",
+      "09985985698"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Padre Garcia",
+    "name": "Padre Garcia Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0435151177",
+      "09668715388"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Padre Garcia",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Paete",
+    "service": "Crime",
+    "name": "Paete Municipal Police Station",
+    "numbers": [
+      "0495017382",
+      "09985985658"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pagbilao",
+    "service": "Crime",
+    "name": "Pagbilao Municipal Police Station",
+    "numbers": [
+      "0427972854",
+      "09985985764"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pagbilao",
+    "service": "Rescue",
+    "name": "Pagbilao MDRRMO",
+    "numbers": [
+      "09186244564"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pagbilao",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pagsanjan",
+    "service": "Fire",
+    "name": "Pagsanjan Fire Station",
+    "numbers": [
+      "09989831307",
+      "09321467933"
+    ],
+    "source": {
+      "url": "https://pagsanjanlaguna.com/news/16",
+      "label": "Pagsanjan municipal emergency directory",
+      "publishedOn": "2026-11-03",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pagsanjan",
+    "service": "Rescue",
+    "name": "Pagsanjan MDRRMO",
+    "numbers": [
+      "09182089305",
+      "09959648402"
+    ],
+    "source": {
+      "url": "https://pagsanjanlaguna.com/news/16",
+      "label": "Pagsanjan municipal emergency directory",
+      "publishedOn": "2026-11-03",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pakil",
+    "service": "Crime",
+    "name": "Pakil Municipal Police Station",
+    "numbers": [
+      "0495571819"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pangil",
+    "service": "Crime",
+    "name": "Pangil Municipal Police Station",
+    "numbers": [
+      "0493001322",
+      "09985985661"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Panukulan",
+    "service": "Crime",
+    "name": "Panukulan Municipal Police Station",
+    "numbers": [
+      "09985985765"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Panukulan",
+    "service": "Rescue",
+    "name": "Panukulan MDRRMO",
+    "numbers": [
+      "09674852346"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Panukulan",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Patnanungan",
+    "service": "Crime",
+    "name": "Patnanungan Municipal Police Station",
+    "numbers": [
+      "09985985766"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Patnanungan",
+    "service": "Rescue",
+    "name": "Patnanungan MDRRMO",
+    "numbers": [
+      "09294025427"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Patnanungan",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Perez",
+    "service": "Crime",
+    "name": "Perez Municipal Police Station",
+    "numbers": [
+      "09985985767"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Perez",
+    "service": "Rescue",
+    "name": "Perez MDRRMO",
+    "numbers": [
+      "09498726602"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Perez",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pila",
+    "service": "Crime",
+    "name": "Pila Municipal Police Station",
+    "numbers": [
+      "0495239568",
+      "09985985662"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pililla",
+    "service": "Crime",
+    "name": "Pililla Municipal Police Station",
+    "numbers": [
+      "09985985726"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pililla",
+    "service": "Fire",
+    "name": "Pililla Fire Station",
+    "numbers": [
+      "09171047005",
+      "09622519754"
+    ],
+    "source": {
+      "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
+      "label": "Angono government agencies directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pililla",
+    "service": "Rescue",
+    "name": "Rizal Provincial DRRMO",
+    "numbers": [
+      "0285714375"
+    ],
+    "source": {
+      "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
+      "label": "Rizal 2025 Citizen’s Charter",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pitogo (Quezon)",
+    "service": "Rescue",
+    "name": "Pitogo MDRRMO",
+    "numbers": [
+      "09206532981"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pitogo (Quezon)",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Plaridel (Quezon)",
+    "service": "Rescue",
+    "name": "Plaridel MDRRMO",
+    "numbers": [
+      "09171006405"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Plaridel (Quezon)",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Polillo",
+    "service": "Crime",
+    "name": "Polillo Municipal Police Station",
+    "numbers": [
+      "09985985770"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Polillo",
+    "service": "Rescue",
+    "name": "Polillo MDRRMO",
+    "numbers": [
+      "09989966909"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Polillo",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon",
+    "service": "Crime",
+    "name": "Tiaong Municipal Police Station",
+    "numbers": [
+      "09985985782"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon",
+    "service": "Rescue",
+    "name": "Atimonan Rescue",
+    "numbers": [
+      "09089832111"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon",
+    "service": "Rescue",
+    "name": "Tayabas City DRRMO",
+    "numbers": [
+      "09178398434"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon",
+    "service": "Rescue",
+    "name": "Tiaong MDRRMO",
+    "numbers": [
+      "09122226895"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon (Quezon)",
+    "service": "Rescue",
+    "name": "Quezon MDRRMO",
+    "numbers": [
+      "09219552549"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon (Quezon)",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Real",
+    "service": "Crime",
+    "name": "Real Municipal Police Station",
+    "numbers": [
+      "09985985772"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Real",
+    "service": "Power & Utilities",
+    "name": "QUEZELCO II (24/7 Power Emergency Hotline)",
+    "numbers": [
+      "0425367101",
+      "0425363406",
+      "09285021831",
+      "09272731008"
+    ],
+    "source": {
+      "url": "https://quezelco2.com.ph/contact",
+      "label": "Quezon II Electric Cooperative power emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Real",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Real",
+    "service": "Rescue",
+    "name": "Real MDRRMO",
+    "numbers": [
+      "09999294247"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Rizal",
+    "service": "Crime",
+    "name": "Teresa Municipal Police Station",
+    "numbers": [
+      "09985985731"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Rizal",
+    "service": "Fire",
+    "name": "Teresa Fire Station (BFP)",
+    "numbers": [
+      "09177710706"
+    ],
+    "source": {
+      "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
+      "label": "Angono government agencies directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Rizal",
+    "service": "Rescue",
+    "name": "Antipolo City DRRMO",
+    "numbers": [
+      "0286894564",
+      "0286894576",
+      "09277559911"
+    ],
+    "source": {
+      "url": "https://camps.ph/emergency",
+      "label": "Camps PH Antipolo emergency directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Rodriguez",
+    "service": "Crime",
+    "name": "Rodriguez (Montalban) Municipal Police Station",
+    "numbers": [
+      "09985985727"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Rodriguez",
+    "service": "Fire",
+    "name": "Rodriguez (Montalban) Fire Station",
+    "numbers": [
+      "0285843498",
+      "09663263209"
+    ],
+    "source": {
+      "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
+      "label": "Angono government agencies directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Rodriguez",
+    "service": "Rescue",
+    "name": "Rizal Provincial DRRMO",
+    "numbers": [
+      "0285714375"
+    ],
+    "source": {
+      "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
+      "label": "Rizal 2025 Citizen’s Charter",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Rosario (Batangas)",
+    "name": "Rosario Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0433121102",
+      "09156024435"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Rosario (Batangas)",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Rosario (Cavite)",
+    "name": "Cavite PDRRMO (Provincial Rescue)",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Sampaloc (Quezon)",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Andres (Quezon)",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Andres (Quezon)",
+    "service": "Rescue",
+    "name": "San Andres MDRRMO",
+    "numbers": [
+      "09462342814"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Antonio (Quezon)",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Antonio (Quezon)",
+    "service": "Rescue",
+    "name": "San Antonio MDRRMO",
+    "numbers": [
+      "09212222304"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Francisco (Quezon)",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Francisco (Quezon)",
+    "service": "Rescue",
+    "name": "San Francisco MDRRMO",
+    "numbers": [
+      "09625087889"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Jose (Batangas)",
+    "name": "San Jose Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0437263630",
+      "09292930106",
+      "09278212637"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Jose (Batangas)",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Juan (Batangas)",
+    "name": "San Juan Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0435753111",
+      "09156022026"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Juan (Batangas)",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Luis (Batangas)",
+    "name": "San Luis Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "09156020640"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Luis (Batangas)",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Mateo (Rizal)",
+    "service": "Fire",
+    "name": "San Mateo Fire Station",
+    "numbers": [
+      "09630203591",
+      "09776055866"
+    ],
+    "source": {
+      "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
+      "label": "Angono government agencies directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Mateo (Rizal)",
+    "service": "Rescue",
+    "name": "Rizal Provincial DRRMO",
+    "numbers": [
+      "0285714375"
+    ],
+    "source": {
+      "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
+      "label": "Rizal 2025 Citizen’s Charter",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Narciso (Quezon)",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Narciso (Quezon)",
+    "service": "Rescue",
+    "name": "San Narciso MDRRMO",
+    "numbers": [
+      "09263256879"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Nicolas (Batangas)",
+    "name": "San Nicolas Municipal Police Station",
+    "service": "Crime",
+    "numbers": [
+      "09985985703"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Nicolas (Batangas)",
+    "name": "San Nicolas Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "09156022016"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Nicolas (Batangas)",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Pablo",
+    "service": "Crime",
+    "name": "San Pablo City Police Station (PNP)",
+    "numbers": [
+      "0495210610"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Pablo",
+    "service": "Fire",
+    "name": "San Pablo City Bureau of Fire Protection (BFP)",
+    "numbers": [
+      "0495627654"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/890912669/SIES-DRRM-Contingency-Plan-2025",
+      "label": "San Isidro Elementary School 2025 emergency directory (mirror)",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Pablo",
+    "service": "Medical Emergency",
+    "name": "San Pablo City General Hospital (Facility Contact)",
+    "numbers": [
+      "0495031351",
+      "09438269169"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=32",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Pascual (Batangas)",
+    "name": "San Pascual Municipal Police Station",
+    "service": "Crime",
+    "numbers": [
+      "09985985704"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Pascual (Batangas)",
+    "name": "San Pascual Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0437260264",
+      "09478937133"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Pascual (Batangas)",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Pedro",
+    "service": "Crime",
+    "name": "San Pedro City Police Station",
+    "numbers": [
+      "09985985640"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Pedro",
+    "service": "Fire",
+    "name": "BFP San Pedro",
+    "numbers": [
+      "0288080617",
+      "09364702158"
+    ],
+    "source": {
+      "url": "https://bfpsanpedro.wixsite.com/website",
+      "label": "San Pedro BFP contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Pedro",
+    "service": "Medical Emergency",
+    "name": "Jose L. Amante Emergency Hospital (Facility Contact)",
+    "numbers": [
+      "0498010182"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=32",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Pedro",
+    "service": "Roadside",
+    "name": "SLEX Hotline",
+    "numbers": [
+      "09176877539"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "publishedOn": "2025-10-28",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Cruz (Laguna)",
+    "name": "Santa Cruz Municipal Police Station",
+    "service": "Crime",
+    "numbers": [
+      "0495015971",
+      "09985985667"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Maria (Laguna)",
+    "name": "Santa Maria Municipal Police Station",
+    "service": "Crime",
+    "numbers": [
+      "0495012050",
+      "09127373005"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Rosa",
+    "service": "Crime",
+    "name": "PNP Santa Rosa",
+    "numbers": [
+      "09994835681"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Rosa",
+    "service": "Medical Emergency",
+    "name": "Santa Rosa Community Hospital",
+    "numbers": [
+      "0495344571"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=32",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Santa Rosa",
+    "service": "Roadside",
+    "name": "SLEX Hotline",
+    "numbers": [
+      "09176877539"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "publishedOn": "2025-10-28",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Teresita (Batangas)",
+    "name": "Santa Teresita Municipal Police Station",
+    "service": "Crime",
+    "numbers": [
+      "0437720462",
+      "09985985705"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Teresita (Batangas)",
+    "name": "Santa Teresita Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "09664257538"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santa Teresita (Batangas)",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santo Tomas (Batangas)",
+    "name": "Santo Tomas City Fire Station (BFP)",
+    "service": "Fire",
+    "numbers": [
+      "0437783243",
+      "09156021987"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Santo Tomas (Batangas)",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Sariaya",
+    "service": "Crime",
+    "name": "Sariaya Municipal Police Station",
+    "numbers": [
+      "09985985780"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Sariaya",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Sariaya",
+    "service": "Rescue",
+    "name": "Sariaya MDRRMO",
+    "numbers": [
+      "09199112792"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Silang",
+    "service": "Crime",
+    "name": "Silang Municipal Police Station",
+    "numbers": [
+      "0464140204",
+      "09953878996"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Silang",
+    "name": "Cavite PDRRMO (Provincial Rescue)",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Silang",
+    "name": "Silang Municipal Emergency Hotlines",
+    "service": "Rescue",
+    "numbers": [
+      "0464143776",
+      "09356016738",
+      "09223846130"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Siniloan",
+    "service": "Medical Emergency",
+    "name": "Siniloan Rural Health Unit (Municipal Health Office)",
+    "numbers": [
+      "09178314590"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=76",
+      "label": "PhilHealth YAKAP facility directory",
+      "publishedOn": "2025-10-31",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Siniloan",
+    "name": "Siniloan MDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0495484073",
+      "09296303715"
+    ],
+    "source": {
+      "url": "https://siniloanservices.weebly.com/contact.html",
+      "label": "Municipality of Siniloan services directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Taal",
+    "service": "Crime",
+    "name": "Taal Municipal Police Station",
+    "numbers": [
+      "09985985707"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Taal",
+    "name": "Taal Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0434081806",
+      "09267733094"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Taal",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tagaytay",
+    "service": "Crime",
+    "name": "Tagaytay City Police Station (PNP)",
+    "numbers": [
+      "0464131282",
+      "09985985603"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tagaytay",
+    "service": "Fire",
+    "name": "BFP Tagaytay City Fire Station",
+    "numbers": [
+      "0464831193"
+    ],
+    "source": {
+      "url": "https://cavitebizhub.com/cavite-emergency-hotlines",
+      "label": "Cavite Biz Hub emergency directory",
+      "publishedOn": "2026-07-20",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tagaytay",
+    "service": "Medical Emergency",
+    "name": "Ospital ng Tagaytay",
+    "numbers": [
+      "0464233195"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=30",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Tagaytay",
+    "name": "Tagaytay City CDRRMO / Rescue",
+    "service": "Rescue",
+    "numbers": [
+      "0464830446",
+      "0464045638",
+      "09560034681",
+      "09618285952"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tagkawayan",
+    "service": "Crime",
+    "name": "Tagkawayan Municipal Police Station",
+    "numbers": [
+      "09985985781"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tagkawayan",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tagkawayan",
+    "service": "Rescue",
+    "name": "Tagkawayan MDRRMO",
+    "numbers": [
+      "09497942387"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Talisay (Batangas)",
+    "name": "Talisay Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0437280225",
+      "09656449175"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Talisay (Batangas)",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tanauan",
+    "service": "Crime",
+    "name": "Tanauan City Police Station",
+    "numbers": [
+      "0437781126"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tanauan",
+    "name": "Bureau of Fire Tanauan City",
+    "service": "Fire",
+    "numbers": [
+      "0437029678",
+      "09223448887"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tanauan",
+    "service": "Roadside",
+    "name": "STAR Tollway Hotline",
+    "numbers": [
+      "0437567870",
+      "09175117827"
+    ],
+    "source": {
+      "url": "https://www.sanmiguel.com.ph/corporate/news/smc-tollways-gear-up-for-undas-traffic-surge",
+      "label": "San Miguel tollway motorist advisory",
+      "publishedOn": "2025-10-28",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tanay",
+    "service": "Crime",
+    "name": "Tanay Municipal Police Station",
+    "numbers": [
+      "0286549347",
+      "09985985729"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tanay",
+    "service": "Rescue",
+    "name": "Rizal Provincial DRRMO",
+    "numbers": [
+      "0285714375"
+    ],
+    "source": {
+      "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
+      "label": "Rizal 2025 Citizen’s Charter",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tanza",
+    "service": "Crime",
+    "name": "Tanza Municipal Police Station",
+    "numbers": [
+      "09985985613"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tanza",
+    "name": "Cavite PDRRMO (Provincial Rescue)",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tanza",
+    "name": "Tanza Municipal Emergency Hotlines",
+    "service": "Rescue",
+    "numbers": [
+      "0464355800",
+      "0464371076",
+      "09773455035"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tayabas",
+    "service": "Crime",
+    "name": "Tayabas City Police Station",
+    "numbers": [
+      "0429115289",
+      "09985985739"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tayabas",
+    "service": "Fire",
+    "name": "Tayabas Fire Station",
+    "numbers": [
+      "0424214589",
+      "09321402703"
+    ],
+    "source": {
+      "url": "https://tayabas.gov.ph/tourism/contact-us/",
+      "label": "Tayabas City fire directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tayabas",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tayabas",
+    "service": "Rescue",
+    "name": "Tayabas City DRRMO",
+    "numbers": [
+      "09178398434"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Taysan",
+    "service": "Crime",
+    "name": "Taysan Municipal Police Station",
+    "numbers": [
+      "09985985709"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Taysan",
+    "name": "Taysan Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0437867992",
+      "09755440473"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Taysan",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Taytay (Rizal)",
+    "service": "Fire",
+    "name": "Taytay Fire Station",
+    "numbers": [
+      "09171489964"
+    ],
+    "source": {
+      "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
+      "label": "Angono government agencies directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Taytay (Rizal)",
+    "service": "Rescue",
+    "name": "Rizal Provincial DRRMO",
+    "numbers": [
+      "0285714375"
+    ],
+    "source": {
+      "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
+      "label": "Rizal 2025 Citizen’s Charter",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Teresa",
+    "service": "Crime",
+    "name": "Teresa Municipal Police Station",
+    "numbers": [
+      "09985985731"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Teresa",
+    "service": "Fire",
+    "name": "Teresa Fire Station",
+    "numbers": [
+      "09177710706"
+    ],
+    "source": {
+      "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
+      "label": "Angono government agencies directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Teresa",
+    "service": "Rescue",
+    "name": "Rizal Provincial DRRMO",
+    "numbers": [
+      "0285714375"
+    ],
+    "source": {
+      "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
+      "label": "Rizal 2025 Citizen’s Charter",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Ternate",
+    "service": "Crime",
+    "name": "Ternate Municipal Police Station",
+    "numbers": [
+      "09985985623"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Ternate",
+    "name": "Cavite PDRRMO (Provincial Rescue)",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Ternate",
+    "name": "Ternate Municipal Emergency Hotlines",
+    "service": "Rescue",
+    "numbers": [
+      "09604574018"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tiaong",
+    "service": "Crime",
+    "name": "Tiaong Municipal Police Station",
+    "numbers": [
+      "09985985782"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tiaong",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tiaong",
+    "service": "Rescue",
+    "name": "Tiaong MDRRMO",
+    "numbers": [
+      "09122226895"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tingloy",
+    "service": "Crime",
+    "name": "Tingloy Municipal Police Station",
+    "numbers": [
+      "09985985710"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tingloy",
+    "name": "Tingloy Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "09358645520",
+      "09954337873"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tingloy",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Trece Martires",
+    "service": "Medical Emergency",
+    "name": "Gen. Emilio Aguinaldo Memorial Hospital",
+    "numbers": [
+      "0464190061",
+      "09175611411"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=29",
+      "label": "PhilHealth hospital directory",
+      "publishedOn": "2026-09-30",
+      "checkedOn": "2026-12-11",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Trece Martires",
+    "service": "Power & Utilities",
+    "name": "Trece Martires City Water District (Water Service Concerns)",
+    "numbers": [
+      "0464192664",
+      "09178050391"
+    ],
+    "source": {
+      "url": "https://www.tmcwd.gov.ph/contact/",
+      "label": "Trece Martires City Water District contact and service area",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Trece Martires",
+    "name": "Cavite PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0468400774",
+      "09178588263",
+      "09190616584"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Trece Martires",
+    "name": "Trece Martires City CDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "09496298026",
+      "09776763491"
+    ],
+    "source": {
+      "url": "https://cavite.gov.ph/directory/",
+      "label": "Cavite Province municipal hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tuy",
+    "service": "Crime",
+    "name": "Tuy Municipal Police Station",
+    "numbers": [
+      "09985985711"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tuy",
+    "name": "Tuy Fire Station",
+    "service": "Fire",
+    "numbers": [
+      "0432761061",
+      "09267737914"
+    ],
+    "source": {
+      "url": "https://sites.google.com/view/opfd-batangas/contact-us",
+      "label": "Batangas Provincial Fire Marshal station directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tuy",
+    "name": "Batangas PDRRMO",
+    "service": "Rescue",
+    "numbers": [
+      "0437239350"
+    ],
+    "source": {
+      "url": "https://portal.batangas.gov.ph/contact-us/",
+      "label": "Batangas Province department directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Unisan",
+    "service": "Crime",
+    "name": "Unisan Municipal Police Station",
+    "numbers": [
+      "09985985783"
+    ],
+    "source": {
+      "label": "June 2025 police contact directory (mirror)",
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Unisan",
+    "service": "Power & Utilities",
+    "name": "QUEZELCO I (Outages for QUEZELCO I Customers)",
+    "numbers": [
+      "09291775334",
+      "09959859492"
+    ],
+    "source": {
+      "url": "https://quezelco1.org/contact-us",
+      "label": "Quezon I Electric Cooperative contact page",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Unisan",
+    "service": "Rescue",
+    "name": "Quezon Provincial DRRMO",
+    "numbers": [
+      "09462748706"
+    ],
+    "source": {
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "label": "Quezon Province emergency hotline directory",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Unisan",
+    "service": "Rescue",
+    "name": "Unisan MDRRMO",
+    "numbers": [
+      "09318797830"
+    ],
+    "source": {
+      "label": "Quezon Province emergency hotline directory",
+      "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
+      "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Victoria (Laguna)",
+    "name": "Victoria Municipal Police Station",
+    "service": "Crime",
+    "numbers": [
+      "09985985648"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-11"
+    }
+  }
+]
