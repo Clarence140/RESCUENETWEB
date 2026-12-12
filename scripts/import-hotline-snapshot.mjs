@@ -112,6 +112,7 @@ if (onlineReview) {
     ["National Capital Region (NCR)", "./ncr-reviewed-sources.json"],
     ["CALABARZON", "./calabarzon-reviewed-sources.json"],
     ["Central Luzon", "./central-luzon-reviewed-sources.json"],
+    ["Ilocos Region", "./ilocos-reviewed-sources.json"],
   ];
   const citywideRoadsideRegions = new Set(["National Capital Region (NCR)", "CALABARZON"]);
   for (const [region, path] of reviews) {

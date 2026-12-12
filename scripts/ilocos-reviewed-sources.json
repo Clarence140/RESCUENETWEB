@@ -1,0 +1,6426 @@
+[
+  {
+    "city": "Adams",
+    "service": "Crime",
+    "name": "Adams Municipal Police Station",
+    "numbers": [
+      "09985985024"
+    ],
+    "source": {
+      "url": "https://palaro.ilocosnorte.ph/emergency-services",
+      "label": "Ilocos Norte Palarong Pambansa emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Agno",
+    "service": "Crime",
+    "name": "Agno Municipal Police Station",
+    "numbers": [
+      "09985985093"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Agno",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (Pangasinan Hotline)",
+    "numbers": [
+      "0755427080",
+      "09171861611"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Agno",
+    "service": "Power & Utilities",
+    "name": "PANELCO I Consumer Welfare Hotline",
+    "numbers": [
+      "09285027969"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Agno",
+    "service": "Power & Utilities",
+    "name": "PANELCO I North Area Hotline (Bani and Agno)",
+    "numbers": [
+      "09999905173"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Agno",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Agno",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Agoo",
+    "service": "Crime",
+    "name": "Agoo Municipal Police Station",
+    "numbers": [
+      "09158574117"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Agoo",
+    "service": "Fire",
+    "name": "Agoo Fire Station",
+    "numbers": [
+      "09171839711"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Agoo",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Agoo",
+    "service": "Rescue",
+    "name": "Agoo MDRRMO",
+    "numbers": [
+      "09950545741",
+      "09295587444"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Agoo",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aguilar",
+    "service": "Crime",
+    "name": "Aguilar Municipal Police Station",
+    "numbers": [
+      "09985985104"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aguilar",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (Pangasinan Hotline)",
+    "numbers": [
+      "0755427080",
+      "09171861611"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aguilar",
+    "service": "Power & Utilities",
+    "name": "CENPELCO Main Office",
+    "numbers": [
+      "0755322222"
+    ],
+    "source": {
+      "url": "https://www.cenpelco.com/downloads/sb-132_riv-15506-15507-15528.pdf#page=1",
+      "label": "CENPELCO main office notice",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aguilar",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aguilar",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alaminos City",
+    "service": "Crime",
+    "name": "Alaminos City Police Station",
+    "numbers": [
+      "09985985094",
+      "09985985095"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alaminos City",
+    "service": "Power & Utilities",
+    "name": "PANELCO I Alaminos City Sub-Office",
+    "numbers": [
+      "09399026027"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alaminos City",
+    "service": "Power & Utilities",
+    "name": "PANELCO I Consumer Welfare Hotline",
+    "numbers": [
+      "09285027969"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alaminos City",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alaminos City",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alcala",
+    "service": "Crime",
+    "name": "Alcala Municipal Police Station",
+    "numbers": [
+      "09985985127"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alcala",
+    "service": "Medical Emergency",
+    "name": "Bayambang District Hospital (Facility Contact)",
+    "numbers": [
+      "0756327986",
+      "0755922958"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/directory/",
+      "label": "Pangasinan provincial hospital directory",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Alcala",
+    "service": "Power & Utilities",
+    "name": "CENPELCO Main Office",
+    "numbers": [
+      "0755322222"
+    ],
+    "source": {
+      "url": "https://www.cenpelco.com/downloads/sb-132_riv-15506-15507-15528.pdf#page=1",
+      "label": "CENPELCO main office notice",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alcala",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alcala",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alilem",
+    "service": "Crime",
+    "name": "Alilem Municipal Police Station",
+    "numbers": [
+      "09985985082",
+      "09062174941"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alilem",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Anda",
+    "service": "Crime",
+    "name": "Anda Municipal Police Station",
+    "numbers": [
+      "09985985096"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Anda",
+    "service": "Power & Utilities",
+    "name": "PANELCO I Consumer Welfare Hotline",
+    "numbers": [
+      "09285027969"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Anda",
+    "service": "Power & Utilities",
+    "name": "PANELCO I North Area Hotline (Bolinao and Anda)",
+    "numbers": [
+      "09478909967"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Anda",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Anda",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aringay",
+    "service": "Fire",
+    "name": "Aringay Fire Station",
+    "numbers": [
+      "09171841711"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aringay",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aringay",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Asingan",
+    "service": "Crime",
+    "name": "Asingan Municipal Police Station",
+    "numbers": [
+      "09985985137"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Asingan",
+    "service": "Medical Emergency",
+    "name": "Asingan Community Hospital (Facility Contact)",
+    "numbers": [
+      "09176256067"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/asingan-community-hospital/contact-us/",
+      "label": "Asingan Community Hospital contact page",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Asingan",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Asingan Customer Service and Maintenance",
+    "numbers": [
+      "09286198985",
+      "09493217287"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Asingan",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Asingan",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bacarra",
+    "service": "Crime",
+    "name": "Bacarra Municipal Police Station",
+    "numbers": [
+      "09985985025",
+      "09954046900"
+    ],
+    "source": {
+      "url": "https://palaro.ilocosnorte.ph/emergency-services",
+      "label": "Ilocos Norte Palarong Pambansa emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bacarra",
+    "service": "Fire",
+    "name": "Bacarra Fire Station",
+    "numbers": [
+      "09171841811"
+    ],
+    "source": {
+      "url": "https://www.lgubacarra.com/",
+      "label": "Bacarra municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bacarra",
+    "service": "Medical Emergency",
+    "name": "Bacarra Municipal Health Office",
+    "numbers": [
+      "09297941241"
+    ],
+    "source": {
+      "url": "https://www.lgubacarra.com/",
+      "label": "Bacarra municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bacarra",
+    "service": "Rescue",
+    "name": "Bacarra Municipal Disaster Risk Reduction and Management Office",
+    "numbers": [
+      "09171930046"
+    ],
+    "source": {
+      "url": "https://www.lgubacarra.com/",
+      "label": "Bacarra municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bacnotan",
+    "service": "Crime",
+    "name": "Bacnotan Municipal Police Station",
+    "numbers": [
+      "09985985156"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bacnotan",
+    "service": "Fire",
+    "name": "Bacnotan Fire Station",
+    "numbers": [
+      "0726075472"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bacnotan",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bacnotan",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Badoc",
+    "service": "Crime",
+    "name": "Badoc Municipal Police Station",
+    "numbers": [
+      "09985985026",
+      "09154488965"
+    ],
+    "source": {
+      "url": "https://palaro.ilocosnorte.ph/emergency-services",
+      "label": "Ilocos Norte Palarong Pambansa emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bagulin",
+    "service": "Crime",
+    "name": "Bagulin Municipal Police Station",
+    "numbers": [
+      "09158893737"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bagulin",
+    "service": "Fire",
+    "name": "Bagulin Fire Station",
+    "numbers": [
+      "09178065470"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bagulin",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bagulin",
+    "service": "Rescue",
+    "name": "Bagulin MDRRMO",
+    "numbers": [
+      "09772659798"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bagulin",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Balaoan",
+    "service": "Crime",
+    "name": "Balaoan Municipal Police Station",
+    "numbers": [
+      "09985985158"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Balaoan",
+    "service": "Fire",
+    "name": "Balaoan Fire Station",
+    "numbers": [
+      "09171843711"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Balaoan",
+    "service": "Medical Emergency",
+    "name": "Balaoan District Hospital (Facility Contact)",
+    "numbers": [
+      "0726030280"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/hospitals/",
+      "label": "La Union provincial hospital contact directory",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Balaoan",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Balaoan",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Balungao",
+    "service": "Crime",
+    "name": "Balungao Municipal Police Station",
+    "numbers": [
+      "09985985138"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Balungao",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Balungao Customer Service",
+    "numbers": [
+      "09770291932"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Balungao",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Southern Area Outage Hotlines",
+    "numbers": [
+      "09166886433",
+      "09271153014"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Balungao",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Balungao",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Banayoyo",
+    "service": "Crime",
+    "name": "Banayoyo Municipal Police Station",
+    "numbers": [
+      "09985985078",
+      "09395339037"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Banayoyo",
+    "service": "Medical Emergency",
+    "name": "Banayoyo Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09175110240"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=4",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Banayoyo",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bangar",
+    "service": "Crime",
+    "name": "Bangar Municipal Police Station",
+    "numbers": [
+      "09985985159"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bangar",
+    "service": "Fire",
+    "name": "Bangar Fire Station",
+    "numbers": [
+      "09171845711"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bangar",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bangar",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bangui",
+    "service": "Crime",
+    "name": "Bangui Municipal Police Station",
+    "numbers": [
+      "09985985027",
+      "09778494560"
+    ],
+    "source": {
+      "url": "https://palaro.ilocosnorte.ph/emergency-services",
+      "label": "Ilocos Norte Palarong Pambansa emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bani",
+    "service": "Crime",
+    "name": "Bani Municipal Police Station",
+    "numbers": [
+      "0756332097",
+      "09985985097"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bani",
+    "service": "Power & Utilities",
+    "name": "PANELCO I Consumer Welfare Hotline",
+    "numbers": [
+      "09285027969"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bani",
+    "service": "Power & Utilities",
+    "name": "PANELCO I North Area Hotline (Bani and Agno)",
+    "numbers": [
+      "09999905173"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bani",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bani",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Banna",
+    "service": "Crime",
+    "name": "Banna Municipal Police Station",
+    "numbers": [
+      "09985985028",
+      "09177269976"
+    ],
+    "source": {
+      "url": "https://palaro.ilocosnorte.ph/emergency-services",
+      "label": "Ilocos Norte Palarong Pambansa emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Banna",
+    "service": "Medical Emergency",
+    "name": "Banna Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09652300065"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=4",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Bantay",
+    "service": "Crime",
+    "name": "Bantay Municipal Police Station",
+    "numbers": [
+      "09985985063",
+      "09177772708"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Basista",
+    "service": "Crime",
+    "name": "Basista Municipal Police Station",
+    "numbers": [
+      "09985985105"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Basista",
+    "service": "Medical Emergency",
+    "name": "Pangasinan Provincial Hospital (Emergency Room)",
+    "numbers": [
+      "0755314249",
+      "09776687352",
+      "09189630322"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/pangasinan-provincial-hospital/contact-us/",
+      "label": "Pangasinan Provincial Hospital emergency room directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Basista",
+    "service": "Power & Utilities",
+    "name": "CENPELCO Main Office",
+    "numbers": [
+      "0755322222"
+    ],
+    "source": {
+      "url": "https://www.cenpelco.com/downloads/sb-132_riv-15506-15507-15528.pdf#page=1",
+      "label": "CENPELCO main office notice",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Basista",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Basista",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Batac City",
+    "service": "Crime",
+    "name": "Batac City Police Station",
+    "numbers": [
+      "09985985022"
+    ],
+    "source": {
+      "url": "https://palaro.ilocosnorte.ph/emergency-services",
+      "label": "Ilocos Norte Palarong Pambansa emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Batac City",
+    "service": "Crime",
+    "name": "Batac City Police Station",
+    "numbers": [
+      "0776171039",
+      "09294747860",
+      "09162406552"
+    ],
+    "source": {
+      "url": "https://www.batac.gov.ph/contact/",
+      "label": "City of Batac emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Batac City",
+    "service": "Fire",
+    "name": "Batac City Fire Station",
+    "numbers": [
+      "0777922115",
+      "09065836071"
+    ],
+    "source": {
+      "url": "https://www.batac.gov.ph/contact/",
+      "label": "City of Batac emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Batac City",
+    "service": "Rescue",
+    "name": "Batac Saranay Base",
+    "numbers": [
+      "0776171101",
+      "09213630399",
+      "09279640722"
+    ],
+    "source": {
+      "url": "https://www.batac.gov.ph/contact/",
+      "label": "City of Batac emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bauang",
+    "service": "Crime",
+    "name": "Bauang Municipal Police Station",
+    "numbers": [
+      "09985985160"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bauang",
+    "service": "Fire",
+    "name": "Bauang Fire Station",
+    "numbers": [
+      "09172200497"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bauang",
+    "service": "Medical Emergency",
+    "name": "Doña Donata Aguila Memorial Health Center (Facility Contact)",
+    "numbers": [
+      "09277862889"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=6",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Bauang",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bauang",
+    "service": "Rescue",
+    "name": "Bauang MDRRMO",
+    "numbers": [
+      "09389547919"
+    ],
+    "source": {
+      "url": "https://phshirt.com/places-regions/asia/philippines/ilocos-region/la-union/comprehensive-emergency-hotline-numbers-for-bauang-la-union/",
+      "label": "Bauang published emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bauang",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bautista",
+    "service": "Crime",
+    "name": "Bautista Municipal Police Station",
+    "numbers": [
+      "09985985128"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bautista",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (Pangasinan Hotline)",
+    "numbers": [
+      "0755427080",
+      "09171861611"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bautista",
+    "service": "Medical Emergency",
+    "name": "Bayambang District Hospital (Facility Contact)",
+    "numbers": [
+      "0756327986",
+      "0755922958"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/directory/",
+      "label": "Pangasinan provincial hospital directory",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Bautista",
+    "service": "Power & Utilities",
+    "name": "CENPELCO Main Office",
+    "numbers": [
+      "0755322222"
+    ],
+    "source": {
+      "url": "https://www.cenpelco.com/downloads/sb-132_riv-15506-15507-15528.pdf#page=1",
+      "label": "CENPELCO main office notice",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bautista",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bautista",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bayambang",
+    "service": "Crime",
+    "name": "Bayambang Municipal Police Station",
+    "numbers": [
+      "09985985113"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bayambang",
+    "service": "Medical Emergency",
+    "name": "Bayambang District Hospital (Facility Contact)",
+    "numbers": [
+      "0756327986",
+      "0755922958"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/directory/",
+      "label": "Pangasinan provincial hospital directory",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Bayambang",
+    "service": "Power & Utilities",
+    "name": "CENPELCO Main Office",
+    "numbers": [
+      "0755322222"
+    ],
+    "source": {
+      "url": "https://www.cenpelco.com/downloads/sb-132_riv-15506-15507-15528.pdf#page=1",
+      "label": "CENPELCO main office notice",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bayambang",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bayambang",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Binalonan",
+    "service": "Crime",
+    "name": "Binalonan Municipal Police Station",
+    "numbers": [
+      "0756369535",
+      "09985985129"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Binalonan",
+    "service": "Medical Emergency",
+    "name": "Urdaneta District Hospital (Emergency Room)",
+    "numbers": [
+      "0756326248"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/urdaneta-district-hospital/contact-us/",
+      "label": "Urdaneta District Hospital ER directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Binalonan",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Binalonan Office and Substation I",
+    "numbers": [
+      "09770291928",
+      "09687026815",
+      "09551627517"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Binalonan",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Binalonan",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Binmaley",
+    "service": "Crime",
+    "name": "Binmaley Municipal Police Station",
+    "numbers": [
+      "0756321258",
+      "09985985106"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Binmaley",
+    "service": "Power & Utilities",
+    "name": "CENPELCO Main Office",
+    "numbers": [
+      "0755322222"
+    ],
+    "source": {
+      "url": "https://www.cenpelco.com/downloads/sb-132_riv-15506-15507-15528.pdf#page=1",
+      "label": "CENPELCO main office notice",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Binmaley",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Binmaley",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bolinao",
+    "service": "Crime",
+    "name": "Bolinao Municipal Police Station",
+    "numbers": [
+      "09985985098",
+      "09778399167"
+    ],
+    "source": {
+      "url": "https://btmsbolinao.com/BTMS",
+      "label": "Bolinao tourism monitoring system emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bolinao",
+    "service": "Fire",
+    "name": "Bolinao Fire Station",
+    "numbers": [
+      "09171855611"
+    ],
+    "source": {
+      "url": "https://btmsbolinao.com/BTMS",
+      "label": "Bolinao tourism monitoring system emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bolinao",
+    "service": "Power & Utilities",
+    "name": "PANELCO I Consumer Welfare Hotline",
+    "numbers": [
+      "09285027969"
+    ],
+    "source": {
+      "url": "https://btmsbolinao.com/BTMS",
+      "label": "Bolinao tourism monitoring system emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bolinao",
+    "service": "Power & Utilities",
+    "name": "PANELCO I North Area Hotline (Bolinao and Anda)",
+    "numbers": [
+      "09478909967"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bolinao",
+    "service": "Rescue",
+    "name": "Bolinao MDRRMO",
+    "numbers": [
+      "09120849571"
+    ],
+    "source": {
+      "url": "https://btmsbolinao.com/BTMS",
+      "label": "Bolinao tourism monitoring system emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bolinao",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bolinao",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bugallon",
+    "service": "Crime",
+    "name": "Bugallon Municipal Police Station",
+    "numbers": [
+      "09985985107"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bugallon",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (Pangasinan Hotline)",
+    "numbers": [
+      "0755427080",
+      "09171861611"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bugallon",
+    "service": "Power & Utilities",
+    "name": "CENPELCO Main Office",
+    "numbers": [
+      "0755322222"
+    ],
+    "source": {
+      "url": "https://www.cenpelco.com/downloads/sb-132_riv-15506-15507-15528.pdf#page=1",
+      "label": "CENPELCO main office notice",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bugallon",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bugallon",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Burgos",
+    "service": "Crime",
+    "name": "Burgos Municipal Police Station",
+    "numbers": [
+      "09985985029",
+      "09177920056"
+    ],
+    "source": {
+      "url": "https://palaro.ilocosnorte.ph/emergency-services",
+      "label": "Ilocos Norte Palarong Pambansa emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Burgos (Ilocos Sur)",
+    "service": "Crime",
+    "name": "Burgos Municipal Police Station",
+    "numbers": [
+      "09985985068",
+      "09262786519"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Burgos (Ilocos Sur)",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Burgos (La Union)",
+    "service": "Crime",
+    "name": "Burgos Municipal Police Station",
+    "numbers": [
+      "09985985161"
+    ],
+    "source": {
+      "url": "https://burgoslaunion.gov.ph/index.php/contact-us/",
+      "label": "Burgos municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Burgos (La Union)",
+    "service": "Fire",
+    "name": "Naguilian Fire Station",
+    "numbers": [
+      "09171849711"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Burgos (La Union)",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Burgos (La Union)",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Burgos (Pangasinan)",
+    "service": "Crime",
+    "name": "Burgos Municipal Police Station",
+    "numbers": [
+      "0756154216",
+      "09985985099"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Burgos (Pangasinan)",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (Pangasinan Hotline)",
+    "numbers": [
+      "0755427080",
+      "09171861611"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Burgos (Pangasinan)",
+    "service": "Medical Emergency",
+    "name": "Dasol Community Hospital (Emergency Room)",
+    "numbers": [
+      "09209686860"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/dasol-community-hospital/contact-us/",
+      "label": "Dasol Community Hospital ER directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Burgos (Pangasinan)",
+    "service": "Power & Utilities",
+    "name": "PANELCO I Consumer Welfare Hotline",
+    "numbers": [
+      "09285027969"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Burgos (Pangasinan)",
+    "service": "Power & Utilities",
+    "name": "PANELCO I South Area Hotline (Mabini, Burgos, Dasol and Infanta)",
+    "numbers": [
+      "09399211853"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Burgos (Pangasinan)",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Burgos (Pangasinan)",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Caba",
+    "service": "Crime",
+    "name": "Caba Municipal Police Station",
+    "numbers": [
+      "09985985162"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Caba",
+    "service": "Fire",
+    "name": "Caba Fire Station",
+    "numbers": [
+      "09178405664"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Caba",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Caba",
+    "service": "Rescue",
+    "name": "Caba MDRRMO",
+    "numbers": [
+      "09152473936"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Caba",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cabugao",
+    "service": "Crime",
+    "name": "Cabugao Municipal Police Station",
+    "numbers": [
+      "09455036459"
+    ],
+    "source": {
+      "url": "https://cabugao.gov.ph/contact-us/",
+      "label": "Cabugao municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Calasiao",
+    "service": "Crime",
+    "name": "Calasiao Municipal Police Station",
+    "numbers": [
+      "09985985114"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Calasiao",
+    "service": "Power & Utilities",
+    "name": "DECORP Network Operations",
+    "numbers": [
+      "0756007333",
+      "09178970562",
+      "09257269546"
+    ],
+    "source": {
+      "url": "https://www.dagupanelectric.com/offices.html",
+      "label": "DECORP network operations directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Calasiao",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Calasiao",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Candon City",
+    "service": "Crime",
+    "name": "Candon City Police Station",
+    "numbers": [
+      "09985985076"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Caoayan",
+    "service": "Crime",
+    "name": "Caoayan Municipal Police Station",
+    "numbers": [
+      "09985985060"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Caoayan",
+    "service": "Medical Emergency",
+    "name": "Caoayan Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09209079041"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=5",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Caoayan",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Carasi",
+    "service": "Crime",
+    "name": "Carasi Municipal Police Station",
+    "numbers": [
+      "09985985030",
+      "09776040037"
+    ],
+    "source": {
+      "url": "https://palaro.ilocosnorte.ph/emergency-services",
+      "label": "Ilocos Norte Palarong Pambansa emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cervantes",
+    "service": "Crime",
+    "name": "Cervantes Municipal Police Station",
+    "numbers": [
+      "09985985084",
+      "09989672964"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cervantes",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Currimao",
+    "service": "Crime",
+    "name": "Currimao Municipal Police Station",
+    "numbers": [
+      "09985985031",
+      "09157127302"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dagupan City",
+    "service": "Crime",
+    "name": "Dagupan City Police Station",
+    "numbers": [
+      "0755295604"
+    ],
+    "source": {
+      "url": "https://www.dagupan.gov.ph/contact-us/",
+      "label": "Dagupan municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dagupan City",
+    "service": "Fire",
+    "name": "Dagupan City Fire Station",
+    "numbers": [
+      "0755222772"
+    ],
+    "source": {
+      "url": "https://www.dagupan.gov.ph/contact-us/",
+      "label": "Dagupan municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dagupan City",
+    "service": "Medical Emergency",
+    "name": "Dagupan City Health Office (Office Contact)",
+    "numbers": [
+      "0755228206",
+      "09338616088",
+      "09978401377"
+    ],
+    "source": {
+      "url": "https://www.dagupan.gov.ph/contact-us/",
+      "label": "Dagupan municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dagupan City",
+    "service": "Power & Utilities",
+    "name": "DECORP Network Operations",
+    "numbers": [
+      "0756007333",
+      "09178970562"
+    ],
+    "source": {
+      "url": "https://www.dagupanelectric.com/offices.html",
+      "label": "DECORP network operations directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dagupan City",
+    "service": "Rescue",
+    "name": "Dagupan CDRRMO",
+    "numbers": [
+      "0755400363"
+    ],
+    "source": {
+      "url": "https://www.dagupan.gov.ph/contact-us/",
+      "label": "Dagupan municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dagupan City",
+    "service": "Rescue",
+    "name": "PANDA Volunteers",
+    "numbers": [
+      "0755222808",
+      "0755228202"
+    ],
+    "source": {
+      "url": "https://www.dagupan.gov.ph/contact-us/",
+      "label": "Dagupan municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dagupan City",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dagupan City",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dasol",
+    "service": "Crime",
+    "name": "Dasol Municipal Police Station",
+    "numbers": [
+      "09985985100"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dasol",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (Pangasinan Hotline)",
+    "numbers": [
+      "0755427080",
+      "09171861611"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dasol",
+    "service": "Medical Emergency",
+    "name": "Dasol Community Hospital (Emergency Room)",
+    "numbers": [
+      "09209686860"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/dasol-community-hospital/contact-us/",
+      "label": "Dasol Community Hospital ER directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dasol",
+    "service": "Power & Utilities",
+    "name": "PANELCO I Consumer Welfare Hotline",
+    "numbers": [
+      "09285027969"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dasol",
+    "service": "Power & Utilities",
+    "name": "PANELCO I South Area Hotline (Mabini, Burgos, Dasol and Infanta)",
+    "numbers": [
+      "09399211853"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dasol",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dasol",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dingras",
+    "service": "Crime",
+    "name": "Dingras Municipal Police Station",
+    "numbers": [
+      "09985985032",
+      "09150566383"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dumalneg",
+    "service": "Crime",
+    "name": "Dumalneg Municipal Police Station",
+    "numbers": [
+      "0776004298",
+      "09985985033",
+      "09152754200"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dumalneg",
+    "service": "Medical Emergency",
+    "name": "Dumalneg Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09183506111"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=4",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Galimuyod",
+    "service": "Crime",
+    "name": "Galimuyod Municipal Police Station",
+    "numbers": [
+      "09064776026"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Galimuyod",
+    "service": "Medical Emergency",
+    "name": "Galimuyod Primary Health Care Facility (Facility Contact)",
+    "numbers": [
+      "09674962228"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=5",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Galimuyod",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gregorio del Pilar",
+    "service": "Crime",
+    "name": "Gregorio del Pilar Municipal Police Station",
+    "numbers": [
+      "09985985075"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gregorio del Pilar",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Infanta (Pangasinan)",
+    "service": "Crime",
+    "name": "Infanta Municipal Police Station",
+    "numbers": [
+      "09985985101"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Infanta (Pangasinan)",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (Pangasinan Hotline)",
+    "numbers": [
+      "0755427080",
+      "09171861611"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Infanta (Pangasinan)",
+    "service": "Medical Emergency",
+    "name": "Dasol Community Hospital (Emergency Room)",
+    "numbers": [
+      "09209686860"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/dasol-community-hospital/contact-us/",
+      "label": "Dasol Community Hospital ER directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Infanta (Pangasinan)",
+    "service": "Power & Utilities",
+    "name": "PANELCO I Consumer Welfare Hotline",
+    "numbers": [
+      "09285027969"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Infanta (Pangasinan)",
+    "service": "Power & Utilities",
+    "name": "PANELCO I South Area Hotline (Mabini, Burgos, Dasol and Infanta)",
+    "numbers": [
+      "09399211853"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Infanta (Pangasinan)",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Infanta (Pangasinan)",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Labrador",
+    "service": "Crime",
+    "name": "Labrador Municipal Police Station",
+    "numbers": [
+      "09985985108"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Labrador",
+    "service": "Power & Utilities",
+    "name": "CENPELCO Main Office",
+    "numbers": [
+      "0755322222"
+    ],
+    "source": {
+      "url": "https://www.cenpelco.com/downloads/sb-132_riv-15506-15507-15528.pdf#page=1",
+      "label": "CENPELCO main office notice",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Labrador",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Labrador",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Laoac",
+    "service": "Crime",
+    "name": "Laoac Municipal Police Station",
+    "numbers": [
+      "09985985130"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Laoac",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (Pangasinan Hotline)",
+    "numbers": [
+      "0755427080",
+      "09171861611"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Laoac",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Binalonan Office and Substation I",
+    "numbers": [
+      "09770291928",
+      "09687026815",
+      "09551627517"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Laoac",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Laoac",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Laoag City",
+    "service": "Crime",
+    "name": "Laoag City Police Station",
+    "numbers": [
+      "09985985020"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lidlidda",
+    "service": "Crime",
+    "name": "Lidlidda Municipal Police Station",
+    "numbers": [
+      "09985985074",
+      "09159489147"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lidlidda",
+    "service": "Medical Emergency",
+    "name": "Lidlidda Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09178121607"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=5",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Lidlidda",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lingayen",
+    "service": "Crime",
+    "name": "Lingayen Municipal Police Station",
+    "numbers": [
+      "09985985109"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lingayen",
+    "service": "Fire",
+    "name": "Lingayen Fire Station",
+    "numbers": [
+      "0755427080",
+      "09171861611"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lingayen",
+    "service": "Medical Emergency",
+    "name": "Lingayen District Hospital (Facility Contact)",
+    "numbers": [
+      "0755422295"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/directory/",
+      "label": "Pangasinan provincial hospital directory",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Lingayen",
+    "service": "Power & Utilities",
+    "name": "CENPELCO Main Office",
+    "numbers": [
+      "0755322222"
+    ],
+    "source": {
+      "url": "https://www.cenpelco.com/downloads/sb-132_riv-15506-15507-15528.pdf#page=1",
+      "label": "CENPELCO main office notice",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lingayen",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lingayen",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Luna",
+    "service": "Crime",
+    "name": "Luna Municipal Police Station",
+    "numbers": [
+      "09566029345"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Luna",
+    "service": "Fire",
+    "name": "Luna Fire Station",
+    "numbers": [
+      "09171848711"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Luna",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Luna",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Luna",
+    "service": "Rescue",
+    "name": "Luna MDRRMO",
+    "numbers": [
+      "09199402888"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mabini",
+    "service": "Crime",
+    "name": "Mabini Municipal Police Station",
+    "numbers": [
+      "09985985102"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mabini",
+    "service": "Power & Utilities",
+    "name": "PANELCO I Consumer Welfare Hotline",
+    "numbers": [
+      "09285027969"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mabini",
+    "service": "Power & Utilities",
+    "name": "PANELCO I South Area Hotline (Mabini, Burgos, Dasol and Infanta)",
+    "numbers": [
+      "09399211853"
+    ],
+    "source": {
+      "url": "https://panelcoi.com/contact-us",
+      "label": "PANELCO I service area and consumer welfare directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mabini",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mabini",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Magsingal",
+    "service": "Crime",
+    "name": "Magsingal Municipal Police Station",
+    "numbers": [
+      "09985985054",
+      "09774589959"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Magsingal",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Malasiqui",
+    "service": "Crime",
+    "name": "Malasiqui Municipal Police Station",
+    "numbers": [
+      "09985985116"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Malasiqui",
+    "service": "Power & Utilities",
+    "name": "CENPELCO Main Office",
+    "numbers": [
+      "0755322222"
+    ],
+    "source": {
+      "url": "https://www.cenpelco.com/downloads/sb-132_riv-15506-15507-15528.pdf#page=1",
+      "label": "CENPELCO main office notice",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Malasiqui",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Malasiqui",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Manaoag",
+    "service": "Crime",
+    "name": "Manaoag Municipal Police Station",
+    "numbers": [
+      "09985985123"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Manaoag",
+    "service": "Power & Utilities",
+    "name": "DECORP Network Operations (DECORP Customers Only)",
+    "numbers": [
+      "0756007333",
+      "09178970562",
+      "09257269546"
+    ],
+    "source": {
+      "url": "https://www.dagupanelectric.com/offices.html",
+      "label": "DECORP network operations directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Manaoag",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Outage Hotline (Barangay Inamotan Only)",
+    "numbers": [
+      "09199289141",
+      "09089617638"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Manaoag",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Manaoag",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mangaldan",
+    "service": "Crime",
+    "name": "Mangaldan Municipal Police Station",
+    "numbers": [
+      "0756567905",
+      "09985985124"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mangaldan",
+    "service": "Power & Utilities",
+    "name": "CENPELCO Main Office",
+    "numbers": [
+      "0755322222"
+    ],
+    "source": {
+      "url": "https://www.cenpelco.com/downloads/sb-132_riv-15506-15507-15528.pdf#page=1",
+      "label": "CENPELCO main office notice",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mangaldan",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mangaldan",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mangatarem",
+    "service": "Crime",
+    "name": "Mangatarem Municipal Police Station",
+    "numbers": [
+      "09985985110"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mangatarem",
+    "service": "Power & Utilities",
+    "name": "CENPELCO Main Office",
+    "numbers": [
+      "0755322222"
+    ],
+    "source": {
+      "url": "https://www.cenpelco.com/downloads/sb-132_riv-15506-15507-15528.pdf#page=1",
+      "label": "CENPELCO main office notice",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mangatarem",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mangatarem",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mapandan",
+    "service": "Crime",
+    "name": "Mapandan Municipal Police Station",
+    "numbers": [
+      "0756321754",
+      "09159793390",
+      "09333185445"
+    ],
+    "source": {
+      "url": "https://mapandan.gov.ph/contact-us/directory/",
+      "label": "Mapandan municipal directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mapandan",
+    "service": "Fire",
+    "name": "Mapandan Fire Station",
+    "numbers": [
+      "0756321750",
+      "09434242810"
+    ],
+    "source": {
+      "url": "https://mapandan.gov.ph/contact-us/directory/",
+      "label": "Mapandan municipal directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mapandan",
+    "service": "Medical Emergency",
+    "name": "Mapandan Community Hospital (Emergency Room)",
+    "numbers": [
+      "0755247534"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/mapandan-community-hospital/contact-us/",
+      "label": "Mapandan Community Hospital ER directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mapandan",
+    "service": "Power & Utilities",
+    "name": "Mapandan Water District",
+    "numbers": [
+      "0756320445"
+    ],
+    "source": {
+      "url": "https://mapandan.gov.ph/contact-us/directory/",
+      "label": "Mapandan municipal directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mapandan",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Mapandan Customer Service and Maintenance",
+    "numbers": [
+      "09380882878",
+      "09394625115"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mapandan",
+    "service": "Rescue",
+    "name": "Mapandan MDRRMO",
+    "numbers": [
+      "0756002564",
+      "09692236912"
+    ],
+    "source": {
+      "url": "https://mapandan.gov.ph/contact-us/directory/",
+      "label": "Mapandan municipal directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mapandan",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mapandan",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Marcos",
+    "service": "Crime",
+    "name": "Marcos Municipal Police Station",
+    "numbers": [
+      "09985985034",
+      "09185818914"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Nagbukel",
+    "service": "Crime",
+    "name": "Nagbukel Municipal Police Station",
+    "numbers": [
+      "09985985066",
+      "09177102460"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Nagbukel",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Naguilian",
+    "service": "Crime",
+    "name": "Naguilian Municipal Police Station",
+    "numbers": [
+      "09985985164"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Naguilian",
+    "service": "Fire",
+    "name": "Naguilian Fire Station",
+    "numbers": [
+      "09171849711"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Naguilian",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Naguilian",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Naguilian",
+    "service": "Rescue",
+    "name": "Naguilian MDRRMO",
+    "numbers": [
+      "09214716619"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Narvacan",
+    "service": "Crime",
+    "name": "Narvacan Municipal Police Station",
+    "numbers": [
+      "09985985065"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Narvacan",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Narvacan Sub-Office)",
+    "numbers": [
+      "09175793525",
+      "09603070840"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Natividad",
+    "service": "Crime",
+    "name": "Natividad Municipal Police Station",
+    "numbers": [
+      "09985985139"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Natividad",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (Pangasinan Hotline)",
+    "numbers": [
+      "0755427080",
+      "09171861611"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Natividad",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Eastern Area Outage Hotlines",
+    "numbers": [
+      "09155622587",
+      "09155622586"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Natividad",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Natividad Customer Service",
+    "numbers": [
+      "09065109380"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Natividad",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Natividad",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Nueva Era",
+    "service": "Crime",
+    "name": "Nueva Era Municipal Police Station",
+    "numbers": [
+      "09985985035"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Nueva Era",
+    "service": "Medical Emergency",
+    "name": "Nueva Era Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09499045676"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=4",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Pagudpud",
+    "service": "Crime",
+    "name": "Pagudpud Municipal Police Station",
+    "numbers": [
+      "09985985036",
+      "09198585555"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Paoay",
+    "service": "Crime",
+    "name": "Paoay Municipal Police Station",
+    "numbers": [
+      "09985985037",
+      "09152808075"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pasuquin",
+    "service": "Crime",
+    "name": "Pasuquin Municipal Police Station",
+    "numbers": [
+      "09985985038",
+      "09157626152"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Piddig",
+    "service": "Crime",
+    "name": "Piddig Municipal Police Station",
+    "numbers": [
+      "09985985039",
+      "09778256279"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pinili",
+    "service": "Crime",
+    "name": "Pinili Municipal Police Station",
+    "numbers": [
+      "09985985040",
+      "09171803403"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pozorrubio",
+    "service": "Crime",
+    "name": "Pozorrubio Municipal Police Station",
+    "numbers": [
+      "09985985131"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pozorrubio",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Binalonan Office and Substation I",
+    "numbers": [
+      "09770291928",
+      "09687026815",
+      "09551627517"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pozorrubio",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pozorrubio",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pugo",
+    "service": "Crime",
+    "name": "Pugo Municipal Police Station",
+    "numbers": [
+      "09985985165"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pugo",
+    "service": "Fire",
+    "name": "Pugo Fire Station",
+    "numbers": [
+      "09171859711"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pugo",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pugo",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Quirino (Angaki)",
+    "service": "Crime",
+    "name": "Quirino (Angaki) Municipal Police Station",
+    "numbers": [
+      "09985985085",
+      "09088966368"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Quirino (Angaki)",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rosales",
+    "service": "Crime",
+    "name": "Rosales Municipal Police Station",
+    "numbers": [
+      "09985985140"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rosales",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Southern Area Outage Hotlines",
+    "numbers": [
+      "09166886433",
+      "09271153014"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rosales",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Villasis Customer Service",
+    "numbers": [
+      "09465571806"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rosales",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rosales",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rosario",
+    "service": "Crime",
+    "name": "Rosario Municipal Police Station",
+    "numbers": [
+      "09985985166"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rosario",
+    "service": "Fire",
+    "name": "Rosario Fire Station",
+    "numbers": [
+      "09171851711"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rosario",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rosario",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rosario",
+    "service": "Rescue",
+    "name": "Rosario MDRRMO",
+    "numbers": [
+      "09057014082",
+      "09463387610"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Salcedo",
+    "service": "Crime",
+    "name": "Salcedo Municipal Police Station",
+    "numbers": [
+      "09985985072"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Salcedo",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Carlos City",
+    "service": "Crime",
+    "name": "San Carlos City Police Station",
+    "numbers": [
+      "09985985118"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Carlos City",
+    "service": "Medical Emergency",
+    "name": "Pangasinan Provincial Hospital (Emergency Room)",
+    "numbers": [
+      "0755314249",
+      "09776687352",
+      "09189630322"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/pangasinan-provincial-hospital/contact-us/",
+      "label": "Pangasinan Provincial Hospital emergency room directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Carlos City",
+    "service": "Power & Utilities",
+    "name": "CENPELCO Main Office",
+    "numbers": [
+      "0755322222"
+    ],
+    "source": {
+      "url": "https://www.cenpelco.com/downloads/sb-132_riv-15506-15507-15528.pdf#page=1",
+      "label": "CENPELCO main office notice",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Carlos City",
+    "service": "Power & Utilities",
+    "name": "DECORP Network Operations (Barangays Bolingit and Cruz)",
+    "numbers": [
+      "0756007333",
+      "09178970562",
+      "09257269546"
+    ],
+    "source": {
+      "url": "https://www.dagupanelectric.com/offices.html",
+      "label": "DECORP network operations directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Carlos City",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Carlos City",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Emilio",
+    "service": "Crime",
+    "name": "San Emilio Municipal Police Station",
+    "numbers": [
+      "09985985073"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Emilio",
+    "service": "Medical Emergency",
+    "name": "San Emilio Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09178136730"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=5",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Emilio",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Esteban",
+    "service": "Crime",
+    "name": "San Esteban Municipal Police Station",
+    "numbers": [
+      "09985985069",
+      "09261525632"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Esteban",
+    "service": "Medical Emergency",
+    "name": "San Esteban Municipal Health Center (Facility Contact)",
+    "numbers": [
+      "09218910588",
+      "09618146998"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=5",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Esteban",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Fabian",
+    "service": "Crime",
+    "name": "San Fabian Municipal Police Station",
+    "numbers": [
+      "09985985125"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Fabian",
+    "service": "Power & Utilities",
+    "name": "DECORP Network Operations",
+    "numbers": [
+      "0756007333",
+      "09178970562",
+      "09257269546"
+    ],
+    "source": {
+      "url": "https://www.dagupanelectric.com/offices.html",
+      "label": "DECORP network operations directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Fabian",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Fabian",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Fernando City (La Union)",
+    "service": "Crime",
+    "name": "San Fernando City Police Station",
+    "numbers": [
+      "09155588888"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Fernando City (La Union)",
+    "service": "Fire",
+    "name": "San Fernando City Fire Station",
+    "numbers": [
+      "0726077880"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Fernando City (La Union)",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Fernando City (La Union)",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Gabriel",
+    "service": "Crime",
+    "name": "San Gabriel Municipal Police Station",
+    "numbers": [
+      "09985985169"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Gabriel",
+    "service": "Fire",
+    "name": "San Gabriel Fire Station",
+    "numbers": [
+      "09171852711"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Gabriel",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Gabriel",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Gabriel",
+    "service": "Rescue",
+    "name": "San Gabriel MDRRMO",
+    "numbers": [
+      "09566515953"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Ildefonso",
+    "service": "Crime",
+    "name": "San Ildefonso Municipal Police Station",
+    "numbers": [
+      "0777264188",
+      "09985985057",
+      "09175322084"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Ildefonso",
+    "service": "Medical Emergency",
+    "name": "San Ildefonso Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09171253233",
+      "09351468697"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=5",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Ildefonso",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Jacinto",
+    "service": "Crime",
+    "name": "San Jacinto Municipal Police Station",
+    "numbers": [
+      "09985985126"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Jacinto",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (Pangasinan Hotline)",
+    "numbers": [
+      "0755427080",
+      "09171861611"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Jacinto",
+    "service": "Power & Utilities",
+    "name": "DECORP Network Operations",
+    "numbers": [
+      "0756007333",
+      "09178970562",
+      "09257269546"
+    ],
+    "source": {
+      "url": "https://www.dagupanelectric.com/offices.html",
+      "label": "DECORP network operations directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Jacinto",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Jacinto",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Juan (La Union)",
+    "service": "Crime",
+    "name": "San Juan Municipal Police Station",
+    "numbers": [
+      "09985985170"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Juan (La Union)",
+    "service": "Fire",
+    "name": "San Juan Fire Station",
+    "numbers": [
+      "09171853711"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Juan (La Union)",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Juan (La Union)",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Juan (La Union)",
+    "service": "Rescue",
+    "name": "San Juan MDRRMO",
+    "numbers": [
+      "09055132488"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Juan (Lapog)",
+    "service": "Crime",
+    "name": "San Juan Municipal Police Station",
+    "numbers": [
+      "09985985053"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Juan (Lapog)",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Manuel (Pangasinan)",
+    "service": "Crime",
+    "name": "San Manuel Municipal Police Station",
+    "numbers": [
+      "09179047657",
+      "09985985141"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Manuel (Pangasinan)",
+    "service": "Medical Emergency",
+    "name": "Asingan Community Hospital (Facility Contact)",
+    "numbers": [
+      "09176256067"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/asingan-community-hospital/contact-us/",
+      "label": "Asingan Community Hospital contact page",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Manuel (Pangasinan)",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Binalonan Office and Substation I",
+    "numbers": [
+      "09770291928",
+      "09687026815",
+      "09551627517"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Manuel (Pangasinan)",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Manuel (Pangasinan)",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Nicolas",
+    "service": "Crime",
+    "name": "San Nicolas Municipal Police Station",
+    "numbers": [
+      "0776004516",
+      "09985985041",
+      "09152249546"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Nicolas (Pangasinan)",
+    "service": "Crime",
+    "name": "San Nicolas Municipal Police Station",
+    "numbers": [
+      "09985985142"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Nicolas (Pangasinan)",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Eastern Area Outage Hotlines",
+    "numbers": [
+      "09155622587",
+      "09155622586"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Nicolas (Pangasinan)",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Tayug Customer Service",
+    "numbers": [
+      "09065109373"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Nicolas (Pangasinan)",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Nicolas (Pangasinan)",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Quintin",
+    "service": "Crime",
+    "name": "San Quintin Municipal Police Station",
+    "numbers": [
+      "09985985143"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Quintin",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (Pangasinan Hotline)",
+    "numbers": [
+      "0755427080",
+      "09171861611"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Quintin",
+    "service": "Power & Utilities",
+    "name": "PANELCO III San Quintin Customer Service",
+    "numbers": [
+      "09434373695"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Quintin",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Quintin",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Vicente",
+    "service": "Crime",
+    "name": "San Vicente Municipal Police Station",
+    "numbers": [
+      "0776044426",
+      "09178417242"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Vicente",
+    "service": "Medical Emergency",
+    "name": "San Vicente Health Care and Maternity Clinic (Facility Contact)",
+    "numbers": [
+      "09175123518"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=5",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Vicente",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa",
+    "service": "Crime",
+    "name": "Santa Municipal Police Station",
+    "numbers": [
+      "09985985064",
+      "09159416737"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa",
+    "service": "Medical Emergency",
+    "name": "Santa Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09177990333"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=5",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Santa",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Barbara",
+    "service": "Crime",
+    "name": "Santa Barbara Municipal Police Station",
+    "numbers": [
+      "09985985120"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Barbara",
+    "service": "Power & Utilities",
+    "name": "DECORP Network Operations",
+    "numbers": [
+      "0756007333",
+      "09178970562",
+      "09257269546"
+    ],
+    "source": {
+      "url": "https://www.dagupanelectric.com/offices.html",
+      "label": "DECORP network operations directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Barbara",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Barbara",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Catalina",
+    "service": "Crime",
+    "name": "Santa Catalina Municipal Police Station",
+    "numbers": [
+      "09985985059",
+      "09267232138"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Catalina",
+    "service": "Medical Emergency",
+    "name": "Santa Catalina Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09568765659",
+      "09457113740"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=5",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Santa Catalina",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Cruz",
+    "service": "Crime",
+    "name": "Santa Cruz Municipal Police Station",
+    "numbers": [
+      "09985985080",
+      "09177965020"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Lucia",
+    "service": "Crime",
+    "name": "Santa Lucia Municipal Police Station",
+    "numbers": [
+      "0776740899",
+      "09985985079",
+      "09777454393"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Lucia",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Maria",
+    "service": "Crime",
+    "name": "Santa Maria Municipal Police Station",
+    "numbers": [
+      "09985985067",
+      "09174882732"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Maria",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Maria (Pangasinan)",
+    "service": "Crime",
+    "name": "Santa Maria Municipal Police Station",
+    "numbers": [
+      "09985985144"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Maria (Pangasinan)",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Eastern Area Outage Hotlines",
+    "numbers": [
+      "09155622587",
+      "09155622586"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Maria (Pangasinan)",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Tayug Customer Service",
+    "numbers": [
+      "09065109373"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Maria (Pangasinan)",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Maria (Pangasinan)",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santiago (Ilocos Sur)",
+    "service": "Crime",
+    "name": "Santiago Municipal Police Station",
+    "numbers": [
+      "09985985070"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santiago (Ilocos Sur)",
+    "service": "Medical Emergency",
+    "name": "Santiago Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09177007659"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=5",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Santiago (Ilocos Sur)",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Domingo",
+    "service": "Crime",
+    "name": "Santo Domingo Municipal Police Station",
+    "numbers": [
+      "09179805624"
+    ],
+    "source": {
+      "url": "https://www.stodomingo-ilocossur.gov.ph/contact-us/",
+      "label": "Santo Domingo municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Domingo",
+    "service": "Fire",
+    "name": "Santo Domingo Fire Station",
+    "numbers": [
+      "09979427747"
+    ],
+    "source": {
+      "url": "https://www.stodomingo-ilocossur.gov.ph/contact-us/",
+      "label": "Santo Domingo municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Tomas",
+    "service": "Crime",
+    "name": "Santo Tomas Municipal Police Station",
+    "numbers": [
+      "09985985172"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Tomas",
+    "service": "Fire",
+    "name": "Santo Tomas Fire Station",
+    "numbers": [
+      "09171854711"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Tomas",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Tomas",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Tomas",
+    "service": "Rescue",
+    "name": "Santo Tomas MDRRMO",
+    "numbers": [
+      "09503938320",
+      "09451988450"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Tomas (Pangasinan)",
+    "service": "Crime",
+    "name": "Santo Tomas Municipal Police Station",
+    "numbers": [
+      "09072068869"
+    ],
+    "source": {
+      "url": "https://santotomas-pangasinan.com/municipal-directory/",
+      "label": "Santo Tomas municipal directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Tomas (Pangasinan)",
+    "service": "Crime",
+    "name": "Santo Tomas Municipal Police Station",
+    "numbers": [
+      "0755103090",
+      "09985985133"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Tomas (Pangasinan)",
+    "service": "Fire",
+    "name": "Santo Tomas Fire Station",
+    "numbers": [
+      "09178190914"
+    ],
+    "source": {
+      "url": "https://santotomas-pangasinan.com/municipal-directory/",
+      "label": "Santo Tomas municipal directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Tomas (Pangasinan)",
+    "service": "Medical Emergency",
+    "name": "Bayambang District Hospital (Facility Contact)",
+    "numbers": [
+      "0756327986",
+      "0755922958"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/directory/",
+      "label": "Pangasinan provincial hospital directory",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Santo Tomas (Pangasinan)",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Southern Area Outage Hotlines",
+    "numbers": [
+      "09166886433",
+      "09271153014"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Tomas (Pangasinan)",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Villasis Customer Service",
+    "numbers": [
+      "09465571806"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Tomas (Pangasinan)",
+    "service": "Power & Utilities",
+    "name": "Santo Tomas Water District / PrimeWater (Office Contact)",
+    "numbers": [
+      "09171594567"
+    ],
+    "source": {
+      "url": "https://santotomas-pangasinan.com/municipal-directory/",
+      "label": "Santo Tomas municipal directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Tomas (Pangasinan)",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Tomas (Pangasinan)",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Tomas (Pangasinan)",
+    "service": "Rescue",
+    "name": "Santo Tomas MDRRMO (Office Contact)",
+    "numbers": [
+      "09317830488"
+    ],
+    "source": {
+      "url": "https://santotomas-pangasinan.com/municipal-directory/",
+      "label": "Santo Tomas municipal directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santol",
+    "service": "Crime",
+    "name": "Santol Municipal Police Station",
+    "numbers": [
+      "09985985171"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santol",
+    "service": "Fire",
+    "name": "Balaoan Fire Station",
+    "numbers": [
+      "09171843711"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santol",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santol",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santol",
+    "service": "Rescue",
+    "name": "Santol MDRRMO",
+    "numbers": [
+      "09177302412",
+      "09183913674"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sarrat",
+    "service": "Crime",
+    "name": "Sarrat Municipal Police Station",
+    "numbers": [
+      "09985985042",
+      "09087392557"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sarrat",
+    "service": "Medical Emergency",
+    "name": "Sarrat Primary Care Facility (Facility Contact)",
+    "numbers": [
+      "0777703499",
+      "09175562903"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=4",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Sigay",
+    "service": "Crime",
+    "name": "Sigay Municipal Police Station",
+    "numbers": [
+      "09260037273"
+    ],
+    "source": {
+      "url": "https://sigay.gov.ph/",
+      "label": "Sigay municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sigay",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection Hotline (LGU Sigay Listing)",
+    "numbers": [
+      "09171868911"
+    ],
+    "source": {
+      "url": "https://sigay.gov.ph/",
+      "label": "Sigay municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sigay",
+    "service": "Medical Emergency",
+    "name": "Sigay Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09362768598"
+    ],
+    "source": {
+      "url": "https://sigay.gov.ph/",
+      "label": "Sigay municipal emergency directory",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Sigay",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sigay",
+    "service": "Rescue",
+    "name": "Sigay Municipal Disaster Risk Reduction and Management Office",
+    "numbers": [
+      "09757726921",
+      "09062578002"
+    ],
+    "source": {
+      "url": "https://sigay.gov.ph/",
+      "label": "Sigay municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sinait",
+    "service": "Crime",
+    "name": "Sinait Municipal Police Station",
+    "numbers": [
+      "09952066910",
+      "09985985051"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sinait",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sison",
+    "service": "Crime",
+    "name": "Sison Municipal Police Station",
+    "numbers": [
+      "09985985132"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sison",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (Pangasinan Hotline)",
+    "numbers": [
+      "0755427080",
+      "09171861611"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sison",
+    "service": "Power & Utilities",
+    "name": "LUELCO Emergency Hotline (Sison Service Area)",
+    "numbers": [
+      "0727140238",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sison",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sison",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Solsona",
+    "service": "Crime",
+    "name": "Solsona Municipal Police Station",
+    "numbers": [
+      "09985985043",
+      "09215613333"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sual",
+    "service": "Crime",
+    "name": "Sual Municipal Police Station",
+    "numbers": [
+      "09985985103"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sual",
+    "service": "Power & Utilities",
+    "name": "CENPELCO Main Office",
+    "numbers": [
+      "0755322222"
+    ],
+    "source": {
+      "url": "https://www.cenpelco.com/downloads/sb-132_riv-15506-15507-15528.pdf#page=1",
+      "label": "CENPELCO main office notice",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sual",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sual",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sudipen",
+    "service": "Crime",
+    "name": "Sudipen Municipal Police Station",
+    "numbers": [
+      "09985985173"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sudipen",
+    "service": "Fire",
+    "name": "Sudipen Fire Station",
+    "numbers": [
+      "09171855711"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sudipen",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sudipen",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sudipen",
+    "service": "Rescue",
+    "name": "Sudipen MDRRMO",
+    "numbers": [
+      "0726070531",
+      "09693035388"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sugpon",
+    "service": "Crime",
+    "name": "Sugpon Municipal Police Station",
+    "numbers": [
+      "09985985083"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sugpon",
+    "service": "Medical Emergency",
+    "name": "Sugpon Primary Care Facility (Facility Contact)",
+    "numbers": [
+      "09988528905"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=5",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Sugpon",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Suyo",
+    "service": "Crime",
+    "name": "Suyo Municipal Police Station",
+    "numbers": [
+      "09985985086",
+      "09952649488"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Suyo",
+    "service": "Medical Emergency",
+    "name": "Suyo Municipal Health Office and Birthing Home (Facility Contact)",
+    "numbers": [
+      "09997258154"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=5",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Suyo",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tagudin",
+    "service": "Crime",
+    "name": "Tagudin Municipal Police Station",
+    "numbers": [
+      "0776521021",
+      "09985985081",
+      "09192924398"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tagudin",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Main Office)",
+    "numbers": [
+      "09177775688",
+      "09089677480"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO hotline and service office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tayug",
+    "service": "Crime",
+    "name": "Tayug Municipal Police Station",
+    "numbers": [
+      "09985985145"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tayug",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (Pangasinan Hotline)",
+    "numbers": [
+      "0755427080",
+      "09171861611"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tayug",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Eastern Area Outage Hotlines",
+    "numbers": [
+      "09155622587",
+      "09155622586"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tayug",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Tayug Customer Service",
+    "numbers": [
+      "09065109373"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tayug",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tayug",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tubao",
+    "service": "Crime",
+    "name": "Tubao Municipal Police Station",
+    "numbers": [
+      "09985985174"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tubao",
+    "service": "Fire",
+    "name": "Tubao Fire Station",
+    "numbers": [
+      "09171858711"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf",
+      "label": "La Union 2023–2025 DRRM plan fire station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tubao",
+    "service": "Power & Utilities",
+    "name": "La Union Electric Cooperative (Emergency Hotline)",
+    "numbers": [
+      "0727140238",
+      "0727140553",
+      "09175642606"
+    ],
+    "source": {
+      "url": "https://luelco.com.ph/contact-us-page/",
+      "label": "LUELCO emergency and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tubao",
+    "service": "Rescue",
+    "name": "La Union PDRRMO Emergency Operations Center",
+    "numbers": [
+      "09989611519"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/pdrrmo-naka-red-alert-status-dahil-sa-severe-tropical-storm-maringph/",
+      "label": "La Union provincial emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Umingan",
+    "service": "Crime",
+    "name": "Umingan Municipal Police Station",
+    "numbers": [
+      "09985985146"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Umingan",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Umingan Customer Service",
+    "numbers": [
+      "09330431390"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Umingan",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Umingan Substation Hotline",
+    "numbers": [
+      "09687026804",
+      "09154481611"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Umingan",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Umingan",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Urbiztondo",
+    "service": "Crime",
+    "name": "Urbiztondo Municipal Police Station",
+    "numbers": [
+      "09985985112"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Urbiztondo",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (Pangasinan Hotline)",
+    "numbers": [
+      "0755427080",
+      "09171861611"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Urbiztondo",
+    "service": "Power & Utilities",
+    "name": "CENPELCO Main Office",
+    "numbers": [
+      "0755322222"
+    ],
+    "source": {
+      "url": "https://www.cenpelco.com/downloads/sb-132_riv-15506-15507-15528.pdf#page=1",
+      "label": "CENPELCO main office notice",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Urbiztondo",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Urbiztondo",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Urdaneta City",
+    "service": "Crime",
+    "name": "Urdaneta City Police Station",
+    "numbers": [
+      "09985985134"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Urdaneta City",
+    "service": "Medical Emergency",
+    "name": "Urdaneta District Hospital (Emergency Room)",
+    "numbers": [
+      "0756326248"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/urdaneta-district-hospital/contact-us/",
+      "label": "Urdaneta District Hospital ER directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Urdaneta City",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Urdaneta Customer Service and Maintenance",
+    "numbers": [
+      "09687039995",
+      "09493226786"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Urdaneta City",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Urdaneta City",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Vigan City",
+    "service": "Crime",
+    "name": "Vigan City Police Station",
+    "numbers": [
+      "09178607316",
+      "09989672940"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/ilocos-sur-provincial-capitol",
+      "label": "Department of Tourism Vigan emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Vigan City",
+    "service": "Fire",
+    "name": "Vigan City Fire Station",
+    "numbers": [
+      "09171873911"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/ilocos-sur-provincial-capitol",
+      "label": "Department of Tourism Vigan emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Villasis",
+    "service": "Crime",
+    "name": "Villasis Municipal Police Station",
+    "numbers": [
+      "09985985136"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Villasis",
+    "service": "Medical Emergency",
+    "name": "Urdaneta District Hospital (Emergency Room)",
+    "numbers": [
+      "0756326248"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/urdaneta-district-hospital/contact-us/",
+      "label": "Urdaneta District Hospital ER directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Villasis",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Southern Area Outage Hotlines",
+    "numbers": [
+      "09166886433",
+      "09271153014"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Villasis",
+    "service": "Power & Utilities",
+    "name": "PANELCO III Villasis Customer Service",
+    "numbers": [
+      "09465571806"
+    ],
+    "source": {
+      "url": "https://www.panelco3.com.ph/contact-us",
+      "label": "PANELCO III customer service and outage directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Villasis",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09189345754",
+      "09171505754"
+    ],
+    "source": {
+      "url": "https://www.pangasinan.gov.ph/department/provincial-disaster-risk-reduction-and-management-office/contact-us/",
+      "label": "Pangasinan PDRRMO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Villasis",
+    "service": "Rescue",
+    "name": "Pangasinan PDRRMO Emergency Operations",
+    "numbers": [
+      "09985846867"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/pangasinan-provincial-capitol-complex",
+      "label": "Department of Tourism Lingayen emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Vintar",
+    "service": "Crime",
+    "name": "Vintar Municipal Police Station",
+    "numbers": [
+      "09985985044",
+      "09669055291"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Vintar",
+    "service": "Medical Emergency",
+    "name": "Vintar Primary Care Facility (Facility Contact)",
+    "numbers": [
+      "09175816454"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=4",
+      "label": "PhilHealth accredited maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  }
+]
