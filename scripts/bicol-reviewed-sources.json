@@ -1,0 +1,5235 @@
+[
+  {
+    "city": "Aroroy",
+    "service": "Crime",
+    "name": "Aroroy Municipal Police Station",
+    "numbers": [
+      "09985986035"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Aroroy",
+    "service": "Power & Utilities",
+    "name": "MASELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0563330048"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aroroy",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Baao",
+    "service": "Crime",
+    "name": "Baao Municipal Police Station",
+    "numbers": [
+      "09985986008"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Baao",
+    "service": "Medical Emergency",
+    "name": "Baao RHU Animal Bite Treatment Center",
+    "numbers": [
+      "09569871671"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/ABPP_093026.pdf#page=39",
+      "label": "PhilHealth September 2026 animal bite provider directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Baao",
+    "service": "Power & Utilities",
+    "name": "CASURECO III (Electric Cooperative Hotline)",
+    "numbers": [
+      "09985320751",
+      "09568067394"
+    ],
+    "source": {
+      "url": "https://casureco3.com/",
+      "label": "CASURECO III hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bacacay",
+    "service": "Crime",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Bacacay",
+    "service": "Crime",
+    "name": "Bacacay Municipal Police Station",
+    "numbers": [
+      "09985985935"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bacacay",
+    "service": "Fire",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Bacacay",
+    "service": "Medical Emergency",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Bacacay",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bacacay",
+    "service": "Rescue",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Bagamanoc",
+    "service": "Crime",
+    "name": "Bagamanoc Municipal Police Station",
+    "numbers": [
+      "09073535889"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bagamanoc",
+    "service": "Power & Utilities",
+    "name": "FICELCO (Consumer Complaints and Requests)",
+    "numbers": [
+      "09506791798"
+    ],
+    "source": {
+      "url": "https://ficelco.com/contact",
+      "label": "FICELCO complaints and service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bagamanoc",
+    "service": "Rescue",
+    "name": "Catanduanes PDRRMO",
+    "numbers": [
+      "09207753052"
+    ],
+    "source": {
+      "url": "https://gocatanduanes.com/askhelp/",
+      "label": "Catanduanes emergency services directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Balatan",
+    "service": "Crime",
+    "name": "Balatan Municipal Police Station",
+    "numbers": [
+      "09985986009"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Balatan",
+    "service": "Power & Utilities",
+    "name": "CASURECO III (Electric Cooperative Hotline)",
+    "numbers": [
+      "09985320751",
+      "09568067394"
+    ],
+    "source": {
+      "url": "https://casureco3.com/",
+      "label": "CASURECO III hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baleno",
+    "service": "Crime",
+    "name": "Baleno Municipal Police Station",
+    "numbers": [
+      "09985986036"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Baleno",
+    "service": "Power & Utilities",
+    "name": "MASELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0563330048"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baleno",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Balud",
+    "service": "Crime",
+    "name": "Balud Municipal Police Station",
+    "numbers": [
+      "09985986037"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Balud",
+    "service": "Medical Emergency",
+    "name": "Balud RHU Animal Bite Treatment Center",
+    "numbers": [
+      "09456675570"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/ABPP_093026.pdf#page=40",
+      "label": "PhilHealth September 2026 animal bite provider directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Balud",
+    "service": "Power & Utilities",
+    "name": "MASELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0563330048"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Balud",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Baras (Catanduanes)",
+    "service": "Crime",
+    "name": "Baras Municipal Police Station",
+    "numbers": [
+      "09985986018"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Baras (Catanduanes)",
+    "service": "Power & Utilities",
+    "name": "FICELCO (Consumer Complaints and Requests)",
+    "numbers": [
+      "09506791798"
+    ],
+    "source": {
+      "url": "https://ficelco.com/contact",
+      "label": "FICELCO complaints and service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baras (Catanduanes)",
+    "service": "Rescue",
+    "name": "Catanduanes PDRRMO",
+    "numbers": [
+      "09207753052"
+    ],
+    "source": {
+      "url": "https://gocatanduanes.com/askhelp/",
+      "label": "Catanduanes emergency services directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Barcelona",
+    "service": "Crime",
+    "name": "Barcelona Municipal Police Station",
+    "numbers": [
+      "09985986063"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Basud",
+    "service": "Crime",
+    "name": "Basud Municipal Police Station",
+    "numbers": [
+      "09985985952"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Basud",
+    "service": "Fire",
+    "name": "Camarines Norte Provincial BFP Hotline",
+    "numbers": [
+      "09088812003",
+      "09171762709"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial fire directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Basud",
+    "service": "Power & Utilities",
+    "name": "CANORECO (Electric Cooperative Office)",
+    "numbers": [
+      "0545713796"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Basud",
+    "service": "Rescue",
+    "name": "Camarines Norte PDRRMO",
+    "numbers": [
+      "09985615388",
+      "09175839147"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bato (Camarines Sur)",
+    "service": "Crime",
+    "name": "Bato Municipal Police Station",
+    "numbers": [
+      "09985986007"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bato (Camarines Sur)",
+    "service": "Power & Utilities",
+    "name": "CASURECO III (Electric Cooperative Hotline)",
+    "numbers": [
+      "09985320751",
+      "09568067394"
+    ],
+    "source": {
+      "url": "https://casureco3.com/",
+      "label": "CASURECO III hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bato (Catanduanes)",
+    "service": "Crime",
+    "name": "Bato Municipal Police Station",
+    "numbers": [
+      "09205862583"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bato (Catanduanes)",
+    "service": "Power & Utilities",
+    "name": "FICELCO (Consumer Complaints and Requests)",
+    "numbers": [
+      "09506791798"
+    ],
+    "source": {
+      "url": "https://ficelco.com/contact",
+      "label": "FICELCO complaints and service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bato (Catanduanes)",
+    "service": "Rescue",
+    "name": "Catanduanes PDRRMO",
+    "numbers": [
+      "09207753052"
+    ],
+    "source": {
+      "url": "https://gocatanduanes.com/askhelp/",
+      "label": "Catanduanes emergency services directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Batuan (Masbate)",
+    "service": "Crime",
+    "name": "Batuan Municipal Police Station",
+    "numbers": [
+      "09985986038"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Batuan (Masbate)",
+    "service": "Power & Utilities",
+    "name": "TISELCO (Electric Cooperative Directory Contacts)",
+    "numbers": [
+      "09192807995",
+      "09985105823",
+      "09194892855"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Batuan (Masbate)",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Bombon",
+    "service": "Crime",
+    "name": "Bombon Municipal Police Station",
+    "numbers": [
+      "09985985983"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bombon",
+    "service": "Power & Utilities",
+    "name": "CASURECO II (Electric Cooperative Office)",
+    "numbers": [
+      "0542052900"
+    ],
+    "source": {
+      "url": "https://casureco2.com.ph/public/index.php/contact_us",
+      "label": "CASURECO II office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Buhi",
+    "service": "Crime",
+    "name": "Buhi Municipal Police Station",
+    "numbers": [
+      "09985986005"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Buhi",
+    "service": "Power & Utilities",
+    "name": "CASURECO III (Electric Cooperative Hotline)",
+    "numbers": [
+      "09985320751",
+      "09568067394"
+    ],
+    "source": {
+      "url": "https://casureco3.com/",
+      "label": "CASURECO III hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bula",
+    "service": "Crime",
+    "name": "Bula Municipal Police Station",
+    "numbers": [
+      "09307491557"
+    ],
+    "source": {
+      "url": "https://municipalityofbula.gov.ph/updated-emergency-hotlines-bula-camarines-sur/",
+      "label": "Bula municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bula",
+    "service": "Crime",
+    "name": "Bula Municipal Police Station",
+    "numbers": [
+      "09985986010"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bula",
+    "service": "Fire",
+    "name": "Bula Fire Station",
+    "numbers": [
+      "09209838905"
+    ],
+    "source": {
+      "url": "https://municipalityofbula.gov.ph/updated-emergency-hotlines-bula-camarines-sur/",
+      "label": "Bula municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bula",
+    "service": "Power & Utilities",
+    "name": "CASURECO III (Electric Cooperative Hotline)",
+    "numbers": [
+      "09985320751",
+      "09568067394"
+    ],
+    "source": {
+      "url": "https://casureco3.com/",
+      "label": "CASURECO III hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bula",
+    "service": "Rescue",
+    "name": "Bula MDRRMO",
+    "numbers": [
+      "09209499219",
+      "09171669155"
+    ],
+    "source": {
+      "url": "https://municipalityofbula.gov.ph/updated-emergency-hotlines-bula-camarines-sur/",
+      "label": "Bula municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bulan",
+    "service": "Crime",
+    "name": "Bulan Municipal Police Station",
+    "numbers": [
+      "09985986064"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bulan",
+    "service": "Power & Utilities",
+    "name": "SORECO I (Cooperative Directory Contact)",
+    "numbers": [
+      "09088926576"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bulusan",
+    "service": "Crime",
+    "name": "Bulusan Municipal Police Station",
+    "numbers": [
+      "09985986065"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bulusan",
+    "service": "Power & Utilities",
+    "name": "SORECO I (Cooperative Directory Contact)",
+    "numbers": [
+      "09088926576"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cabusao",
+    "service": "Crime",
+    "name": "Cabusao Municipal Police Station",
+    "numbers": [
+      "09985985971"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Cabusao",
+    "service": "Power & Utilities",
+    "name": "CASURECO I (Electric Cooperative Hotline)",
+    "numbers": [
+      "09293782074",
+      "09637016688"
+    ],
+    "source": {
+      "url": "https://www.casureco1.com/a-brief-profile/",
+      "label": "CASURECO I cooperative service directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Calabanga",
+    "service": "Crime",
+    "name": "Calabanga Municipal Police Station",
+    "numbers": [
+      "09985985984"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Calabanga",
+    "service": "Power & Utilities",
+    "name": "CASURECO II (Electric Cooperative Office)",
+    "numbers": [
+      "0542052900"
+    ],
+    "source": {
+      "url": "https://casureco2.com.ph/public/index.php/contact_us",
+      "label": "CASURECO II office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Camalig",
+    "service": "Crime",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Camalig",
+    "service": "Crime",
+    "name": "Camalig Municipal Police Station",
+    "numbers": [
+      "09477780986"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Camalig",
+    "service": "Fire",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Camalig",
+    "service": "Medical Emergency",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Camalig",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Camalig",
+    "service": "Rescue",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Camaligan",
+    "service": "Crime",
+    "name": "Camaligan Municipal Police Station",
+    "numbers": [
+      "09985985985"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Camaligan",
+    "service": "Power & Utilities",
+    "name": "CASURECO I (Electric Cooperative Hotline)",
+    "numbers": [
+      "09293782074",
+      "09637016688"
+    ],
+    "source": {
+      "url": "https://www.casureco1.com/a-brief-profile/",
+      "label": "CASURECO I cooperative service directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Canaman",
+    "service": "Crime",
+    "name": "Canaman Municipal Police Station",
+    "numbers": [
+      "09985985986"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Canaman",
+    "service": "Power & Utilities",
+    "name": "CASURECO II (Electric Cooperative Office)",
+    "numbers": [
+      "0542052900"
+    ],
+    "source": {
+      "url": "https://casureco2.com.ph/public/index.php/contact_us",
+      "label": "CASURECO II office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Capalonga",
+    "service": "Crime",
+    "name": "Capalonga Municipal Police Station",
+    "numbers": [
+      "09985985953"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Capalonga",
+    "service": "Fire",
+    "name": "Camarines Norte Provincial BFP Hotline",
+    "numbers": [
+      "09088812003",
+      "09171762709"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial fire directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Capalonga",
+    "service": "Power & Utilities",
+    "name": "CANORECO (Electric Cooperative Office)",
+    "numbers": [
+      "0545713796"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Capalonga",
+    "service": "Rescue",
+    "name": "Camarines Norte PDRRMO",
+    "numbers": [
+      "09985615388",
+      "09175839147"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Caramoan",
+    "service": "Crime",
+    "name": "Caramoan Municipal Police Station",
+    "numbers": [
+      "09985985990"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Caramoan",
+    "service": "Power & Utilities",
+    "name": "CASURECO IV (Electric Cooperative Hotline)",
+    "numbers": [
+      "0548819394",
+      "09568120059",
+      "09291304019"
+    ],
+    "source": {
+      "url": "https://www.casureco4.com/aboutus",
+      "label": "CASURECO IV areas and hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Caramoran",
+    "service": "Crime",
+    "name": "Caramoran Municipal Police Station",
+    "numbers": [
+      "09630282181"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Caramoran",
+    "service": "Power & Utilities",
+    "name": "FICELCO (Caramoran Service Center)",
+    "numbers": [
+      "09291757156"
+    ],
+    "source": {
+      "url": "https://ficelco.com/contact",
+      "label": "FICELCO complaints and service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Caramoran",
+    "service": "Power & Utilities",
+    "name": "FICELCO (Consumer Complaints and Requests)",
+    "numbers": [
+      "09506791798"
+    ],
+    "source": {
+      "url": "https://ficelco.com/contact",
+      "label": "FICELCO complaints and service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Caramoran",
+    "service": "Rescue",
+    "name": "Catanduanes PDRRMO",
+    "numbers": [
+      "09207753052"
+    ],
+    "source": {
+      "url": "https://gocatanduanes.com/askhelp/",
+      "label": "Catanduanes emergency services directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Casiguran (Sorsogon)",
+    "service": "Crime",
+    "name": "Casiguran Municipal Police Station",
+    "numbers": [
+      "09985986068"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Casiguran (Sorsogon)",
+    "service": "Power & Utilities",
+    "name": "SORECO I (Cooperative Directory Contact)",
+    "numbers": [
+      "09088926576"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Castilla",
+    "service": "Crime",
+    "name": "Castilla Municipal Police Station",
+    "numbers": [
+      "09985986067"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Castilla",
+    "service": "Medical Emergency",
+    "name": "Castilla District Hospital (Facility Contact)",
+    "numbers": [
+      "09645168296"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=43",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Cataingan",
+    "service": "Crime",
+    "name": "Cataingan Municipal Police Station",
+    "numbers": [
+      "09985986039"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Cataingan",
+    "service": "Power & Utilities",
+    "name": "MASELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0563330048"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cataingan",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Cawayan",
+    "service": "Crime",
+    "name": "Cawayan Municipal Police Station",
+    "numbers": [
+      "09985986040"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Cawayan",
+    "service": "Power & Utilities",
+    "name": "MASELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0563330048"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cawayan",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Claveria (Masbate)",
+    "service": "Crime",
+    "name": "Claveria Municipal Police Station",
+    "numbers": [
+      "09985986041"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Claveria (Masbate)",
+    "service": "Medical Emergency",
+    "name": "Claveria District Hospital (Facility Contact)",
+    "numbers": [
+      "09218465636"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=43",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Claveria (Masbate)",
+    "service": "Power & Utilities",
+    "name": "NPC Claveria Diesel Power Plant (Plant Contact)",
+    "numbers": [
+      "09394233842"
+    ],
+    "source": {
+      "url": "https://www.napocor.gov.ph/wp-content/uploads/Operations/NPC_Missionary_Electrification_Plan_2025-2029.pdf",
+      "label": "National Power Corporation Claveria plant directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Claveria (Masbate)",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Daet",
+    "service": "Crime",
+    "name": "Daet Municipal Police Station",
+    "numbers": [
+      "09985985954"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Daet",
+    "service": "Fire",
+    "name": "Camarines Norte Provincial BFP Hotline",
+    "numbers": [
+      "09088812003",
+      "09171762709"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial fire directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Daet",
+    "service": "Power & Utilities",
+    "name": "CANORECO (Electric Cooperative Office)",
+    "numbers": [
+      "0545713796"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Daet",
+    "service": "Rescue",
+    "name": "Camarines Norte PDRRMO",
+    "numbers": [
+      "09985615388",
+      "09175839147"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Daraga",
+    "service": "Crime",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Daraga",
+    "service": "Crime",
+    "name": "Daraga Municipal Police Station",
+    "numbers": [
+      "09985985937",
+      "09185933837"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Daraga",
+    "service": "Fire",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Daraga",
+    "service": "Medical Emergency",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Daraga",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Daraga",
+    "service": "Rescue",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Del Gallego",
+    "service": "Crime",
+    "name": "Del Gallego Municipal Police Station",
+    "numbers": [
+      "09985985972"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Del Gallego",
+    "service": "Power & Utilities",
+    "name": "CASURECO I (Salvacion and Nagkalit)",
+    "numbers": [
+      "09293782074",
+      "09637016688"
+    ],
+    "source": {
+      "url": "https://www.casureco1.com/a-brief-profile/",
+      "label": "CASURECO I cooperative service directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Del Gallego",
+    "service": "Power & Utilities",
+    "name": "QUEZELCO I (For QUEZELCO I customers)",
+    "numbers": [
+      "09291775334",
+      "09959859492"
+    ],
+    "source": {
+      "url": "https://quezelco1.org/contact-us",
+      "label": "QUEZELCO I customer hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dimasalang",
+    "service": "Crime",
+    "name": "Dimasalang Municipal Police Station",
+    "numbers": [
+      "09985986042"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Dimasalang",
+    "service": "Power & Utilities",
+    "name": "MASELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0563330048"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dimasalang",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Donsol",
+    "service": "Crime",
+    "name": "Donsol Municipal Police Station",
+    "numbers": [
+      "09985986069"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Donsol",
+    "service": "Medical Emergency",
+    "name": "Donsol District Hospital (Facility Contact)",
+    "numbers": [
+      "09611785529"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=43",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Esperanza (Masbate)",
+    "service": "Crime",
+    "name": "Esperanza Municipal Police Station",
+    "numbers": [
+      "09985986043"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Esperanza (Masbate)",
+    "service": "Power & Utilities",
+    "name": "MASELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0563330048"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Esperanza (Masbate)",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Gainza",
+    "service": "Crime",
+    "name": "Gainza Municipal Police Station",
+    "numbers": [
+      "09985985976"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Gainza",
+    "service": "Power & Utilities",
+    "name": "CASURECO I (Electric Cooperative Hotline)",
+    "numbers": [
+      "09293782074",
+      "09637016688"
+    ],
+    "source": {
+      "url": "https://www.casureco1.com/a-brief-profile/",
+      "label": "CASURECO I cooperative service directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Garchitorena",
+    "service": "Crime",
+    "name": "Garchitorena Municipal Police Station",
+    "numbers": [
+      "09985985991"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Garchitorena",
+    "service": "Power & Utilities",
+    "name": "CASURECO IV (Electric Cooperative Hotline)",
+    "numbers": [
+      "0548819394",
+      "09568120059",
+      "09291304019"
+    ],
+    "source": {
+      "url": "https://www.casureco4.com/aboutus",
+      "label": "CASURECO IV areas and hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gigmoto",
+    "service": "Crime",
+    "name": "Gigmoto Municipal Police Station",
+    "numbers": [
+      "09985986021"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Gigmoto",
+    "service": "Power & Utilities",
+    "name": "FICELCO (Consumer Complaints and Requests)",
+    "numbers": [
+      "09506791798"
+    ],
+    "source": {
+      "url": "https://ficelco.com/contact",
+      "label": "FICELCO complaints and service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gigmoto",
+    "service": "Power & Utilities",
+    "name": "FICELCO (Gigmoto Service Center)",
+    "numbers": [
+      "09295501546"
+    ],
+    "source": {
+      "url": "https://ficelco.com/contact",
+      "label": "FICELCO complaints and service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gigmoto",
+    "service": "Rescue",
+    "name": "Catanduanes PDRRMO",
+    "numbers": [
+      "09207753052"
+    ],
+    "source": {
+      "url": "https://gocatanduanes.com/askhelp/",
+      "label": "Catanduanes emergency services directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Goa",
+    "service": "Crime",
+    "name": "Goa Municipal Police Station",
+    "numbers": [
+      "09985985992"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Goa",
+    "service": "Power & Utilities",
+    "name": "CASURECO IV (Electric Cooperative Hotline)",
+    "numbers": [
+      "0548819394",
+      "09568120059",
+      "09291304019"
+    ],
+    "source": {
+      "url": "https://www.casureco4.com/aboutus",
+      "label": "CASURECO IV areas and hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gubat",
+    "service": "Crime",
+    "name": "Gubat Municipal Police Station",
+    "numbers": [
+      "09985986070"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Gubat",
+    "service": "Medical Emergency",
+    "name": "Gubat District Hospital (Facility Contact)",
+    "numbers": [
+      "09476169184"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=43",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Guinobatan",
+    "service": "Crime",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Guinobatan",
+    "service": "Crime",
+    "name": "Guinobatan Municipal Police Station",
+    "numbers": [
+      "09985985941"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Guinobatan",
+    "service": "Fire",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Guinobatan",
+    "service": "Medical Emergency",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Guinobatan",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Guinobatan",
+    "service": "Rescue",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Iriga City",
+    "service": "Crime",
+    "name": "Iriga City Police Station",
+    "numbers": [
+      "09985986003"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Iriga City",
+    "service": "Power & Utilities",
+    "name": "CASURECO III (Electric Cooperative Hotline)",
+    "numbers": [
+      "09985320751",
+      "09568067394"
+    ],
+    "source": {
+      "url": "https://casureco3.com/",
+      "label": "CASURECO III hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Irosin",
+    "service": "Crime",
+    "name": "Irosin Municipal Police Station",
+    "numbers": [
+      "09985986071"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Irosin",
+    "service": "Medical Emergency",
+    "name": "Irosin District Hospital (Facility Contact)",
+    "numbers": [
+      "09088851077"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=43",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Irosin",
+    "service": "Power & Utilities",
+    "name": "SORECO I (Cooperative Directory Contact)",
+    "numbers": [
+      "09088926576"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Jose Panganiban",
+    "service": "Crime",
+    "name": "Jose Panganiban Municipal Police Station",
+    "numbers": [
+      "09985985956"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Jose Panganiban",
+    "service": "Fire",
+    "name": "Camarines Norte Provincial BFP Hotline",
+    "numbers": [
+      "09088812003",
+      "09171762709"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial fire directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Jose Panganiban",
+    "service": "Power & Utilities",
+    "name": "CANORECO (Electric Cooperative Office)",
+    "numbers": [
+      "0545713796"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Jose Panganiban",
+    "service": "Rescue",
+    "name": "Camarines Norte PDRRMO",
+    "numbers": [
+      "09985615388",
+      "09175839147"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Jovellar",
+    "service": "Crime",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Jovellar",
+    "service": "Crime",
+    "name": "Jovellar Municipal Police Station",
+    "numbers": [
+      "09985985942"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Jovellar",
+    "service": "Fire",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Jovellar",
+    "service": "Medical Emergency",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Jovellar",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Jovellar",
+    "service": "Rescue",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Juban",
+    "service": "Crime",
+    "name": "Juban Municipal Police Station",
+    "numbers": [
+      "09985986072"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Juban",
+    "service": "Power & Utilities",
+    "name": "SORECO I (Cooperative Directory Contact)",
+    "numbers": [
+      "09088926576"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Labo",
+    "service": "Crime",
+    "name": "Labo Municipal Police Station",
+    "numbers": [
+      "09985985957"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Labo",
+    "service": "Fire",
+    "name": "Camarines Norte Provincial BFP Hotline",
+    "numbers": [
+      "09088812003",
+      "09171762709"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial fire directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Labo",
+    "service": "Power & Utilities",
+    "name": "CANORECO (Electric Cooperative Office)",
+    "numbers": [
+      "0545713796"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Labo",
+    "service": "Rescue",
+    "name": "Camarines Norte PDRRMO",
+    "numbers": [
+      "09985615388",
+      "09175839147"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lagonoy",
+    "service": "Crime",
+    "name": "Lagonoy Municipal Police Station",
+    "numbers": [
+      "09985985993"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Lagonoy",
+    "service": "Medical Emergency",
+    "name": "Lagonoy RHU I Animal Bite Treatment Center",
+    "numbers": [
+      "09516740311"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/ABPP_093026.pdf#page=39",
+      "label": "PhilHealth September 2026 animal bite provider directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Lagonoy",
+    "service": "Power & Utilities",
+    "name": "CASURECO IV (Electric Cooperative Hotline)",
+    "numbers": [
+      "0548819394",
+      "09568120059",
+      "09291304019"
+    ],
+    "source": {
+      "url": "https://www.casureco4.com/aboutus",
+      "label": "CASURECO IV areas and hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Legazpi City",
+    "service": "Crime",
+    "name": "Legazpi City Police",
+    "numbers": [
+      "09266256247"
+    ],
+    "source": {
+      "url": "https://www.betterlegazpi.org/contact/",
+      "label": "Legazpi local contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Legazpi City",
+    "service": "Crime",
+    "name": "Legazpi City Police",
+    "numbers": [
+      "09985985926"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Legazpi City",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Libmanan",
+    "service": "Crime",
+    "name": "Libmanan Municipal Police Station",
+    "numbers": [
+      "09985985977"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Libmanan",
+    "service": "Medical Emergency",
+    "name": "Libmanan RHU I Animal Bite Treatment Center",
+    "numbers": [
+      "0545118284"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/ABPP_093026.pdf#page=39",
+      "label": "PhilHealth September 2026 animal bite provider directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Libmanan",
+    "service": "Power & Utilities",
+    "name": "CASURECO I (Electric Cooperative Hotline)",
+    "numbers": [
+      "09293782074",
+      "09637016688"
+    ],
+    "source": {
+      "url": "https://www.casureco1.com/a-brief-profile/",
+      "label": "CASURECO I cooperative service directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Libon",
+    "service": "Crime",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Libon",
+    "service": "Crime",
+    "name": "Libon Municipal Police Station",
+    "numbers": [
+      "09985985945"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Libon",
+    "service": "Fire",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Libon",
+    "service": "Medical Emergency",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Libon",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Libon",
+    "service": "Rescue",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Ligao City",
+    "service": "Crime",
+    "name": "PNP Ligao City",
+    "numbers": [
+      "09985985928"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Ligao City",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lupi",
+    "service": "Crime",
+    "name": "Lupi Municipal Police Station",
+    "numbers": [
+      "09127255318"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Lupi",
+    "service": "Power & Utilities",
+    "name": "CASURECO I (Electric Cooperative Hotline)",
+    "numbers": [
+      "09293782074",
+      "09637016688"
+    ],
+    "source": {
+      "url": "https://www.casureco1.com/a-brief-profile/",
+      "label": "CASURECO I cooperative service directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Magallanes (Sorsogon)",
+    "service": "Crime",
+    "name": "Magallanes Municipal Police Station",
+    "numbers": [
+      "09985986073"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Magallanes (Sorsogon)",
+    "service": "Power & Utilities",
+    "name": "SORECO I (Cooperative Directory Contact)",
+    "numbers": [
+      "09088926576"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Magarao",
+    "service": "Crime",
+    "name": "Magarao Municipal Police Station",
+    "numbers": [
+      "09985985987"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Magarao",
+    "service": "Power & Utilities",
+    "name": "CASURECO II (Electric Cooperative Office)",
+    "numbers": [
+      "0542052900"
+    ],
+    "source": {
+      "url": "https://casureco2.com.ph/public/index.php/contact_us",
+      "label": "CASURECO II office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Malilipot",
+    "service": "Crime",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Malilipot",
+    "service": "Crime",
+    "name": "Malilipot Municipal Police Station",
+    "numbers": [
+      "09985985934"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Malilipot",
+    "service": "Fire",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Malilipot",
+    "service": "Fire",
+    "name": "Malilipot Fire Station",
+    "numbers": [
+      "09985954374"
+    ],
+    "source": {
+      "url": "https://malilipot.gov.ph/",
+      "label": "Malilipot municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Malilipot",
+    "service": "Medical Emergency",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Malilipot",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Malilipot",
+    "service": "Rescue",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Malilipot",
+    "service": "Rescue",
+    "name": "Malilipot MDRRMO",
+    "numbers": [
+      "09816741107"
+    ],
+    "source": {
+      "url": "https://malilipot.gov.ph/",
+      "label": "Malilipot municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Malinao (Albay)",
+    "service": "Crime",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Malinao (Albay)",
+    "service": "Crime",
+    "name": "Malinao Municipal Police Station",
+    "numbers": [
+      "09985985933"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Malinao (Albay)",
+    "service": "Fire",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Malinao (Albay)",
+    "service": "Medical Emergency",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Malinao (Albay)",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Malinao (Albay)",
+    "service": "Rescue",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Mandaon",
+    "service": "Crime",
+    "name": "Mandaon Municipal Police Station",
+    "numbers": [
+      "09985986044"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Mandaon",
+    "service": "Power & Utilities",
+    "name": "MASELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0563330048"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mandaon",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Manito",
+    "service": "Crime",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Manito",
+    "service": "Crime",
+    "name": "Manito Municipal Police Station",
+    "numbers": [
+      "09985985939"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Manito",
+    "service": "Fire",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Manito",
+    "service": "Medical Emergency",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Manito",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Manito",
+    "service": "Rescue",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Masbate City",
+    "service": "Crime",
+    "name": "PNP Masbate City",
+    "numbers": [
+      "09985986033"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Masbate City",
+    "service": "Power & Utilities",
+    "name": "MASELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0563330048"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Matnog",
+    "service": "Crime",
+    "name": "Matnog Municipal Police Station",
+    "numbers": [
+      "09985986074"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Matnog",
+    "service": "Power & Utilities",
+    "name": "SORECO I (Cooperative Directory Contact)",
+    "numbers": [
+      "09088926576"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mercedes (Camarines Norte)",
+    "service": "Crime",
+    "name": "Mercedes Municipal Police Station",
+    "numbers": [
+      "09985985958"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Mercedes (Camarines Norte)",
+    "service": "Fire",
+    "name": "Camarines Norte Provincial BFP Hotline",
+    "numbers": [
+      "09088812003",
+      "09171762709"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial fire directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mercedes (Camarines Norte)",
+    "service": "Power & Utilities",
+    "name": "CANORECO (Electric Cooperative Office)",
+    "numbers": [
+      "0545713796"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mercedes (Camarines Norte)",
+    "service": "Rescue",
+    "name": "Camarines Norte PDRRMO",
+    "numbers": [
+      "09985615388",
+      "09175839147"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Milagros",
+    "service": "Crime",
+    "name": "Milagros Municipal Police Station",
+    "numbers": [
+      "09985986045"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Milagros",
+    "service": "Fire",
+    "name": "Milagros Fire Station",
+    "numbers": [
+      "09213571676"
+    ],
+    "source": {
+      "url": "https://milagrosmasbate.gov.ph/company/",
+      "label": "Milagros municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Milagros",
+    "service": "Power & Utilities",
+    "name": "MASELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0563330048"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Milagros",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Milagros",
+    "service": "Rescue",
+    "name": "Milagros MDRRMO",
+    "numbers": [
+      "09632260916",
+      "09515517583"
+    ],
+    "source": {
+      "url": "https://milagrosmasbate.gov.ph/company/",
+      "label": "Milagros municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Milaor",
+    "service": "Crime",
+    "name": "Milaor Municipal Police Station",
+    "numbers": [
+      "09985985978"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Milaor",
+    "service": "Power & Utilities",
+    "name": "CASURECO II (Electric Cooperative Office)",
+    "numbers": [
+      "0542052900"
+    ],
+    "source": {
+      "url": "https://casureco2.com.ph/public/index.php/contact_us",
+      "label": "CASURECO II office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Minalabac",
+    "service": "Crime",
+    "name": "Minalabac Municipal Police Station",
+    "numbers": [
+      "09985985979"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Minalabac",
+    "service": "Power & Utilities",
+    "name": "CASURECO II (Electric Cooperative Office)",
+    "numbers": [
+      "0542052900"
+    ],
+    "source": {
+      "url": "https://casureco2.com.ph/public/index.php/contact_us",
+      "label": "CASURECO II office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mobo",
+    "service": "Crime",
+    "name": "Mobo Municipal Police Station",
+    "numbers": [
+      "09985986046"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Mobo",
+    "service": "Power & Utilities",
+    "name": "MASELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0563330048"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mobo",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Monreal",
+    "service": "Crime",
+    "name": "Monreal Municipal Police Station",
+    "numbers": [
+      "09985986047"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Monreal",
+    "service": "Power & Utilities",
+    "name": "TISELCO (Electric Cooperative Directory Contacts)",
+    "numbers": [
+      "09192807995",
+      "09985105823",
+      "09194892855"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Monreal",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Nabua",
+    "service": "Crime",
+    "name": "Nabua Municipal Police Station",
+    "numbers": [
+      "09985986011"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Nabua",
+    "service": "Medical Emergency",
+    "name": "Nabua RHU I (Facility Contact)",
+    "numbers": [
+      "09154049464"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/ABPP_093026.pdf#page=39",
+      "label": "PhilHealth September 2026 animal bite provider directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Nabua",
+    "service": "Medical Emergency",
+    "name": "Nabua RHU I (Facility Contact)",
+    "numbers": [
+      "09513633957"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=65",
+      "label": "PhilHealth September 2026 maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Nabua",
+    "service": "Power & Utilities",
+    "name": "CASURECO III (Electric Cooperative Hotline)",
+    "numbers": [
+      "09985320751",
+      "09568067394"
+    ],
+    "source": {
+      "url": "https://casureco3.com/",
+      "label": "CASURECO III hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Naga City",
+    "service": "Crime",
+    "name": "Naga City Police Office",
+    "numbers": [
+      "09083254787"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Naga City",
+    "service": "Crime",
+    "name": "Naga City Police Office",
+    "numbers": [
+      "09087374228"
+    ],
+    "source": {
+      "url": "https://www2.naga.gov.ph/emergency-hotline/",
+      "label": "Naga City emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Naga City",
+    "service": "Crime",
+    "name": "Police Station 2 (Concepcion Pequena)",
+    "numbers": [
+      "09985986085"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Naga City",
+    "service": "Power & Utilities",
+    "name": "CASURECO II (Electric Cooperative Office)",
+    "numbers": [
+      "0542052900"
+    ],
+    "source": {
+      "url": "https://casureco2.com.ph/public/index.php/contact_us",
+      "label": "CASURECO II office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Naga City",
+    "service": "Rescue",
+    "name": "Naga City COMCEN",
+    "numbers": [
+      "0544723000",
+      "09632209700"
+    ],
+    "source": {
+      "url": "https://www2.naga.gov.ph/emergency-hotline/",
+      "label": "Naga City emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Oas",
+    "service": "Crime",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Oas",
+    "service": "Crime",
+    "name": "Oas Municipal Police Station",
+    "numbers": [
+      "09985985943"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Oas",
+    "service": "Fire",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Oas",
+    "service": "Medical Emergency",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Oas",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Oas",
+    "service": "Rescue",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Ocampo",
+    "service": "Crime",
+    "name": "Ocampo Municipal Police Station",
+    "numbers": [
+      "09985985989"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Ocampo",
+    "service": "Power & Utilities",
+    "name": "CASURECO IV (Electric Cooperative Hotline)",
+    "numbers": [
+      "0548819394",
+      "09568120059",
+      "09291304019"
+    ],
+    "source": {
+      "url": "https://www.casureco4.com/aboutus",
+      "label": "CASURECO IV areas and hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Palanas",
+    "service": "Crime",
+    "name": "Palanas Municipal Police Station",
+    "numbers": [
+      "09985986048"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Palanas",
+    "service": "Power & Utilities",
+    "name": "MASELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0563330048"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Palanas",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Pamplona (Camarines Sur)",
+    "service": "Crime",
+    "name": "Pamplona Municipal Police Station",
+    "numbers": [
+      "09985985980"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Pamplona (Camarines Sur)",
+    "service": "Power & Utilities",
+    "name": "CASURECO I (Electric Cooperative Hotline)",
+    "numbers": [
+      "09293782074",
+      "09637016688"
+    ],
+    "source": {
+      "url": "https://www.casureco1.com/a-brief-profile/",
+      "label": "CASURECO I cooperative service directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pandan (Catanduanes)",
+    "service": "Crime",
+    "name": "Pandan Municipal Police Station",
+    "numbers": [
+      "09985986022"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Pandan (Catanduanes)",
+    "service": "Medical Emergency",
+    "name": "Pandan District Hospital (Facility Contact)",
+    "numbers": [
+      "09365972978"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=42",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Pandan (Catanduanes)",
+    "service": "Medical Emergency",
+    "name": "Pandan District Hospital (Facility Contact)",
+    "numbers": [
+      "09998887482"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=42",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Pandan (Catanduanes)",
+    "service": "Power & Utilities",
+    "name": "FICELCO (Consumer Complaints and Requests)",
+    "numbers": [
+      "09506791798"
+    ],
+    "source": {
+      "url": "https://ficelco.com/contact",
+      "label": "FICELCO complaints and service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pandan (Catanduanes)",
+    "service": "Power & Utilities",
+    "name": "FICELCO (Pandan Service Center)",
+    "numbers": [
+      "09295501529"
+    ],
+    "source": {
+      "url": "https://ficelco.com/contact",
+      "label": "FICELCO complaints and service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pandan (Catanduanes)",
+    "service": "Rescue",
+    "name": "Catanduanes PDRRMO",
+    "numbers": [
+      "09207753052"
+    ],
+    "source": {
+      "url": "https://gocatanduanes.com/askhelp/",
+      "label": "Catanduanes emergency services directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Panganiban (Catanduanes)",
+    "service": "Crime",
+    "name": "Panganiban Municipal Police Station",
+    "numbers": [
+      "09985986023"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Panganiban (Catanduanes)",
+    "service": "Power & Utilities",
+    "name": "FICELCO (Consumer Complaints and Requests)",
+    "numbers": [
+      "09506791798"
+    ],
+    "source": {
+      "url": "https://ficelco.com/contact",
+      "label": "FICELCO complaints and service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Panganiban (Catanduanes)",
+    "service": "Rescue",
+    "name": "Catanduanes PDRRMO",
+    "numbers": [
+      "09207753052"
+    ],
+    "source": {
+      "url": "https://gocatanduanes.com/askhelp/",
+      "label": "Catanduanes emergency services directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Paracale",
+    "service": "Crime",
+    "name": "Paracale Municipal Police Station",
+    "numbers": [
+      "09985985960"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Paracale",
+    "service": "Fire",
+    "name": "Camarines Norte Provincial BFP Hotline",
+    "numbers": [
+      "09088812003",
+      "09171762709"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial fire directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Paracale",
+    "service": "Power & Utilities",
+    "name": "CANORECO (Electric Cooperative Office)",
+    "numbers": [
+      "0545713796"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Paracale",
+    "service": "Rescue",
+    "name": "Camarines Norte PDRRMO",
+    "numbers": [
+      "09985615388",
+      "09175839147"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pasacao",
+    "service": "Crime",
+    "name": "Pasacao Municipal Police Station",
+    "numbers": [
+      "09985985981"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Pasacao",
+    "service": "Power & Utilities",
+    "name": "CASURECO I (Electric Cooperative Hotline)",
+    "numbers": [
+      "09293782074",
+      "09637016688"
+    ],
+    "source": {
+      "url": "https://www.casureco1.com/a-brief-profile/",
+      "label": "CASURECO I cooperative service directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pilar (Sorsogon)",
+    "service": "Crime",
+    "name": "Pilar Municipal Police Station",
+    "numbers": [
+      "09985986076"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Pili",
+    "service": "Crime",
+    "name": "Pili Municipal Police Station",
+    "numbers": [
+      "09985985988"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Pili",
+    "service": "Power & Utilities",
+    "name": "CASURECO II (Electric Cooperative Office)",
+    "numbers": [
+      "0542052900"
+    ],
+    "source": {
+      "url": "https://casureco2.com.ph/public/index.php/contact_us",
+      "label": "CASURECO II office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pio Duran",
+    "service": "Crime",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Pio Duran",
+    "service": "Crime",
+    "name": "Pio Duran Municipal Police Station",
+    "numbers": [
+      "09985985946"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Pio Duran",
+    "service": "Fire",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Pio Duran",
+    "service": "Medical Emergency",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Pio Duran",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pio Duran",
+    "service": "Rescue",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Pio V. Corpuz",
+    "service": "Crime",
+    "name": "Pio V. Corpuz Municipal Police Station",
+    "numbers": [
+      "09985986050"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Pio V. Corpuz",
+    "service": "Power & Utilities",
+    "name": "MASELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0563330048"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pio V. Corpuz",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Placer (Masbate)",
+    "service": "Crime",
+    "name": "Placer Municipal Police Station",
+    "numbers": [
+      "09985986049"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Placer (Masbate)",
+    "service": "Power & Utilities",
+    "name": "MASELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0563330048"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Placer (Masbate)",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Polangui",
+    "service": "Crime",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Polangui",
+    "service": "Crime",
+    "name": "Polangui Municipal Police Station",
+    "numbers": [
+      "09985985944",
+      "09996963211"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Polangui",
+    "service": "Fire",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Polangui",
+    "service": "Medical Emergency",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Polangui",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Polangui",
+    "service": "Rescue",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Presentacion",
+    "service": "Crime",
+    "name": "Presentacion Municipal Police Station",
+    "numbers": [
+      "09985985994"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Presentacion",
+    "service": "Power & Utilities",
+    "name": "CASURECO IV (Electric Cooperative Hotline)",
+    "numbers": [
+      "0548819394",
+      "09568120059",
+      "09291304019"
+    ],
+    "source": {
+      "url": "https://www.casureco4.com/aboutus",
+      "label": "CASURECO IV areas and hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Prieto Diaz",
+    "service": "Crime",
+    "name": "Prieto Diaz Municipal Police Station",
+    "numbers": [
+      "09985986075"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Prieto Diaz",
+    "service": "Medical Emergency",
+    "name": "Prieto Diaz Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09985768414"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=90",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Ragay",
+    "service": "Crime",
+    "name": "Ragay Municipal Police Station",
+    "numbers": [
+      "09985985974"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Ragay",
+    "service": "Medical Emergency",
+    "name": "Ragay District Hospital (Facility Contact)",
+    "numbers": [
+      "09761159755"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=42",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Ragay",
+    "service": "Power & Utilities",
+    "name": "CASURECO I (Electric Cooperative Hotline)",
+    "numbers": [
+      "09293782074",
+      "09637016688"
+    ],
+    "source": {
+      "url": "https://www.casureco1.com/a-brief-profile/",
+      "label": "CASURECO I cooperative service directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rapu-Rapu",
+    "service": "Crime",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Rapu-Rapu",
+    "service": "Crime",
+    "name": "Rapu-Rapu Municipal Police Station",
+    "numbers": [
+      "09985985938"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Rapu-Rapu",
+    "service": "Fire",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Rapu-Rapu",
+    "service": "Medical Emergency",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Rapu-Rapu",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rapu-Rapu",
+    "service": "Rescue",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Sagñay",
+    "service": "Crime",
+    "name": "Sagñay Municipal Police Station",
+    "numbers": [
+      "09985985997"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Sagñay",
+    "service": "Power & Utilities",
+    "name": "CASURECO IV (Electric Cooperative Hotline)",
+    "numbers": [
+      "0548819394",
+      "09568120059",
+      "09291304019"
+    ],
+    "source": {
+      "url": "https://www.casureco4.com/aboutus",
+      "label": "CASURECO IV areas and hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Andres (Catanduanes)",
+    "service": "Crime",
+    "name": "San Andres Municipal Police Station",
+    "numbers": [
+      "09985986024"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Andres (Catanduanes)",
+    "service": "Power & Utilities",
+    "name": "FICELCO (Consumer Complaints and Requests)",
+    "numbers": [
+      "09506791798"
+    ],
+    "source": {
+      "url": "https://ficelco.com/contact",
+      "label": "FICELCO complaints and service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Andres (Catanduanes)",
+    "service": "Power & Utilities",
+    "name": "FICELCO (San Andres Service Center)",
+    "numbers": [
+      "09295501517"
+    ],
+    "source": {
+      "url": "https://ficelco.com/contact",
+      "label": "FICELCO complaints and service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Andres (Catanduanes)",
+    "service": "Rescue",
+    "name": "Catanduanes PDRRMO",
+    "numbers": [
+      "09207753052"
+    ],
+    "source": {
+      "url": "https://gocatanduanes.com/askhelp/",
+      "label": "Catanduanes emergency services directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Fernando (Camarines Sur)",
+    "service": "Crime",
+    "name": "San Fernando Municipal Police Station",
+    "numbers": [
+      "09985985982"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Fernando (Camarines Sur)",
+    "service": "Power & Utilities",
+    "name": "CASURECO I (Electric Cooperative Hotline)",
+    "numbers": [
+      "09293782074",
+      "09637016688"
+    ],
+    "source": {
+      "url": "https://www.casureco1.com/a-brief-profile/",
+      "label": "CASURECO I cooperative service directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Fernando (Masbate)",
+    "service": "Crime",
+    "name": "San Fernando Municipal Police Station",
+    "numbers": [
+      "09985986051"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Fernando (Masbate)",
+    "service": "Power & Utilities",
+    "name": "TISELCO (Electric Cooperative Directory Contacts)",
+    "numbers": [
+      "09192807995",
+      "09985105823",
+      "09194892855"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Fernando (Masbate)",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "San Jacinto (Masbate)",
+    "service": "Crime",
+    "name": "San Jacinto Municipal Police Station",
+    "numbers": [
+      "09985986052"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Jacinto (Masbate)",
+    "service": "Power & Utilities",
+    "name": "TISELCO (Electric Cooperative Directory Contacts)",
+    "numbers": [
+      "09192807995",
+      "09985105823",
+      "09194892855"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Jacinto (Masbate)",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "San Jacinto (Masbate)",
+    "service": "Rescue",
+    "name": "San Jacinto MDRRMO",
+    "numbers": [
+      "09455778592"
+    ],
+    "source": {
+      "url": "https://sjmasbate.gov.ph/contact-us/",
+      "label": "San Jacinto municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Jose (Camarines Sur)",
+    "service": "Crime",
+    "name": "San Jose Municipal Police Station",
+    "numbers": [
+      "09985985996"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Jose (Camarines Sur)",
+    "service": "Power & Utilities",
+    "name": "CASURECO IV (Electric Cooperative Hotline)",
+    "numbers": [
+      "0548819394",
+      "09568120059",
+      "09291304019"
+    ],
+    "source": {
+      "url": "https://www.casureco4.com/aboutus",
+      "label": "CASURECO IV areas and hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Lorenzo Ruiz",
+    "service": "Crime",
+    "name": "San Lorenzo Ruiz Municipal Police Station",
+    "numbers": [
+      "09985985961"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Lorenzo Ruiz",
+    "service": "Fire",
+    "name": "Camarines Norte Provincial BFP Hotline",
+    "numbers": [
+      "09088812003",
+      "09171762709"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial fire directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Lorenzo Ruiz",
+    "service": "Power & Utilities",
+    "name": "CANORECO (Electric Cooperative Office)",
+    "numbers": [
+      "0545713796"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Lorenzo Ruiz",
+    "service": "Rescue",
+    "name": "Camarines Norte PDRRMO",
+    "numbers": [
+      "09985615388",
+      "09175839147"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Miguel (Catanduanes)",
+    "service": "Crime",
+    "name": "San Miguel Municipal Police Station",
+    "numbers": [
+      "09985986025"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Miguel (Catanduanes)",
+    "service": "Power & Utilities",
+    "name": "FICELCO (Consumer Complaints and Requests)",
+    "numbers": [
+      "09506791798"
+    ],
+    "source": {
+      "url": "https://ficelco.com/contact",
+      "label": "FICELCO complaints and service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Miguel (Catanduanes)",
+    "service": "Rescue",
+    "name": "Catanduanes PDRRMO",
+    "numbers": [
+      "09207753052"
+    ],
+    "source": {
+      "url": "https://gocatanduanes.com/askhelp/",
+      "label": "Catanduanes emergency services directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Pascual (Masbate)",
+    "service": "Crime",
+    "name": "San Pascual Municipal Police Station",
+    "numbers": [
+      "09985986053"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Pascual (Masbate)",
+    "service": "Power & Utilities",
+    "name": "NPC San Pascual Diesel Power Plant (Plant Contact)",
+    "numbers": [
+      "09690365928"
+    ],
+    "source": {
+      "url": "https://www.napocor.gov.ph/wp-content/uploads/Operations/NPC_Missionary_Electrification_Plan_2025-2029.pdf",
+      "label": "National Power Corporation San Pascual plant directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Pascual (Masbate)",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "San Vicente (Camarines Norte)",
+    "service": "Crime",
+    "name": "San Vicente Municipal Police Station",
+    "numbers": [
+      "09985985962"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Vicente (Camarines Norte)",
+    "service": "Fire",
+    "name": "Camarines Norte Provincial BFP Hotline",
+    "numbers": [
+      "09088812003",
+      "09171762709"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial fire directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Vicente (Camarines Norte)",
+    "service": "Power & Utilities",
+    "name": "CANORECO (Electric Cooperative Office)",
+    "numbers": [
+      "0545713796"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Vicente (Camarines Norte)",
+    "service": "Rescue",
+    "name": "Camarines Norte PDRRMO",
+    "numbers": [
+      "09985615388",
+      "09175839147"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Elena (Camarines Norte)",
+    "service": "Crime",
+    "name": "Santa Elena Municipal Police Station",
+    "numbers": [
+      "09985985963"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santa Elena (Camarines Norte)",
+    "service": "Fire",
+    "name": "Camarines Norte Provincial BFP Hotline",
+    "numbers": [
+      "09088812003",
+      "09171762709"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial fire directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Elena (Camarines Norte)",
+    "service": "Power & Utilities",
+    "name": "CANORECO (Electric Cooperative Office)",
+    "numbers": [
+      "0545713796"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Elena (Camarines Norte)",
+    "service": "Rescue",
+    "name": "Camarines Norte PDRRMO",
+    "numbers": [
+      "09985615388",
+      "09175839147"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Magdalena",
+    "service": "Crime",
+    "name": "Santa Magdalena Municipal Police Station",
+    "numbers": [
+      "09985986077"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santa Magdalena",
+    "service": "Power & Utilities",
+    "name": "SORECO I (Cooperative Directory Contact)",
+    "numbers": [
+      "09088926576"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Domingo (Albay)",
+    "service": "Crime",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Santo Domingo (Albay)",
+    "service": "Crime",
+    "name": "Santo Domingo Municipal Police Station",
+    "numbers": [
+      "09985985936"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santo Domingo (Albay)",
+    "service": "Fire",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Santo Domingo (Albay)",
+    "service": "Medical Emergency",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Santo Domingo (Albay)",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Domingo (Albay)",
+    "service": "Rescue",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Sipocot",
+    "service": "Crime",
+    "name": "Sipocot Municipal Police Station",
+    "numbers": [
+      "09985985975"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Sipocot",
+    "service": "Power & Utilities",
+    "name": "CASURECO I (Electric Cooperative Hotline)",
+    "numbers": [
+      "09293782074",
+      "09637016688"
+    ],
+    "source": {
+      "url": "https://www.casureco1.com/a-brief-profile/",
+      "label": "CASURECO I cooperative service directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Siruma",
+    "service": "Crime",
+    "name": "Siruma Municipal Police Station",
+    "numbers": [
+      "09985985998"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Siruma",
+    "service": "Power & Utilities",
+    "name": "CASURECO II (Electric Cooperative Office)",
+    "numbers": [
+      "0542052900"
+    ],
+    "source": {
+      "url": "https://casureco2.com.ph/public/index.php/contact_us",
+      "label": "CASURECO II office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sorsogon City",
+    "service": "Crime",
+    "name": "PNP Sorsogon City",
+    "numbers": [
+      "09985986061"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Sorsogon City",
+    "service": "Fire",
+    "name": "BFP Sorsogon City",
+    "numbers": [
+      "09094567636"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
+    "city": "Tabaco City",
+    "service": "Crime",
+    "name": "Tabaco PNP Station",
+    "numbers": [
+      "09985985930"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Tabaco City",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tabaco City",
+    "service": "Rescue",
+    "name": "CDRRMO Tabaco City",
+    "numbers": [
+      "09994758582",
+      "09397829833"
+    ],
+    "source": {
+      "url": "https://tabacocity.com.ph/cdrrmo-cdu/",
+      "label": "Tabaco City DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Talisay (Camarines Norte)",
+    "service": "Crime",
+    "name": "Talisay Municipal Police Station",
+    "numbers": [
+      "09985985964"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Talisay (Camarines Norte)",
+    "service": "Fire",
+    "name": "Camarines Norte Provincial BFP Hotline",
+    "numbers": [
+      "09088812003",
+      "09171762709"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial fire directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Talisay (Camarines Norte)",
+    "service": "Power & Utilities",
+    "name": "CANORECO (Electric Cooperative Office)",
+    "numbers": [
+      "0545713796"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Talisay (Camarines Norte)",
+    "service": "Rescue",
+    "name": "Camarines Norte PDRRMO",
+    "numbers": [
+      "09985615388",
+      "09175839147"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tigaon",
+    "service": "Crime",
+    "name": "Tigaon Municipal Police Station",
+    "numbers": [
+      "09985986001"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Tigaon",
+    "service": "Power & Utilities",
+    "name": "CASURECO IV (Electric Cooperative Hotline)",
+    "numbers": [
+      "0548819394",
+      "09568120059",
+      "09291304019"
+    ],
+    "source": {
+      "url": "https://www.casureco4.com/aboutus",
+      "label": "CASURECO IV areas and hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tinambac",
+    "service": "Crime",
+    "name": "Tinambac Municipal Police Station",
+    "numbers": [
+      "09468298885"
+    ],
+    "source": {
+      "url": "https://tinambac.gov.ph/contact-us/",
+      "label": "Tinambac municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tinambac",
+    "service": "Crime",
+    "name": "Tinambac Municipal Police Station",
+    "numbers": [
+      "09985986002"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Tinambac",
+    "service": "Fire",
+    "name": "Tinambac Fire Station",
+    "numbers": [
+      "09778105301"
+    ],
+    "source": {
+      "url": "https://tinambac.gov.ph/contact-us/",
+      "label": "Tinambac municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tinambac",
+    "service": "Medical Emergency",
+    "name": "Tinambac Municipal Hospital (Facility Contact)",
+    "numbers": [
+      "09095622599"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=42",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Tinambac",
+    "service": "Power & Utilities",
+    "name": "CASURECO II (Electric Cooperative Office)",
+    "numbers": [
+      "0542052900"
+    ],
+    "source": {
+      "url": "https://casureco2.com.ph/public/index.php/contact_us",
+      "label": "CASURECO II office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tiwi",
+    "service": "Crime",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Tiwi",
+    "service": "Crime",
+    "name": "Tiwi Municipal Police Station",
+    "numbers": [
+      "09985985932"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Tiwi",
+    "service": "Fire",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Tiwi",
+    "service": "Medical Emergency",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Tiwi",
+    "service": "Power & Utilities",
+    "name": "ALECO (Electric Cooperative Hotline)",
+    "numbers": [
+      "09086773393",
+      "09159953455"
+    ],
+    "source": {
+      "url": "https://web.alecoinc.com.ph/contacts.html",
+      "label": "ALECO emergency hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tiwi",
+    "service": "Rescue",
+    "name": "Albay APSEMO Emergency Assistance",
+    "numbers": [
+      "09475700332"
+    ],
+    "source": {
+      "url": "https://apsemo.com/wp-content/uploads/2025/04/9_ADVISORY-LENT-with-QR-Code.pdf",
+      "label": "Albay APSEMO emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-04-10"
+    }
+  },
+  {
+    "city": "Uson",
+    "service": "Crime",
+    "name": "Uson Municipal Police Station",
+    "numbers": [
+      "09985986054"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Uson",
+    "service": "Power & Utilities",
+    "name": "MASELCO (Electric Cooperative Office)",
+    "numbers": [
+      "0563330048"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Uson",
+    "service": "Rescue",
+    "name": "Masbate PDRRMO",
+    "numbers": [
+      "09541552638",
+      "09471746464"
+    ],
+    "source": {
+      "url": "https://www.linkedin.com/posts/energy-regulatory-commission-erc-philippines_save-these-numbers-to-keep-you-and-your-loved-activity-7391478096115384320-MueC",
+      "label": "Energy Regulatory Commission emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-04"
+    }
+  },
+  {
+    "city": "Viga",
+    "service": "Crime",
+    "name": "Viga Municipal Police Station",
+    "numbers": [
+      "09985986026"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Viga",
+    "service": "Medical Emergency",
+    "name": "Viga District Hospital (Facility Contact)",
+    "numbers": [
+      "09189672517"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/ABPP_093026.pdf#page=40",
+      "label": "PhilHealth September 2026 animal bite provider directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Viga",
+    "service": "Medical Emergency",
+    "name": "Viga District Hospital (Facility Contact)",
+    "numbers": [
+      "09512118584"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=42",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Viga",
+    "service": "Power & Utilities",
+    "name": "FICELCO (Consumer Complaints and Requests)",
+    "numbers": [
+      "09506791798"
+    ],
+    "source": {
+      "url": "https://ficelco.com/contact",
+      "label": "FICELCO complaints and service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Viga",
+    "service": "Power & Utilities",
+    "name": "FICELCO (Viga Service Center)",
+    "numbers": [
+      "09394925015"
+    ],
+    "source": {
+      "url": "https://ficelco.com/contact",
+      "label": "FICELCO complaints and service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Viga",
+    "service": "Rescue",
+    "name": "Catanduanes PDRRMO",
+    "numbers": [
+      "09207753052"
+    ],
+    "source": {
+      "url": "https://gocatanduanes.com/askhelp/",
+      "label": "Catanduanes emergency services directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Vinzons",
+    "service": "Crime",
+    "name": "Vinzons Municipal Police Station",
+    "numbers": [
+      "09985985965"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Vinzons",
+    "service": "Fire",
+    "name": "Camarines Norte Provincial BFP Hotline",
+    "numbers": [
+      "09088812003",
+      "09171762709"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial fire directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Vinzons",
+    "service": "Power & Utilities",
+    "name": "CANORECO (Electric Cooperative Office)",
+    "numbers": [
+      "0545713796"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
+      "label": "DOE electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Vinzons",
+    "service": "Rescue",
+    "name": "Camarines Norte PDRRMO",
+    "numbers": [
+      "09985615388",
+      "09175839147"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Virac",
+    "service": "Crime",
+    "name": "Virac Municipal Police Station",
+    "numbers": [
+      "09985986027"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Virac",
+    "service": "Power & Utilities",
+    "name": "FICELCO (Consumer Complaints and Requests)",
+    "numbers": [
+      "09506791798"
+    ],
+    "source": {
+      "url": "https://ficelco.com/contact",
+      "label": "FICELCO complaints and service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Virac",
+    "service": "Rescue",
+    "name": "Catanduanes PDRRMO",
+    "numbers": [
+      "09207753052"
+    ],
+    "source": {
+      "url": "https://gocatanduanes.com/askhelp/",
+      "label": "Catanduanes emergency services directory",
+      "checkedOn": "2026-12-12"
+    }
+  }
+]

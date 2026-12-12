@@ -116,6 +116,7 @@ if (onlineReview) {
     ["Cagayan Valley", "./cagayan-valley-reviewed-sources.json"],
     ["Cordillera Administrative Region (CAR)", "./cordillera-reviewed-sources.json"],
     ["MIMAROPA", "./mimaropa-reviewed-sources.json"],
+    ["Bicol Region", "./bicol-reviewed-sources.json"],
   ];
   const citywideRoadsideRegions = new Set(["National Capital Region (NCR)", "CALABARZON"]);
   for (const [region, path] of reviews) {
