@@ -6,22 +6,26 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import launcher from "./icon.png";
 import { Icon } from "./icons";
+import { sitePath, translator, type Language } from "./language";
 
 const pages = [
-  ["/", "Home"],
-  ["/how-it-works", "How it works"],
-  ["/hotline-sources", "Hotline Sources"],
-  ["/updates", "Updates"],
+  ["/", "Home", "Home"],
+  ["/how-it-works", "How it works", "Paano gamitin"],
+  ["/hotline-sources", "Hotline Sources", "Mga Hotline"],
+  ["/updates", "Updates", "Mga update"],
 ] as const;
 
-function Brand({ onClick }: { onClick?: () => void }) {
-  return <Link href="/" className="brand" onClick={onClick}><Image src={launcher} alt="" width={36} height={36} unoptimized />RescueNet</Link>;
+function Brand({ language, onClick }: { language: Language; onClick?: () => void }) {
+  return <Link href={sitePath(language, "/")} className="brand" onClick={onClick}><Image src={launcher} alt="" width={36} height={36} unoptimized />RescueNet</Link>;
 }
 
-export function Header() {
+export function Header({ language }: { language: Language }) {
+  const t = translator(language);
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const header = useRef<HTMLElement>(null);
+  const menuButton = useRef<HTMLButtonElement>(null);
+  const pagePath = language === "fil" ? pathname.slice("/fil".length) || "/" : pathname;
 
   useEffect(() => {
     const element = header.current;
@@ -43,29 +47,45 @@ export function Header() {
   const closeMenu = () => setOpen(false);
 
   return (
-    <header className="site-header" ref={header}>
+    <header className="site-header" ref={header} onKeyDown={(event) => {
+      if (event.key === "Escape" && open) {
+        closeMenu();
+        menuButton.current?.focus();
+      }
+    }}>
       <div className="container header-inner">
-        <Brand onClick={closeMenu} />
-        <button type="button" className="menu-button" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="main-navigation" onClick={() => setOpen(!open)}>
-          <Icon name={open ? "close" : "menu"} />
-        </button>
-        <nav id="main-navigation" aria-label="Main navigation" className={open ? "nav open" : "nav"}>
-          {pages.map(([href, label]) => <Link key={href} href={href} aria-current={pathname === href ? "page" : undefined} onClick={closeMenu}>{label}</Link>)}
-          <Link href="/download" className="button button-primary nav-download" aria-current={pathname === "/download" ? "page" : undefined} onClick={closeMenu}><Icon name="download" size={17} /> Download</Link>
+        <Brand language={language} onClick={closeMenu} />
+        <div className="header-actions">
+          <nav className="language-switch" aria-label={t("Website language", "Wika ng website")}>
+            {(["en", "fil"] as const).map((option) => (
+              <Link key={option} href={sitePath(option, pagePath)} hrefLang={option} lang={option} prefetch={false}
+                aria-label={option === "en" ? "English" : "Filipino"} aria-current={option === language ? "true" : undefined}>
+                {option === "en" ? "EN" : "FIL"}
+              </Link>
+            ))}
+          </nav>
+          <button ref={menuButton} type="button" className="menu-button" aria-label={open ? t("Close menu", "Isara ang menu") : t("Open menu", "Buksan ang menu")} aria-expanded={open} aria-controls="main-navigation" onClick={() => setOpen(!open)}>
+            <Icon name={open ? "close" : "menu"} />
+          </button>
+        </div>
+        <nav id="main-navigation" aria-label={t("Main navigation", "Pangunahing menu")} className={open ? "nav open" : "nav"}>
+          {pages.map(([href, english, filipino]) => <Link key={href} href={sitePath(language, href)} aria-current={pagePath === href ? "page" : undefined} onClick={closeMenu}>{t(english, filipino)}</Link>)}
+          <Link href={sitePath(language, "/download")} className="button button-primary nav-download" aria-current={pagePath === "/download" ? "page" : undefined} onClick={closeMenu}><Icon name="download" size={17} /> Download</Link>
         </nav>
       </div>
     </header>
   );
 }
 
-export function Footer() {
+export function Footer({ language }: { language: Language }) {
+  const t = translator(language);
   return (
     <footer className="site-footer">
       <div className="container footer-inner">
-        <div><Brand /><p>Independent emergency reference for Luzon, Philippines.</p></div>
-        <nav aria-label="Footer navigation">
-          {pages.slice(1).map(([href, label]) => <Link key={href} href={href}>{label}</Link>)}
-          <Link href="/download">Download</Link>
+        <div><Brand language={language} /><p>{t("Independent emergency reference for Luzon, Philippines.", "Independent na gabay sa emergency sa Luzon, Pilipinas.")}</p></div>
+        <nav aria-label={t("Footer navigation", "Menu sa ibaba")}>
+          {pages.slice(1).map(([href, english, filipino]) => <Link key={href} href={sitePath(language, href)}>{t(english, filipino)}</Link>)}
+          <Link href={sitePath(language, "/download")}>Download</Link>
         </nav>
       </div>
     </footer>

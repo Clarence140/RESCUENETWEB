@@ -1,14 +1,14 @@
 import Link from "next/link";
 import { Icon } from "./icons";
-import type { IconName } from "./icons";
+import { sitePath, translator, type Language } from "./language";
 
-export const steps: { icon: IconName; title: string; text: string }[] = [
-  { icon: "pin", title: "Choose your location", text: "Pick an area manually or refresh your location for a suggestion. Confirm your district when prompted." },
-  { icon: "list", title: "Select a service", text: "Choose the kind of help you need, such as fire, rescue, or medical emergency." },
-  { icon: "phone", title: "Review the contact", text: "Check the number and service coverage before opening your phone app to place the call." },
-];
-
-export function Steps() {
+export function Steps({ language }: { language: Language }) {
+  const t = translator(language);
+  const steps = [
+    { icon: "pin", title: t("Choose your location", "Piliin ang lugar mo"), text: t("Pick an area manually or refresh your location for a suggestion. Confirm your district when prompted.", "Pumili ng lugar o i-refresh ang lokasyon para makakuha ng mungkahi. Kumpirmahin ang distrito kung hihingin ito.") },
+    { icon: "list", title: t("Select a service", "Pumili ng serbisyo"), text: t("Choose the kind of help you need, such as fire, rescue, or medical emergency.", "Piliin ang tulong na kailangan mo, gaya ng sunog, rescue, o medical emergency.") },
+    { icon: "phone", title: t("Review the contact", "Tingnan ang contact"), text: t("Check the number and service coverage before opening your phone app to place the call.", "Tingnan ang numero at ang sakop ng serbisyo bago tumawag.") },
+  ] as const;
   return (
     <ol className="step-grid">
       {steps.map(({ icon, title, text }, index) => (
@@ -21,12 +21,13 @@ export function Steps() {
   );
 }
 
-export function EmergencyStrip() {
+export function EmergencyStrip({ language }: { language: Language }) {
+  const t = translator(language);
   return (
-    <aside className="emergency-strip" aria-label="Immediate emergencies">
+    <aside className="emergency-strip" aria-label={t("Immediate emergencies", "Agarang tulong")}>
       <span className="icon-box"><Icon name="phone" /></span>
-      <div><strong>Looking for a local responder?</strong><p>Check the service and location before using a listed number.</p></div>
-      <Link className="emergency-call" href="/hotline-sources">Find local hotlines <Icon name="arrow" size={17} /></Link>
+      <div><strong>{t("Looking for a local responder?", "Kailangan mo ba ng tulong sa lugar mo?")}</strong><p>{t("Check the service and location before using a listed number.", "Tingnan muna ang serbisyo at lugar na sakop bago tumawag.")}</p></div>
+      <Link className="emergency-call" href={sitePath(language, "/hotline-sources")}>{t("Find local hotlines", "Maghanap ng lokal na hotline")} <Icon name="arrow" size={17} /></Link>
     </aside>
   );
 }
@@ -35,6 +36,6 @@ export function PageHeading({ title, description }: { title: string; description
   return <div className="page-heading"><h1>{title}</h1><p>{description}</p></div>;
 }
 
-export function SourcesLink() {
-  return <Link href="/hotline-sources" className="text-link">Explore Hotline Sources <Icon name="arrow" size={17} /></Link>;
+export function SourcesLink({ language }: { language: Language }) {
+  return <Link href={sitePath(language, "/hotline-sources")} className="text-link">{translator(language)("Explore Hotline Sources", "Tingnan ang mga hotline")} <Icon name="arrow" size={17} /></Link>;
 }
