@@ -2331,6 +2331,19 @@
   },
   {
     "city": "Kalayaan (Palawan)",
+    "service": "Power & Utilities",
+    "name": "NPC Kalayaan Diesel Power Plant (Plant Contact)",
+    "numbers": [
+      "09081818799"
+    ],
+    "source": {
+      "url": "https://www.napocor.gov.ph/wp-content/uploads/Operations/NPC_Missionary_Electrification_Plan_2025-2029.pdf#page=153",
+      "label": "National Power Corporation Kalayaan plant directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Kalayaan (Palawan)",
     "service": "Rescue",
     "name": "Kalayaan MDRRMO",
     "numbers": [

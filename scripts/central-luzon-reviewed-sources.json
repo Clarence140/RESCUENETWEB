@@ -234,6 +234,20 @@
   },
   {
     "city": "Angeles City",
+    "service": "Crime",
+    "name": "Angeles City Police Office (Tactical Operations Center)",
+    "numbers": [
+      "09083770144"
+    ],
+    "source": {
+      "url": "https://homes.ph/news/stay-safe-kabalen-complete-list-of-pampanga-emergency-hotlines-you-must-save-now",
+      "label": "Pampanga emergency directory (provincial list republished)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-03"
+    }
+  },
+  {
+    "city": "Angeles City",
     "service": "Fire",
     "name": "Angeles City Central Fire Station",
     "numbers": [
@@ -574,6 +588,34 @@
   },
   {
     "city": "Balanga City",
+    "service": "Crime",
+    "name": "City Peace and Order Office",
+    "numbers": [
+      "0472374477",
+      "09199117117",
+      "09178117117"
+    ],
+    "source": {
+      "url": "https://www.balanga.com.ph/hotlines",
+      "label": "Balanga local emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Balanga City",
+    "service": "Crime",
+    "name": "PNP Balanga City Station",
+    "numbers": [
+      "09391186294"
+    ],
+    "source": {
+      "url": "https://www.balanga.com.ph/hotlines",
+      "label": "Balanga local emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Balanga City",
     "service": "Fire",
     "name": "BFP Balanga Fire Station",
     "numbers": [
@@ -583,6 +625,34 @@
       "url": "https://region3.bfp.gov.ph/contact-us/",
       "label": "Bureau of Fire Protection Region III station directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Balanga City",
+    "service": "Medical Emergency",
+    "name": "City Health Office",
+    "numbers": [
+      "0472372711"
+    ],
+    "source": {
+      "url": "https://www.balanga.com.ph/hotlines",
+      "label": "Balanga City Health Office directory",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Balanga City",
+    "service": "Medical Emergency",
+    "name": "HEMS Medics",
+    "numbers": [
+      "09219589798",
+      "09956338748"
+    ],
+    "source": {
+      "url": "https://www.balanga.com.ph/hotlines",
+      "label": "Balanga local emergency directory",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -637,6 +707,32 @@
       "url": "https://region3.bfp.gov.ph/contact-us/",
       "label": "Bureau of Fire Protection Region III station directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Baler",
+    "service": "Power & Utilities",
+    "name": "AURELCO (Baler Service Center)",
+    "numbers": [
+      "09218691859"
+    ],
+    "source": {
+      "url": "https://www.aurelcomain.com/",
+      "label": "Aurora Electric Cooperative service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baler",
+    "service": "Power & Utilities",
+    "name": "AURELCO (Main Office)",
+    "numbers": [
+      "09999772735"
+    ],
+    "source": {
+      "url": "https://www.aurelcomain.com/",
+      "label": "Aurora Electric Cooperative main office directory",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -1164,6 +1260,21 @@
   },
   {
     "city": "Cabanatuan City",
+    "service": "Crime",
+    "name": "Cabanatuan City Police Station",
+    "numbers": [
+      "0444631111",
+      "09206112000",
+      "09355222227"
+    ],
+    "source": {
+      "url": "https://bettercabanatuan.org/hotlines",
+      "label": "Cabanatuan local emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cabanatuan City",
     "service": "Fire",
     "name": "Cabanatuan City Fire Station",
     "numbers": [
@@ -1174,6 +1285,36 @@
       "url": "https://region3.bfp.gov.ph/contact-us/",
       "label": "Bureau of Fire Protection Region III station directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cabanatuan City",
+    "service": "Medical Emergency",
+    "name": "MV Gallego Cabanatuan City General Hospital",
+    "numbers": [
+      "0449589774",
+      "09190899880"
+    ],
+    "source": {
+      "url": "https://bettercabanatuan.org/hotlines",
+      "label": "Cabanatuan local hospital directory",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Cabanatuan City",
+    "service": "Rescue",
+    "name": "Cabanatuan CDRRMO Rescue Team",
+    "numbers": [
+      "0449400161",
+      "09088811010",
+      "09178511320"
+    ],
+    "source": {
+      "url": "https://bettercabanatuan.org/hotlines",
+      "label": "Cabanatuan local emergency directory",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -1215,6 +1356,20 @@
       "url": "https://zameco2.com/",
       "label": "ZAMECO II cooperative contact",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cabiao",
+    "service": "Crime",
+    "name": "Cabiao Municipal Police Station",
+    "numbers": [
+      "09985985433"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
     }
   },
   {
@@ -1636,6 +1791,34 @@
   },
   {
     "city": "Casiguran",
+    "service": "Power & Utilities",
+    "name": "AURELCO (Casiguran Service Center)",
+    "numbers": [
+      "09618622590",
+      "09543557849",
+      "09536432428"
+    ],
+    "source": {
+      "url": "https://www.aurelcomain.com/",
+      "label": "Aurora Electric Cooperative service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Casiguran",
+    "service": "Power & Utilities",
+    "name": "AURELCO (Main Office)",
+    "numbers": [
+      "09999772735"
+    ],
+    "source": {
+      "url": "https://www.aurelcomain.com/",
+      "label": "Aurora Electric Cooperative main office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Casiguran",
     "service": "Rescue",
     "name": "Casiguran MDRRMO",
     "numbers": [
@@ -1775,6 +1958,20 @@
   },
   {
     "city": "Cuyapo",
+    "service": "Crime",
+    "name": "Cuyapo Municipal Police Station",
+    "numbers": [
+      "09985985406"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Cuyapo",
     "service": "Fire",
     "name": "Cuyapo Fire Station",
     "numbers": [
@@ -1814,6 +2011,19 @@
     }
   },
   {
+    "city": "Dilasag",
+    "service": "Power & Utilities",
+    "name": "AURELCO (Main Office)",
+    "numbers": [
+      "09999772735"
+    ],
+    "source": {
+      "url": "https://www.aurelcomain.com/",
+      "label": "Aurora Electric Cooperative main office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
     "city": "Dinalungan",
     "service": "Crime",
     "name": "Dinalungan Municipal Police Station",
@@ -1838,6 +2048,19 @@
       "url": "https://region3.bfp.gov.ph/contact-us/",
       "label": "Bureau of Fire Protection Region III station directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dinalungan",
+    "service": "Power & Utilities",
+    "name": "AURELCO (Main Office)",
+    "numbers": [
+      "09999772735"
+    ],
+    "source": {
+      "url": "https://www.aurelcomain.com/",
+      "label": "Aurora Electric Cooperative main office directory",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -1935,6 +2158,32 @@
   },
   {
     "city": "Dingalan",
+    "service": "Power & Utilities",
+    "name": "AURELCO (Dingalan Service Center)",
+    "numbers": [
+      "09498691859"
+    ],
+    "source": {
+      "url": "https://www.aurelcomain.com/",
+      "label": "Aurora Electric Cooperative service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dingalan",
+    "service": "Power & Utilities",
+    "name": "AURELCO (Main Office)",
+    "numbers": [
+      "09999772735"
+    ],
+    "source": {
+      "url": "https://www.aurelcomain.com/",
+      "label": "Aurora Electric Cooperative main office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dingalan",
     "service": "Rescue",
     "name": "Dingalan MDRRMO",
     "numbers": [
@@ -1971,6 +2220,32 @@
       "url": "https://region3.bfp.gov.ph/contact-us/",
       "label": "Bureau of Fire Protection Region III station directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Dipaculao",
+    "service": "Power & Utilities",
+    "name": "AURELCO (Dipaculao Service Center)",
+    "numbers": [
+      "09999772732"
+    ],
+    "source": {
+      "url": "https://www.aurelcomain.com/",
+      "label": "Aurora Electric Cooperative service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dipaculao",
+    "service": "Power & Utilities",
+    "name": "AURELCO (Main Office)",
+    "numbers": [
+      "09999772735"
+    ],
+    "source": {
+      "url": "https://www.aurelcomain.com/",
+      "label": "Aurora Electric Cooperative main office directory",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -2099,6 +2374,19 @@
   },
   {
     "city": "Gapan City",
+    "service": "Crime",
+    "name": "Gapan City Police Station",
+    "numbers": [
+      "09052913329"
+    ],
+    "source": {
+      "url": "https://www.gapancity.com/",
+      "label": "Gapan City emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gapan City",
     "service": "Fire",
     "name": "Gapan City Fire Station",
     "numbers": [
@@ -2108,6 +2396,20 @@
       "url": "https://region3.bfp.gov.ph/contact-us/",
       "label": "Bureau of Fire Protection Region III station directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Gapan City",
+    "service": "Rescue",
+    "name": "Gapan City Emergency Response Team / CDRRMO",
+    "numbers": [
+      "09953425133",
+      "09682571512"
+    ],
+    "source": {
+      "url": "https://www.gapancity.com/",
+      "label": "Gapan City emergency directory",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -2840,6 +3142,20 @@
   },
   {
     "city": "Lupao",
+    "service": "Crime",
+    "name": "Lupao Municipal Police Station",
+    "numbers": [
+      "09065505374"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Lupao",
     "service": "Fire",
     "name": "Lupao Fire Station",
     "numbers": [
@@ -3044,6 +3360,32 @@
     }
   },
   {
+    "city": "Maria Aurora",
+    "service": "Power & Utilities",
+    "name": "AURELCO (Main Office)",
+    "numbers": [
+      "09999772735"
+    ],
+    "source": {
+      "url": "https://www.aurelcomain.com/",
+      "label": "Aurora Electric Cooperative main office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Maria Aurora",
+    "service": "Power & Utilities",
+    "name": "AURELCO (Maria Aurora Service Center)",
+    "numbers": [
+      "09999772731"
+    ],
+    "source": {
+      "url": "https://www.aurelcomain.com/",
+      "label": "Aurora Electric Cooperative service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
     "city": "Marilao",
     "service": "Crime",
     "name": "Marilao Municipal Police Station",
@@ -3205,6 +3547,19 @@
       "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
       "label": "DILG Pampanga emergency hotline directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Masinloc",
+    "service": "Crime",
+    "name": "Masinloc Municipal Police Station",
+    "numbers": [
+      "09088697905"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025",
+      "label": "May 2025 PNP station directory (mirror)",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -3704,6 +4059,20 @@
       "url": "https://bulacan.gov.ph/contact-us/",
       "label": "Bulacan Provincial Engineer’s Office directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Olongapo City",
+    "service": "Crime",
+    "name": "Olongapo City Police Tactical Operations Center",
+    "numbers": [
+      "0472224782",
+      "09985985546"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025",
+      "label": "May 2025 PNP operations center directory (mirror)",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -5251,6 +5620,33 @@
     }
   },
   {
+    "city": "San Luis",
+    "service": "Power & Utilities",
+    "name": "AURELCO (Main Office)",
+    "numbers": [
+      "09999772735"
+    ],
+    "source": {
+      "url": "https://www.aurelcomain.com/",
+      "label": "Aurora Electric Cooperative main office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Luis",
+    "service": "Power & Utilities",
+    "name": "AURELCO (San Luis Service Center)",
+    "numbers": [
+      "09209526544",
+      "09216810199"
+    ],
+    "source": {
+      "url": "https://www.aurelcomain.com/",
+      "label": "Aurora Electric Cooperative service center directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
     "city": "San Luis (Pampanga)",
     "service": "Crime",
     "name": "San Luis Municipal Police Station",
@@ -5849,6 +6245,20 @@
   },
   {
     "city": "Santa Rosa (Nueva Ecija)",
+    "service": "Crime",
+    "name": "Santa Rosa Municipal Police Station",
+    "numbers": [
+      "09985985432"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santa Rosa (Nueva Ecija)",
     "service": "Fire",
     "name": "Santa Rosa Fire Station",
     "numbers": [
@@ -5996,6 +6406,20 @@
       "url": "https://www.kapekulitan.region3.dilg.gov.ph/sikap-barangay-hub/emergency-hotlines",
       "label": "DILG Pampanga emergency hotline directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Science City of Muñoz",
+    "service": "Crime",
+    "name": "PNP Muñoz Station",
+    "numbers": [
+      "09985985417"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
     }
   },
   {
@@ -6148,6 +6572,19 @@
       "url": "https://region3.bfp.gov.ph/contact-us/",
       "label": "Bureau of Fire Protection Region III station directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tarlac City",
+    "service": "Crime",
+    "name": "Tarlac City Police Station",
+    "numbers": [
+      "09298145791"
+    ],
+    "source": {
+      "url": "https://tsu.edu.ph/contact-us/emergency-contact-numbers/",
+      "label": "Tarlac State University emergency directory",
+      "checkedOn": "2026-12-12"
     }
   },
   {

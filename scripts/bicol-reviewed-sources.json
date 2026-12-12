@@ -390,6 +390,34 @@
     }
   },
   {
+    "city": "Barcelona",
+    "service": "Rescue",
+    "name": "Barcelona Municipal Emergency Hotline",
+    "numbers": [
+      "09985623136"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University municipal emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
+    "city": "Barcelona",
+    "service": "Rescue",
+    "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+    "numbers": [
+      "09209604349"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University provincial dispatch advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
     "city": "Basud",
     "service": "Crime",
     "name": "Basud Municipal Police Station",
@@ -497,6 +525,19 @@
       "label": "June 2025 police contact directory (mirror)",
       "checkedOn": "2026-12-12",
       "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bato (Catanduanes)",
+    "service": "Fire",
+    "name": "Bato Fire Station",
+    "numbers": [
+      "09468684696"
+    ],
+    "source": {
+      "url": "https://batocatanduanes.gov.ph/contact-us/emergency-hotlines/",
+      "label": "Bato municipal emergency hotline directory",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -720,6 +761,34 @@
     }
   },
   {
+    "city": "Bulan",
+    "service": "Rescue",
+    "name": "Bulan Municipal Emergency Hotline",
+    "numbers": [
+      "09985390485"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University municipal emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
+    "city": "Bulan",
+    "service": "Rescue",
+    "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+    "numbers": [
+      "09209604349"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University provincial dispatch advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
     "city": "Bulusan",
     "service": "Crime",
     "name": "Bulusan Municipal Police Station",
@@ -744,6 +813,34 @@
       "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
       "label": "DOE electric cooperative directory",
       "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bulusan",
+    "service": "Rescue",
+    "name": "Bulusan Municipal Emergency Hotline",
+    "numbers": [
+      "09985560863"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University municipal emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
+    "city": "Bulusan",
+    "service": "Rescue",
+    "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+    "numbers": [
+      "09209604349"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University provincial dispatch advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
     }
   },
   {
@@ -1119,6 +1216,34 @@
     }
   },
   {
+    "city": "Casiguran (Sorsogon)",
+    "service": "Rescue",
+    "name": "Casiguran Municipal Emergency Hotline",
+    "numbers": [
+      "09985535802"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University municipal emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
+    "city": "Casiguran (Sorsogon)",
+    "service": "Rescue",
+    "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+    "numbers": [
+      "09209604349"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University provincial dispatch advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
     "city": "Castilla",
     "service": "Crime",
     "name": "Castilla Municipal Police Station",
@@ -1145,6 +1270,34 @@
       "checkedOn": "2026-12-12",
       "publishedOn": "2026-09-30",
       "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Castilla",
+    "service": "Rescue",
+    "name": "Castilla Municipal Emergency Hotline",
+    "numbers": [
+      "09985205452"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University municipal emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
+    "city": "Castilla",
+    "service": "Rescue",
+    "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+    "numbers": [
+      "09209604349"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University provincial dispatch advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
     }
   },
   {
@@ -1556,6 +1709,34 @@
     }
   },
   {
+    "city": "Donsol",
+    "service": "Rescue",
+    "name": "Donsol Municipal Emergency Hotline",
+    "numbers": [
+      "09989950870"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University municipal emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
+    "city": "Donsol",
+    "service": "Rescue",
+    "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+    "numbers": [
+      "09209604349"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University provincial dispatch advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
     "city": "Esperanza (Masbate)",
     "service": "Crime",
     "name": "Esperanza Municipal Police Station",
@@ -1766,6 +1947,34 @@
     }
   },
   {
+    "city": "Gubat",
+    "service": "Rescue",
+    "name": "Gubat Municipal Emergency Hotline",
+    "numbers": [
+      "09989573825"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University municipal emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
+    "city": "Gubat",
+    "service": "Rescue",
+    "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+    "numbers": [
+      "09209604349"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University provincial dispatch advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
     "city": "Guinobatan",
     "service": "Crime",
     "name": "Albay APSEMO Emergency Assistance",
@@ -1917,6 +2126,34 @@
       "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
       "label": "DOE electric cooperative directory",
       "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Irosin",
+    "service": "Rescue",
+    "name": "Irosin Municipal Emergency Hotline",
+    "numbers": [
+      "09989705574"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University municipal emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
+    "city": "Irosin",
+    "service": "Rescue",
+    "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+    "numbers": [
+      "09209604349"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University provincial dispatch advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
     }
   },
   {
@@ -2097,6 +2334,34 @@
       "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
       "label": "DOE electric cooperative directory",
       "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Juban",
+    "service": "Rescue",
+    "name": "Juban Municipal Emergency Hotline",
+    "numbers": [
+      "09989705572"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University municipal emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
+    "city": "Juban",
+    "service": "Rescue",
+    "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+    "numbers": [
+      "09209604349"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University provincial dispatch advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
     }
   },
   {
@@ -2461,6 +2726,34 @@
       "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
       "label": "DOE electric cooperative directory",
       "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Magallanes (Sorsogon)",
+    "service": "Rescue",
+    "name": "Magallanes Municipal Emergency Hotline",
+    "numbers": [
+      "09484687942"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University municipal emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
+    "city": "Magallanes (Sorsogon)",
+    "service": "Rescue",
+    "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+    "numbers": [
+      "09209604349"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University provincial dispatch advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
     }
   },
   {
@@ -2862,6 +3155,34 @@
       "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf",
       "label": "DOE electric cooperative directory",
       "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Matnog",
+    "service": "Rescue",
+    "name": "Matnog Municipal Emergency Hotline",
+    "numbers": [
+      "09985457781"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University municipal emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
+    "city": "Matnog",
+    "service": "Rescue",
+    "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+    "numbers": [
+      "09209604349"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University provincial dispatch advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
     }
   },
   {
@@ -3685,6 +4006,20 @@
     }
   },
   {
+    "city": "Pilar (Sorsogon)",
+    "service": "Rescue",
+    "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+    "numbers": [
+      "09209604349"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University provincial dispatch advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
     "city": "Pili",
     "service": "Crime",
     "name": "Pili Municipal Police Station",
@@ -4020,6 +4355,34 @@
       "checkedOn": "2026-12-12",
       "publishedOn": "2026-09-30",
       "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Prieto Diaz",
+    "service": "Rescue",
+    "name": "Prieto Diaz Municipal Emergency Hotline",
+    "numbers": [
+      "09989548336"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University municipal emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
+    "city": "Prieto Diaz",
+    "service": "Rescue",
+    "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+    "numbers": [
+      "09209604349"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University provincial dispatch advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
     }
   },
   {
@@ -4705,6 +5068,20 @@
     }
   },
   {
+    "city": "Santa Magdalena",
+    "service": "Rescue",
+    "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+    "numbers": [
+      "09209604349"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University provincial dispatch advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
     "city": "Santo Domingo (Albay)",
     "service": "Crime",
     "name": "Albay APSEMO Emergency Assistance",
@@ -4901,6 +5278,20 @@
     }
   },
   {
+    "city": "Sorsogon City",
+    "service": "Rescue",
+    "name": "Sorsogon City CDRRMO (Sorsogon 911)",
+    "numbers": [
+      "09171354376"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
     "city": "Tabaco City",
     "service": "Crime",
     "name": "Tabaco PNP Station",
@@ -4912,6 +5303,20 @@
       "label": "June 2025 police contact directory (mirror)",
       "checkedOn": "2026-12-12",
       "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Tabaco City",
+    "service": "Fire",
+    "name": "Tabaco BFP Station",
+    "numbers": [
+      "09158375720",
+      "09399151789"
+    ],
+    "source": {
+      "url": "https://tabacocity.com.ph/emergency-hotlines/",
+      "label": "Tabaco City emergency directory",
+      "checkedOn": "2026-12-12"
     }
   },
   {

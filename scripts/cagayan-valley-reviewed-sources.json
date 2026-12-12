@@ -651,6 +651,19 @@
   },
   {
     "city": "Aparri",
+    "service": "Fire",
+    "name": "Aparri Fire Station",
+    "numbers": [
+      "09164910946"
+    ],
+    "source": {
+      "url": "https://betteraparri.org/",
+      "label": "Aparri local emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aparri",
     "service": "Medical Emergency",
     "name": "Aparri Provincial Hospital (Facility Contact)",
     "numbers": [
@@ -1697,6 +1710,19 @@
   },
   {
     "city": "Calayan",
+    "service": "Power & Utilities",
+    "name": "NPC Calayan Diesel Power Plant (Plant Contact)",
+    "numbers": [
+      "09082621727"
+    ],
+    "source": {
+      "url": "https://www.napocor.gov.ph/wp-content/uploads/Operations/NPC_Missionary_Electrification_Plan_2025-2029.pdf#page=115",
+      "label": "National Power Corporation Calayan plant directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Calayan",
     "service": "Rescue",
     "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
     "numbers": [
@@ -2293,6 +2319,21 @@
       "checkedOn": "2026-12-12",
       "publishedOn": "2026-09-30",
       "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Dinapigue",
+    "service": "Power & Utilities",
+    "name": "AURELCO (Casiguran Office)",
+    "numbers": [
+      "09618622590",
+      "09543557849",
+      "09536432428"
+    ],
+    "source": {
+      "url": "https://www.aurelcomain.com/",
+      "label": "Aurora Electric Cooperative DICADI office directory",
+      "checkedOn": "2026-12-12"
     }
   },
   {

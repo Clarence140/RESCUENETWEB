@@ -11,7 +11,7 @@ Open the local URL printed by Next.js. To test the production build, run `npm ru
 
 ## Hotline data
 
-The location filters and online directory were generated from RescueNet Mobile commit `845ed1d1d344d0d2278d714edb414eb2af3aa327`. The directory includes local, provincial, and regional entries whose displayed numbers matched a reachable public citation in the mobile project’s 2025–2026 source review. It excludes national fallback listings and short codes. Each source shows its date when documented and the date its link was checked. Areas, services, and alternate numbers without a matching public citation are omitted from the results.
+The online preview was generated from RescueNet Mobile commit `845ed1d1d344d0d2278d714edb414eb2af3aa327` plus the December 12, 2026 registry corrections documented in the mobile project's `reports/hotlines/LUZON-DIRECTORY-FOLLOW-UP.md`. See the [Luzon follow-up](docs/luzon-directory-follow-up.md) for the current counts and remaining issues. The directory includes local, provincial, and regional entries whose displayed numbers match reachable public citations. It excludes national fallback listings and short codes. Each source shows its date when documented and the date its link was checked. Areas, services, and alternate numbers without a matching public citation are omitted from the results.
 
 To refresh the online directory, use a fresh private cache outside the website’s public directories. Python with `pdfplumber` is needed for the optional PhilHealth roster check.
 

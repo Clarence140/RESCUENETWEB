@@ -183,6 +183,48 @@ if (onlineReview) {
   }
   if (unmatched.size) throw new Error(`Reviewed numbers missing from the mobile runtime:\n${[...unmatched].join("\n")}`);
   console.log(`Matched ${records.length} of ${eligible.size} eligible runtime cards across ${covered.size} location routes.`);
+
+  const contactKey = ({ region, province, locality, district, service, name }) =>
+    JSON.stringify([region, province, locality, district, service, name]);
+  const recordIndexes = new Map(records.map((record, index) => [contactKey(record), index]));
+  const localDistricts = new Set(runtimeLocations.map(({ city, district }) => JSON.stringify([city, district])));
+  const supportedServices = new Set(["Crime", "Fire", "Medical Emergency", "Power & Utilities", "Rescue", "Roadside"]);
+  const websiteKeys = new Set();
+  for (const { locations, ...contact } of readJson(new URL("./website-reviewed-contacts.json", import.meta.url))) {
+    const { name, service, numbers, sources } = contact;
+    const citedNumbers = new Set(sources.flatMap((source) => source.numbers));
+    if (!name?.trim() || !publicName(name) || nationalFallback.test(name) || !supportedServices.has(service) ||
+        !numbers.length || new Set(numbers).size !== numbers.length || citedNumbers.size !== numbers.length ||
+        !numbers.every((number) => isLocalNumber(number) && citedNumbers.has(number)) || !locations.length) {
+      throw new Error(`Invalid website contact: ${name}`);
+    }
+    for (const { url, label, checkedOn, publishedOn, numbers: sourceNumbers } of sources) {
+      const link = new URL(url);
+      if (link.protocol !== "https:" || link.username || link.password || !publicName(url) ||
+          !label?.trim() || !publicName(label) || !/^\d{4}-\d{2}-\d{2}$/.test(checkedOn) ||
+          (publishedOn && !/^202[56]-\d{2}-\d{2}$/.test(publishedOn)) || !sourceNumbers.length) {
+        throw new Error(`Invalid website source: ${name}`);
+      }
+    }
+    for (const { city, districts } of locations) {
+      const area = areaByCity.get(city);
+      if (!area || !districts.length || districts.some((district) => !publicName(district) || !localDistricts.has(JSON.stringify([city, district])))) {
+        throw new Error(`Invalid website contact location: ${city}, ${name}`);
+      }
+      for (const district of districts) {
+        const record = { ...area, district, ...contact };
+        const key = contactKey(record);
+        if (websiteKeys.has(key)) throw new Error(`Duplicate website contact: ${city}, ${district}, ${name}`);
+        websiteKeys.add(key);
+        const index = recordIndexes.get(key);
+        const id = index === undefined
+          ? createHash("sha256").update(`website:${key}`).digest("hex").slice(0, 20)
+          : records[index].id;
+        if (index === undefined) records.push({ ...record, id });
+        else records[index] = { ...record, id };
+      }
+    }
+  }
 }
 
 for (const [index, entry] of (approval?.entries ?? []).entries()) {

@@ -3998,6 +3998,28 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Manila",
+      "id": "977b5b4cb815116434f7",
+      "service": "Power & Utilities",
+      "district": "District 1",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
       "id": "85534ea57d1fa030f43d",
       "service": "Roadside",
       "district": "",
@@ -4141,6 +4163,28 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Manila",
+      "id": "d458862649e1cb30e133",
+      "service": "Power & Utilities",
+      "district": "District 2",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
       "id": "007ede8b47c7fd48c9c6",
       "service": "Fire",
       "district": "District 3",
@@ -4211,6 +4255,28 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Manila",
+      "id": "2910c8e922119a1a9243",
+      "service": "Power & Utilities",
+      "district": "District 3",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
       "id": "e6fab5fa2139c7fabbd1",
       "service": "Fire",
       "district": "District 4",
@@ -4273,6 +4339,28 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8523-4641"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "3cafb34ce71dd327af2d",
+      "service": "Power & Utilities",
+      "district": "District 4",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -4384,6 +4472,28 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Manila",
+      "id": "3af99db0a841b79b6cc4",
+      "service": "Power & Utilities",
+      "district": "District 5",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
       "id": "c00aefe9bddde38dab76",
       "service": "Fire",
       "district": "District 6",
@@ -4446,6 +4556,51 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8523-4641"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Manila",
+      "id": "9b2e672c252fb916ef63",
+      "service": "Power & Utilities",
+      "district": "District 6",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "d13005dbabc616f77a3c",
+      "service": "Fire",
+      "district": "District 1",
+      "name": "Bureau of Fire Protection (BFP) - Project 6 Fire Station",
+      "numbers": [
+        "02 8287-5822"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Fire District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+          "publishedOn": "2026-12-07",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 8287-5822"
           ]
         }
       ]
@@ -4607,6 +4762,28 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Quezon City",
+      "id": "9eac61c2db566042177e",
+      "service": "Power & Utilities",
+      "district": "District 1",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
       "id": "abcfdd5eab595af061d1",
       "service": "Roadside",
       "district": "",
@@ -4669,6 +4846,29 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8287-5823"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "86ed02115443079c7d7a",
+      "service": "Fire",
+      "district": "District 2",
+      "name": "BFP - Holy Spirit Fire Station",
+      "numbers": [
+        "0924-307-9304"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Fire District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+          "publishedOn": "2026-12-07",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0924-307-9304"
           ]
         }
       ]
@@ -4829,6 +5029,28 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Quezon City",
+      "id": "8b53738060147cfbfd88",
+      "service": "Power & Utilities",
+      "district": "District 2",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
       "id": "d78c406adf992cacc223",
       "service": "Fire",
       "district": "District 3",
@@ -4844,6 +5066,29 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8287-5823"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "5fbbb2f72dc74f671cfe",
+      "service": "Fire",
+      "district": "District 3",
+      "name": "BFP - Quirino 2A Fire Station",
+      "numbers": [
+        "02 8363-6846"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Fire District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+          "publishedOn": "2026-12-07",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 8363-6846"
           ]
         }
       ]
@@ -4984,6 +5229,28 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Quezon City",
+      "id": "e9d31e9437c60ad8497e",
+      "service": "Power & Utilities",
+      "district": "District 3",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
       "id": "a5088f0ba3b953ff7fe3",
       "service": "Fire",
       "district": "District 4",
@@ -4999,6 +5266,31 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8287-5823"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "3d23d8ad1ee50ebfd3f6",
+      "service": "Fire",
+      "district": "District 4",
+      "name": "BFP - Novaliches Fire Station",
+      "numbers": [
+        "02 8281-1982",
+        "0994-573-2251"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Fire District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+          "publishedOn": "2026-12-07",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 8281-1982",
+            "0994-573-2251"
           ]
         }
       ]
@@ -5162,6 +5454,28 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Quezon City",
+      "id": "9e648d45c8f45e3a06e6",
+      "service": "Power & Utilities",
+      "district": "District 4",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
       "id": "ea5dd2f4dfb09b141146",
       "service": "Fire",
       "district": "District 5",
@@ -5185,6 +5499,31 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Quezon City",
+      "id": "52476a06cd7eb5a007ab",
+      "service": "Fire",
+      "district": "District 5",
+      "name": "BFP - Novaliches Fire Station",
+      "numbers": [
+        "02 8281-1982",
+        "0994-573-2251"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Fire District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+          "publishedOn": "2026-12-07",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 8281-1982",
+            "0994-573-2251"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
       "id": "4570eae88d31565195c4",
       "service": "Fire",
       "district": "District 5",
@@ -5200,6 +5539,29 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8285-5986"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "1ab39e4a4caffc9535cc",
+      "service": "Fire",
+      "district": "District 5",
+      "name": "BFP - Fairview Fire Station",
+      "numbers": [
+        "0976-134-3510"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Fire District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+          "publishedOn": "2026-12-07",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0976-134-3510"
           ]
         }
       ]
@@ -5329,6 +5691,28 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Quezon City",
+      "id": "60824e2150c3ce9fb19a",
+      "service": "Power & Utilities",
+      "district": "District 5",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
       "id": "b8a5152b32f05a6ad714",
       "service": "Fire",
       "district": "District 6",
@@ -5344,6 +5728,29 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8287-5823"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "9ff39fb91df1743c1a11",
+      "service": "Fire",
+      "district": "District 6",
+      "name": "BFP - New Era Fire Station",
+      "numbers": [
+        "0976-406-1539"
+      ],
+      "sources": [
+        {
+          "label": "Quezon City Fire District directory",
+          "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+          "publishedOn": "2026-12-07",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0976-406-1539"
           ]
         }
       ]
@@ -5490,6 +5897,28 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8863-0800"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Quezon City",
+      "id": "819ac4abdb702bb8e31f",
+      "service": "Power & Utilities",
+      "district": "District 6",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -6265,6 +6694,28 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Makati",
+      "id": "f76379502e59870430a0",
+      "service": "Power & Utilities",
+      "district": "District 1",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
       "id": "3228d5f6559bbd21728a",
       "service": "Roadside",
       "district": "",
@@ -6396,6 +6847,28 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8887-2484"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Makati",
+      "id": "f0b7f20d074abae8af82",
+      "service": "Power & Utilities",
+      "district": "District 2",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -6699,6 +7172,28 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Mandaluyong",
+      "id": "7dea1a2977d7fb69dfbb",
+      "service": "Power & Utilities",
+      "district": "Mandaluyong (Lone District of San Juan–Mandaluyong)",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Mandaluyong",
       "id": "2665b0cf233642ba063a",
       "service": "Roadside",
       "district": "",
@@ -6858,6 +7353,28 @@
     {
       "region": "National Capital Region (NCR)",
       "province": "",
+      "locality": "Mandaluyong",
+      "id": "53c0b6c7248a5098c603",
+      "service": "Power & Utilities",
+      "district": "San Juan (Lone District of San Juan–Mandaluyong)",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
       "locality": "Marikina",
       "id": "f8669cd75145653ee1df",
       "service": "Crime",
@@ -6954,6 +7471,28 @@
           "numbers": [
             "0917-810-0639",
             "0998-593-7169"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Marikina",
+      "id": "a9a45f32605a6ee4684d",
+      "service": "Power & Utilities",
+      "district": "Marikina (1st District)",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -7080,6 +7619,28 @@
           "numbers": [
             "0917-810-0639",
             "0998-593-7169"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Marikina",
+      "id": "85da2a7cafb556d59d6c",
+      "service": "Power & Utilities",
+      "district": "Marikina (2nd District)",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -7578,6 +8139,28 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Parañaque",
+      "id": "dbc0eeb4a87ef161a482",
+      "service": "Power & Utilities",
+      "district": "Parañaque (Lone District)",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Parañaque",
       "id": "adc8f2eb4e847683780d",
       "service": "Roadside",
       "district": "",
@@ -7744,6 +8327,28 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8580-7350"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Parañaque",
+      "id": "86044a7c581e3e4e3154",
+      "service": "Power & Utilities",
+      "district": "District 2",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -8079,6 +8684,28 @@
       "region": "National Capital Region (NCR)",
       "province": "",
       "locality": "Pasig",
+      "id": "ab2edba3cd9fb03a9f49",
+      "service": "Power & Utilities",
+      "district": "Pasig (Lone District)",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pasig",
       "id": "8d650b8a0ec07582c7c1",
       "service": "Roadside",
       "district": "",
@@ -8193,6 +8820,28 @@
     {
       "region": "National Capital Region (NCR)",
       "province": "",
+      "locality": "Pasig",
+      "id": "f8b7214a75ec4afaf19b",
+      "service": "Power & Utilities",
+      "district": "District 2",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
       "locality": "San Juan",
       "id": "bc8ecf83e2e1a8511bf8",
       "service": "Crime",
@@ -8234,6 +8883,51 @@
           "numbers": [
             "02 8725-2079",
             "02 8725-8044"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "San Juan",
+      "id": "f5642596ed19a1c29ab8",
+      "service": "Medical Emergency",
+      "district": "San Juan (Lone District of San Juan–Mandaluyong)",
+      "name": "San Juan Medical Center (Facility Contact)",
+      "numbers": [
+        "02 8724-3266"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "San Juan City Medical Center directory",
+          "url": "https://www.sanjuancity.gov.ph/Makabagong_SJ_SJMC",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 8724-3266"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "San Juan",
+      "id": "9b4530c06c6a7f464bc4",
+      "service": "Power & Utilities",
+      "district": "San Juan (Lone District of San Juan–Mandaluyong)",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -8399,6 +9093,28 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8837-3022"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Taguig",
+      "id": "cf19321586c79a233577",
+      "service": "Power & Utilities",
+      "district": "Pateros (Lone District of Pateros–Taguig)",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -8586,6 +9302,28 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0919-079-9112"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Taguig",
+      "id": "ea79d20aae5cb4207f36",
+      "service": "Power & Utilities",
+      "district": "Taguig (Lone District of Pateros–Taguig)",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -8857,6 +9595,28 @@
           "numbers": [
             "02 8875-8596",
             "0998-598-7934"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "National Capital Region (NCR)",
+      "province": "",
+      "locality": "Pateros",
+      "id": "b4ba4fc30627c3534fcf",
+      "service": "Power & Utilities",
+      "district": "Pateros - City-wide",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -10511,6 +11271,30 @@
           "checkedOn": "2026-12-10",
           "numbers": [
             "0917-568-0625"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
+      "locality": "Candon City",
+      "id": "3913f95cbb9fd7630894",
+      "service": "Power & Utilities",
+      "district": "Candon City - City-wide",
+      "name": "Ilocos Sur Electric Cooperative (ISECO Candon Sub-Office)",
+      "numbers": [
+        "0917-579-3527",
+        "0998-866-8429"
+      ],
+      "sources": [
+        {
+          "label": "ISECO Candon customer hotline directory",
+          "url": "https://iseco.org/contactus.htm",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0917-579-3527",
+            "0998-866-8429"
           ]
         }
       ]
@@ -12510,6 +13294,30 @@
     {
       "region": "Ilocos Region",
       "province": "Ilocos Sur",
+      "locality": "Santa Cruz",
+      "id": "8de4effede22a9eeef46",
+      "service": "Power & Utilities",
+      "district": "Santa Cruz - Municipality-wide",
+      "name": "Ilocos Sur Electric Cooperative (Santa Cruz Sub-Office)",
+      "numbers": [
+        "0917-579-3531",
+        "0999-995-5943"
+      ],
+      "sources": [
+        {
+          "label": "ISECO Santa Cruz customer hotline directory",
+          "url": "https://iseco.org/contactus.htm",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0917-579-3531",
+            "0999-995-5943"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "Ilocos Sur",
       "locality": "Santa Lucia",
       "id": "228f0bffdf59da2b7061",
       "service": "Crime",
@@ -13246,6 +14054,28 @@
           "checkedOn": "2026-12-12",
           "numbers": [
             "0998-961-1519"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Ilocos Region",
+      "province": "La Union",
+      "locality": "Aringay",
+      "id": "1b20fc2654fcf1c06c48",
+      "service": "Crime",
+      "district": "Aringay - Municipality-wide",
+      "name": "Aringay Municipal Police Station",
+      "numbers": [
+        "0998-967-3032"
+      ],
+      "sources": [
+        {
+          "label": "La Union DRRM plan police station directory",
+          "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf#page=146",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-967-3032"
           ]
         }
       ]
@@ -24640,6 +25470,28 @@
       "region": "Cagayan Valley",
       "province": "Cagayan",
       "locality": "Aparri",
+      "id": "73d6f3997be6b3719c1c",
+      "service": "Fire",
+      "district": "Aparri - Municipality-wide",
+      "name": "Aparri Fire Station",
+      "numbers": [
+        "0916-491-0946"
+      ],
+      "sources": [
+        {
+          "label": "Aparri local emergency directory",
+          "url": "https://betteraparri.org/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0916-491-0946"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Aparri",
       "id": "1eee39160fad4ffdb177",
       "service": "Rescue",
       "district": "Aparri - Municipality-wide",
@@ -25331,6 +26183,28 @@
           "numbers": [
             "0912-029-6037",
             "0999-545-3340"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Cagayan",
+      "locality": "Calayan",
+      "id": "1ccd977c2cedb3537166",
+      "service": "Power & Utilities",
+      "district": "Calayan - Municipality-wide",
+      "name": "NPC Calayan Diesel Power Plant (Plant Contact)",
+      "numbers": [
+        "0908-262-1727"
+      ],
+      "sources": [
+        {
+          "label": "National Power Corporation Calayan plant directory",
+          "url": "https://www.napocor.gov.ph/wp-content/uploads/Operations/NPC_Missionary_Electrification_Plan_2025-2029.pdf#page=115",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0908-262-1727"
           ]
         }
       ]
@@ -32610,6 +33484,32 @@
     {
       "region": "Cagayan Valley",
       "province": "Isabela",
+      "locality": "Dinapigue",
+      "id": "22c45e9a77f684c4d0d7",
+      "service": "Power & Utilities",
+      "district": "Dinapigue - Municipality-wide",
+      "name": "AURELCO (Casiguran Office)",
+      "numbers": [
+        "0961-862-2590",
+        "0954-355-7849",
+        "0953-643-2428"
+      ],
+      "sources": [
+        {
+          "label": "Aurora Electric Cooperative DICADI office directory",
+          "url": "https://www.aurelcomain.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0961-862-2590",
+            "0954-355-7849",
+            "0953-643-2428"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cagayan Valley",
+      "province": "Isabela",
       "locality": "Jones",
       "id": "10f2fbf0a0d12c4fcbac",
       "service": "Fire",
@@ -37895,6 +38795,50 @@
     {
       "region": "Central Luzon",
       "province": "Aurora",
+      "locality": "Baler",
+      "id": "9442e92311b6a62feac3",
+      "service": "Power & Utilities",
+      "district": "Baler - Municipality-wide",
+      "name": "AURELCO (Baler Service Center)",
+      "numbers": [
+        "0921-869-1859"
+      ],
+      "sources": [
+        {
+          "label": "Aurora Electric Cooperative service center directory",
+          "url": "https://www.aurelcomain.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0921-869-1859"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "Baler",
+      "id": "94fe8a3a66183536a7c1",
+      "service": "Power & Utilities",
+      "district": "Baler - Municipality-wide",
+      "name": "AURELCO (Main Office)",
+      "numbers": [
+        "0999-977-2735"
+      ],
+      "sources": [
+        {
+          "label": "Aurora Electric Cooperative main office directory",
+          "url": "https://www.aurelcomain.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0999-977-2735"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
       "locality": "Casiguran",
       "id": "06378e49eb264bb57e78",
       "service": "Fire",
@@ -37994,6 +38938,54 @@
     {
       "region": "Central Luzon",
       "province": "Aurora",
+      "locality": "Casiguran",
+      "id": "289556eb593b062ecd2a",
+      "service": "Power & Utilities",
+      "district": "Casiguran - Municipality-wide",
+      "name": "AURELCO (Casiguran Service Center)",
+      "numbers": [
+        "0961-862-2590",
+        "0954-355-7849",
+        "0953-643-2428"
+      ],
+      "sources": [
+        {
+          "label": "Aurora Electric Cooperative service center directory",
+          "url": "https://www.aurelcomain.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0961-862-2590",
+            "0954-355-7849",
+            "0953-643-2428"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "Casiguran",
+      "id": "6cabfc34dbbdbc66caf3",
+      "service": "Power & Utilities",
+      "district": "Casiguran - Municipality-wide",
+      "name": "AURELCO (Main Office)",
+      "numbers": [
+        "0999-977-2735"
+      ],
+      "sources": [
+        {
+          "label": "Aurora Electric Cooperative main office directory",
+          "url": "https://www.aurelcomain.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0999-977-2735"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
       "locality": "Dilasag",
       "id": "1414f894a2b24a406982",
       "service": "Fire",
@@ -38039,6 +39031,28 @@
     {
       "region": "Central Luzon",
       "province": "Aurora",
+      "locality": "Dilasag",
+      "id": "a7ee948e55e7cb9db4aa",
+      "service": "Power & Utilities",
+      "district": "Dilasag - Municipality-wide",
+      "name": "AURELCO (Main Office)",
+      "numbers": [
+        "0999-977-2735"
+      ],
+      "sources": [
+        {
+          "label": "Aurora Electric Cooperative main office directory",
+          "url": "https://www.aurelcomain.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0999-977-2735"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
       "locality": "Dinalungan",
       "id": "465a4b79d39ee39efc1d",
       "service": "Fire",
@@ -38077,6 +39091,28 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0998-598-5343"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "Dinalungan",
+      "id": "3628417b84b708b6bb5e",
+      "service": "Power & Utilities",
+      "district": "Dinalungan - Municipality-wide",
+      "name": "AURELCO (Main Office)",
+      "numbers": [
+        "0999-977-2735"
+      ],
+      "sources": [
+        {
+          "label": "Aurora Electric Cooperative main office directory",
+          "url": "https://www.aurelcomain.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0999-977-2735"
           ]
         }
       ]
@@ -38175,6 +39211,50 @@
     {
       "region": "Central Luzon",
       "province": "Aurora",
+      "locality": "Dingalan",
+      "id": "f5f96ee6c78024603dd0",
+      "service": "Power & Utilities",
+      "district": "Dingalan - Municipality-wide",
+      "name": "AURELCO (Dingalan Service Center)",
+      "numbers": [
+        "0949-869-1859"
+      ],
+      "sources": [
+        {
+          "label": "Aurora Electric Cooperative service center directory",
+          "url": "https://www.aurelcomain.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0949-869-1859"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "Dingalan",
+      "id": "006ec630d3f7c42d18cf",
+      "service": "Power & Utilities",
+      "district": "Dingalan - Municipality-wide",
+      "name": "AURELCO (Main Office)",
+      "numbers": [
+        "0999-977-2735"
+      ],
+      "sources": [
+        {
+          "label": "Aurora Electric Cooperative main office directory",
+          "url": "https://www.aurelcomain.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0999-977-2735"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
       "locality": "Dipaculao",
       "id": "669839b994ab107fc026",
       "service": "Fire",
@@ -38213,6 +39293,50 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0998-598-5345"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "Dipaculao",
+      "id": "6185f854c5deb3f5218d",
+      "service": "Power & Utilities",
+      "district": "Dipaculao - Municipality-wide",
+      "name": "AURELCO (Dipaculao Service Center)",
+      "numbers": [
+        "0999-977-2732"
+      ],
+      "sources": [
+        {
+          "label": "Aurora Electric Cooperative service center directory",
+          "url": "https://www.aurelcomain.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0999-977-2732"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "Dipaculao",
+      "id": "86ed0ce33fc09278f6e8",
+      "service": "Power & Utilities",
+      "district": "Dipaculao - Municipality-wide",
+      "name": "AURELCO (Main Office)",
+      "numbers": [
+        "0999-977-2735"
+      ],
+      "sources": [
+        {
+          "label": "Aurora Electric Cooperative main office directory",
+          "url": "https://www.aurelcomain.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0999-977-2735"
           ]
         }
       ]
@@ -38289,6 +39413,50 @@
     {
       "region": "Central Luzon",
       "province": "Aurora",
+      "locality": "Maria Aurora",
+      "id": "2e67c15e1714ba47c37a",
+      "service": "Power & Utilities",
+      "district": "Maria Aurora - Municipality-wide",
+      "name": "AURELCO (Maria Aurora Service Center)",
+      "numbers": [
+        "0999-977-2731"
+      ],
+      "sources": [
+        {
+          "label": "Aurora Electric Cooperative service center directory",
+          "url": "https://www.aurelcomain.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0999-977-2731"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "Maria Aurora",
+      "id": "ce45ff2239ac08a34a43",
+      "service": "Power & Utilities",
+      "district": "Maria Aurora - Municipality-wide",
+      "name": "AURELCO (Main Office)",
+      "numbers": [
+        "0999-977-2735"
+      ],
+      "sources": [
+        {
+          "label": "Aurora Electric Cooperative main office directory",
+          "url": "https://www.aurelcomain.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0999-977-2735"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
       "locality": "San Luis",
       "id": "68731e393b96c04a95e6",
       "service": "Fire",
@@ -38327,6 +39495,52 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0998-598-5347"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "San Luis",
+      "id": "7955c204fdb1c523610e",
+      "service": "Power & Utilities",
+      "district": "San Luis - Municipality-wide",
+      "name": "AURELCO (San Luis Service Center)",
+      "numbers": [
+        "0920-952-6544",
+        "0921-681-0199"
+      ],
+      "sources": [
+        {
+          "label": "Aurora Electric Cooperative service center directory",
+          "url": "https://www.aurelcomain.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-952-6544",
+            "0921-681-0199"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Aurora",
+      "locality": "San Luis",
+      "id": "eacff992e256db3b73eb",
+      "service": "Power & Utilities",
+      "district": "San Luis - Municipality-wide",
+      "name": "AURELCO (Main Office)",
+      "numbers": [
+        "0999-977-2735"
+      ],
+      "sources": [
+        {
+          "label": "Aurora Electric Cooperative main office directory",
+          "url": "https://www.aurelcomain.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0999-977-2735"
           ]
         }
       ]
@@ -38578,6 +39792,101 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0961-694-5781"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": "Balanga City",
+      "id": "922d0aa84955a6675897",
+      "service": "Crime",
+      "district": "Balanga City - City-wide",
+      "name": "PNP Balanga City Station",
+      "numbers": [
+        "0939-118-6294"
+      ],
+      "sources": [
+        {
+          "label": "Balanga local emergency directory",
+          "url": "https://www.balanga.com.ph/hotlines",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0939-118-6294"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": "Balanga City",
+      "id": "91095d5bbccd5e8ff6e2",
+      "service": "Crime",
+      "district": "Balanga City - City-wide",
+      "name": "City Peace and Order Office",
+      "numbers": [
+        "047 237-4477",
+        "0919-911-7117",
+        "0917-811-7117"
+      ],
+      "sources": [
+        {
+          "label": "Balanga local emergency directory",
+          "url": "https://www.balanga.com.ph/hotlines",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "047 237-4477",
+            "0919-911-7117",
+            "0917-811-7117"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": "Balanga City",
+      "id": "e422bf68c5da34acaad5",
+      "service": "Medical Emergency",
+      "district": "Balanga City - City-wide",
+      "name": "HEMS Medics",
+      "numbers": [
+        "0921-958-9798",
+        "0995-633-8748"
+      ],
+      "sources": [
+        {
+          "label": "Balanga local emergency directory",
+          "url": "https://www.balanga.com.ph/hotlines",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0921-958-9798",
+            "0995-633-8748"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Bataan",
+      "locality": "Balanga City",
+      "id": "e5467d8c87f9ce241cdc",
+      "service": "Medical Emergency",
+      "district": "Balanga City - City-wide",
+      "name": "City Health Office",
+      "numbers": [
+        "047 237-2711"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "Balanga City Health Office directory",
+          "url": "https://www.balanga.com.ph/hotlines",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "047 237-2711"
           ]
         }
       ]
@@ -42918,6 +44227,32 @@
       "region": "Central Luzon",
       "province": "Nueva Ecija",
       "locality": "Cabanatuan City",
+      "id": "04fe5bb7043da81a7cf9",
+      "service": "Crime",
+      "district": "Cabanatuan City (3rd District of Nueva Ecija)",
+      "name": "Cabanatuan City Police Station",
+      "numbers": [
+        "044 463-1111",
+        "0920-611-2000",
+        "0935-522-2227"
+      ],
+      "sources": [
+        {
+          "label": "Cabanatuan local emergency directory",
+          "url": "https://bettercabanatuan.org/hotlines",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "044 463-1111",
+            "0920-611-2000",
+            "0935-522-2227"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Cabanatuan City",
       "id": "b24157f73cfb1a3a4ce2",
       "service": "Fire",
       "district": "Cabanatuan City (3rd District of Nueva Ecija)",
@@ -42941,6 +44276,57 @@
     {
       "region": "Central Luzon",
       "province": "Nueva Ecija",
+      "locality": "Cabanatuan City",
+      "id": "7664dd8dc1a6adb090a8",
+      "service": "Rescue",
+      "district": "Cabanatuan City (3rd District of Nueva Ecija)",
+      "name": "Cabanatuan CDRRMO Rescue Team",
+      "numbers": [
+        "044 940-0161",
+        "0908-881-1010",
+        "0917-851-1320"
+      ],
+      "sources": [
+        {
+          "label": "Cabanatuan local emergency directory",
+          "url": "https://bettercabanatuan.org/hotlines",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "044 940-0161",
+            "0908-881-1010",
+            "0917-851-1320"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Cabanatuan City",
+      "id": "758f10222b38f336a8b5",
+      "service": "Medical Emergency",
+      "district": "Cabanatuan City (3rd District of Nueva Ecija)",
+      "name": "MV Gallego Cabanatuan City General Hospital",
+      "numbers": [
+        "044 958-9774",
+        "0919-089-9880"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "Cabanatuan local hospital directory",
+          "url": "https://bettercabanatuan.org/hotlines",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "044 958-9774",
+            "0919-089-9880"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
       "locality": "Gapan City",
       "id": "8d08d44a2670560d500d",
       "service": "Fire",
@@ -42956,6 +44342,52 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0933-111-3640"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Gapan City",
+      "id": "e5f1ea0128cc4d250458",
+      "service": "Rescue",
+      "district": "Gapan City - City-wide",
+      "name": "Gapan City Emergency Response Team / CDRRMO",
+      "numbers": [
+        "0995-342-5133",
+        "0968-257-1512"
+      ],
+      "sources": [
+        {
+          "label": "Gapan City emergency directory",
+          "url": "https://www.gapancity.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0995-342-5133",
+            "0968-257-1512"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Gapan City",
+      "id": "1ace7379f31117ef7f46",
+      "service": "Crime",
+      "district": "Gapan City - City-wide",
+      "name": "Gapan City Police Station",
+      "numbers": [
+        "0905-291-3329"
+      ],
+      "sources": [
+        {
+          "label": "Gapan City emergency directory",
+          "url": "https://www.gapancity.com/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0905-291-3329"
           ]
         }
       ]
@@ -43119,6 +44551,29 @@
           "numbers": [
             "044 456-5893",
             "0922-735-9848"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Science City of Muñoz",
+      "id": "f898d694b02b971c6c9f",
+      "service": "Crime",
+      "district": "Science City of Muñoz - City-wide",
+      "name": "PNP Muñoz Station",
+      "numbers": [
+        "0998-598-5417"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5417"
           ]
         }
       ]
@@ -43441,6 +44896,29 @@
     {
       "region": "Central Luzon",
       "province": "Nueva Ecija",
+      "locality": "Cabiao",
+      "id": "d1110a168cee12ef90ac",
+      "service": "Crime",
+      "district": "Cabiao - Municipality-wide",
+      "name": "Cabiao Municipal Police Station",
+      "numbers": [
+        "0998-598-5433"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5433"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
       "locality": "Carranglan",
       "id": "3a8a17dd3d5452b8ed14",
       "service": "Fire",
@@ -43501,6 +44979,29 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0922-236-6719"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Cuyapo",
+      "id": "2cfd912ea5e82f962561",
+      "service": "Crime",
+      "district": "Cuyapo - Municipality-wide",
+      "name": "Cuyapo Municipal Police Station",
+      "numbers": [
+        "0998-598-5406"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5406"
           ]
         }
       ]
@@ -44107,6 +45608,29 @@
       "region": "Central Luzon",
       "province": "Nueva Ecija",
       "locality": "Lupao",
+      "id": "2a9477b1924aa3abb1e3",
+      "service": "Crime",
+      "district": "Lupao - Municipality-wide",
+      "name": "Lupao Municipal Police Station",
+      "numbers": [
+        "0906-550-5374"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0906-550-5374"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Lupao",
       "id": "deecda5555ed9a0c75e0",
       "service": "Medical Emergency",
       "district": "Lupao - Municipality-wide",
@@ -44591,6 +46115,29 @@
       "region": "Central Luzon",
       "province": "Nueva Ecija",
       "locality": "Santa Rosa (Nueva Ecija)",
+      "id": "34b752ee4d2823e6b4bb",
+      "service": "Crime",
+      "district": "Santa Rosa - Municipality-wide",
+      "name": "Santa Rosa Municipal Police Station",
+      "numbers": [
+        "0998-598-5432"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5432"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Nueva Ecija",
+      "locality": "Santa Rosa (Nueva Ecija)",
       "id": "8c6e06cbd8c323276adf",
       "service": "Medical Emergency",
       "district": "Santa Rosa - Municipality-wide",
@@ -44956,6 +46503,29 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "045 322-2333"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Pampanga",
+      "locality": "Angeles City",
+      "id": "f4b9ef1abaf3e480c9a7",
+      "service": "Crime",
+      "district": "Angeles City (Lone District)",
+      "name": "Angeles City Police Office (Tactical Operations Center)",
+      "numbers": [
+        "0908-3770-144"
+      ],
+      "sources": [
+        {
+          "label": "Pampanga emergency directory (provincial list republished)",
+          "url": "https://homes.ph/news/stay-safe-kabalen-complete-list-of-pampanga-emergency-hotlines-you-must-save-now",
+          "publishedOn": "2026-09-03",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0908-3770-144"
           ]
         }
       ]
@@ -47024,6 +48594,28 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0968-214-9184"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Tarlac",
+      "locality": "Tarlac City",
+      "id": "a8976c3823d5b0fc3266",
+      "service": "Crime",
+      "district": "Tarlac City (2nd District of Tarlac)",
+      "name": "Tarlac City Police Station",
+      "numbers": [
+        "0929-814-5791"
+      ],
+      "sources": [
+        {
+          "label": "Tarlac State University emergency directory",
+          "url": "https://tsu.edu.ph/contact-us/emergency-contact-numbers/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0929-814-5791"
           ]
         }
       ]
@@ -49816,6 +51408,30 @@
       "region": "Central Luzon",
       "province": "Zambales",
       "locality": "Olongapo City",
+      "id": "e257bf0b5756196d7445",
+      "service": "Crime",
+      "district": "Olongapo City (Lone District)",
+      "name": "Olongapo City Police Tactical Operations Center",
+      "numbers": [
+        "047 222-4782",
+        "0998-598-5546"
+      ],
+      "sources": [
+        {
+          "label": "May 2025 PNP operations center directory (mirror)",
+          "url": "https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "047 222-4782",
+            "0998-598-5546"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Zambales",
+      "locality": "Olongapo City",
       "id": "7ca8687f0cca82872446",
       "service": "Medical Emergency",
       "district": "Olongapo City (Lone District)",
@@ -50271,6 +51887,28 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0961-460-0793"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Luzon",
+      "province": "Zambales",
+      "locality": "Masinloc",
+      "id": "fa3ba868b5e63beedb95",
+      "service": "Crime",
+      "district": "Masinloc - Municipality-wide",
+      "name": "Masinloc Municipal Police Station",
+      "numbers": [
+        "0908-869-7905"
+      ],
+      "sources": [
+        {
+          "label": "May 2025 PNP station directory (mirror)",
+          "url": "https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0908-869-7905"
           ]
         }
       ]
@@ -51226,6 +52864,29 @@
       "region": "CALABARZON",
       "province": "Cavite",
       "locality": "Trece Martires",
+      "id": "25cdc3c8f3411d05324f",
+      "service": "Crime",
+      "district": "Trece Martires City - City-wide",
+      "name": "Trece Martires City Police Station (PNP)",
+      "numbers": [
+        "0917-901-4619"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0917-901-4619"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Trece Martires",
       "id": "4fc2763cc4ae02287835",
       "service": "Medical Emergency",
       "district": "Trece Martires City - City-wide",
@@ -51976,6 +53637,29 @@
       "region": "CALABARZON",
       "province": "Cavite",
       "locality": "General Mariano Alvarez",
+      "id": "474a63e0dd5940959ea8",
+      "service": "Crime",
+      "district": "General Mariano Alvarez - Municipality-wide",
+      "name": "General Mariano Alvarez Municipal Police Station",
+      "numbers": [
+        "0998-598-5611"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5611"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "General Mariano Alvarez",
       "id": "40a97194155bf105faa4",
       "service": "Rescue",
       "district": "General Mariano Alvarez - Municipality-wide",
@@ -52689,6 +54373,29 @@
           "checkedOn": "2026-12-10",
           "numbers": [
             "046 438-1828"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Cavite",
+      "locality": "Rosario (Cavite)",
+      "id": "0ede3347d6f8cd033323",
+      "service": "Crime",
+      "district": "Rosario - Municipality-wide",
+      "name": "Rosario Municipal Police Station",
+      "numbers": [
+        "0927-453-4863"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0927-453-4863"
           ]
         }
       ]
@@ -54767,6 +56474,29 @@
       "region": "CALABARZON",
       "province": "Laguna",
       "locality": "Bay",
+      "id": "422fd90d2ff7b00d487d",
+      "service": "Crime",
+      "district": "Bay - Municipality-wide",
+      "name": "Bay Municipal Police Station",
+      "numbers": [
+        "0927-173-0030"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0927-173-0030"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Bay",
       "id": "a771e4375457946cacc4",
       "service": "Medical Emergency",
       "district": "Bay - Municipality-wide",
@@ -55326,6 +57056,29 @@
       "region": "CALABARZON",
       "province": "Laguna",
       "locality": "Pagsanjan",
+      "id": "a0fc7285c8c365c90d30",
+      "service": "Crime",
+      "district": "Pagsanjan - Municipality-wide",
+      "name": "Pagsanjan Municipal Police Station",
+      "numbers": [
+        "0998-598-5659"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5659"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Pagsanjan",
       "id": "b8faa100660b09df70b5",
       "service": "Rescue",
       "district": "Pagsanjan - Municipality-wide",
@@ -55476,6 +57229,29 @@
       "region": "CALABARZON",
       "province": "Laguna",
       "locality": "Rizal (Laguna)",
+      "id": "2faa494cc7873fd7e230",
+      "service": "Crime",
+      "district": "Rizal - Municipality-wide",
+      "name": "Rizal Municipal Police Station",
+      "numbers": [
+        "0998-598-5663"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5663"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Rizal (Laguna)",
       "id": "2ce5f3d01351f73a65fe",
       "service": "Medical Emergency",
       "district": "Rizal - Municipality-wide",
@@ -55542,6 +57318,29 @@
           "numbers": [
             "049 501-2050",
             "0912-737-3005"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Laguna",
+      "locality": "Siniloan",
+      "id": "4544850a40b670266f31",
+      "service": "Crime",
+      "district": "Siniloan - Municipality-wide",
+      "name": "Siniloan Municipal Police Station",
+      "numbers": [
+        "0906-543-1340"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0906-543-1340"
           ]
         }
       ]
@@ -56595,6 +58394,29 @@
       "region": "CALABARZON",
       "province": "Batangas",
       "locality": "Balete (Batangas)",
+      "id": "68eea82e05571a6f20b5",
+      "service": "Crime",
+      "district": "Balete - Municipality-wide",
+      "name": "Balete Municipal Police Station",
+      "numbers": [
+        "0998-598-5684"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5684"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Balete (Batangas)",
       "id": "265973ff5c56ce915da1",
       "service": "Rescue",
       "district": "Balete - Municipality-wide",
@@ -57407,6 +59229,29 @@
       "region": "CALABARZON",
       "province": "Batangas",
       "locality": "Mabini (Batangas)",
+      "id": "71138ab360e4b2c54808",
+      "service": "Crime",
+      "district": "Mabini - Municipality-wide",
+      "name": "Mabini Municipal Police Station",
+      "numbers": [
+        "0998-598-5694"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5694"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Mabini (Batangas)",
       "id": "48105248f1c5b68fbb22",
       "service": "Rescue",
       "district": "Mabini - Municipality-wide",
@@ -57635,6 +59480,29 @@
           "numbers": [
             "043 702-7545",
             "0931-181-8435"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Mataasnakahoy",
+      "id": "5942d5e3c595f1b218a9",
+      "service": "Crime",
+      "district": "Mataasnakahoy - Municipality-wide",
+      "name": "Mataasnakahoy Municipal Police Station",
+      "numbers": [
+        "0998-598-5696"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5696"
           ]
         }
       ]
@@ -57875,6 +59743,29 @@
       "region": "CALABARZON",
       "province": "Batangas",
       "locality": "Rosario (Batangas)",
+      "id": "dc5beddbc0ba42580d68",
+      "service": "Crime",
+      "district": "Rosario - Municipality-wide",
+      "name": "Rosario Municipal Police Station",
+      "numbers": [
+        "0927-237-0519"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0927-237-0519"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Rosario (Batangas)",
       "id": "98cad4c1d09e08b68ddc",
       "service": "Rescue",
       "district": "Rosario - Municipality-wide",
@@ -57945,6 +59836,29 @@
       "region": "CALABARZON",
       "province": "Batangas",
       "locality": "San Jose (Batangas)",
+      "id": "b005a95e05d905de9940",
+      "service": "Crime",
+      "district": "San Jose - Municipality-wide",
+      "name": "San Jose Municipal Police Station",
+      "numbers": [
+        "043 726-2205"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "043 726-2205"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "San Jose (Batangas)",
       "id": "4e46a57a37dc8632141a",
       "service": "Rescue",
       "district": "San Jose - Municipality-wide",
@@ -58005,6 +59919,29 @@
           "numbers": [
             "043 575-3111",
             "0915-602-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "San Juan (Batangas)",
+      "id": "1c4ebb929491860d1aa0",
+      "service": "Crime",
+      "district": "San Juan - Municipality-wide",
+      "name": "San Juan Municipal Police Station",
+      "numbers": [
+        "0998-598-5701"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5701"
           ]
         }
       ]
@@ -58095,6 +60032,29 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0915-602-0640"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "San Luis (Batangas)",
+      "id": "541a4971d8923a40a550",
+      "service": "Crime",
+      "district": "San Luis - Municipality-wide",
+      "name": "San Luis Municipal Police Station",
+      "numbers": [
+        "0998-598-5702"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5702"
           ]
         }
       ]
@@ -58439,6 +60399,29 @@
           "numbers": [
             "043 728-0225",
             "0965-644-9175"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Talisay (Batangas)",
+      "id": "d9f6813560ae4d0d44a3",
+      "service": "Crime",
+      "district": "Talisay - Municipality-wide",
+      "name": "Talisay Municipal Police Station",
+      "numbers": [
+        "0998-598-5708"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5708"
           ]
         }
       ]
@@ -58888,6 +60871,29 @@
       "region": "CALABARZON",
       "province": "Batangas",
       "locality": "Santo Tomas (Batangas)",
+      "id": "f1b5000656bfc3269093",
+      "service": "Crime",
+      "district": "Santo Tomas - City-wide",
+      "name": "Santo Tomas Component City Police Station",
+      "numbers": [
+        "0998-598-5706"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5706"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Batangas",
+      "locality": "Santo Tomas (Batangas)",
       "id": "34ac5f91b216cf4f5371",
       "service": "Rescue",
       "district": "Santo Tomas - City-wide",
@@ -59097,6 +61103,28 @@
     {
       "region": "CALABARZON",
       "province": "Rizal",
+      "locality": "Antipolo",
+      "id": "3d44e720c08b7e042304",
+      "service": "Power & Utilities",
+      "district": "Antipolo City - City-wide / District 1",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
       "locality": "Angono",
       "id": "3c6e96da2e5150bf37b7",
       "service": "Fire",
@@ -59190,6 +61218,28 @@
     {
       "region": "CALABARZON",
       "province": "Rizal",
+      "locality": "Angono",
+      "id": "751473c71ebcd00f482a",
+      "service": "Power & Utilities",
+      "district": "Angono - Municipality-wide",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
       "locality": "Baras (Rizal)",
       "id": "451b86588fe104d78c7c",
       "service": "Fire",
@@ -59205,6 +61255,29 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0968-248-7517"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Baras (Rizal)",
+      "id": "a658e1033d61238b18b5",
+      "service": "Crime",
+      "district": "Baras - Municipality-wide",
+      "name": "Baras Municipal Police Station",
+      "numbers": [
+        "0998-598-5720"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5720"
           ]
         }
       ]
@@ -59234,6 +61307,28 @@
     {
       "region": "CALABARZON",
       "province": "Rizal",
+      "locality": "Baras (Rizal)",
+      "id": "c33938fbc8a3656ae1b2",
+      "service": "Power & Utilities",
+      "district": "Baras - Municipality-wide",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
       "locality": "Binangonan",
       "id": "f08d6381c9be0c138821",
       "service": "Fire",
@@ -59251,6 +61346,28 @@
           "numbers": [
             "02 8652-5796",
             "0966-957-7505"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Binangonan",
+      "id": "a46ed949e9954c4cbe92",
+      "service": "Crime",
+      "district": "Binangonan - Municipality-wide",
+      "name": "Binangonan Municipal Police Station",
+      "numbers": [
+        "0963-473-3347"
+      ],
+      "sources": [
+        {
+          "label": "Binangonan municipal emergency guide",
+          "url": "https://www.mahalkongbinangonan.com/services/emergency",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0963-473-3347"
           ]
         }
       ]
@@ -59297,6 +61414,28 @@
           "checkedOn": "2026-12-10",
           "numbers": [
             "0917-845-4404"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Binangonan",
+      "id": "4bcb16081a52d40e82f0",
+      "service": "Power & Utilities",
+      "district": "Binangonan - Municipality-wide",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -59374,6 +61513,28 @@
       "region": "CALABARZON",
       "province": "Rizal",
       "locality": "Cainta",
+      "id": "1186a3640827ee4955a3",
+      "service": "Rescue",
+      "district": "Cainta - Municipality-wide",
+      "name": "One Cainta Rescue 131",
+      "numbers": [
+        "02 8535-0131"
+      ],
+      "sources": [
+        {
+          "label": "Cainta municipal rescue directory",
+          "url": "https://www.cainta.gov.ph/contact-us/1000",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 8535-0131"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Cainta",
       "id": "5f896bfe81fba2c996c7",
       "service": "Rescue",
       "district": "Cainta - Municipality-wide",
@@ -59388,6 +61549,28 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8571-4375"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Cainta",
+      "id": "454dc19dcd983df7735e",
+      "service": "Power & Utilities",
+      "district": "Cainta - Municipality-wide",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -59455,6 +61638,28 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8571-4375"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Cardona",
+      "id": "cf0caf752f0f163eb7ff",
+      "service": "Power & Utilities",
+      "district": "Cardona - Municipality-wide",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -59531,6 +61736,28 @@
     {
       "region": "CALABARZON",
       "province": "Rizal",
+      "locality": "Jalajala",
+      "id": "f855b1098960ba84d47c",
+      "service": "Power & Utilities",
+      "district": "Jalajala - Municipality-wide",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
       "locality": "Morong (Rizal)",
       "id": "bd62c87edbb70c543065",
       "service": "Fire",
@@ -59554,6 +61781,29 @@
       "region": "CALABARZON",
       "province": "Rizal",
       "locality": "Morong (Rizal)",
+      "id": "a0b722c76ccd8974b373",
+      "service": "Crime",
+      "district": "Morong - Municipality-wide",
+      "name": "Morong Municipal Police Station",
+      "numbers": [
+        "0998-598-5725"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5725"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Morong (Rizal)",
       "id": "eb8deefebd54939d6ad5",
       "service": "Rescue",
       "district": "Morong - Municipality-wide",
@@ -59568,6 +61818,28 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8571-4375"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Morong (Rizal)",
+      "id": "8ff7918d3cb309e2da50",
+      "service": "Power & Utilities",
+      "district": "Morong - Municipality-wide",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -59670,6 +61942,28 @@
     {
       "region": "CALABARZON",
       "province": "Rizal",
+      "locality": "Pililla",
+      "id": "3aff11edf09f13e704aa",
+      "service": "Power & Utilities",
+      "district": "Pililla - Municipality-wide",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
       "locality": "Rodriguez",
       "id": "1110820b1cede58a2c0c",
       "service": "Fire",
@@ -59763,6 +62057,28 @@
     {
       "region": "CALABARZON",
       "province": "Rizal",
+      "locality": "Rodriguez",
+      "id": "528f37f63af71cb41f08",
+      "service": "Power & Utilities",
+      "district": "Rodriguez - Municipality-wide",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
       "locality": "San Mateo (Rizal)",
       "id": "5d6dda2537574a4599ef",
       "service": "Fire",
@@ -59824,6 +62140,28 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8571-4375"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "San Mateo (Rizal)",
+      "id": "8dbbad436dcf6369b44c",
+      "service": "Power & Utilities",
+      "district": "San Mateo - Municipality-wide",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -59902,6 +62240,28 @@
     {
       "region": "CALABARZON",
       "province": "Rizal",
+      "locality": "Tanay",
+      "id": "5ff90b5327898c83f19b",
+      "service": "Power & Utilities",
+      "district": "Tanay - Municipality-wide",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
       "locality": "Taytay (Rizal)",
       "id": "16aeb8f34b641cf6ccb5",
       "service": "Fire",
@@ -59917,6 +62277,29 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0917-148-9964"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Taytay (Rizal)",
+      "id": "47274eb4477636ffe7b0",
+      "service": "Crime",
+      "district": "Taytay - Municipality-wide",
+      "name": "Taytay Municipal Police Station",
+      "numbers": [
+        "0998-598-5730"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5730"
           ]
         }
       ]
@@ -59963,6 +62346,28 @@
           "checkedOn": "2026-12-10",
           "numbers": [
             "0917-625-0065"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Taytay (Rizal)",
+      "id": "e256255e4c483af05221",
+      "service": "Power & Utilities",
+      "district": "Taytay - Municipality-wide",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -60030,6 +62435,28 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "02 8571-4375"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Rizal",
+      "locality": "Teresa",
+      "id": "51b12675b124d813dd10",
+      "service": "Power & Utilities",
+      "district": "Teresa - Municipality-wide",
+      "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+      "numbers": [
+        "02 7917-5900"
+      ],
+      "sources": [
+        {
+          "label": "Manila Water customer service report, extension 1520",
+          "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "02 7917-5900"
           ]
         }
       ]
@@ -60501,6 +62928,29 @@
       "region": "CALABARZON",
       "province": "Quezon",
       "locality": "Atimonan",
+      "id": "62d5eb5989c345654a52",
+      "service": "Crime",
+      "district": "Atimonan - Municipality-wide",
+      "name": "Atimonan Municipal Police Station",
+      "numbers": [
+        "0998-598-5743"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5743"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Atimonan",
       "id": "155c7deab67685740af9",
       "service": "Rescue",
       "district": "Atimonan - Municipality-wide",
@@ -60537,6 +62987,29 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0946-274-8706"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Buenavista (Quezon)",
+      "id": "d7fef9d7624131fdd770",
+      "service": "Crime",
+      "district": "Buenavista - Municipality-wide",
+      "name": "Buenavista Municipal Police Station",
+      "numbers": [
+        "0998-598-5744"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5744"
           ]
         }
       ]
@@ -60703,6 +63176,29 @@
       "region": "CALABARZON",
       "province": "Quezon",
       "locality": "Candelaria (Quezon)",
+      "id": "22ef033998dc62b356ca",
+      "service": "Crime",
+      "district": "Candelaria - Municipality-wide",
+      "name": "Candelaria Municipal Police Station",
+      "numbers": [
+        "0998-598-5747"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5747"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Candelaria (Quezon)",
       "id": "858cddeb53fdbb515862",
       "service": "Rescue",
       "district": "Candelaria - Municipality-wide",
@@ -60838,6 +63334,29 @@
       "region": "CALABARZON",
       "province": "Quezon",
       "locality": "Dolores (Quezon)",
+      "id": "bd0a6d4c27fa3d3ba4a2",
+      "service": "Crime",
+      "district": "Dolores - Municipality-wide",
+      "name": "Dolores Municipal Police Station",
+      "numbers": [
+        "0998-598-5749"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5749"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Dolores (Quezon)",
       "id": "79d0ad499cd34765f36e",
       "service": "Rescue",
       "district": "Dolores - Municipality-wide",
@@ -60874,6 +63393,29 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0946-274-8706"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "General Luna (Quezon)",
+      "id": "73a8d6b5da24aad93599",
+      "service": "Crime",
+      "district": "General Luna - Municipality-wide",
+      "name": "General Luna Municipal Police Station",
+      "numbers": [
+        "0998-598-5750"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5750"
           ]
         }
       ]
@@ -60993,6 +63535,29 @@
       "region": "CALABARZON",
       "province": "Quezon",
       "locality": "Guinayangan",
+      "id": "f8cd613285cd24d6e89d",
+      "service": "Crime",
+      "district": "Guinayangan - Municipality-wide",
+      "name": "Guinayangan Municipal Police Station",
+      "numbers": [
+        "0928-339-9484"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0928-339-9484"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Guinayangan",
       "id": "0b5181999184b43552c0",
       "service": "Rescue",
       "district": "Guinayangan - Municipality-wide",
@@ -61070,6 +63635,30 @@
       "region": "CALABARZON",
       "province": "Quezon",
       "locality": "Gumaca",
+      "id": "a21011585240c8586343",
+      "service": "Fire",
+      "district": "Gumaca - Municipality-wide",
+      "name": "Gumaca Fire Station",
+      "numbers": [
+        "0908-378-9372",
+        "0917-861-6285"
+      ],
+      "sources": [
+        {
+          "label": "Gumaca municipal emergency directory",
+          "url": "https://gumaca.gov.ph/emergency-hotlines/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0908-378-9372",
+            "0917-861-6285"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Gumaca",
       "id": "2facd591961f08f4f19f",
       "service": "Crime",
       "district": "Gumaca - Municipality-wide",
@@ -61131,6 +63720,29 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0946-274-8706"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Infanta (Quezon)",
+      "id": "5a8352acfd4e19818016",
+      "service": "Crime",
+      "district": "Infanta - Municipality-wide",
+      "name": "Infanta Municipal Police Station",
+      "numbers": [
+        "0998-598-5754"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5754"
           ]
         }
       ]
@@ -61635,6 +64247,29 @@
       "region": "CALABARZON",
       "province": "Quezon",
       "locality": "Padre Burgos (Quezon)",
+      "id": "766bde7de880615239fd",
+      "service": "Crime",
+      "district": "Padre Burgos - Municipality-wide",
+      "name": "Padre Burgos Municipal Police Station",
+      "numbers": [
+        "0998-598-5763"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5763"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Padre Burgos (Quezon)",
       "id": "a0f966403bced344ea87",
       "service": "Rescue",
       "district": "Padre Burgos - Municipality-wide",
@@ -61949,6 +64584,29 @@
       "region": "CALABARZON",
       "province": "Quezon",
       "locality": "Pitogo (Quezon)",
+      "id": "be02ed87976ae87d9c71",
+      "service": "Crime",
+      "district": "Pitogo - Municipality-wide",
+      "name": "Pitogo Municipal Police Station",
+      "numbers": [
+        "0998-598-5768"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5768"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Pitogo (Quezon)",
       "id": "296e1bc32bbcce54ee9b",
       "service": "Rescue",
       "district": "Pitogo - Municipality-wide",
@@ -62009,6 +64667,29 @@
           "checkedOn": "2026-12-10",
           "numbers": [
             "0985-559-9514"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Plaridel (Quezon)",
+      "id": "d59551045a0461815eeb",
+      "service": "Crime",
+      "district": "Plaridel - Municipality-wide",
+      "name": "Plaridel Municipal Police Station",
+      "numbers": [
+        "0998-598-5769"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5769"
           ]
         }
       ]
@@ -62120,6 +64801,29 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0946-274-8706"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Quezon (Quezon)",
+      "id": "e4e39b0da46f6558ab65",
+      "service": "Crime",
+      "district": "Quezon - Municipality-wide",
+      "name": "Quezon Municipal Police Station",
+      "numbers": [
+        "0998-598-5771"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5771"
           ]
         }
       ]
@@ -62267,6 +64971,29 @@
       "region": "CALABARZON",
       "province": "Quezon",
       "locality": "Sampaloc (Quezon)",
+      "id": "2f8c5909a8f03834d0fc",
+      "service": "Crime",
+      "district": "Sampaloc - Municipality-wide",
+      "name": "Sampaloc Municipal Police Station",
+      "numbers": [
+        "0998-598-5773"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5773"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "Sampaloc (Quezon)",
       "id": "2cd32ff3a64e767c459a",
       "service": "Rescue",
       "district": "Sampaloc - Municipality-wide",
@@ -62305,6 +65032,29 @@
           "checkedOn": "2026-12-10",
           "numbers": [
             "042 794-1176"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "San Andres (Quezon)",
+      "id": "bc00fc3c33d06ad26d2a",
+      "service": "Crime",
+      "district": "San Andres - Municipality-wide",
+      "name": "San Andres Municipal Police Station",
+      "numbers": [
+        "0998-598-5774"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5774"
           ]
         }
       ]
@@ -62357,6 +65107,29 @@
       "region": "CALABARZON",
       "province": "Quezon",
       "locality": "San Antonio (Quezon)",
+      "id": "aeff587135d32f9fd48a",
+      "service": "Crime",
+      "district": "San Antonio - Municipality-wide",
+      "name": "San Antonio Municipal Police Station",
+      "numbers": [
+        "0998-598-5776"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5776"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "San Antonio (Quezon)",
       "id": "cabe9c56eb631de75a9b",
       "service": "Rescue",
       "district": "San Antonio - Municipality-wide",
@@ -62393,6 +65166,29 @@
           "checkedOn": "2026-12-11",
           "numbers": [
             "0946-274-8706"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "San Francisco (Quezon)",
+      "id": "d32cd468fa48c8d8dc7e",
+      "service": "Crime",
+      "district": "San Francisco - Municipality-wide",
+      "name": "San Francisco Municipal Police Station",
+      "numbers": [
+        "0998-598-5778"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-5778"
           ]
         }
       ]
@@ -62461,6 +65257,29 @@
           "checkedOn": "2026-12-10",
           "numbers": [
             "0995-922-4273"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "CALABARZON",
+      "province": "Quezon",
+      "locality": "San Narciso (Quezon)",
+      "id": "821fbb8427829d914a1b",
+      "service": "Crime",
+      "district": "San Narciso - Municipality-wide",
+      "name": "San Narciso Municipal Police Station",
+      "numbers": [
+        "0949-730-9080"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0949-730-9080"
           ]
         }
       ]
@@ -71470,6 +74289,28 @@
     {
       "region": "MIMAROPA",
       "province": "Palawan",
+      "locality": "Kalayaan (Palawan)",
+      "id": "7a3072ee3901eb0c44e5",
+      "service": "Power & Utilities",
+      "district": "Kalayaan - Municipality-wide",
+      "name": "NPC Kalayaan Diesel Power Plant (Plant Contact)",
+      "numbers": [
+        "0908-181-8799"
+      ],
+      "sources": [
+        {
+          "label": "National Power Corporation Kalayaan plant directory",
+          "url": "https://www.napocor.gov.ph/wp-content/uploads/Operations/NPC_Missionary_Electrification_Plan_2025-2029.pdf#page=153",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0908-181-8799"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "MIMAROPA",
+      "province": "Palawan",
       "locality": "Linapacan",
       "id": "5a4a6cb0a33ce31fc24c",
       "service": "Crime",
@@ -72744,6 +75585,30 @@
           "numbers": [
             "0908-677-3393",
             "0915-995-3455"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Tabaco City",
+      "id": "fd6a63790007e51a5845",
+      "service": "Fire",
+      "district": "Tabaco City - City-wide",
+      "name": "Tabaco BFP Station",
+      "numbers": [
+        "0915-837-5720",
+        "0939-915-1789"
+      ],
+      "sources": [
+        {
+          "label": "Tabaco City emergency directory",
+          "url": "https://tabacocity.com.ph/emergency-hotlines/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0915-837-5720",
+            "0939-915-1789"
           ]
         }
       ]
@@ -78858,6 +81723,28 @@
       "region": "Bicol Region",
       "province": "Catanduanes",
       "locality": "Bato (Catanduanes)",
+      "id": "82908c7cf02dbdbd448c",
+      "service": "Fire",
+      "district": "Bato - Municipality-wide",
+      "name": "Bato Fire Station",
+      "numbers": [
+        "0946-868-4696"
+      ],
+      "sources": [
+        {
+          "label": "Bato municipal emergency hotline directory",
+          "url": "https://batocatanduanes.gov.ph/contact-us/emergency-hotlines/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0946-868-4696"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Catanduanes",
+      "locality": "Bato (Catanduanes)",
       "id": "fc9921840bfdcaeba31f",
       "service": "Crime",
       "district": "Bato - Municipality-wide",
@@ -81255,12 +84142,13 @@
       "region": "Bicol Region",
       "province": "Sorsogon",
       "locality": "Sorsogon City",
-      "id": "f5a9aebe0dd15665a6fd",
+      "id": "4fd7c7cdbbc3d78b6e8f",
       "service": "Rescue",
       "district": "Sorsogon City - City-wide",
       "name": "Sorsogon City CDRRMO",
       "numbers": [
-        "0929-431-7493"
+        "0929-431-7493",
+        "0917-135-4376"
       ],
       "sources": [
         {
@@ -81269,7 +84157,8 @@
           "publishedOn": "2025-01-10",
           "checkedOn": "2026-12-12",
           "numbers": [
-            "0929-431-7493"
+            "0929-431-7493",
+            "0917-135-4376"
           ]
         }
       ]
@@ -81396,6 +84285,52 @@
       "region": "Bicol Region",
       "province": "Sorsogon",
       "locality": "Barcelona",
+      "id": "5fe51a3f81783b977fb7",
+      "service": "Rescue",
+      "district": "Barcelona - Municipality-wide",
+      "name": "Barcelona Municipal Emergency Hotline",
+      "numbers": [
+        "0998-562-3136"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University municipal emergency advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-562-3136"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Barcelona",
+      "id": "a26dd237328e3c7b9900",
+      "service": "Rescue",
+      "district": "Barcelona - Municipality-wide",
+      "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+      "numbers": [
+        "0920-960-4349"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University provincial dispatch advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-960-4349"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Barcelona",
       "id": "ecff48c4f1bc9a9706ee",
       "service": "Power & Utilities",
       "district": "Barcelona - Municipality-wide",
@@ -81433,6 +84368,52 @@
           "checkedOn": "2026-12-12",
           "numbers": [
             "0998-598-6064"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Bulan",
+      "id": "1b7bf06cdc73f6d08555",
+      "service": "Rescue",
+      "district": "Bulan - Municipality-wide",
+      "name": "Bulan Municipal Emergency Hotline",
+      "numbers": [
+        "0998-539-0485"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University municipal emergency advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-539-0485"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Bulan",
+      "id": "9e0a33cf6faf28d67f0e",
+      "service": "Rescue",
+      "district": "Bulan - Municipality-wide",
+      "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+      "numbers": [
+        "0920-960-4349"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University provincial dispatch advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-960-4349"
           ]
         }
       ]
@@ -81510,6 +84491,52 @@
       "region": "Bicol Region",
       "province": "Sorsogon",
       "locality": "Bulusan",
+      "id": "9757de7f24194018b1c2",
+      "service": "Rescue",
+      "district": "Bulusan - Municipality-wide",
+      "name": "Bulusan Municipal Emergency Hotline",
+      "numbers": [
+        "0998-556-0863"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University municipal emergency advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-556-0863"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Bulusan",
+      "id": "d43e5386cf7c411ae9fb",
+      "service": "Rescue",
+      "district": "Bulusan - Municipality-wide",
+      "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+      "numbers": [
+        "0920-960-4349"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University provincial dispatch advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-960-4349"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Bulusan",
       "id": "890e02109ad72693fe91",
       "service": "Power & Utilities",
       "district": "Bulusan - Municipality-wide",
@@ -81555,6 +84582,52 @@
       "region": "Bicol Region",
       "province": "Sorsogon",
       "locality": "Casiguran (Sorsogon)",
+      "id": "527ab581f64551380d64",
+      "service": "Rescue",
+      "district": "Casiguran - Municipality-wide",
+      "name": "Casiguran Municipal Emergency Hotline",
+      "numbers": [
+        "0998-553-5802"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University municipal emergency advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-553-5802"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Casiguran (Sorsogon)",
+      "id": "3c97e5c033066741ec0d",
+      "service": "Rescue",
+      "district": "Casiguran - Municipality-wide",
+      "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+      "numbers": [
+        "0920-960-4349"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University provincial dispatch advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-960-4349"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Casiguran (Sorsogon)",
       "id": "1acd344363c8c486e87e",
       "service": "Power & Utilities",
       "district": "Casiguran - Municipality-wide",
@@ -81592,6 +84665,52 @@
           "checkedOn": "2026-12-12",
           "numbers": [
             "0998-598-6067"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Castilla",
+      "id": "65e5c3782621b49c01b1",
+      "service": "Rescue",
+      "district": "Castilla - Municipality-wide",
+      "name": "Castilla Municipal Emergency Hotline",
+      "numbers": [
+        "0998-520-5452"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University municipal emergency advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-520-5452"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Castilla",
+      "id": "db8e537c2b3c54f5b81f",
+      "service": "Rescue",
+      "district": "Castilla - Municipality-wide",
+      "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+      "numbers": [
+        "0920-960-4349"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University provincial dispatch advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-960-4349"
           ]
         }
       ]
@@ -81669,6 +84788,52 @@
       "region": "Bicol Region",
       "province": "Sorsogon",
       "locality": "Donsol",
+      "id": "9f046cbf361538165955",
+      "service": "Rescue",
+      "district": "Donsol - Municipality-wide",
+      "name": "Donsol Municipal Emergency Hotline",
+      "numbers": [
+        "0998-995-0870"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University municipal emergency advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-995-0870"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Donsol",
+      "id": "9ba6356eba0ff068ba46",
+      "service": "Rescue",
+      "district": "Donsol - Municipality-wide",
+      "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+      "numbers": [
+        "0920-960-4349"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University provincial dispatch advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-960-4349"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Donsol",
       "id": "83b75d7c0011844fa33b",
       "service": "Medical Emergency",
       "district": "Donsol - Municipality-wide",
@@ -81730,6 +84895,52 @@
           "checkedOn": "2026-12-12",
           "numbers": [
             "0998-598-6070"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Gubat",
+      "id": "59ec646dd457bec13a3f",
+      "service": "Rescue",
+      "district": "Gubat - Municipality-wide",
+      "name": "Gubat Municipal Emergency Hotline",
+      "numbers": [
+        "0998-957-3825"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University municipal emergency advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-957-3825"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Gubat",
+      "id": "82da30d3ec9b9bbca1fa",
+      "service": "Rescue",
+      "district": "Gubat - Municipality-wide",
+      "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+      "numbers": [
+        "0920-960-4349"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University provincial dispatch advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-960-4349"
           ]
         }
       ]
@@ -81807,6 +85018,52 @@
       "region": "Bicol Region",
       "province": "Sorsogon",
       "locality": "Irosin",
+      "id": "7868fc6b1ced0be1a73c",
+      "service": "Rescue",
+      "district": "Irosin - Municipality-wide",
+      "name": "Irosin Municipal Emergency Hotline",
+      "numbers": [
+        "0998-970-5574"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University municipal emergency advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-970-5574"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Irosin",
+      "id": "33a36506b301e7bd0ce9",
+      "service": "Rescue",
+      "district": "Irosin - Municipality-wide",
+      "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+      "numbers": [
+        "0920-960-4349"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University provincial dispatch advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-960-4349"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Irosin",
       "id": "8bd23d6dc024173f5d72",
       "service": "Medical Emergency",
       "district": "Irosin - Municipality-wide",
@@ -81876,6 +85133,52 @@
       "region": "Bicol Region",
       "province": "Sorsogon",
       "locality": "Juban",
+      "id": "74b379d1224a9f5591c5",
+      "service": "Rescue",
+      "district": "Juban - Municipality-wide",
+      "name": "Juban Municipal Emergency Hotline",
+      "numbers": [
+        "0998-970-5572"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University municipal emergency advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-970-5572"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Juban",
+      "id": "0661c33c95bd761af15d",
+      "service": "Rescue",
+      "district": "Juban - Municipality-wide",
+      "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+      "numbers": [
+        "0920-960-4349"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University provincial dispatch advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-960-4349"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Juban",
       "id": "f35cd7c3e487150d4779",
       "service": "Power & Utilities",
       "district": "Juban - Municipality-wide",
@@ -81913,6 +85216,52 @@
           "checkedOn": "2026-12-12",
           "numbers": [
             "0998-598-6073"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Magallanes (Sorsogon)",
+      "id": "f9bca3d96346e7b9b2e1",
+      "service": "Rescue",
+      "district": "Magallanes - Municipality-wide",
+      "name": "Magallanes Municipal Emergency Hotline",
+      "numbers": [
+        "0948-468-7942"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University municipal emergency advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0948-468-7942"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Magallanes (Sorsogon)",
+      "id": "357e91ec06da3621b6d3",
+      "service": "Rescue",
+      "district": "Magallanes - Municipality-wide",
+      "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+      "numbers": [
+        "0920-960-4349"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University provincial dispatch advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-960-4349"
           ]
         }
       ]
@@ -81966,6 +85315,52 @@
       "region": "Bicol Region",
       "province": "Sorsogon",
       "locality": "Matnog",
+      "id": "582b179f442b11df6269",
+      "service": "Rescue",
+      "district": "Matnog - Municipality-wide",
+      "name": "Matnog Municipal Emergency Hotline",
+      "numbers": [
+        "0998-545-7781"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University municipal emergency advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-545-7781"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Matnog",
+      "id": "f991dc5874fd84e0b880",
+      "service": "Rescue",
+      "district": "Matnog - Municipality-wide",
+      "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+      "numbers": [
+        "0920-960-4349"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University provincial dispatch advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-960-4349"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Matnog",
       "id": "f8dc028d3f0498562b72",
       "service": "Power & Utilities",
       "district": "Matnog - Municipality-wide",
@@ -82003,6 +85398,29 @@
           "checkedOn": "2026-12-12",
           "numbers": [
             "0998-598-6076"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Pilar (Sorsogon)",
+      "id": "c47d4a66a3a7018e18ea",
+      "service": "Rescue",
+      "district": "Pilar - Municipality-wide",
+      "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+      "numbers": [
+        "0920-960-4349"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University provincial dispatch advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-960-4349"
           ]
         }
       ]
@@ -82078,6 +85496,52 @@
       "region": "Bicol Region",
       "province": "Sorsogon",
       "locality": "Prieto Diaz",
+      "id": "006e383e76c5d0d76cd5",
+      "service": "Rescue",
+      "district": "Prieto Diaz - Municipality-wide",
+      "name": "Prieto Diaz Municipal Emergency Hotline",
+      "numbers": [
+        "0998-954-8336"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University municipal emergency advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-954-8336"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Prieto Diaz",
+      "id": "88325c27e780acad0811",
+      "service": "Rescue",
+      "district": "Prieto Diaz - Municipality-wide",
+      "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+      "numbers": [
+        "0920-960-4349"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University provincial dispatch advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-960-4349"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Prieto Diaz",
       "id": "f7a9120a7ef281691e35",
       "service": "Medical Emergency",
       "district": "Prieto Diaz - Municipality-wide",
@@ -82139,6 +85603,29 @@
           "checkedOn": "2026-12-12",
           "numbers": [
             "0998-598-6077"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Santa Magdalena",
+      "id": "a6e62631fcf93312d4a1",
+      "service": "Rescue",
+      "district": "Santa Magdalena - Municipality-wide",
+      "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+      "numbers": [
+        "0920-960-4349"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University provincial dispatch advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-960-4349"
           ]
         }
       ]
@@ -83578,6 +87065,28 @@
       "region": "Cordillera Administrative Region (CAR)",
       "province": "Apayao",
       "locality": "Calanasan",
+      "id": "9eeff0e93655c009b136",
+      "service": "Fire",
+      "district": "Calanasan - Municipality-wide",
+      "name": "Calanasan Fire Station",
+      "numbers": [
+        "0977-843-6678"
+      ],
+      "sources": [
+        {
+          "label": "Calanasan emergency operations portal",
+          "url": "https://calanasan-mdrrmo-portal.web.app/index.html",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0977-843-6678"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Calanasan",
       "id": "a5ff25e502c009c04f24",
       "service": "Crime",
       "district": "Calanasan - Municipality-wide",
@@ -83639,6 +87148,29 @@
           "checkedOn": "2026-12-12",
           "numbers": [
             "0935-358-1439"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Calanasan",
+      "id": "f07ea7ce6ba750011c7d",
+      "service": "Medical Emergency",
+      "district": "Calanasan - Municipality-wide",
+      "name": "Calanasan Municipal Health Office (Facility Contact)",
+      "numbers": [
+        "0997-823-8504"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "Calanasan emergency operations portal",
+          "url": "https://calanasan-mdrrmo-portal.web.app/index.html",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0997-823-8504"
           ]
         }
       ]
@@ -86658,6 +90190,28 @@
       "region": "Cordillera Administrative Region (CAR)",
       "province": "Mountain Province",
       "locality": "Bontoc (Mountain Province)",
+      "id": "bc4b03daa5b710c3befe",
+      "service": "Fire",
+      "district": "Bontoc - Municipality-wide",
+      "name": "Bontoc Fire Station",
+      "numbers": [
+        "0949-905-4568"
+      ],
+      "sources": [
+        {
+          "label": "Department of Tourism Bontoc emergency directory",
+          "url": "https://www.tourism.gov.ph/sports/venues/bontoc-trails",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0949-905-4568"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Bontoc (Mountain Province)",
       "id": "13315d9526519a636d00",
       "service": "Crime",
       "district": "Bontoc - Municipality-wide",
@@ -86673,6 +90227,28 @@
           "checkedOn": "2026-12-12",
           "numbers": [
             "0998-598-7835"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Bontoc (Mountain Province)",
+      "id": "b418f2c7e6deef6a9019",
+      "service": "Rescue",
+      "district": "Bontoc - Municipality-wide",
+      "name": "Bontoc Emergency Response Team",
+      "numbers": [
+        "0922-830-3587"
+      ],
+      "sources": [
+        {
+          "label": "Department of Tourism Bontoc emergency directory",
+          "url": "https://www.tourism.gov.ph/sports/venues/bontoc-trails",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0922-830-3587"
           ]
         }
       ]

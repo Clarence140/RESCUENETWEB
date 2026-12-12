@@ -465,6 +465,19 @@
   },
   {
     "city": "Aringay",
+    "service": "Crime",
+    "name": "Aringay Municipal Police Station",
+    "numbers": [
+      "09989673032"
+    ],
+    "source": {
+      "url": "https://launion.gov.ph/wp-content/uploads/2024/11/PDRRMP%202023-2025.pdf#page=146",
+      "label": "La Union DRRM plan police station directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aringay",
     "service": "Fire",
     "name": "Aringay Fire Station",
     "numbers": [
@@ -2112,6 +2125,20 @@
       "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
       "label": "June 2025 police contact directory (mirror)",
       "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Candon City",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (ISECO Candon Sub-Office)",
+    "numbers": [
+      "09175793527",
+      "09988668429"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO Candon customer hotline directory",
       "checkedOn": "2026-12-12"
     }
   },
@@ -5019,6 +5046,20 @@
       "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
       "label": "June 2025 police contact directory (mirror)",
       "publishedOn": "2025-06-05",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Cruz",
+    "service": "Power & Utilities",
+    "name": "Ilocos Sur Electric Cooperative (Santa Cruz Sub-Office)",
+    "numbers": [
+      "09175793531",
+      "09999955943"
+    ],
+    "source": {
+      "url": "https://iseco.org/contactus.htm",
+      "label": "ISECO Santa Cruz customer hotline directory",
       "checkedOn": "2026-12-12"
     }
   },

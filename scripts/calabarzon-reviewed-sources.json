@@ -296,6 +296,19 @@
   },
   {
     "city": "Angono",
+    "service": "Power & Utilities",
+    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+    "numbers": [
+      "0279175900"
+    ],
+    "source": {
+      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+      "label": "Manila Water customer service report, extension 1520",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Angono",
     "service": "Rescue",
     "name": "Rizal Provincial DRRMO",
     "numbers": [
@@ -336,6 +349,19 @@
   },
   {
     "city": "Antipolo",
+    "service": "Power & Utilities",
+    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+    "numbers": [
+      "0279175900"
+    ],
+    "source": {
+      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+      "label": "Manila Water customer service report, extension 1520",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Antipolo",
     "service": "Rescue",
     "name": "Antipolo City DRRMO",
     "numbers": [
@@ -360,6 +386,20 @@
       "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
       "label": "Rizal 2025 Citizen’s Charter",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Atimonan",
+    "service": "Crime",
+    "name": "Atimonan Municipal Police Station",
+    "numbers": [
+      "09985985743"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
     }
   },
   {
@@ -500,6 +540,20 @@
   },
   {
     "city": "Balete (Batangas)",
+    "service": "Crime",
+    "name": "Balete Municipal Police Station",
+    "numbers": [
+      "09985985684"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Balete (Batangas)",
     "name": "Balete Fire Station",
     "service": "Fire",
     "numbers": [
@@ -527,6 +581,20 @@
   },
   {
     "city": "Baras (Rizal)",
+    "service": "Crime",
+    "name": "Baras Municipal Police Station",
+    "numbers": [
+      "09985985720"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Baras (Rizal)",
     "service": "Fire",
     "name": "Baras Fire Station",
     "numbers": [
@@ -536,6 +604,19 @@
       "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
       "label": "Angono government agencies directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Baras (Rizal)",
+    "service": "Power & Utilities",
+    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+    "numbers": [
+      "0279175900"
+    ],
+    "source": {
+      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+      "label": "Manila Water customer service report, extension 1520",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -742,6 +823,20 @@
   },
   {
     "city": "Bay",
+    "service": "Crime",
+    "name": "Bay Municipal Police Station",
+    "numbers": [
+      "09271730030"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bay",
     "service": "Medical Emergency",
     "name": "Bay District Hospital (Facility Contact)",
     "numbers": [
@@ -827,6 +922,19 @@
   },
   {
     "city": "Binangonan",
+    "service": "Crime",
+    "name": "Binangonan Municipal Police Station",
+    "numbers": [
+      "09634733347"
+    ],
+    "source": {
+      "url": "https://www.mahalkongbinangonan.com/services/emergency",
+      "label": "Binangonan municipal emergency guide",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Binangonan",
     "service": "Fire",
     "name": "Binangonan Fire Station",
     "numbers": [
@@ -841,6 +949,19 @@
   },
   {
     "city": "Binangonan",
+    "service": "Power & Utilities",
+    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+    "numbers": [
+      "0279175900"
+    ],
+    "source": {
+      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+      "label": "Manila Water customer service report, extension 1520",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Binangonan",
     "service": "Rescue",
     "name": "Rizal Provincial DRRMO",
     "numbers": [
@@ -850,6 +971,20 @@
       "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
       "label": "Rizal 2025 Citizen’s Charter",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Buenavista (Quezon)",
+    "service": "Crime",
+    "name": "Buenavista Municipal Police Station",
+    "numbers": [
+      "09985985744"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
     }
   },
   {
@@ -989,6 +1124,19 @@
   },
   {
     "city": "Cainta",
+    "service": "Power & Utilities",
+    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+    "numbers": [
+      "0279175900"
+    ],
+    "source": {
+      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+      "label": "Manila Water customer service report, extension 1520",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cainta",
     "service": "Rescue",
     "name": "Cainta MDRRMO",
     "numbers": [
@@ -998,6 +1146,19 @@
       "url": "https://www.onecaintaligtas.com/emergency-hotlines",
       "label": "OneCaintaLigtas emergency directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cainta",
+    "service": "Rescue",
+    "name": "One Cainta Rescue 131",
+    "numbers": [
+      "0285350131"
+    ],
+    "source": {
+      "url": "https://www.cainta.gov.ph/contact-us/1000",
+      "label": "Cainta municipal rescue directory",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -1230,6 +1391,20 @@
   },
   {
     "city": "Candelaria (Quezon)",
+    "service": "Crime",
+    "name": "Candelaria Municipal Police Station",
+    "numbers": [
+      "09985985747"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Candelaria (Quezon)",
     "service": "Rescue",
     "name": "Candelaria MDRRMO",
     "numbers": [
@@ -1279,6 +1454,19 @@
       "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
       "label": "Angono government agencies directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Cardona",
+    "service": "Power & Utilities",
+    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+    "numbers": [
+      "0279175900"
+    ],
+    "source": {
+      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+      "label": "Manila Water customer service report, extension 1520",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -1597,6 +1785,20 @@
   },
   {
     "city": "Dolores (Quezon)",
+    "service": "Crime",
+    "name": "Dolores Municipal Police Station",
+    "numbers": [
+      "09985985749"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Dolores (Quezon)",
     "service": "Rescue",
     "name": "Dolores MDRRMO",
     "numbers": [
@@ -1698,6 +1900,20 @@
   },
   {
     "city": "General Luna (Quezon)",
+    "service": "Crime",
+    "name": "General Luna Municipal Police Station",
+    "numbers": [
+      "09985985750"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "General Luna (Quezon)",
     "service": "Rescue",
     "name": "General Luna MDRRMO",
     "numbers": [
@@ -1720,6 +1936,20 @@
       "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
       "label": "Quezon Province emergency hotline directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "General Mariano Alvarez",
+    "service": "Crime",
+    "name": "General Mariano Alvarez Municipal Police Station",
+    "numbers": [
+      "09985985611"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
     }
   },
   {
@@ -1847,6 +2077,20 @@
   },
   {
     "city": "Guinayangan",
+    "service": "Crime",
+    "name": "Guinayangan Municipal Police Station",
+    "numbers": [
+      "09283399484"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Guinayangan",
     "service": "Medical Emergency",
     "name": "Quezon Provincial Hospital Network - Guinayangan (Facility Contact)",
     "numbers": [
@@ -1913,6 +2157,20 @@
       "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
       "publishedOn": "2025-06-05",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Gumaca",
+    "service": "Fire",
+    "name": "Gumaca Fire Station",
+    "numbers": [
+      "09083789372",
+      "09178616285"
+    ],
+    "source": {
+      "url": "https://gumaca.gov.ph/emergency-hotlines/",
+      "label": "Gumaca municipal emergency directory",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -2087,6 +2345,20 @@
   },
   {
     "city": "Infanta (Quezon)",
+    "service": "Crime",
+    "name": "Infanta Municipal Police Station",
+    "numbers": [
+      "09985985754"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Infanta (Quezon)",
     "service": "Rescue",
     "name": "Infanta MDRRMO",
     "numbers": [
@@ -2137,6 +2409,19 @@
       "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
       "label": "Angono government agencies directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Jalajala",
+    "service": "Power & Utilities",
+    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+    "numbers": [
+      "0279175900"
+    ],
+    "source": {
+      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+      "label": "Manila Water customer service report, extension 1520",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -3200,6 +3485,20 @@
   },
   {
     "city": "Mabini (Batangas)",
+    "service": "Crime",
+    "name": "Mabini Municipal Police Station",
+    "numbers": [
+      "09985985694"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Mabini (Batangas)",
     "name": "Mabini Fire Station",
     "service": "Fire",
     "numbers": [
@@ -3470,6 +3769,20 @@
   },
   {
     "city": "Mataasnakahoy",
+    "service": "Crime",
+    "name": "Mataasnakahoy Municipal Police Station",
+    "numbers": [
+      "09985985696"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Mataasnakahoy",
     "name": "Mataasnakahoy Fire Station",
     "service": "Fire",
     "numbers": [
@@ -3582,6 +3895,20 @@
   },
   {
     "city": "Morong (Rizal)",
+    "service": "Crime",
+    "name": "Morong Municipal Police Station",
+    "numbers": [
+      "09985985725"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Morong (Rizal)",
     "service": "Fire",
     "name": "Morong Fire Station",
     "numbers": [
@@ -3591,6 +3918,19 @@
       "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
       "label": "Angono government agencies directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Morong (Rizal)",
+    "service": "Power & Utilities",
+    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+    "numbers": [
+      "0279175900"
+    ],
+    "source": {
+      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+      "label": "Manila Water customer service report, extension 1520",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -3808,6 +4148,20 @@
   },
   {
     "city": "Padre Burgos (Quezon)",
+    "service": "Crime",
+    "name": "Padre Burgos Municipal Police Station",
+    "numbers": [
+      "09985985763"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Padre Burgos (Quezon)",
     "service": "Rescue",
     "name": "Padre Burgos MDRRMO",
     "numbers": [
@@ -3928,6 +4282,20 @@
       "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
       "label": "Quezon Province emergency hotline directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pagsanjan",
+    "service": "Crime",
+    "name": "Pagsanjan Municipal Police Station",
+    "numbers": [
+      "09985985659"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
     }
   },
   {
@@ -4154,6 +4522,19 @@
   },
   {
     "city": "Pililla",
+    "service": "Power & Utilities",
+    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+    "numbers": [
+      "0279175900"
+    ],
+    "source": {
+      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+      "label": "Manila Water customer service report, extension 1520",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pililla",
     "service": "Rescue",
     "name": "Rizal Provincial DRRMO",
     "numbers": [
@@ -4163,6 +4544,20 @@
       "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
       "label": "Rizal 2025 Citizen’s Charter",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Pitogo (Quezon)",
+    "service": "Crime",
+    "name": "Pitogo Municipal Police Station",
+    "numbers": [
+      "09985985768"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
     }
   },
   {
@@ -4189,6 +4584,20 @@
       "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
       "label": "Quezon Province emergency hotline directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Plaridel (Quezon)",
+    "service": "Crime",
+    "name": "Plaridel Municipal Police Station",
+    "numbers": [
+      "09985985769"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
     }
   },
   {
@@ -4308,6 +4717,20 @@
       "label": "Quezon Province emergency hotline directory",
       "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Quezon (Quezon)",
+    "service": "Crime",
+    "name": "Quezon Municipal Police Station",
+    "numbers": [
+      "09985985771"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
     }
   },
   {
@@ -4435,6 +4858,20 @@
     }
   },
   {
+    "city": "Rizal (Laguna)",
+    "service": "Crime",
+    "name": "Rizal Municipal Police Station",
+    "numbers": [
+      "09985985663"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
     "city": "Rodriguez",
     "service": "Crime",
     "name": "Rodriguez (Montalban) Municipal Police Station",
@@ -4464,6 +4901,19 @@
   },
   {
     "city": "Rodriguez",
+    "service": "Power & Utilities",
+    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+    "numbers": [
+      "0279175900"
+    ],
+    "source": {
+      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+      "label": "Manila Water customer service report, extension 1520",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rodriguez",
     "service": "Rescue",
     "name": "Rizal Provincial DRRMO",
     "numbers": [
@@ -4473,6 +4923,20 @@
       "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
       "label": "Rizal 2025 Citizen’s Charter",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Rosario (Batangas)",
+    "service": "Crime",
+    "name": "Rosario Municipal Police Station",
+    "numbers": [
+      "09272370519"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
     }
   },
   {
@@ -4504,6 +4968,20 @@
   },
   {
     "city": "Rosario (Cavite)",
+    "service": "Crime",
+    "name": "Rosario Municipal Police Station",
+    "numbers": [
+      "09274534863"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Rosario (Cavite)",
     "name": "Cavite PDRRMO (Provincial Rescue)",
     "service": "Rescue",
     "numbers": [
@@ -4519,6 +4997,20 @@
   },
   {
     "city": "Sampaloc (Quezon)",
+    "service": "Crime",
+    "name": "Sampaloc Municipal Police Station",
+    "numbers": [
+      "09985985773"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Sampaloc (Quezon)",
     "service": "Rescue",
     "name": "Quezon Provincial DRRMO",
     "numbers": [
@@ -4528,6 +5020,20 @@
       "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
       "label": "Quezon Province emergency hotline directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Andres (Quezon)",
+    "service": "Crime",
+    "name": "San Andres Municipal Police Station",
+    "numbers": [
+      "09985985774"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
     }
   },
   {
@@ -4558,6 +5064,20 @@
   },
   {
     "city": "San Antonio (Quezon)",
+    "service": "Crime",
+    "name": "San Antonio Municipal Police Station",
+    "numbers": [
+      "09985985776"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Antonio (Quezon)",
     "service": "Rescue",
     "name": "Quezon Provincial DRRMO",
     "numbers": [
@@ -4584,6 +5104,20 @@
   },
   {
     "city": "San Francisco (Quezon)",
+    "service": "Crime",
+    "name": "San Francisco Municipal Police Station",
+    "numbers": [
+      "09985985778"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Francisco (Quezon)",
     "service": "Rescue",
     "name": "Quezon Provincial DRRMO",
     "numbers": [
@@ -4606,6 +5140,20 @@
       "label": "Quezon Province emergency hotline directory",
       "url": "https://quezon.gov.ph/quezon-province-emergency-hotlines/",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Jose (Batangas)",
+    "service": "Crime",
+    "name": "San Jose Municipal Police Station",
+    "numbers": [
+      "0437262205"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
     }
   },
   {
@@ -4638,6 +5186,20 @@
   },
   {
     "city": "San Juan (Batangas)",
+    "service": "Crime",
+    "name": "San Juan Municipal Police Station",
+    "numbers": [
+      "09985985701"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Juan (Batangas)",
     "name": "San Juan Fire Station",
     "service": "Fire",
     "numbers": [
@@ -4661,6 +5223,20 @@
       "url": "https://portal.batangas.gov.ph/contact-us/",
       "label": "Batangas Province department directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Luis (Batangas)",
+    "service": "Crime",
+    "name": "San Luis Municipal Police Station",
+    "numbers": [
+      "09985985702"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
     }
   },
   {
@@ -4705,6 +5281,19 @@
   },
   {
     "city": "San Mateo (Rizal)",
+    "service": "Power & Utilities",
+    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+    "numbers": [
+      "0279175900"
+    ],
+    "source": {
+      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+      "label": "Manila Water customer service report, extension 1520",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Mateo (Rizal)",
     "service": "Rescue",
     "name": "Rizal Provincial DRRMO",
     "numbers": [
@@ -4714,6 +5303,20 @@
       "url": "https://www.rizalprovince.ph/pages/citizen%27s%20charter%202025.pdf#page=154",
       "label": "Rizal 2025 Citizen’s Charter",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "San Narciso (Quezon)",
+    "service": "Crime",
+    "name": "San Narciso Municipal Police Station",
+    "numbers": [
+      "09497309080"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
     }
   },
   {
@@ -5039,6 +5642,20 @@
   },
   {
     "city": "Santo Tomas (Batangas)",
+    "service": "Crime",
+    "name": "Santo Tomas Component City Police Station",
+    "numbers": [
+      "09985985706"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santo Tomas (Batangas)",
     "name": "Santo Tomas City Fire Station (BFP)",
     "service": "Fire",
     "numbers": [
@@ -5147,6 +5764,20 @@
       "url": "https://cavite.gov.ph/directory/",
       "label": "Cavite Province municipal hotline directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Siniloan",
+    "service": "Crime",
+    "name": "Siniloan Municipal Police Station",
+    "numbers": [
+      "09065431340"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
     }
   },
   {
@@ -5321,6 +5952,20 @@
   },
   {
     "city": "Talisay (Batangas)",
+    "service": "Crime",
+    "name": "Talisay Municipal Police Station",
+    "numbers": [
+      "09985985708"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Talisay (Batangas)",
     "name": "Talisay Fire Station",
     "service": "Fire",
     "numbers": [
@@ -5402,6 +6047,19 @@
       "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
       "publishedOn": "2025-06-05",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Tanay",
+    "service": "Power & Utilities",
+    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+    "numbers": [
+      "0279175900"
+    ],
+    "source": {
+      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+      "label": "Manila Water customer service report, extension 1520",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -5559,6 +6217,20 @@
   },
   {
     "city": "Taytay (Rizal)",
+    "service": "Crime",
+    "name": "Taytay Municipal Police Station",
+    "numbers": [
+      "09985985730"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Taytay (Rizal)",
     "service": "Fire",
     "name": "Taytay Fire Station",
     "numbers": [
@@ -5568,6 +6240,19 @@
       "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
       "label": "Angono government agencies directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Taytay (Rizal)",
+    "service": "Power & Utilities",
+    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+    "numbers": [
+      "0279175900"
+    ],
+    "source": {
+      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+      "label": "Manila Water customer service report, extension 1520",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -5608,6 +6293,19 @@
       "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
       "label": "Angono government agencies directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Teresa",
+    "service": "Power & Utilities",
+    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+    "numbers": [
+      "0279175900"
+    ],
+    "source": {
+      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+      "label": "Manila Water customer service report, extension 1520",
+      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -5744,6 +6442,20 @@
       "url": "https://portal.batangas.gov.ph/contact-us/",
       "label": "Batangas Province department directory",
       "checkedOn": "2026-12-11"
+    }
+  },
+  {
+    "city": "Trece Martires",
+    "service": "Crime",
+    "name": "Trece Martires City Police Station (PNP)",
+    "numbers": [
+      "09179014619"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
     }
   },
   {
