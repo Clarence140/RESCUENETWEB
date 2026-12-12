@@ -1,0 +1,5499 @@
+[
+  {
+    "city": "Aborlan",
+    "service": "Crime",
+    "name": "Aborlan Municipal Police Station",
+    "numbers": [
+      "09955976884"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Aborlan",
+    "service": "Medical Emergency",
+    "name": "Aborlan Medicare Hospital (Facility Contact)",
+    "numbers": [
+      "09474404626"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=38",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Aborlan",
+    "service": "Medical Emergency",
+    "name": "Aborlan Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09478938011"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/DOTS_093026.pdf#page=47",
+      "label": "PhilHealth September 2026 TB-DOTS facility directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Aborlan",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aborlan",
+    "service": "Rescue",
+    "name": "Aborlan MDRRMO",
+    "numbers": [
+      "09121202000"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Abra de Ilog",
+    "service": "Crime",
+    "name": "Abra de Ilog Municipal Police Station",
+    "numbers": [
+      "09985985834"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Abra de Ilog",
+    "service": "Medical Emergency",
+    "name": "Abra de Ilog Municipal Hospital (Facility Contact)",
+    "numbers": [
+      "09204955115"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=37",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Abra de Ilog",
+    "service": "Power & Utilities",
+    "name": "OMECO Customer Service",
+    "numbers": [
+      "0434911981"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=89",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Abra de Ilog",
+    "service": "Rescue",
+    "name": "Occidental Mindoro PDRRMO 24/7 Hotline",
+    "numbers": [
+      "09537543015",
+      "09083554904"
+    ],
+    "source": {
+      "url": "https://pdrrmo.occidentalmindoro.gov.ph/index.php/contact-information/",
+      "label": "Occidental Mindoro PDRRMO dispatch directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Agutaya",
+    "service": "Crime",
+    "name": "Agutaya Municipal Police Station",
+    "numbers": [
+      "09499539600",
+      "09107174812"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Agutaya",
+    "service": "Medical Emergency",
+    "name": "Agutaya Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09084068867"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=81",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Agutaya",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Agutaya",
+    "service": "Rescue",
+    "name": "Agutaya MDRRMO",
+    "numbers": [
+      "09683759069",
+      "09634960390"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alcantara (Romblon)",
+    "service": "Crime",
+    "name": "Alcantara Municipal Police Station",
+    "numbers": [
+      "09985985880"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Alcantara (Romblon)",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office Hotline",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Alcantara (Romblon)",
+    "service": "Fire",
+    "name": "Alcantara Fire Station",
+    "numbers": [
+      "09991967899"
+    ],
+    "source": {
+      "url": "https://alcantararomblon.com/",
+      "label": "Alcantara municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alcantara (Romblon)",
+    "service": "Medical Emergency",
+    "name": "Alcantara Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09171525821",
+      "09997498600"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=60",
+      "label": "PhilHealth September 2026 maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Alcantara (Romblon)",
+    "service": "Medical Emergency",
+    "name": "Alcantara Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09994473800"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=83",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Alcantara (Romblon)",
+    "service": "Power & Utilities",
+    "name": "TIELCO Main Office",
+    "numbers": [
+      "0425675170"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=9",
+      "label": "Department of Energy electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alcantara (Romblon)",
+    "service": "Rescue",
+    "name": "Alcantara MDRRMO",
+    "numbers": [
+      "09165008238"
+    ],
+    "source": {
+      "url": "https://alcantararomblon.com/",
+      "label": "Alcantara municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Araceli",
+    "service": "Crime",
+    "name": "Araceli Municipal Police Station",
+    "numbers": [
+      "09073849688",
+      "09212322075"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Araceli",
+    "service": "Medical Emergency",
+    "name": "Araceli Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09308109682"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=59",
+      "label": "PhilHealth September 2026 maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Araceli",
+    "service": "Medical Emergency",
+    "name": "Araceli Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09109252513"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=81",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Araceli",
+    "service": "Medical Emergency",
+    "name": "Araceli-Dumaran District Hospital (Facility Contact)",
+    "numbers": [
+      "09166830566"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=81",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Araceli",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Araceli",
+    "service": "Rescue",
+    "name": "Araceli MDRRMO",
+    "numbers": [
+      "09263085827",
+      "09124190079"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baco",
+    "service": "Crime",
+    "name": "Baco Municipal Police Station",
+    "numbers": [
+      "09985985815"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Baco",
+    "service": "Medical Emergency",
+    "name": "Baco Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09399129143"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=80",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Baco",
+    "service": "Power & Utilities",
+    "name": "ORMECO Main Office",
+    "numbers": [
+      "0432887801",
+      "0432887802",
+      "0432887803",
+      "09190989700",
+      "09178940170"
+    ],
+    "source": {
+      "url": "https://ormeco-inc.com/contact-us/",
+      "label": "ORMECO office and mobile contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baco",
+    "service": "Rescue",
+    "name": "Baco MDRRMO",
+    "numbers": [
+      "09284773901"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro District 1 rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Baco",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "09209513690"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro PDRRMO rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Baco",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "0432884911",
+      "0432884912"
+    ],
+    "source": {
+      "url": "https://www.travelorientalmindoro.ph/directory/emergency-services",
+      "label": "Oriental Mindoro tourism emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Balabac",
+    "service": "Crime",
+    "name": "Balabac Municipal Police Station",
+    "numbers": [
+      "09293511392",
+      "09206949355"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Balabac",
+    "service": "Medical Emergency",
+    "name": "Balabac District Hospital (Facility Contact)",
+    "numbers": [
+      "09493731978"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=81",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Balabac",
+    "service": "Medical Emergency",
+    "name": "Balabac Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09098748182"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=81",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Balabac",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Balabac",
+    "service": "Rescue",
+    "name": "Balabac MDRRMO",
+    "numbers": [
+      "09510840255"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bansud",
+    "service": "Crime",
+    "name": "Bansud Municipal Police Station",
+    "numbers": [
+      "09985985816"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bansud",
+    "service": "Medical Emergency",
+    "name": "Bansud Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "0432987164"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=81",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Bansud",
+    "service": "Power & Utilities",
+    "name": "ORMECO Main Office",
+    "numbers": [
+      "0432887801",
+      "0432887802",
+      "0432887803",
+      "09190989700",
+      "09178940170"
+    ],
+    "source": {
+      "url": "https://ormeco-inc.com/contact-us/",
+      "label": "ORMECO office and mobile contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bansud",
+    "service": "Rescue",
+    "name": "Bansud MDRRMO",
+    "numbers": [
+      "09506377758"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-115.png",
+      "label": "Oriental Mindoro District 2 rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Bansud",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "09209513690"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro PDRRMO rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Bansud",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "0432884911",
+      "0432884912"
+    ],
+    "source": {
+      "url": "https://www.travelorientalmindoro.ph/directory/emergency-services",
+      "label": "Oriental Mindoro tourism emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Banton",
+    "service": "Crime",
+    "name": "Banton Municipal Police Station",
+    "numbers": [
+      "09985985881"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Banton",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office Hotline",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Banton",
+    "service": "Medical Emergency",
+    "name": "Banton Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09672189325"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/ABPP_093026.pdf#page=37",
+      "label": "PhilHealth September 2026 animal bite provider directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Banton",
+    "service": "Medical Emergency",
+    "name": "Banton Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09451570103"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=83",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Banton",
+    "service": "Power & Utilities",
+    "name": "ROMELCO Banton Branch",
+    "numbers": [
+      "09393580701",
+      "09458667623"
+    ],
+    "source": {
+      "url": "https://romelcoinc.com/index.php/contact/",
+      "label": "ROMELCO branch office contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bataraza",
+    "service": "Crime",
+    "name": "Bataraza Municipal Police Station",
+    "numbers": [
+      "09756787575",
+      "09085154245",
+      "09954877806"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bataraza",
+    "service": "Medical Emergency",
+    "name": "Bataraza District Hospital (Facility Contact)",
+    "numbers": [
+      "09190087047"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=38",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Bataraza",
+    "service": "Medical Emergency",
+    "name": "Bataraza Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09612478916"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=81",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Bataraza",
+    "service": "Medical Emergency",
+    "name": "RTN Foundation Hospital (Facility Contact)",
+    "numbers": [
+      "09176681590",
+      "09178817955"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=38",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Bataraza",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bataraza",
+    "service": "Rescue",
+    "name": "Bataraza MDRRMO",
+    "numbers": [
+      "09474298055",
+      "09652484467"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Boac",
+    "service": "Crime",
+    "name": "Boac Police Station (PNP)",
+    "numbers": [
+      "0423320166"
+    ],
+    "source": {
+      "url": "https://marinduque.gov.ph/emergency-contacts/",
+      "label": "Marinduque provincial emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Boac",
+    "service": "Crime",
+    "name": "Boac Police Station (PNP)",
+    "numbers": [
+      "09985985802"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Boac",
+    "service": "Crime",
+    "name": "Marinduque Provincial Police Office",
+    "numbers": [
+      "09985985801"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Boac",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection - Boac",
+    "numbers": [
+      "0423320255"
+    ],
+    "source": {
+      "url": "https://marinduque.gov.ph/emergency-contacts/",
+      "label": "Marinduque provincial emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Boac",
+    "service": "Medical Emergency",
+    "name": "Marinduque Provincial Hospital (Facility Contact)",
+    "numbers": [
+      "0423320641"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=37",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Boac",
+    "service": "Power & Utilities",
+    "name": "Marinduque Electric Cooperative (MARELCO)",
+    "numbers": [
+      "0423322266",
+      "09988682476"
+    ],
+    "source": {
+      "url": "https://marelco.org.ph/resources/files/legal/data_privacy_notice.pdf#page=4",
+      "label": "MARELCO published main office hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Boac",
+    "service": "Rescue",
+    "name": "Marinduque PDRRMO",
+    "numbers": [
+      "09682265727"
+    ],
+    "source": {
+      "url": "https://marinduque.gov.ph/emergency-contacts/",
+      "label": "Marinduque provincial emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bongabong",
+    "service": "Crime",
+    "name": "Bongabong Municipal Police Station",
+    "numbers": [
+      "09639002291"
+    ],
+    "source": {
+      "url": "https://bongabong.gov.ph/one/contact",
+      "label": "Bongabong municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bongabong",
+    "service": "Crime",
+    "name": "Bongabong Municipal Police Station",
+    "numbers": [
+      "09985985817"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bongabong",
+    "service": "Fire",
+    "name": "Bongabong Fire Station",
+    "numbers": [
+      "09156031504"
+    ],
+    "source": {
+      "url": "https://bongabong.gov.ph/one/contact",
+      "label": "Bongabong municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bongabong",
+    "service": "Power & Utilities",
+    "name": "ORMECO Main Office",
+    "numbers": [
+      "0432887801",
+      "0432887802",
+      "0432887803",
+      "09190989700",
+      "09178940170"
+    ],
+    "source": {
+      "url": "https://ormeco-inc.com/contact-us/",
+      "label": "ORMECO office and mobile contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bongabong",
+    "service": "Rescue",
+    "name": "Bongabong MDRRMO",
+    "numbers": [
+      "09567646381"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-115.png",
+      "label": "Oriental Mindoro District 2 rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Bongabong",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "09209513690"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro PDRRMO rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Bongabong",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "0432884911",
+      "0432884912"
+    ],
+    "source": {
+      "url": "https://www.travelorientalmindoro.ph/directory/emergency-services",
+      "label": "Oriental Mindoro tourism emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Brooke's Point",
+    "service": "Crime",
+    "name": "Brooke's Point Municipal Police Station",
+    "numbers": [
+      "09189469815"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Brooke's Point",
+    "service": "Medical Emergency",
+    "name": "Berachah General Hospital (Facility Contact)",
+    "numbers": [
+      "09175861179"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=38",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Brooke's Point",
+    "service": "Medical Emergency",
+    "name": "Berachah General Hospital (Facility Contact)",
+    "numbers": [
+      "09171550705"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=81",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Brooke's Point",
+    "service": "Medical Emergency",
+    "name": "Brooke's Point Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09175565617"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=82",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Brooke's Point",
+    "service": "Medical Emergency",
+    "name": "Southern Palawan Provincial Hospital (Facility Contact)",
+    "numbers": [
+      "09519966879"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=38",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Brooke's Point",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Brooke's Point",
+    "service": "Rescue",
+    "name": "Brooke's Point MDRRMO",
+    "numbers": [
+      "09772154818",
+      "09976012870"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Buenavista (Marinduque)",
+    "service": "Crime",
+    "name": "Buenavista Municipal Police Station",
+    "numbers": [
+      "0427040028",
+      "09985985804"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Buenavista (Marinduque)",
+    "service": "Fire",
+    "name": "Buenavista Fire Station",
+    "numbers": [
+      "0427040095"
+    ],
+    "source": {
+      "url": "https://marinduque.gov.ph/emergency-contacts/",
+      "label": "Marinduque provincial emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Buenavista (Marinduque)",
+    "service": "Medical Emergency",
+    "name": "Buenavista Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "0427542803"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=78",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Buenavista (Marinduque)",
+    "service": "Power & Utilities",
+    "name": "MARELCO Main Office",
+    "numbers": [
+      "0423322266",
+      "09988682476"
+    ],
+    "source": {
+      "url": "https://marelco.org.ph/resources/files/legal/data_privacy_notice.pdf#page=4",
+      "label": "MARELCO published main office hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Buenavista (Marinduque)",
+    "service": "Rescue",
+    "name": "Buenavista MDRRMO",
+    "numbers": [
+      "09184410544"
+    ],
+    "source": {
+      "url": "https://marinduque.gov.ph/emergency-contacts/",
+      "label": "Marinduque provincial emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bulalacao",
+    "service": "Crime",
+    "name": "Bulalacao Municipal Police Station",
+    "numbers": [
+      "09985985818"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bulalacao",
+    "service": "Medical Emergency",
+    "name": "Bulalacao Community Hospital (Facility Contact)",
+    "numbers": [
+      "09175620266"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=37",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Bulalacao",
+    "service": "Power & Utilities",
+    "name": "ORMECO Main Office",
+    "numbers": [
+      "0432887801",
+      "0432887802",
+      "0432887803",
+      "09190989700",
+      "09178940170"
+    ],
+    "source": {
+      "url": "https://ormeco-inc.com/contact-us/",
+      "label": "ORMECO office and mobile contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bulalacao",
+    "service": "Rescue",
+    "name": "Bulalacao MDRRMO",
+    "numbers": [
+      "09517413504"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-115.png",
+      "label": "Oriental Mindoro District 2 rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Bulalacao",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "09209513690"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro PDRRMO rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Bulalacao",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "0432884911",
+      "0432884912"
+    ],
+    "source": {
+      "url": "https://www.travelorientalmindoro.ph/directory/emergency-services",
+      "label": "Oriental Mindoro tourism emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Busuanga",
+    "service": "Crime",
+    "name": "Busuanga Municipal Police Station",
+    "numbers": [
+      "09985985857"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Busuanga",
+    "service": "Medical Emergency",
+    "name": "Busuanga Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09171342931"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=82",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Busuanga",
+    "service": "Power & Utilities",
+    "name": "Busuanga Island Electric Cooperative (BISELCO) Office",
+    "numbers": [
+      "09196684132",
+      "09399076427"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=2",
+      "label": "Department of Energy electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Busuanga",
+    "service": "Rescue",
+    "name": "Busuanga MDRRMO",
+    "numbers": [
+      "09664761174"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cagayancillo",
+    "service": "Crime",
+    "name": "Cagayancillo Municipal Police Station",
+    "numbers": [
+      "09985985859"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Cagayancillo",
+    "service": "Medical Emergency",
+    "name": "Cagayancillo Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09187676223",
+      "09053364965"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=82",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Cagayancillo",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cagayancillo",
+    "service": "Rescue",
+    "name": "Cagayancillo MDRRMO",
+    "numbers": [
+      "09171398622"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cajidiocan",
+    "service": "Crime",
+    "name": "Cajidiocan Municipal Police Station",
+    "numbers": [
+      "09985985882"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Cajidiocan",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office Hotline",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Cajidiocan",
+    "service": "Medical Emergency",
+    "name": "Cajidiocan Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "0427120709"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=83",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Cajidiocan",
+    "service": "Medical Emergency",
+    "name": "Sibuyan District Hospital (Facility Contact)",
+    "numbers": [
+      "09369550667"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=39",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Cajidiocan",
+    "service": "Power & Utilities",
+    "name": "ROMELCO Cajidiocan Branch",
+    "numbers": [
+      "09496509336",
+      "09064031954"
+    ],
+    "source": {
+      "url": "https://romelcoinc.com/index.php/contact/",
+      "label": "ROMELCO branch office contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Calapan City",
+    "service": "Crime",
+    "name": "Calapan City Police Station (PNP)",
+    "numbers": [
+      "09061791105",
+      "09985985813"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Calapan City",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection - Calapan City",
+    "numbers": [
+      "0432887777",
+      "09156031561"
+    ],
+    "source": {
+      "url": "https://beta.cityofcalapan.gov.ph/2025/11/01/ligtas-undas-2025/",
+      "label": "Calapan City Undas emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-11-01"
+    }
+  },
+  {
+    "city": "Calapan City",
+    "service": "Power & Utilities",
+    "name": "Calapan Waterworks Corp.",
+    "numbers": [
+      "0432887271",
+      "09394663437",
+      "09228388032"
+    ],
+    "source": {
+      "url": "https://www.cwwc.ph/contact.aspx",
+      "label": "Calapan Waterworks contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Calapan City",
+    "service": "Power & Utilities",
+    "name": "Oriental Mindoro Electric Cooperative (ORMECO)",
+    "numbers": [
+      "0432887801",
+      "0432887802",
+      "0432887803",
+      "09190989700",
+      "09178940170"
+    ],
+    "source": {
+      "url": "https://ormeco-inc.com/contact-us/",
+      "label": "ORMECO office and mobile contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Calapan City",
+    "service": "Rescue",
+    "name": "Calapan City CDRRMO",
+    "numbers": [
+      "09997356447",
+      "09157449698",
+      "09660299777"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro District 1 rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Calapan City",
+    "service": "Rescue",
+    "name": "PDRRMO Oriental Mindoro",
+    "numbers": [
+      "09209513690"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro PDRRMO rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Calapan City",
+    "service": "Rescue",
+    "name": "PDRRMO Oriental Mindoro",
+    "numbers": [
+      "0432884911"
+    ],
+    "source": {
+      "url": "https://www.travelorientalmindoro.ph/directory/emergency-services",
+      "label": "Oriental Mindoro tourism emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Calatrava (Romblon)",
+    "service": "Crime",
+    "name": "Calatrava Municipal Police Station",
+    "numbers": [
+      "09985985883"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Calatrava (Romblon)",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office Hotline",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Calatrava (Romblon)",
+    "service": "Power & Utilities",
+    "name": "TIELCO Main Office",
+    "numbers": [
+      "0425675170"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=9",
+      "label": "Department of Energy electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Calintaan",
+    "service": "Crime",
+    "name": "Calintaan Municipal Police Station",
+    "numbers": [
+      "09985985835"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Calintaan",
+    "service": "Medical Emergency",
+    "name": "Calintaan Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09209817311"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=79",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Calintaan",
+    "service": "Power & Utilities",
+    "name": "OMECO Customer Service",
+    "numbers": [
+      "0434911981"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=89",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Calintaan",
+    "service": "Rescue",
+    "name": "Occidental Mindoro PDRRMO 24/7 Hotline",
+    "numbers": [
+      "09537543015",
+      "09083554904"
+    ],
+    "source": {
+      "url": "https://pdrrmo.occidentalmindoro.gov.ph/index.php/contact-information/",
+      "label": "Occidental Mindoro PDRRMO dispatch directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Concepcion (Romblon)",
+    "service": "Crime",
+    "name": "Concepcion Municipal Police Station",
+    "numbers": [
+      "09985985884"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Concepcion (Romblon)",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office Hotline",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Concepcion (Romblon)",
+    "service": "Power & Utilities",
+    "name": "ROMELCO Concepcion Branch",
+    "numbers": [
+      "09561729061"
+    ],
+    "source": {
+      "url": "https://romelcoinc.com/index.php/contact/",
+      "label": "ROMELCO branch office contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Corcuera",
+    "service": "Crime",
+    "name": "Corcuera Municipal Police Station",
+    "numbers": [
+      "09985985886"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Corcuera",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office Hotline",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Corcuera",
+    "service": "Medical Emergency",
+    "name": "Malipayon District Hospital (Facility Contact)",
+    "numbers": [
+      "09178045856"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=39",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Corcuera",
+    "service": "Medical Emergency",
+    "name": "Malipayon District Hospital (Facility Contact)",
+    "numbers": [
+      "09976716736"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=83",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Corcuera",
+    "service": "Power & Utilities",
+    "name": "ROMELCO Corcuera Branch",
+    "numbers": [
+      "09393580700"
+    ],
+    "source": {
+      "url": "https://romelcoinc.com/index.php/contact/",
+      "label": "ROMELCO branch office contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Coron",
+    "service": "Crime",
+    "name": "Coron Municipal Police Station",
+    "numbers": [
+      "09985985860",
+      "09608496906"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Coron",
+    "service": "Medical Emergency",
+    "name": "Coron District Hospital (Facility Contact)",
+    "numbers": [
+      "09485531922"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=38",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Coron",
+    "service": "Medical Emergency",
+    "name": "Coron Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09177704697"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=82",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Coron",
+    "service": "Power & Utilities",
+    "name": "Busuanga Island Electric Cooperative (BISELCO) Office",
+    "numbers": [
+      "09196684132",
+      "09399076427"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=2",
+      "label": "Department of Energy electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Coron",
+    "service": "Rescue",
+    "name": "Coron MDRRMO",
+    "numbers": [
+      "09307504602",
+      "09956781734",
+      "09953943432",
+      "09217184293"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Culion",
+    "service": "Crime",
+    "name": "Culion Municipal Police Station",
+    "numbers": [
+      "09985985861",
+      "09774082780"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Culion",
+    "service": "Medical Emergency",
+    "name": "Culion Municipal Health and Nutrition Office (Facility Contact)",
+    "numbers": [
+      "09774129916"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=81",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Culion",
+    "service": "Medical Emergency",
+    "name": "Culion Sanitarium and General Hospital (Facility Contact)",
+    "numbers": [
+      "09096425728"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=38",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Culion",
+    "service": "Power & Utilities",
+    "name": "Busuanga Island Electric Cooperative (BISELCO) Office",
+    "numbers": [
+      "09196684132",
+      "09399076427"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=2",
+      "label": "Department of Energy electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Culion",
+    "service": "Rescue",
+    "name": "Culion MDRRMO",
+    "numbers": [
+      "09673969828",
+      "09997051595"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cuyo",
+    "service": "Crime",
+    "name": "Cuyo Municipal Police Station",
+    "numbers": [
+      "09985985862",
+      "09124355496"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Cuyo",
+    "service": "Medical Emergency",
+    "name": "Cuyo District Hospital (Facility Contact)",
+    "numbers": [
+      "09660630388"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=38",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Cuyo",
+    "service": "Medical Emergency",
+    "name": "Cuyo Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09669663925"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=81",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Cuyo",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cuyo",
+    "service": "Rescue",
+    "name": "Cuyo MDRRMO",
+    "numbers": [
+      "09467456403",
+      "09758420041"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dumaran",
+    "service": "Crime",
+    "name": "Dumaran Municipal Police Station",
+    "numbers": [
+      "09985985863",
+      "09272343724"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Dumaran",
+    "service": "Medical Emergency",
+    "name": "Dumaran Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09955912631"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=82",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Dumaran",
+    "service": "Medical Emergency",
+    "name": "Francisco Fernandez Ponce de Leon Hospital (Facility Contact)",
+    "numbers": [
+      "09092004879"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=38",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Dumaran",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dumaran",
+    "service": "Rescue",
+    "name": "Dumaran MDRRMO",
+    "numbers": [
+      "09053398097",
+      "09701445248"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "El Nido",
+    "service": "Crime",
+    "name": "El Nido Municipal Police Station",
+    "numbers": [
+      "09985985864",
+      "09204031721"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "El Nido",
+    "service": "Medical Emergency",
+    "name": "El Nido Community Hospital (Facility Contact)",
+    "numbers": [
+      "09516723726",
+      "09173233243"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=38",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "El Nido",
+    "service": "Medical Emergency",
+    "name": "El Nido Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09985694813"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=82",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "El Nido",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "El Nido",
+    "service": "Rescue",
+    "name": "El Nido MDRRMO",
+    "numbers": [
+      "09480687540",
+      "09756789599"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Ferrol",
+    "service": "Crime",
+    "name": "Ferrol Municipal Police Station",
+    "numbers": [
+      "09985985887"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Ferrol",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office Hotline",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Ferrol",
+    "service": "Power & Utilities",
+    "name": "TIELCO Main Office",
+    "numbers": [
+      "0425675170"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=9",
+      "label": "Department of Energy electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gasan",
+    "service": "Crime",
+    "name": "Gasan Municipal Police Station",
+    "numbers": [
+      "09985985803"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Gasan",
+    "service": "Fire",
+    "name": "Gasan Fire Station",
+    "numbers": [
+      "0423320477"
+    ],
+    "source": {
+      "url": "https://marinduque.gov.ph/emergency-contacts/",
+      "label": "Marinduque provincial emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gasan",
+    "service": "Medical Emergency",
+    "name": "Gasan Rural Health Unit and Birthing Facility (Facility Contact)",
+    "numbers": [
+      "0423421533"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=78",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Gasan",
+    "service": "Power & Utilities",
+    "name": "MARELCO Main Office",
+    "numbers": [
+      "0423322266",
+      "09988682476"
+    ],
+    "source": {
+      "url": "https://marelco.org.ph/resources/files/legal/data_privacy_notice.pdf#page=4",
+      "label": "MARELCO published main office hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gasan",
+    "service": "Rescue",
+    "name": "Gasan MDRRMO",
+    "numbers": [
+      "0423320833"
+    ],
+    "source": {
+      "url": "https://marinduque.gov.ph/emergency-contacts/",
+      "label": "Marinduque provincial emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gloria",
+    "service": "Crime",
+    "name": "Gloria Municipal Police Station",
+    "numbers": [
+      "09985985819"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Gloria",
+    "service": "Medical Emergency",
+    "name": "Gloria Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09175081476"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=58",
+      "label": "PhilHealth September 2026 maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Gloria",
+    "service": "Medical Emergency",
+    "name": "Gloria Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09565371783"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=80",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Gloria",
+    "service": "Power & Utilities",
+    "name": "ORMECO Main Office",
+    "numbers": [
+      "0432887801",
+      "0432887802",
+      "0432887803",
+      "09190989700",
+      "09178940170"
+    ],
+    "source": {
+      "url": "https://ormeco-inc.com/contact-us/",
+      "label": "ORMECO office and mobile contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gloria",
+    "service": "Rescue",
+    "name": "Gloria MDRRMO",
+    "numbers": [
+      "09088165311"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-115.png",
+      "label": "Oriental Mindoro District 2 rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Gloria",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "09209513690"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro PDRRMO rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Gloria",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "0432884911",
+      "0432884912"
+    ],
+    "source": {
+      "url": "https://www.travelorientalmindoro.ph/directory/emergency-services",
+      "label": "Oriental Mindoro tourism emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Kalayaan (Palawan)",
+    "service": "Crime",
+    "name": "Kalayaan Municipal Police Station",
+    "numbers": [
+      "09985985865"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Kalayaan (Palawan)",
+    "service": "Rescue",
+    "name": "Kalayaan MDRRMO",
+    "numbers": [
+      "09484059424"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Linapacan",
+    "service": "Crime",
+    "name": "Linapacan Municipal Police Station",
+    "numbers": [
+      "09985985867",
+      "09648925622"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Linapacan",
+    "service": "Medical Emergency",
+    "name": "Linapacan Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09199296567"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/DOTS_093026.pdf#page=48",
+      "label": "PhilHealth September 2026 TB-DOTS facility directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Linapacan",
+    "service": "Medical Emergency",
+    "name": "Linapacan Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09519078737"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=82",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Linapacan",
+    "service": "Power & Utilities",
+    "name": "Busuanga Island Electric Cooperative (BISELCO) Office",
+    "numbers": [
+      "09196684132",
+      "09399076427"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=2",
+      "label": "Department of Energy electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Linapacan",
+    "service": "Rescue",
+    "name": "Linapacan MDRRMO",
+    "numbers": [
+      "09482218889",
+      "09997057538"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Looc (Occidental Mindoro)",
+    "service": "Crime",
+    "name": "Looc Municipal Police Station",
+    "numbers": [
+      "09985985836"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Looc (Occidental Mindoro)",
+    "service": "Power & Utilities",
+    "name": "LUBELCO Cooperative Office",
+    "numbers": [
+      "09183068970"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=6",
+      "label": "Department of Energy electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Looc (Occidental Mindoro)",
+    "service": "Rescue",
+    "name": "Occidental Mindoro PDRRMO 24/7 Hotline",
+    "numbers": [
+      "09537543015",
+      "09083554904"
+    ],
+    "source": {
+      "url": "https://pdrrmo.occidentalmindoro.gov.ph/index.php/contact-information/",
+      "label": "Occidental Mindoro PDRRMO dispatch directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Looc (Occidental Mindoro)",
+    "service": "Rescue",
+    "name": "Occidental Mindoro PDRRMO Lubang and Looc Sub-Office",
+    "numbers": [
+      "09156880902"
+    ],
+    "source": {
+      "url": "https://pdrrmo.occidentalmindoro.gov.ph/index.php/contact-information/",
+      "label": "Occidental Mindoro PDRRMO dispatch directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Looc (Romblon)",
+    "service": "Crime",
+    "name": "Looc Municipal Police Station",
+    "numbers": [
+      "09985985889"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Looc (Romblon)",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office Hotline",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Looc (Romblon)",
+    "service": "Medical Emergency",
+    "name": "Don Modesto Formilleza Sr. Memorial Hospital (Facility Contact)",
+    "numbers": [
+      "09175779971",
+      "09088963652"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=39",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Looc (Romblon)",
+    "service": "Medical Emergency",
+    "name": "Looc Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09985553810"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=84",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Looc (Romblon)",
+    "service": "Power & Utilities",
+    "name": "TIELCO Main Office",
+    "numbers": [
+      "0425675170"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=9",
+      "label": "Department of Energy electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lubang",
+    "service": "Crime",
+    "name": "Lubang Municipal Police Station",
+    "numbers": [
+      "09985985837"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Lubang",
+    "service": "Medical Emergency",
+    "name": "Lubang District Hospital (Facility Contact)",
+    "numbers": [
+      "09292239220"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=37",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Lubang",
+    "service": "Power & Utilities",
+    "name": "LUBELCO Cooperative Office",
+    "numbers": [
+      "09183068970"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=6",
+      "label": "Department of Energy electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lubang",
+    "service": "Rescue",
+    "name": "Occidental Mindoro PDRRMO 24/7 Hotline",
+    "numbers": [
+      "09537543015",
+      "09083554904"
+    ],
+    "source": {
+      "url": "https://pdrrmo.occidentalmindoro.gov.ph/index.php/contact-information/",
+      "label": "Occidental Mindoro PDRRMO dispatch directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lubang",
+    "service": "Rescue",
+    "name": "Occidental Mindoro PDRRMO Lubang and Looc Sub-Office",
+    "numbers": [
+      "09156880902"
+    ],
+    "source": {
+      "url": "https://pdrrmo.occidentalmindoro.gov.ph/index.php/contact-information/",
+      "label": "Occidental Mindoro PDRRMO dispatch directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Magdiwang",
+    "service": "Crime",
+    "name": "Magdiwang Municipal Police Station",
+    "numbers": [
+      "09985985890"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Magdiwang",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office Hotline",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Magdiwang",
+    "service": "Medical Emergency",
+    "name": "Magdiwang Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09204577293"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=60",
+      "label": "PhilHealth September 2026 maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Magdiwang",
+    "service": "Medical Emergency",
+    "name": "Magdiwang Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09434972288"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=83",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Magdiwang",
+    "service": "Power & Utilities",
+    "name": "ROMELCO Magdiwang Branch",
+    "numbers": [
+      "09120380459",
+      "09973596171"
+    ],
+    "source": {
+      "url": "https://romelcoinc.com/index.php/contact/",
+      "label": "ROMELCO branch office contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Magsaysay (Occidental Mindoro)",
+    "service": "Crime",
+    "name": "Magsaysay Municipal Police Station",
+    "numbers": [
+      "09985985838"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Magsaysay (Occidental Mindoro)",
+    "service": "Medical Emergency",
+    "name": "Gifted Birthing Home (Maternity Facility Contact)",
+    "numbers": [
+      "09302407041"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=58",
+      "label": "PhilHealth September 2026 maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Magsaysay (Occidental Mindoro)",
+    "service": "Power & Utilities",
+    "name": "OMECO Customer Service",
+    "numbers": [
+      "0434911981"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=89",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Magsaysay (Occidental Mindoro)",
+    "service": "Rescue",
+    "name": "Occidental Mindoro PDRRMO 24/7 Hotline",
+    "numbers": [
+      "09537543015",
+      "09083554904"
+    ],
+    "source": {
+      "url": "https://pdrrmo.occidentalmindoro.gov.ph/index.php/contact-information/",
+      "label": "Occidental Mindoro PDRRMO dispatch directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Magsaysay (Palawan)",
+    "service": "Crime",
+    "name": "Magsaysay Municipal Police Station",
+    "numbers": [
+      "09985985868",
+      "09195360824"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Magsaysay (Palawan)",
+    "service": "Medical Emergency",
+    "name": "Magsaysay Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09482986916"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/DOTS_093026.pdf#page=48",
+      "label": "PhilHealth September 2026 TB-DOTS facility directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Magsaysay (Palawan)",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Magsaysay (Palawan)",
+    "service": "Rescue",
+    "name": "Magsaysay MDRRMO",
+    "numbers": [
+      "09810209271"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mamburao",
+    "service": "Crime",
+    "name": "Mamburao Police Station (PNP)",
+    "numbers": [
+      "09985985839"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Mamburao",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection - Mamburao",
+    "numbers": [
+      "09457264206"
+    ],
+    "source": {
+      "url": "https://mamburao.gov.ph/local-disaster-risk-reduction-and-management-section/",
+      "label": "Mamburao municipal emergency directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-05-20"
+    }
+  },
+  {
+    "city": "Mamburao",
+    "service": "Medical Emergency",
+    "name": "Occidental Mindoro Provincial Hospital (Facility Contact)",
+    "numbers": [
+      "09674025501"
+    ],
+    "source": {
+      "url": "https://mamburao.gov.ph/local-disaster-risk-reduction-and-management-section/",
+      "label": "Mamburao municipal health and hospital contacts",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-05-20",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Mamburao",
+    "service": "Power & Utilities",
+    "name": "Occidental Mindoro Electric Cooperative (OMECO)",
+    "numbers": [
+      "0434911981"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=89",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mamburao",
+    "service": "Rescue",
+    "name": "Mamburao MDRRMO",
+    "numbers": [
+      "09773379723",
+      "09606918466"
+    ],
+    "source": {
+      "url": "https://mamburao.gov.ph/local-disaster-risk-reduction-and-management-section/",
+      "label": "Mamburao municipal emergency directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-05-20"
+    }
+  },
+  {
+    "city": "Mamburao",
+    "service": "Rescue",
+    "name": "PDRRMO Occidental Mindoro",
+    "numbers": [
+      "09083554904"
+    ],
+    "source": {
+      "url": "https://pdrrmo.occidentalmindoro.gov.ph/index.php/contact-information/",
+      "label": "Occidental Mindoro PDRRMO dispatch directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mansalay",
+    "service": "Crime",
+    "name": "Mansalay Municipal Police Station",
+    "numbers": [
+      "09985985820"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Mansalay",
+    "service": "Medical Emergency",
+    "name": "Mansalay Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09975762968"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=80",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Mansalay",
+    "service": "Power & Utilities",
+    "name": "ORMECO Main Office",
+    "numbers": [
+      "0432887801",
+      "0432887802",
+      "0432887803",
+      "09190989700",
+      "09178940170"
+    ],
+    "source": {
+      "url": "https://ormeco-inc.com/contact-us/",
+      "label": "ORMECO office and mobile contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mansalay",
+    "service": "Rescue",
+    "name": "Mansalay MDRRMO",
+    "numbers": [
+      "09078617752",
+      "09354836730"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-115.png",
+      "label": "Oriental Mindoro District 2 rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Mansalay",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "09209513690"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro PDRRMO rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Mansalay",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "0432884911",
+      "0432884912"
+    ],
+    "source": {
+      "url": "https://www.travelorientalmindoro.ph/directory/emergency-services",
+      "label": "Oriental Mindoro tourism emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mogpog",
+    "service": "Crime",
+    "name": "Mogpog Municipal Police Station",
+    "numbers": [
+      "09985985807"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Mogpog",
+    "service": "Fire",
+    "name": "Mogpog Fire Station",
+    "numbers": [
+      "0423320810"
+    ],
+    "source": {
+      "url": "https://marinduque.gov.ph/emergency-contacts/",
+      "label": "Marinduque provincial emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mogpog",
+    "service": "Medical Emergency",
+    "name": "Mogpog Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "0423320612"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/DOTS_093026.pdf#page=46",
+      "label": "PhilHealth September 2026 TB-DOTS facility directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Mogpog",
+    "service": "Power & Utilities",
+    "name": "MARELCO Main Office",
+    "numbers": [
+      "0423322266",
+      "09988682476"
+    ],
+    "source": {
+      "url": "https://marelco.org.ph/resources/files/legal/data_privacy_notice.pdf#page=4",
+      "label": "MARELCO published main office hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mogpog",
+    "service": "Rescue",
+    "name": "Mogpog MDRRMO",
+    "numbers": [
+      "09178137880"
+    ],
+    "source": {
+      "url": "https://marinduque.gov.ph/emergency-contacts/",
+      "label": "Marinduque provincial emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Narra",
+    "service": "Crime",
+    "name": "Narra Municipal Police Station",
+    "numbers": [
+      "09985985869",
+      "09649577816"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Narra",
+    "service": "Medical Emergency",
+    "name": "Narra Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09177741421"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=82",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Narra",
+    "service": "Medical Emergency",
+    "name": "Narra Municipal Hospital (Facility Contact)",
+    "numbers": [
+      "09285034411",
+      "09989881283"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=38",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Narra",
+    "service": "Medical Emergency",
+    "name": "Narra Municipal Hospital (Facility Contact)",
+    "numbers": [
+      "09661950558",
+      "09856178903"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=82",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Narra",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Narra",
+    "service": "Rescue",
+    "name": "Narra MDRRMO",
+    "numbers": [
+      "09383476080",
+      "09175999811"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Naujan",
+    "service": "Crime",
+    "name": "Naujan Municipal Police Station",
+    "numbers": [
+      "09985985821"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Naujan",
+    "service": "Medical Emergency",
+    "name": "Naujan Community Hospital (Facility Contact)",
+    "numbers": [
+      "0432083457"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=37",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Naujan",
+    "service": "Power & Utilities",
+    "name": "ORMECO Main Office",
+    "numbers": [
+      "0432887801",
+      "0432887802",
+      "0432887803",
+      "09190989700",
+      "09178940170"
+    ],
+    "source": {
+      "url": "https://ormeco-inc.com/contact-us/",
+      "label": "ORMECO office and mobile contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Naujan",
+    "service": "Rescue",
+    "name": "Naujan MDRRMO",
+    "numbers": [
+      "09752290120",
+      "09605422200"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro District 1 rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Naujan",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "09209513690"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro PDRRMO rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Naujan",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "0432884911",
+      "0432884912"
+    ],
+    "source": {
+      "url": "https://www.travelorientalmindoro.ph/directory/emergency-services",
+      "label": "Oriental Mindoro tourism emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Odiongan",
+    "service": "Crime",
+    "name": "Odiongan Municipal Police Station",
+    "numbers": [
+      "09985985891"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Odiongan",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office Hotline",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Odiongan",
+    "service": "Medical Emergency",
+    "name": "Isiah Hospital & Medical Center (Facility Contact)",
+    "numbers": [
+      "09289797911",
+      "09209238681"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=39",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Odiongan",
+    "service": "Medical Emergency",
+    "name": "Romblon Provincial Hospital (Facility Contact)",
+    "numbers": [
+      "0435672424"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=39",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Odiongan",
+    "service": "Medical Emergency",
+    "name": "Rovillos Hospital (Facility Contact)",
+    "numbers": [
+      "0425675604"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=39",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Odiongan",
+    "service": "Medical Emergency",
+    "name": "Tablas Doctors Hospital (Facility Contact)",
+    "numbers": [
+      "09177312793"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=84",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Odiongan",
+    "service": "Power & Utilities",
+    "name": "TIELCO Main Office",
+    "numbers": [
+      "0425675170"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=9",
+      "label": "Department of Energy electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Paluan",
+    "service": "Crime",
+    "name": "Paluan Municipal Police Station",
+    "numbers": [
+      "09985985840"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Paluan",
+    "service": "Medical Emergency",
+    "name": "Paluan Community Hospital (Facility Contact)",
+    "numbers": [
+      "09053575610",
+      "09499903314"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=37",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Paluan",
+    "service": "Power & Utilities",
+    "name": "OMECO Customer Service",
+    "numbers": [
+      "0434911981"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=89",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Paluan",
+    "service": "Rescue",
+    "name": "Occidental Mindoro PDRRMO 24/7 Hotline",
+    "numbers": [
+      "09537543015",
+      "09083554904"
+    ],
+    "source": {
+      "url": "https://pdrrmo.occidentalmindoro.gov.ph/index.php/contact-information/",
+      "label": "Occidental Mindoro PDRRMO dispatch directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pinamalayan",
+    "service": "Crime",
+    "name": "Pinamalayan Municipal Police Station",
+    "numbers": [
+      "09985985822",
+      "09155915904"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Pinamalayan",
+    "service": "Medical Emergency",
+    "name": "Delos Reyes Medical Clinic (Facility Contact)",
+    "numbers": [
+      "0432847025",
+      "09686224981"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=37",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Pinamalayan",
+    "service": "Medical Emergency",
+    "name": "Oriental Mindoro Central District Hospital (Facility Contact)",
+    "numbers": [
+      "0437389362",
+      "09285058526"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=37",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Pinamalayan",
+    "service": "Power & Utilities",
+    "name": "ORMECO Main Office",
+    "numbers": [
+      "0432887801",
+      "0432887802",
+      "0432887803",
+      "09190989700",
+      "09178940170"
+    ],
+    "source": {
+      "url": "https://ormeco-inc.com/contact-us/",
+      "label": "ORMECO office and mobile contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pinamalayan",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "09209513690"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro PDRRMO rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Pinamalayan",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "0432884911",
+      "0432884912"
+    ],
+    "source": {
+      "url": "https://www.travelorientalmindoro.ph/directory/emergency-services",
+      "label": "Oriental Mindoro tourism emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pinamalayan",
+    "service": "Rescue",
+    "name": "Pinamalayan MDRRMO",
+    "numbers": [
+      "09778056690"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-115.png",
+      "label": "Oriental Mindoro District 2 rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Pola",
+    "service": "Crime",
+    "name": "Pola Municipal Police Station",
+    "numbers": [
+      "09985985823"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Pola",
+    "service": "Power & Utilities",
+    "name": "ORMECO Main Office",
+    "numbers": [
+      "0432887801",
+      "0432887802",
+      "0432887803",
+      "09190989700",
+      "09178940170"
+    ],
+    "source": {
+      "url": "https://ormeco-inc.com/contact-us/",
+      "label": "ORMECO office and mobile contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pola",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "09209513690"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro PDRRMO rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Pola",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "0432884911",
+      "0432884912"
+    ],
+    "source": {
+      "url": "https://www.travelorientalmindoro.ph/directory/emergency-services",
+      "label": "Oriental Mindoro tourism emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pola",
+    "service": "Rescue",
+    "name": "Pola MDRRMO",
+    "numbers": [
+      "09278349162",
+      "09629725961"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro District 1 rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Puerto Galera",
+    "service": "Crime",
+    "name": "Puerto Galera Municipal Police Station",
+    "numbers": [
+      "09985985824"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Puerto Galera",
+    "service": "Fire",
+    "name": "Puerto Galera Fire Station",
+    "numbers": [
+      "0432873211"
+    ],
+    "source": {
+      "url": "https://www.travelorientalmindoro.ph/directory/emergency-services",
+      "label": "Oriental Mindoro tourism emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Puerto Galera",
+    "service": "Medical Emergency",
+    "name": "Puerto Galera Urgent Care Clinic and Diagnostic Center (Facility Contact)",
+    "numbers": [
+      "09157095951"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=81",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Puerto Galera",
+    "service": "Power & Utilities",
+    "name": "ORMECO Main Office",
+    "numbers": [
+      "0432887801",
+      "0432887802",
+      "0432887803",
+      "09190989700",
+      "09178940170"
+    ],
+    "source": {
+      "url": "https://ormeco-inc.com/contact-us/",
+      "label": "ORMECO office and mobile contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Puerto Galera",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "09209513690"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro PDRRMO rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Puerto Galera",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "0432884911",
+      "0432884912"
+    ],
+    "source": {
+      "url": "https://www.travelorientalmindoro.ph/directory/emergency-services",
+      "label": "Oriental Mindoro tourism emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Puerto Galera",
+    "service": "Rescue",
+    "name": "Puerto Galera MDRRMO",
+    "numbers": [
+      "09171469446",
+      "09399380157"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro District 1 rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Puerto Princesa City",
+    "service": "Crime",
+    "name": "Puerto Princesa City Police Station",
+    "numbers": [
+      "0484349890",
+      "0484349889"
+    ],
+    "source": {
+      "url": "https://puertoprincesa.ph/city-emergency-contacts/",
+      "label": "Puerto Princesa city emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Puerto Princesa City",
+    "service": "Crime",
+    "name": "Puerto Princesa Patrol 117",
+    "numbers": [
+      "0484335322"
+    ],
+    "source": {
+      "url": "https://puertoprincesa.ph/city-emergency-contacts/",
+      "label": "Puerto Princesa city emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Puerto Princesa City",
+    "service": "Fire",
+    "name": "Puerto Princesa Fire Department (BFP)",
+    "numbers": [
+      "0484342076"
+    ],
+    "source": {
+      "url": "https://puertoprincesa.ph/city-emergency-contacts/",
+      "label": "Puerto Princesa city emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Puerto Princesa City",
+    "service": "Medical Emergency",
+    "name": "Adventist Hospital - Palawan (Facility Contact)",
+    "numbers": [
+      "0484331247"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=39",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Puerto Princesa City",
+    "service": "Medical Emergency",
+    "name": "Palawan Medical Mission Group Cooperative Hospital (Emergency Room)",
+    "numbers": [
+      "09064487439",
+      "09088130866"
+    ],
+    "source": {
+      "url": "https://palawancoophospital.com/",
+      "label": "Palawan Cooperative Hospital emergency room mobiles",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Puerto Princesa City",
+    "service": "Medical Emergency",
+    "name": "Palawan Medical Mission Group Cooperative Hospital (Emergency Room)",
+    "numbers": [
+      "0484331760"
+    ],
+    "source": {
+      "url": "https://palawancoophospital.com/contact/",
+      "label": "Palawan Cooperative Hospital contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Puerto Princesa City",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO)",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Quezon (Palawan)",
+    "service": "Crime",
+    "name": "Quezon Municipal Police Station",
+    "numbers": [
+      "09985985870",
+      "09858996768"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Quezon (Palawan)",
+    "service": "Medical Emergency",
+    "name": "Quezon Medicare Hospital (Facility Contact)",
+    "numbers": [
+      "09177792927",
+      "09155225700"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=38",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Quezon (Palawan)",
+    "service": "Medical Emergency",
+    "name": "Quezon Medicare Hospital (Facility Contact)",
+    "numbers": [
+      "09474467851"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=82",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Quezon (Palawan)",
+    "service": "Medical Emergency",
+    "name": "Quezon Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09454281109"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=82",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Quezon (Palawan)",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Quezon (Palawan)",
+    "service": "Rescue",
+    "name": "Quezon MDRRMO",
+    "numbers": [
+      "09171375223"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rizal (Occidental Mindoro)",
+    "service": "Crime",
+    "name": "Rizal Municipal Police Station",
+    "numbers": [
+      "09985985841"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Rizal (Occidental Mindoro)",
+    "service": "Medical Emergency",
+    "name": "Rizal Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09380628093"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=79",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Rizal (Occidental Mindoro)",
+    "service": "Power & Utilities",
+    "name": "OMECO Customer Service",
+    "numbers": [
+      "0434911981"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=89",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rizal (Occidental Mindoro)",
+    "service": "Rescue",
+    "name": "Occidental Mindoro PDRRMO 24/7 Hotline",
+    "numbers": [
+      "09537543015",
+      "09083554904"
+    ],
+    "source": {
+      "url": "https://pdrrmo.occidentalmindoro.gov.ph/index.php/contact-information/",
+      "label": "Occidental Mindoro PDRRMO dispatch directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rizal (Palawan)",
+    "service": "Crime",
+    "name": "Rizal Municipal Police Station",
+    "numbers": [
+      "09985985871"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Rizal (Palawan)",
+    "service": "Medical Emergency",
+    "name": "Dr. Jose Rizal District Hospital (Facility Contact)",
+    "numbers": [
+      "09088124560"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=38",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Rizal (Palawan)",
+    "service": "Medical Emergency",
+    "name": "Rizal Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09275837833"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=82",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Rizal (Palawan)",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rizal (Palawan)",
+    "service": "Rescue",
+    "name": "Rizal MDRRMO",
+    "numbers": [
+      "09999938869",
+      "09464307442"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Romblon Town",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office (PPO)",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Romblon Town",
+    "service": "Crime",
+    "name": "Romblon Police Station (PNP)",
+    "numbers": [
+      "09985985892"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Romblon Town",
+    "service": "Medical Emergency",
+    "name": "Doña Juanita Madrigal Chanco Health Center (Facility Contact)",
+    "numbers": [
+      "09289359190"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/DOTS_093026.pdf#page=48",
+      "label": "PhilHealth September 2026 TB-DOTS facility directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Romblon Town",
+    "service": "Medical Emergency",
+    "name": "Doña Juanita Madrigal Chanco Health Center (Facility Contact)",
+    "numbers": [
+      "09496913906"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=83",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Romblon Town",
+    "service": "Medical Emergency",
+    "name": "Romblon District Hospital (Facility Contact)",
+    "numbers": [
+      "09183018293"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=39",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Romblon Town",
+    "service": "Power & Utilities",
+    "name": "Romblon Electric Cooperative (ROMELCO)",
+    "numbers": [
+      "0427290149",
+      "09107833956",
+      "09278200704"
+    ],
+    "source": {
+      "url": "https://romelcoinc.com/index.php/contact/",
+      "label": "ROMELCO main office contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Romblon Town",
+    "service": "Power & Utilities",
+    "name": "Romblon Water District",
+    "numbers": [
+      "09272668176",
+      "09159748208"
+    ],
+    "source": {
+      "url": "https://romblonwaterdistrict.gov.ph/",
+      "label": "Romblon Water District contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Roxas (Oriental Mindoro)",
+    "service": "Crime",
+    "name": "Roxas Municipal Police Station",
+    "numbers": [
+      "09985985825"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Roxas (Oriental Mindoro)",
+    "service": "Power & Utilities",
+    "name": "ORMECO Main Office",
+    "numbers": [
+      "0432887801",
+      "0432887802",
+      "0432887803",
+      "09190989700",
+      "09178940170"
+    ],
+    "source": {
+      "url": "https://ormeco-inc.com/contact-us/",
+      "label": "ORMECO office and mobile contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Roxas (Oriental Mindoro)",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "09209513690"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro PDRRMO rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Roxas (Oriental Mindoro)",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "0432884911",
+      "0432884912"
+    ],
+    "source": {
+      "url": "https://www.travelorientalmindoro.ph/directory/emergency-services",
+      "label": "Oriental Mindoro tourism emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Roxas (Oriental Mindoro)",
+    "service": "Rescue",
+    "name": "Roxas MDRRMO",
+    "numbers": [
+      "09707525700"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-115.png",
+      "label": "Oriental Mindoro District 2 rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Roxas (Palawan)",
+    "service": "Crime",
+    "name": "Roxas Municipal Police Station",
+    "numbers": [
+      "09985985872"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Roxas (Palawan)",
+    "service": "Medical Emergency",
+    "name": "Roxas Medicare Hospital (Facility Contact)",
+    "numbers": [
+      "09204181183"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=38",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Roxas (Palawan)",
+    "service": "Medical Emergency",
+    "name": "Roxas Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09498577834"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=82",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Roxas (Palawan)",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Roxas (Palawan)",
+    "service": "Rescue",
+    "name": "Roxas MDRRMO",
+    "numbers": [
+      "09100200456"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sablayan",
+    "service": "Crime",
+    "name": "Sablayan Municipal Police Station",
+    "numbers": [
+      "09212729615"
+    ],
+    "source": {
+      "url": "https://sablayan.gov.ph/assets/images/emergency-hotline-numbers.jpg-1200x1900.jpg",
+      "label": "Sablayan municipal emergency hotline poster",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sablayan",
+    "service": "Crime",
+    "name": "Sablayan Municipal Police Station",
+    "numbers": [
+      "09985985842"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Sablayan",
+    "service": "Fire",
+    "name": "Sablayan Fire Station",
+    "numbers": [
+      "09156031555"
+    ],
+    "source": {
+      "url": "https://sablayan.gov.ph/assets/images/emergency-hotline-numbers.jpg-1200x1900.jpg",
+      "label": "Sablayan municipal emergency hotline poster",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sablayan",
+    "service": "Medical Emergency",
+    "name": "Sablayan Municipal Health Office",
+    "numbers": [
+      "09273154594"
+    ],
+    "source": {
+      "url": "https://sablayan.gov.ph/assets/images/emergency-hotline-numbers.jpg-1200x1900.jpg",
+      "label": "Sablayan municipal emergency hotline poster",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Sablayan",
+    "service": "Medical Emergency",
+    "name": "San Sebastian District Hospital (Facility Contact)",
+    "numbers": [
+      "09500394645"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=37",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Sablayan",
+    "service": "Power & Utilities",
+    "name": "OMECO Customer Service",
+    "numbers": [
+      "0434911981"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=89",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sablayan",
+    "service": "Rescue",
+    "name": "Coast Guard Substation Sablayan (Maritime Rescue)",
+    "numbers": [
+      "09569580679"
+    ],
+    "source": {
+      "url": "https://sablayan.gov.ph/assets/images/emergency-hotline-numbers.jpg-1200x1900.jpg",
+      "label": "Sablayan municipal emergency hotline poster",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sablayan",
+    "service": "Rescue",
+    "name": "Occidental Mindoro PDRRMO 24/7 Hotline",
+    "numbers": [
+      "09537543015",
+      "09083554904"
+    ],
+    "source": {
+      "url": "https://pdrrmo.occidentalmindoro.gov.ph/index.php/contact-information/",
+      "label": "Occidental Mindoro PDRRMO dispatch directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sablayan",
+    "service": "Rescue",
+    "name": "Occidental Mindoro PDRRMO Sablayan Sub-Office",
+    "numbers": [
+      "09679382603"
+    ],
+    "source": {
+      "url": "https://pdrrmo.occidentalmindoro.gov.ph/index.php/contact-information/",
+      "label": "Occidental Mindoro PDRRMO dispatch directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sablayan",
+    "service": "Rescue",
+    "name": "Sablayan MDRRMO",
+    "numbers": [
+      "09813278187",
+      "09537115331"
+    ],
+    "source": {
+      "url": "https://sablayan.gov.ph/assets/images/emergency-hotline-numbers.jpg-1200x1900.jpg",
+      "label": "Sablayan municipal emergency hotline poster",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Agustin (Romblon)",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office Hotline",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Agustin (Romblon)",
+    "service": "Crime",
+    "name": "San Agustin Municipal Police Station",
+    "numbers": [
+      "09985985893"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Agustin (Romblon)",
+    "service": "Medical Emergency",
+    "name": "San Agustin Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09478972453"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=84",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Agustin (Romblon)",
+    "service": "Power & Utilities",
+    "name": "TIELCO Main Office",
+    "numbers": [
+      "0425675170"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=9",
+      "label": "Department of Energy electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Andres (Romblon)",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office Hotline",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Andres (Romblon)",
+    "service": "Crime",
+    "name": "San Andres Municipal Police Station",
+    "numbers": [
+      "09484159142"
+    ],
+    "source": {
+      "url": "https://lgusanandresromblon.gov.ph/directory/",
+      "label": "San Andres municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Andres (Romblon)",
+    "service": "Crime",
+    "name": "San Andres Municipal Police Station",
+    "numbers": [
+      "09985985894"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Andres (Romblon)",
+    "service": "Fire",
+    "name": "San Andres Fire Station",
+    "numbers": [
+      "09985895795",
+      "09674050890"
+    ],
+    "source": {
+      "url": "https://lgusanandresromblon.gov.ph/directory/",
+      "label": "San Andres municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Andres (Romblon)",
+    "service": "Medical Emergency",
+    "name": "San Andres Municipal Hospital (Facility Contact)",
+    "numbers": [
+      "09282387672"
+    ],
+    "source": {
+      "url": "https://lgusanandresromblon.gov.ph/directory/",
+      "label": "San Andres municipal hospital directory",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Andres (Romblon)",
+    "service": "Medical Emergency",
+    "name": "San Andres Municipal Hospital (Facility Contact)",
+    "numbers": [
+      "09079237204",
+      "09171572686"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=39",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Andres (Romblon)",
+    "service": "Medical Emergency",
+    "name": "San Andres Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09086756009"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=84",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Andres (Romblon)",
+    "service": "Power & Utilities",
+    "name": "TIELCO Main Office",
+    "numbers": [
+      "0425675170"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=9",
+      "label": "Department of Energy electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Andres (Romblon)",
+    "service": "Rescue",
+    "name": "San Andres MDRRMO",
+    "numbers": [
+      "09214631698",
+      "09481067323"
+    ],
+    "source": {
+      "url": "https://lgusanandresromblon.gov.ph/directory/",
+      "label": "San Andres municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Fernando (Romblon)",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office Hotline",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Fernando (Romblon)",
+    "service": "Crime",
+    "name": "San Fernando Municipal Police Station",
+    "numbers": [
+      "09985985895"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Fernando (Romblon)",
+    "service": "Medical Emergency",
+    "name": "San Fernando Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09172510886"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=84",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Fernando (Romblon)",
+    "service": "Power & Utilities",
+    "name": "ROMELCO Sibuyan Office",
+    "numbers": [
+      "09994323125",
+      "09162238128"
+    ],
+    "source": {
+      "url": "https://romelcoinc.com/index.php/contact/",
+      "label": "ROMELCO Sibuyan office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Jose (Occidental Mindoro)",
+    "service": "Crime",
+    "name": "San Jose Municipal Police Station",
+    "numbers": [
+      "09985985843"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Jose (Occidental Mindoro)",
+    "service": "Medical Emergency",
+    "name": "San Jose District Hospital (Facility Contact)",
+    "numbers": [
+      "09399207693"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=37",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Jose (Occidental Mindoro)",
+    "service": "Power & Utilities",
+    "name": "OMECO Customer Service",
+    "numbers": [
+      "0434911981"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=89",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Jose (Occidental Mindoro)",
+    "service": "Power & Utilities",
+    "name": "San Jose Water District",
+    "numbers": [
+      "0434570239"
+    ],
+    "source": {
+      "url": "https://sjomwd.org/ContactUs.aspx",
+      "label": "San Jose Water District contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Jose (Occidental Mindoro)",
+    "service": "Rescue",
+    "name": "Occidental Mindoro PDRRMO 24/7 Hotline",
+    "numbers": [
+      "09537543015",
+      "09083554904"
+    ],
+    "source": {
+      "url": "https://pdrrmo.occidentalmindoro.gov.ph/index.php/contact-information/",
+      "label": "Occidental Mindoro PDRRMO dispatch directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Jose (Occidental Mindoro)",
+    "service": "Rescue",
+    "name": "Occidental Mindoro PDRRMO SAMARICA Sub-Office",
+    "numbers": [
+      "09763130830"
+    ],
+    "source": {
+      "url": "https://pdrrmo.occidentalmindoro.gov.ph/index.php/contact-information/",
+      "label": "Occidental Mindoro PDRRMO dispatch directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Jose (Romblon)",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office Hotline",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Jose (Romblon)",
+    "service": "Crime",
+    "name": "San Jose Municipal Police Station",
+    "numbers": [
+      "09985985896"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Jose (Romblon)",
+    "service": "Medical Emergency",
+    "name": "San Jose District Hospital (Facility Contact)",
+    "numbers": [
+      "09951338840"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=39",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Jose (Romblon)",
+    "service": "Medical Emergency",
+    "name": "San Jose Rural Health Unit and Family Planning Center (Facility Contact)",
+    "numbers": [
+      "09687484747"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=84",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Jose (Romblon)",
+    "service": "Power & Utilities",
+    "name": "TIELCO Main Office",
+    "numbers": [
+      "0425675170"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=9",
+      "label": "Department of Energy electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Teodoro",
+    "service": "Crime",
+    "name": "San Teodoro Municipal Police Station",
+    "numbers": [
+      "09985985826"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Teodoro",
+    "service": "Medical Emergency",
+    "name": "San Teodoro Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09178849568"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=81",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Teodoro",
+    "service": "Power & Utilities",
+    "name": "ORMECO Main Office",
+    "numbers": [
+      "0432887801",
+      "0432887802",
+      "0432887803",
+      "09190989700",
+      "09178940170"
+    ],
+    "source": {
+      "url": "https://ormeco-inc.com/contact-us/",
+      "label": "ORMECO office and mobile contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Teodoro",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "09209513690"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro PDRRMO rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "San Teodoro",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "0432884911",
+      "0432884912"
+    ],
+    "source": {
+      "url": "https://www.travelorientalmindoro.ph/directory/emergency-services",
+      "label": "Oriental Mindoro tourism emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Teodoro",
+    "service": "Rescue",
+    "name": "San Teodoro MDRRMO",
+    "numbers": [
+      "09637414109",
+      "09988525027"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro District 1 rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "San Vicente (Palawan)",
+    "service": "Crime",
+    "name": "San Vicente Municipal Police Station",
+    "numbers": [
+      "09399039192"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Vicente (Palawan)",
+    "service": "Medical Emergency",
+    "name": "San Vicente District Hospital (Facility Contact)",
+    "numbers": [
+      "09102184698"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=38",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Vicente (Palawan)",
+    "service": "Medical Emergency",
+    "name": "San Vicente Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09989880501"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=82",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Vicente (Palawan)",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Vicente (Palawan)",
+    "service": "Rescue",
+    "name": "San Vicente MDRRMO",
+    "numbers": [
+      "09177758805"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Cruz (Marinduque)",
+    "service": "Crime",
+    "name": "Santa Cruz Municipal Police Station",
+    "numbers": [
+      "09985985806"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santa Cruz (Marinduque)",
+    "service": "Fire",
+    "name": "Santa Cruz Fire Station",
+    "numbers": [
+      "09156031487"
+    ],
+    "source": {
+      "url": "https://marinduque.gov.ph/emergency-contacts/",
+      "label": "Marinduque provincial emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Cruz (Marinduque)",
+    "service": "Power & Utilities",
+    "name": "MARELCO Main Office",
+    "numbers": [
+      "0423322266",
+      "09988682476"
+    ],
+    "source": {
+      "url": "https://marelco.org.ph/resources/files/legal/data_privacy_notice.pdf#page=4",
+      "label": "MARELCO published main office hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Cruz (Marinduque)",
+    "service": "Rescue",
+    "name": "Santa Cruz MDRRMO",
+    "numbers": [
+      "09499967911"
+    ],
+    "source": {
+      "url": "https://marinduque.gov.ph/emergency-contacts/",
+      "label": "Marinduque provincial emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Cruz (Occidental Mindoro)",
+    "service": "Crime",
+    "name": "Santa Cruz Municipal Police Station",
+    "numbers": [
+      "09985985844"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santa Cruz (Occidental Mindoro)",
+    "service": "Power & Utilities",
+    "name": "OMECO Customer Service",
+    "numbers": [
+      "0434911981"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=89",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Cruz (Occidental Mindoro)",
+    "service": "Rescue",
+    "name": "Occidental Mindoro PDRRMO 24/7 Hotline",
+    "numbers": [
+      "09537543015",
+      "09083554904"
+    ],
+    "source": {
+      "url": "https://pdrrmo.occidentalmindoro.gov.ph/index.php/contact-information/",
+      "label": "Occidental Mindoro PDRRMO dispatch directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Fe (Romblon)",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office Hotline",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santa Fe (Romblon)",
+    "service": "Crime",
+    "name": "Santa Fe Municipal Police Station",
+    "numbers": [
+      "09985985897"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santa Fe (Romblon)",
+    "service": "Medical Emergency",
+    "name": "Santa Fe Rural Health Unit and Family Planning Center (Facility Contact)",
+    "numbers": [
+      "09484928077",
+      "09994338121"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=84",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Santa Fe (Romblon)",
+    "service": "Power & Utilities",
+    "name": "TIELCO Main Office",
+    "numbers": [
+      "0425675170"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=9",
+      "label": "Department of Energy electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Maria (Romblon)",
+    "service": "Crime",
+    "name": "Romblon Police Provincial Office Hotline",
+    "numbers": [
+      "09985985879"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santa Maria (Romblon)",
+    "service": "Crime",
+    "name": "Santa Maria Municipal Police Station",
+    "numbers": [
+      "09985985898"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santa Maria (Romblon)",
+    "service": "Power & Utilities",
+    "name": "TIELCO Main Office",
+    "numbers": [
+      "0425675170"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=9",
+      "label": "Department of Energy electric cooperative directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Socorro (Oriental Mindoro)",
+    "service": "Crime",
+    "name": "Socorro Municipal Police Station",
+    "numbers": [
+      "09985985827"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Socorro (Oriental Mindoro)",
+    "service": "Medical Emergency",
+    "name": "Grace Mission Hospital (Facility Contact)",
+    "numbers": [
+      "09515628598"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=37",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Socorro (Oriental Mindoro)",
+    "service": "Power & Utilities",
+    "name": "ORMECO Main Office",
+    "numbers": [
+      "0432887801",
+      "0432887802",
+      "0432887803",
+      "09190989700",
+      "09178940170"
+    ],
+    "source": {
+      "url": "https://ormeco-inc.com/contact-us/",
+      "label": "ORMECO office and mobile contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Socorro (Oriental Mindoro)",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "09209513690"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro PDRRMO rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Socorro (Oriental Mindoro)",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "0432884911",
+      "0432884912"
+    ],
+    "source": {
+      "url": "https://www.travelorientalmindoro.ph/directory/emergency-services",
+      "label": "Oriental Mindoro tourism emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Socorro (Oriental Mindoro)",
+    "service": "Rescue",
+    "name": "Socorro MDRRMO",
+    "numbers": [
+      "09627374642"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro District 1 rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Sofronio Española",
+    "service": "Crime",
+    "name": "Sofronio Española Municipal Police Station",
+    "numbers": [
+      "09530684567"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Sofronio Española",
+    "service": "Medical Emergency",
+    "name": "Sofronio Española Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09209236090"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=82",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Sofronio Española",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sofronio Española",
+    "service": "Rescue",
+    "name": "Sofronio Española MDRRMO",
+    "numbers": [
+      "09357000148",
+      "09633970649"
+    ],
+    "source": {
+      "url": "https://palawan.gov.ph/emergency/",
+      "label": "Palawan provincial municipal DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Taytay (Palawan)",
+    "service": "Crime",
+    "name": "Taytay Municipal Police Station",
+    "numbers": [
+      "09171655848",
+      "09171743591"
+    ],
+    "source": {
+      "url": "https://taytaypalawan.gov.ph/contact-us/",
+      "label": "Taytay municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Taytay (Palawan)",
+    "service": "Crime",
+    "name": "Taytay Municipal Police Station",
+    "numbers": [
+      "09985985874"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Taytay (Palawan)",
+    "service": "Fire",
+    "name": "Taytay Fire Station",
+    "numbers": [
+      "09502554346"
+    ],
+    "source": {
+      "url": "https://taytaypalawan.gov.ph/contact-us/",
+      "label": "Taytay municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Taytay (Palawan)",
+    "service": "Medical Emergency",
+    "name": "Northern Palawan Provincial Hospital (Facility Contact)",
+    "numbers": [
+      "09675439560",
+      "09178751175"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=38",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Taytay (Palawan)",
+    "service": "Power & Utilities",
+    "name": "Palawan Electric Cooperative (PALECO) Main Office",
+    "numbers": [
+      "0484332001",
+      "09175532836"
+    ],
+    "source": {
+      "url": "https://paleco.net/paleco/121-founding-anniversary-ng-civil-government-ng-palawan/",
+      "label": "PALECO main office and service-area contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Taytay (Palawan)",
+    "service": "Rescue",
+    "name": "Philippine Coast Guard Substation Taytay",
+    "numbers": [
+      "09958675216"
+    ],
+    "source": {
+      "url": "https://taytaypalawan.gov.ph/contact-us/",
+      "label": "Taytay municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Torrijos",
+    "service": "Crime",
+    "name": "Torrijos Municipal Police Station",
+    "numbers": [
+      "09484738803"
+    ],
+    "source": {
+      "url": "https://marinduque.gov.ph/emergency-contacts/",
+      "label": "Marinduque provincial emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Torrijos",
+    "service": "Crime",
+    "name": "Torrijos Municipal Police Station",
+    "numbers": [
+      "09985985805"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Torrijos",
+    "service": "Fire",
+    "name": "Torrijos Fire Station",
+    "numbers": [
+      "09486331549"
+    ],
+    "source": {
+      "url": "https://marinduque.gov.ph/emergency-contacts/",
+      "label": "Marinduque provincial emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Torrijos",
+    "service": "Medical Emergency",
+    "name": "Torrijos Municipal Hospital (Facility Contact)",
+    "numbers": [
+      "0427530322"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=37",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Torrijos",
+    "service": "Power & Utilities",
+    "name": "MARELCO Main Office",
+    "numbers": [
+      "0423322266",
+      "09988682476"
+    ],
+    "source": {
+      "url": "https://marelco.org.ph/resources/files/legal/data_privacy_notice.pdf#page=4",
+      "label": "MARELCO published main office hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Torrijos",
+    "service": "Rescue",
+    "name": "Torrijos MDRRMO",
+    "numbers": [
+      "09195237119"
+    ],
+    "source": {
+      "url": "https://marinduque.gov.ph/emergency-contacts/",
+      "label": "Marinduque provincial emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Victoria (Oriental Mindoro)",
+    "service": "Crime",
+    "name": "Victoria Municipal Police Station",
+    "numbers": [
+      "09985985828"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Victoria (Oriental Mindoro)",
+    "service": "Medical Emergency",
+    "name": "Mina de Oro General Hospital (Facility Contact)",
+    "numbers": [
+      "0432855384"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=37",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Victoria (Oriental Mindoro)",
+    "service": "Power & Utilities",
+    "name": "ORMECO Main Office",
+    "numbers": [
+      "0432887801",
+      "0432887802",
+      "0432887803",
+      "09190989700",
+      "09178940170"
+    ],
+    "source": {
+      "url": "https://ormeco-inc.com/contact-us/",
+      "label": "ORMECO office and mobile contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Victoria (Oriental Mindoro)",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "09209513690"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro PDRRMO rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  },
+  {
+    "city": "Victoria (Oriental Mindoro)",
+    "service": "Rescue",
+    "name": "Oriental Mindoro PDRRMO Operations and Warning Division",
+    "numbers": [
+      "0432884911",
+      "0432884912"
+    ],
+    "source": {
+      "url": "https://www.travelorientalmindoro.ph/directory/emergency-services",
+      "label": "Oriental Mindoro tourism emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Victoria (Oriental Mindoro)",
+    "service": "Rescue",
+    "name": "Victoria MDRRMO",
+    "numbers": [
+      "09770127197"
+    ],
+    "source": {
+      "url": "https://ormindoro.gov.ph/wp-content/uploads/2025/10/image-114.png",
+      "label": "Oriental Mindoro District 1 rescue poster",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-09-26"
+    }
+  }
+]
