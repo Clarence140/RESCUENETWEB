@@ -1192,5 +1192,808 @@
         ]
       }
     ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Santa Magdalena MDRRMO",
+    "numbers": [
+      "0931-918-1710"
+    ],
+    "sources": [
+      {
+        "label": "Santa Magdalena municipal hotline advisory",
+        "url": "https://www.santamagdalena.gov.ph/post/updated-hotline-numbers",
+        "checkedOn": "2026-12-12",
+        "publishedOn": "2025-01-11",
+        "numbers": [
+          "0931-918-1710"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Santa Magdalena",
+        "districts": [
+          "Santa Magdalena - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Santa Magdalena Ambulance Dispatch",
+    "numbers": [
+      "0920-391-0139",
+      "0966-507-1302"
+    ],
+    "sources": [
+      {
+        "label": "Santa Magdalena municipal hotline advisory",
+        "url": "https://www.santamagdalena.gov.ph/post/updated-hotline-numbers",
+        "checkedOn": "2026-12-12",
+        "publishedOn": "2025-01-11",
+        "numbers": [
+          "0920-391-0139",
+          "0966-507-1302"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Santa Magdalena",
+        "districts": [
+          "Santa Magdalena - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "Santa Magdalena Fire Station",
+    "numbers": [
+      "0981-051-8133"
+    ],
+    "sources": [
+      {
+        "label": "Santa Magdalena municipal hotline advisory",
+        "url": "https://www.santamagdalena.gov.ph/post/updated-hotline-numbers",
+        "checkedOn": "2026-12-12",
+        "publishedOn": "2025-01-11",
+        "numbers": [
+          "0981-051-8133"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Santa Magdalena",
+        "districts": [
+          "Santa Magdalena - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Pilar MDRRMO",
+    "numbers": [
+      "0947-813-3933"
+    ],
+    "sources": [
+      {
+        "label": "BetterGov Sorsogon emergency directory for Pilar",
+        "url": "https://bettersorsogon.org/directory/pilar",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0947-813-3933"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Pilar (Sorsogon)",
+        "districts": [
+          "Pilar - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "Virac Fire Station",
+    "numbers": [
+      "0961-178-4598"
+    ],
+    "sources": [
+      {
+        "label": "Municipality of Virac emergency directory",
+        "url": "https://virac-catanduanes.gov.ph/transparency/directory/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0961-178-4598"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Virac",
+        "districts": [
+          "Virac - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Virac MDRRMO",
+    "numbers": [
+      "0921-425-6862"
+    ],
+    "sources": [
+      {
+        "label": "Municipality of Virac emergency directory",
+        "url": "https://virac-catanduanes.gov.ph/transparency/directory/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0921-425-6862"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Virac",
+        "districts": [
+          "Virac - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "Bato Fire Station",
+    "numbers": [
+      "0946-868-4696",
+      "0917-176-2717"
+    ],
+    "sources": [
+      {
+        "label": "Bato municipal emergency hotline directory",
+        "url": "https://batocatanduanes.gov.ph/contact-us/emergency-hotlines/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0946-868-4696",
+          "0917-176-2717"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Bato (Catanduanes)",
+        "districts": [
+          "Bato - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Bato MDRRMO",
+    "numbers": [
+      "0977-631-1351",
+      "0968-658-2037"
+    ],
+    "sources": [
+      {
+        "label": "Bato municipal emergency hotline directory",
+        "url": "https://batocatanduanes.gov.ph/contact-us/emergency-hotlines/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0977-631-1351",
+          "0968-658-2037"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Bato (Catanduanes)",
+        "districts": [
+          "Bato - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "Camaligan Bureau of Fire Protection",
+    "numbers": [
+      "0977-810-9779"
+    ],
+    "sources": [
+      {
+        "label": "Camaligan municipal emergency hotlines",
+        "url": "https://camaligan.gov.ph/contact-us/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0977-810-9779"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Camaligan",
+        "districts": [
+          "Camaligan - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Camaligan CADRRESMO",
+    "numbers": [
+      "0909-940-3303"
+    ],
+    "sources": [
+      {
+        "label": "Camaligan municipal emergency hotlines",
+        "url": "https://camaligan.gov.ph/contact-us/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0909-940-3303"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Camaligan",
+        "districts": [
+          "Camaligan - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "Legazpi Central Fire Station",
+    "numbers": [
+      "0917-185-9984",
+      "0919-992-5484"
+    ],
+    "sources": [
+      {
+        "label": "BetterLegazpi fire protection directory",
+        "url": "https://www.betterlegazpi.org/contact/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0917-185-9984",
+          "0919-992-5484"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Legazpi City",
+        "districts": [
+          "Legazpi City - City-wide (Integrated ERC)"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "Legazpi Fire Substation 1 (PNR)",
+    "numbers": [
+      "0942-319-6237"
+    ],
+    "sources": [
+      {
+        "label": "BetterLegazpi fire protection directory",
+        "url": "https://www.betterlegazpi.org/contact/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0942-319-6237"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Legazpi City",
+        "districts": [
+          "Legazpi City - City-wide (Integrated ERC)"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "Legazpi Fire Substation 2 (Cathedral)",
+    "numbers": [
+      "0956-495-9538",
+      "0917-118-2551"
+    ],
+    "sources": [
+      {
+        "label": "BetterLegazpi fire protection directory",
+        "url": "https://www.betterlegazpi.org/contact/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0956-495-9538",
+          "0917-118-2551"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Legazpi City",
+        "districts": [
+          "Legazpi City - City-wide (Integrated ERC)"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "Legazpi Fire Substation 3 (Taysan)",
+    "numbers": [
+      "0917-173-2733"
+    ],
+    "sources": [
+      {
+        "label": "BetterLegazpi fire protection directory",
+        "url": "https://www.betterlegazpi.org/contact/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0917-173-2733"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Legazpi City",
+        "districts": [
+          "Legazpi City - City-wide (Integrated ERC)"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Itogon MDRRMO",
+    "numbers": [
+      "0962-967-2977",
+      "0929-862-9895",
+      "0956-856-3661"
+    ],
+    "sources": [
+      {
+        "label": "Itogon municipal emergency and contact directory",
+        "url": "https://itogon.gov.ph/2024/02/itogon-emergency-hotlines/",
+        "checkedOn": "2026-12-12",
+        "publishedOn": "2026-09-15",
+        "numbers": [
+          "0962-967-2977",
+          "0929-862-9895",
+          "0956-856-3661"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Itogon",
+        "districts": [
+          "Itogon - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "Luna Fire Station",
+    "numbers": [
+      "0977-763-5847"
+    ],
+    "sources": [
+      {
+        "label": "Municipality of Luna, Apayao hotline directory",
+        "url": "https://lunaapayao.gov.ph/contact/hotline-numbers/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0977-763-5847"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Luna (Apayao)",
+        "districts": [
+          "Luna - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Luna MDRRMO",
+    "numbers": [
+      "0975-092-6909"
+    ],
+    "sources": [
+      {
+        "label": "Municipality of Luna, Apayao hotline directory",
+        "url": "https://lunaapayao.gov.ph/contact/hotline-numbers/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0975-092-6909"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Luna (Apayao)",
+        "districts": [
+          "Luna - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Nagbukel MDRRMO (Rescue Coordination)",
+    "numbers": [
+      "0917-505-7366"
+    ],
+    "sources": [
+      {
+        "label": "Nagbukel municipal emergency information",
+        "url": "https://nagbukel.gov.ph/emergency-information/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0917-505-7366"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Nagbukel",
+        "districts": [
+          "Nagbukel - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "Solsona Fire Station",
+    "numbers": [
+      "0917-185-9811"
+    ],
+    "sources": [
+      {
+        "label": "Barangay Government of Capurictan hotline directory",
+        "url": "https://sites.google.com/view/barangaygovernmentofcapurictan/hotlines",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0917-185-9811"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Solsona",
+        "districts": [
+          "Solsona - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Solsona MDRRMO",
+    "numbers": [
+      "0951-813-7402",
+      "0955-296-1088"
+    ],
+    "sources": [
+      {
+        "label": "Barangay Government of Capurictan hotline directory",
+        "url": "https://sites.google.com/view/barangaygovernmentofcapurictan/hotlines",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0951-813-7402",
+          "0955-296-1088"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Solsona",
+        "districts": [
+          "Solsona - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "Vigan City Fire Station",
+    "numbers": [
+      "0917-187-3911"
+    ],
+    "sources": [
+      {
+        "label": "Department of Tourism emergency directory in Vigan",
+        "url": "https://www.tourism.gov.ph/sports/venues/ilocos-sur-provincial-capitol",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0917-187-3911"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Vigan City",
+        "districts": [
+          "Vigan City - City-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Vigan City Disaster Risk Reduction and Management Office",
+    "numbers": [
+      "0917-113-1082"
+    ],
+    "sources": [
+      {
+        "label": "Department of Tourism emergency directory in Vigan",
+        "url": "https://www.tourism.gov.ph/sports/venues/ilocos-sur-provincial-capitol",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0917-113-1082"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Vigan City",
+        "districts": [
+          "Vigan City - City-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Sagip Taytay Command and Emergency Operations Center",
+    "numbers": [
+      "0985-488-3352"
+    ],
+    "sources": [
+      {
+        "label": "Taytay municipal emergency hotline poster",
+        "url": "https://www.taytayrizal.gov.ph/emergency-hotlines",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0985-488-3352"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Taytay (Rizal)",
+        "districts": [
+          "Taytay - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Taytay MDRRMO",
+    "numbers": [
+      "0952-619-9511",
+      "0970-884-3791"
+    ],
+    "sources": [
+      {
+        "label": "Taytay municipal emergency hotline poster",
+        "url": "https://www.taytayrizal.gov.ph/emergency-hotlines",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0952-619-9511",
+          "0970-884-3791"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Taytay (Rizal)",
+        "districts": [
+          "Taytay - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "San Juan Municipal Emergency Rescue",
+    "numbers": [
+      "0998-590-5102"
+    ],
+    "sources": [
+      {
+        "label": "San Juan, Batangas municipal hotline directory",
+        "url": "https://www.sanjuanbatangas.gov.ph/contacts",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0998-590-5102"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "San Juan (Batangas)",
+        "districts": [
+          "San Juan - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Balayan MDRRMO",
+    "numbers": [
+      "043 211-3755"
+    ],
+    "sources": [
+      {
+        "label": "Batangas State University Balayan emergency directory",
+        "url": "https://dione.batstate-u.edu.ph/downloads/portal/emergency-contact-numbers.pdf#page=1",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "043 211-3755"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Balayan",
+        "districts": [
+          "Balayan - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Lobo MDRRMO",
+    "numbers": [
+      "0917-134-9235"
+    ],
+    "sources": [
+      {
+        "label": "Batangas State University Lobo emergency directory",
+        "url": "https://dione.batstate-u.edu.ph/downloads/portal/emergency-contact-numbers.pdf#page=4",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0917-134-9235"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Lobo",
+        "districts": [
+          "Lobo - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Malvar MDRRMO",
+    "numbers": [
+      "043 406-3166",
+      "0906-701-9540",
+      "0921-546-8364"
+    ],
+    "sources": [
+      {
+        "label": "Batangas State University Malvar emergency directory",
+        "url": "https://dione.batstate-u.edu.ph/downloads/portal/emergency-contact-numbers.pdf#page=8",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "043 406-3166",
+          "0906-701-9540",
+          "0921-546-8364"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Malvar",
+        "districts": [
+          "Malvar - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Mabini MDRRMO",
+    "numbers": [
+      "043 487-0873"
+    ],
+    "sources": [
+      {
+        "label": "Batangas State University Mabini emergency directory",
+        "url": "https://dione.batstate-u.edu.ph/downloads/portal/emergency-contact-numbers.pdf#page=5",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "043 487-0873"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Mabini (Batangas)",
+        "districts": [
+          "Mabini - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Batangas City CDRRMO",
+    "numbers": [
+      "043 702-3902",
+      "0922-801-0776"
+    ],
+    "sources": [
+      {
+        "label": "Batangas State University Batangas City emergency directory",
+        "url": "https://dione.batstate-u.edu.ph/downloads/portal/emergency-contact-numbers.pdf#page=6",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "043 702-3902",
+          "0922-801-0776"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Batangas City",
+        "districts": [
+          "Batangas City - City-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "Daet Fire Station",
+    "numbers": [
+      "0939-933-7795"
+    ],
+    "sources": [
+      {
+        "label": "Camps PH directory citing MDRRMO Daet",
+        "url": "https://camps.ph/emergency",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0939-933-7795"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Daet",
+        "districts": [
+          "Daet - Municipality-wide"
+        ]
+      }
+    ]
   }
 ]
