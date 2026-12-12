@@ -26,15 +26,16 @@ svg { flex: none; vertical-align: middle; }
 .skip-link:focus { transform: none; }
 
 .site-header { background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 4; }
-.header-inner { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-.header-actions { display: flex; align-items: center; gap: 6px; }
+.header-inner { min-height: 68px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; padding-block: 8px; }
+.header-inner > .brand { flex: none; }
+.header-actions { display: flex; flex: none; align-items: center; gap: 8px; margin-inline-start: auto; }
 .language-switch { display: inline-flex; flex: none; align-items: center; padding: 2px; border: 1px solid var(--line); border-radius: 10px; }
-.language-switch a { display: grid; place-items: center; min-width: 44px; min-height: 40px; padding-inline: 5px; border-radius: 7px; color: var(--muted); font-size: 12px; font-weight: 600; }
+.language-switch a { display: grid; place-items: center; min-width: 44px; min-height: 44px; padding-inline: 5px; border-radius: 7px; color: var(--muted); font-size: 12px; font-weight: 600; }
 .language-switch a:hover, .language-switch a[aria-current="true"] { color: var(--red-ink); background: var(--blush); }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 700; letter-spacing: -.55px; white-space: nowrap; }
 .brand img { border-radius: 10px; }
 .nav { display: none; }
-.nav.open { display: grid; position: absolute; background: var(--surface); inset: 100% 0 auto; border-bottom: 1px solid var(--line); box-shadow: 0 14px 28px #17203314; padding: 10px 20px 20px; gap: 4px; max-height: calc(100dvh - var(--site-header-height)); overflow: auto; }
+.nav.open { display: grid; position: absolute; background: var(--surface); inset: 100% 0 auto; border-bottom: 1px solid var(--line); box-shadow: 0 14px 28px #17203314; padding: 10px 20px 20px; gap: 4px; max-height: max(0px, calc(100dvh - var(--site-header-height))); overflow: auto; overscroll-behavior: contain; }
 .nav > a:not(.button) { display: flex; align-items: center; min-height: 44px; color: var(--muted); font-size: 13px; font-weight: 500; }
 .nav > a:not(.button):hover, .nav > a[aria-current="page"]:not(.button) { color: var(--red-ink); }
 .menu-button { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 10px; background: white; }
@@ -176,7 +177,6 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
 @media (max-width: 540px) { .directory-page-numbers { order: -1; width: 100%; } }
 @media (max-width: 380px) {
   .container { width: calc(100% - 28px); }
-  .header-inner { gap: 8px; }
   .brand { gap: 7px; font-size: 18px; }
   .brand img { width: 30px; height: 30px; }
   .directory-selects { grid-template-columns: minmax(0, 1fr); }
@@ -184,6 +184,12 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
   .directory-filter-toggle { align-self: start; }
   .emergency-call { grid-column: 1 / -1; }
   .hero-actions .button { width: 100%; }
+}
+@media (max-width: 350px) {
+  body { --site-header-height: 103px; }
+  .header-inner { flex-direction: column; align-items: stretch; }
+  .header-inner > .brand { align-self: start; }
+  .header-actions { justify-content: space-between; margin-inline-start: 0; }
 }
 
 @media (min-width: 560px) {
@@ -224,12 +230,12 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
   .interior { padding-block: 54px 66px; }
   .directory-selects { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
-@media (min-width: 960px) {
+@media (min-width: 1024px) {
   body { --site-header-height: 77px; }
-  .header-inner { min-height: 76px; }
-  .header-actions { order: 1; }
+  .header-inner { min-height: 76px; gap: 20px; }
+  .header-actions { order: 1; margin-inline-start: 0; }
   .menu-button { display: none; }
-  .nav, .nav.open { display: flex; align-items: center; position: static; padding: 0; border: 0; gap: clamp(14px, 2.5vw, 36px); box-shadow: none; overflow: visible; }
+  .nav, .nav.open { display: flex; align-items: center; position: static; padding: 0; border: 0; gap: clamp(14px, 1.75vw, 28px); box-shadow: none; overflow: visible; }
   .nav-download { min-height: 44px; }
 }
 @media (max-height: 500px) {
