@@ -1,0 +1,2735 @@
+[
+  {
+    "city": "Aguinaldo",
+    "service": "Crime",
+    "name": "Aguinaldo Municipal Police Station",
+    "numbers": [
+      "09985987803"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Aguinaldo",
+    "service": "Power & Utilities",
+    "name": "Ifugao Electric Cooperative (IFELCO) Office",
+    "numbers": [
+      "0743822092"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alfonso Lista",
+    "service": "Crime",
+    "name": "Alfonso Lista Municipal Police Station",
+    "numbers": [
+      "09985987804"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Alfonso Lista",
+    "service": "Medical Emergency",
+    "name": "Potia District Hospital (Facility Contact)",
+    "numbers": [
+      "09668567706"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=2",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Alfonso Lista",
+    "service": "Power & Utilities",
+    "name": "Ifugao Electric Cooperative (IFELCO) Office",
+    "numbers": [
+      "0743822092"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Asipulo",
+    "service": "Crime",
+    "name": "Asipulo Municipal Police Station",
+    "numbers": [
+      "09450662890"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Asipulo",
+    "service": "Power & Utilities",
+    "name": "Ifugao Electric Cooperative (IFELCO) Office",
+    "numbers": [
+      "0743822092"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Atok",
+    "service": "Crime",
+    "name": "Atok Municipal Police Station",
+    "numbers": [
+      "09985987781"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Atok",
+    "service": "Medical Emergency",
+    "name": "Atok District Hospital (Facility Contact)",
+    "numbers": [
+      "09185006111"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=1",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Atok",
+    "service": "Power & Utilities",
+    "name": "Benguet Electric Cooperative (BENECO)",
+    "numbers": [
+      "09088657202",
+      "09175921698"
+    ],
+    "source": {
+      "url": "https://beneco.com.ph/contact.php",
+      "label": "BENECO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baguio",
+    "service": "Crime",
+    "name": "Baguio City Police Office (BCPO) Tactical Operations Center",
+    "numbers": [
+      "09985987739"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Baguio",
+    "service": "Crime",
+    "name": "Baguio City Police Office (BCPO) Tactical Operations Center",
+    "numbers": [
+      "0746611471"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/camp-john-hay",
+      "label": "Department of Tourism Baguio emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baguio",
+    "service": "Fire",
+    "name": "Baguio Central Fire Station",
+    "numbers": [
+      "0744422222",
+      "0744437089",
+      "09124096114"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/camp-john-hay",
+      "label": "Department of Tourism Baguio emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baguio",
+    "service": "Medical Emergency",
+    "name": "Baguio City Emergency Medical Services (BCEMS)",
+    "numbers": [
+      "0744421911",
+      "09055551911"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/camp-john-hay",
+      "label": "Department of Tourism Baguio emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baguio",
+    "service": "Power & Utilities",
+    "name": "BENECO (Benguet Electric Cooperative)",
+    "numbers": [
+      "09088657202",
+      "09175921698"
+    ],
+    "source": {
+      "url": "https://beneco.com.ph/contact.php",
+      "label": "BENECO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baguio",
+    "service": "Rescue",
+    "name": "Baguio CDRRMO (Administration and Operations)",
+    "numbers": [
+      "0746611455"
+    ],
+    "source": {
+      "url": "https://www.cdrrmo.baguio.gov.ph/contact-us",
+      "label": "Baguio CDRRMO office contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bakun",
+    "service": "Crime",
+    "name": "Bakun Municipal Police Station",
+    "numbers": [
+      "09985987782"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bakun",
+    "service": "Power & Utilities",
+    "name": "Benguet Electric Cooperative (BENECO)",
+    "numbers": [
+      "09088657202",
+      "09175921698"
+    ],
+    "source": {
+      "url": "https://beneco.com.ph/contact.php",
+      "label": "BENECO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Balbalan",
+    "service": "Crime",
+    "name": "Balbalan Municipal Police Station",
+    "numbers": [
+      "09358414288"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Balbalan",
+    "service": "Power & Utilities",
+    "name": "KAELCO Customer Hotline",
+    "numbers": [
+      "09464920495"
+    ],
+    "source": {
+      "url": "https://brownoutba.com/utility/kaelco",
+      "label": "KAELCO outage contact directory (secondary source)",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Banaue",
+    "service": "Crime",
+    "name": "Banaue Municipal Police Station",
+    "numbers": [
+      "09985987806"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Banaue",
+    "service": "Power & Utilities",
+    "name": "Ifugao Electric Cooperative (IFELCO) Office",
+    "numbers": [
+      "0743822092"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bangued",
+    "service": "Crime",
+    "name": "Bangued Municipal Police Station",
+    "numbers": [
+      "09985987690"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bangued",
+    "service": "Medical Emergency",
+    "name": "Dr. Petronilo V. Seares Sr. Memorial Hospital (Facility Contact)",
+    "numbers": [
+      "09353388157"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=1",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Bangued",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Barlig",
+    "service": "Crime",
+    "name": "Barlig Municipal Police Station",
+    "numbers": [
+      "09955383570"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Barlig",
+    "service": "Power & Utilities",
+    "name": "Mountain Province Electric Cooperative (MOPRECO)",
+    "numbers": [
+      "0746040305",
+      "09199913369"
+    ],
+    "source": {
+      "url": "https://www.mopreco.com.ph/contact.html",
+      "label": "MOPRECO hotline and trunk line",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bauko",
+    "service": "Crime",
+    "name": "Bauko Municipal Police Station",
+    "numbers": [
+      "09985987833"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bauko",
+    "service": "Medical Emergency",
+    "name": "Luis Hora Memorial Regional Hospital (Facility Contact)",
+    "numbers": [
+      "09190066588"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=3",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Bauko",
+    "service": "Power & Utilities",
+    "name": "Mountain Province Electric Cooperative (MOPRECO)",
+    "numbers": [
+      "0746040305",
+      "09199913369"
+    ],
+    "source": {
+      "url": "https://www.mopreco.com.ph/contact.html",
+      "label": "MOPRECO hotline and trunk line",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Besao",
+    "service": "Crime",
+    "name": "Besao Municipal Police Station",
+    "numbers": [
+      "09985987834"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Besao",
+    "service": "Medical Emergency",
+    "name": "Besao District Hospital (Facility Contact)",
+    "numbers": [
+      "09993045458"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=3",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Besao",
+    "service": "Power & Utilities",
+    "name": "Mountain Province Electric Cooperative (MOPRECO)",
+    "numbers": [
+      "0746040305",
+      "09199913369"
+    ],
+    "source": {
+      "url": "https://www.mopreco.com.ph/contact.html",
+      "label": "MOPRECO hotline and trunk line",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bokod",
+    "service": "Crime",
+    "name": "Bokod Municipal Police Station",
+    "numbers": [
+      "09985987783"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bokod",
+    "service": "Power & Utilities",
+    "name": "Benguet Electric Cooperative (BENECO)",
+    "numbers": [
+      "09088657202",
+      "09175921698"
+    ],
+    "source": {
+      "url": "https://beneco.com.ph/contact.php",
+      "label": "BENECO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bokod",
+    "service": "Rescue",
+    "name": "Bokod MDRRMO Emergency Operation Center",
+    "numbers": [
+      "09983309455"
+    ],
+    "source": {
+      "url": "https://bokodbenguet.gov.ph/wp-content/uploads/2024/04/CITIZENS-CHARTER-REENGINEERED-PLAN-BOKOD-UPDATED-2024.pdf#page=5",
+      "label": "Bokod Citizen’s Charter emergency operations contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Boliney",
+    "service": "Crime",
+    "name": "Boliney Municipal Police Station",
+    "numbers": [
+      "09158563847"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Boliney",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bontoc (Mountain Province)",
+    "service": "Crime",
+    "name": "Bontoc Municipal Police Station",
+    "numbers": [
+      "09985987835"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bontoc (Mountain Province)",
+    "service": "Medical Emergency",
+    "name": "Bontoc General Hospital (Facility Contact)",
+    "numbers": [
+      "09182149980"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=3",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Bontoc (Mountain Province)",
+    "service": "Power & Utilities",
+    "name": "Mountain Province Electric Cooperative (MOPRECO)",
+    "numbers": [
+      "0746040305",
+      "09199913369"
+    ],
+    "source": {
+      "url": "https://www.mopreco.com.ph/contact.html",
+      "label": "MOPRECO hotline and trunk line",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bucay",
+    "service": "Crime",
+    "name": "Bucay Municipal Police Station",
+    "numbers": [
+      "09985987692"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bucay",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bucloc",
+    "service": "Crime",
+    "name": "Bucloc Municipal Police Station",
+    "numbers": [
+      "09952604892"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bucloc",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Buguias",
+    "service": "Crime",
+    "name": "Buguias Municipal Police Station",
+    "numbers": [
+      "09985987784"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Buguias",
+    "service": "Medical Emergency",
+    "name": "Northern Benguet District Hospital (Facility Contact)",
+    "numbers": [
+      "09304559926",
+      "09562539103"
+    ],
+    "source": {
+      "url": "https://benguet.gov.ph/contact-us/",
+      "label": "Benguet provincial hospital contact directory",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Buguias",
+    "service": "Power & Utilities",
+    "name": "Benguet Electric Cooperative (BENECO)",
+    "numbers": [
+      "09088657202",
+      "09175921698"
+    ],
+    "source": {
+      "url": "https://beneco.com.ph/contact.php",
+      "label": "BENECO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Calanasan",
+    "service": "Crime",
+    "name": "Calanasan Municipal Police Station",
+    "numbers": [
+      "09985987725"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Calanasan",
+    "service": "Medical Emergency",
+    "name": "Apayao District Hospital (Facility Contact)",
+    "numbers": [
+      "09353581439"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=1",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Calanasan",
+    "service": "Power & Utilities",
+    "name": "KAELCO Customer Hotline",
+    "numbers": [
+      "09464920495"
+    ],
+    "source": {
+      "url": "https://brownoutba.com/utility/kaelco",
+      "label": "KAELCO outage contact directory (secondary source)",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Calanasan",
+    "service": "Rescue",
+    "name": "Calanasan MDRRMO Emergency Operations Center",
+    "numbers": [
+      "09977632050"
+    ],
+    "source": {
+      "url": "https://calanasan-mdrrmo-portal.web.app/index.html",
+      "label": "Calanasan municipal emergency operations portal",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Conner",
+    "service": "Crime",
+    "name": "Conner Municipal Police Station",
+    "numbers": [
+      "09985987726"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Conner",
+    "service": "Medical Emergency",
+    "name": "Conner District Hospital (Facility Contact)",
+    "numbers": [
+      "09653959281"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=1",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Conner",
+    "service": "Power & Utilities",
+    "name": "KAELCO Customer Hotline",
+    "numbers": [
+      "09464920495"
+    ],
+    "source": {
+      "url": "https://brownoutba.com/utility/kaelco",
+      "label": "KAELCO outage contact directory (secondary source)",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Daguioman",
+    "service": "Crime",
+    "name": "Daguioman Municipal Police Station",
+    "numbers": [
+      "09174273103"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Daguioman",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Danglas",
+    "service": "Crime",
+    "name": "Danglas Municipal Police Station",
+    "numbers": [
+      "09985987695"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Danglas",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dolores (Abra)",
+    "service": "Crime",
+    "name": "Dolores Municipal Police Station",
+    "numbers": [
+      "09985987696"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Dolores (Abra)",
+    "service": "Medical Emergency",
+    "name": "Dolores Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09273858485",
+      "09062667629"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=1",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Dolores (Abra)",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Flora",
+    "service": "Crime",
+    "name": "Flora Municipal Police Station",
+    "numbers": [
+      "09985987728"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Flora",
+    "service": "Medical Emergency",
+    "name": "Flora Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09177918968"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=2",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Flora",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II Customer Hotline",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/contact.php",
+      "label": "CAGELCO II service area and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Hingyon",
+    "service": "Crime",
+    "name": "Hingyon Municipal Police Station",
+    "numbers": [
+      "09985987807"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Hingyon",
+    "service": "Power & Utilities",
+    "name": "Ifugao Electric Cooperative (IFELCO) Office",
+    "numbers": [
+      "0743822092"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Hungduan",
+    "service": "Crime",
+    "name": "Hungduan Municipal Police Station",
+    "numbers": [
+      "09672367555"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Hungduan",
+    "service": "Power & Utilities",
+    "name": "Ifugao Electric Cooperative (IFELCO) Office",
+    "numbers": [
+      "0743822092"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Itogon",
+    "service": "Crime",
+    "name": "Itogon Municipal Police Station",
+    "numbers": [
+      "09985987785"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Itogon",
+    "service": "Medical Emergency",
+    "name": "Itogon District Hospital (Facility Contact)",
+    "numbers": [
+      "09517069035"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=2",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Itogon",
+    "service": "Power & Utilities",
+    "name": "Benguet Electric Cooperative (BENECO)",
+    "numbers": [
+      "09088657202",
+      "09175921698"
+    ],
+    "source": {
+      "url": "https://beneco.com.ph/contact.php",
+      "label": "BENECO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Kabayan",
+    "service": "Crime",
+    "name": "Kabayan Municipal Police Station",
+    "numbers": [
+      "09985987786"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Kabayan",
+    "service": "Power & Utilities",
+    "name": "Benguet Electric Cooperative (BENECO)",
+    "numbers": [
+      "09088657202",
+      "09175921698"
+    ],
+    "source": {
+      "url": "https://beneco.com.ph/contact.php",
+      "label": "BENECO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Kabugao",
+    "service": "Crime",
+    "name": "Kabugao Municipal Police Station",
+    "numbers": [
+      "09985987729"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Kabugao",
+    "service": "Medical Emergency",
+    "name": "Apayao Provincial Hospital (Facility Contact)",
+    "numbers": [
+      "09457715427"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=1",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Kabugao",
+    "service": "Power & Utilities",
+    "name": "KAELCO Customer Hotline",
+    "numbers": [
+      "09464920495"
+    ],
+    "source": {
+      "url": "https://brownoutba.com/utility/kaelco",
+      "label": "KAELCO outage contact directory (secondary source)",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Kapangan",
+    "service": "Crime",
+    "name": "Kapangan Municipal Police Station",
+    "numbers": [
+      "09985987789"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Kapangan",
+    "service": "Medical Emergency",
+    "name": "Kapangan District Hospital (Facility Contact)",
+    "numbers": [
+      "09212322823"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=2",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Kapangan",
+    "service": "Power & Utilities",
+    "name": "Benguet Electric Cooperative (BENECO)",
+    "numbers": [
+      "09088657202",
+      "09175921698"
+    ],
+    "source": {
+      "url": "https://beneco.com.ph/contact.php",
+      "label": "BENECO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Kiangan",
+    "service": "Crime",
+    "name": "Kiangan Municipal Police Station",
+    "numbers": [
+      "09985987809"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Kiangan",
+    "service": "Power & Utilities",
+    "name": "Ifugao Electric Cooperative (IFELCO) Office",
+    "numbers": [
+      "0743822092"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Kibungan",
+    "service": "Crime",
+    "name": "Kibungan Municipal Police Station",
+    "numbers": [
+      "09985987790"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Kibungan",
+    "service": "Power & Utilities",
+    "name": "Benguet Electric Cooperative (BENECO)",
+    "numbers": [
+      "09088657202",
+      "09175921698"
+    ],
+    "source": {
+      "url": "https://beneco.com.ph/contact.php",
+      "label": "BENECO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "La Paz (Abra)",
+    "service": "Crime",
+    "name": "La Paz Municipal Police Station",
+    "numbers": [
+      "09985987697"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "La Paz (Abra)",
+    "service": "Medical Emergency",
+    "name": "La Paz District Hospital (Facility Contact)",
+    "numbers": [
+      "09564573024"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=1",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "La Paz (Abra)",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "La Trinidad",
+    "service": "Crime",
+    "name": "La Trinidad Municipal Police Station",
+    "numbers": [
+      "09071179901",
+      "09274863602"
+    ],
+    "source": {
+      "url": "https://ltdrrmo.ph/contacts/",
+      "label": "La Trinidad MDRRMO emergency contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "La Trinidad",
+    "service": "Fire",
+    "name": "La Trinidad Fire Station / EMS",
+    "numbers": [
+      "0744221131",
+      "09103207446"
+    ],
+    "source": {
+      "url": "https://ltdrrmo.ph/contacts/",
+      "label": "La Trinidad MDRRMO emergency contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "La Trinidad",
+    "service": "Medical Emergency",
+    "name": "Benguet General Hospital (Emergency Room)",
+    "numbers": [
+      "0744224721",
+      "09209249083"
+    ],
+    "source": {
+      "url": "https://ltdrrmo.ph/contacts/",
+      "label": "La Trinidad MDRRMO emergency contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "La Trinidad",
+    "service": "Power & Utilities",
+    "name": "Benguet Electric Cooperative (BENECO)",
+    "numbers": [
+      "09088657202",
+      "09175921698"
+    ],
+    "source": {
+      "url": "https://beneco.com.ph/contact.php",
+      "label": "BENECO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "La Trinidad",
+    "service": "Power & Utilities",
+    "name": "La Trinidad Water District",
+    "numbers": [
+      "09985550093",
+      "09985550062"
+    ],
+    "source": {
+      "url": "https://ltdrrmo.ph/contacts/",
+      "label": "La Trinidad MDRRMO emergency contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "La Trinidad",
+    "service": "Rescue",
+    "name": "La Trinidad MDRRMO Operations Center",
+    "numbers": [
+      "09303161388",
+      "09393506636"
+    ],
+    "source": {
+      "url": "https://ltdrrmo.ph/contacts/",
+      "label": "La Trinidad MDRRMO emergency contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lacub",
+    "service": "Crime",
+    "name": "Lacub Municipal Police Station",
+    "numbers": [
+      "09368176059"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Lacub",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lagangilang",
+    "service": "Crime",
+    "name": "Lagangilang Municipal Police Station",
+    "numbers": [
+      "09985987699"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Lagangilang",
+    "service": "Medical Emergency",
+    "name": "Lagangilang Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09175700234"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=1",
+      "label": "PhilHealth September 2026 maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Lagangilang",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lagawe",
+    "service": "Crime",
+    "name": "Lagawe Municipal Police Station",
+    "numbers": [
+      "09985987810"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Lagawe",
+    "service": "Power & Utilities",
+    "name": "Ifugao Electric Cooperative (IFELCO) Office",
+    "numbers": [
+      "0743822092"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lagayan",
+    "service": "Crime",
+    "name": "Lagayan Municipal Police Station",
+    "numbers": [
+      "09953972124"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Lagayan",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lamut",
+    "service": "Crime",
+    "name": "Lamut Municipal Police Station",
+    "numbers": [
+      "09985987811"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Lamut",
+    "service": "Medical Emergency",
+    "name": "Lamut Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09171091973"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=3",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Lamut",
+    "service": "Power & Utilities",
+    "name": "Ifugao Electric Cooperative (IFELCO) Office",
+    "numbers": [
+      "0743822092"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Langiden",
+    "service": "Crime",
+    "name": "Langiden Municipal Police Station",
+    "numbers": [
+      "09985987702"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Langiden",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Licuan-Baay",
+    "service": "Crime",
+    "name": "Licuan-Baay Municipal Police Station",
+    "numbers": [
+      "09985987689"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Licuan-Baay",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Luba",
+    "service": "Crime",
+    "name": "Luba Municipal Police Station",
+    "numbers": [
+      "09985987703"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Luba",
+    "service": "Medical Emergency",
+    "name": "Luba Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09178257359"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=1",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Luba",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lubuagan",
+    "service": "Crime",
+    "name": "Lubuagan Municipal Police Station",
+    "numbers": [
+      "09985987820"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Lubuagan",
+    "service": "Power & Utilities",
+    "name": "KAELCO Customer Hotline",
+    "numbers": [
+      "09464920495"
+    ],
+    "source": {
+      "url": "https://brownoutba.com/utility/kaelco",
+      "label": "KAELCO outage contact directory (secondary source)",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Luna (Apayao)",
+    "service": "Crime",
+    "name": "Luna Municipal Police Station",
+    "numbers": [
+      "09985987730"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Luna (Apayao)",
+    "service": "Medical Emergency",
+    "name": "Far North Luzon General Hospital and Training Center (Facility Contact)",
+    "numbers": [
+      "09399032159"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=1",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Luna (Apayao)",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II Customer Hotline",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/contact.php",
+      "label": "CAGELCO II service area and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Malibcong",
+    "service": "Crime",
+    "name": "Malibcong Municipal Police Station",
+    "numbers": [
+      "09772138068"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Malibcong",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Manabo",
+    "service": "Crime",
+    "name": "Manabo Municipal Police Station",
+    "numbers": [
+      "09985987705"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Manabo",
+    "service": "Medical Emergency",
+    "name": "Manabo Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09178448639"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=1",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Manabo",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mankayan",
+    "service": "Crime",
+    "name": "Mankayan Municipal Police Station",
+    "numbers": [
+      "09985987792"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Mankayan",
+    "service": "Medical Emergency",
+    "name": "Lepanto Consolidated Mining Company Hospital (Facility Contact)",
+    "numbers": [
+      "09213143503",
+      "09560065431"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=2",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Mankayan",
+    "service": "Power & Utilities",
+    "name": "Benguet Electric Cooperative (BENECO)",
+    "numbers": [
+      "09088657202",
+      "09175921698"
+    ],
+    "source": {
+      "url": "https://beneco.com.ph/contact.php",
+      "label": "BENECO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mayoyao",
+    "service": "Crime",
+    "name": "Mayoyao Municipal Police Station",
+    "numbers": [
+      "09274151811"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Mayoyao",
+    "service": "Power & Utilities",
+    "name": "Ifugao Electric Cooperative (IFELCO) Office",
+    "numbers": [
+      "0743822092"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Natonin",
+    "service": "Crime",
+    "name": "Natonin Municipal Police Station",
+    "numbers": [
+      "09985987836"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Natonin",
+    "service": "Power & Utilities",
+    "name": "Mountain Province Electric Cooperative (MOPRECO)",
+    "numbers": [
+      "0746040305",
+      "09199913369"
+    ],
+    "source": {
+      "url": "https://www.mopreco.com.ph/contact.html",
+      "label": "MOPRECO hotline and trunk line",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Paracelis",
+    "service": "Crime",
+    "name": "Paracelis Municipal Police Station",
+    "numbers": [
+      "09985987837"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Paracelis",
+    "service": "Medical Emergency",
+    "name": "Paracelis District Hospital (Facility Contact)",
+    "numbers": [
+      "09278494118"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=3",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Paracelis",
+    "service": "Power & Utilities",
+    "name": "Mountain Province Electric Cooperative (MOPRECO)",
+    "numbers": [
+      "0746040305",
+      "09199913369"
+    ],
+    "source": {
+      "url": "https://www.mopreco.com.ph/contact.html",
+      "label": "MOPRECO hotline and trunk line",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pasil",
+    "service": "Crime",
+    "name": "Pasil Municipal Police Station",
+    "numbers": [
+      "09985987821"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Pasil",
+    "service": "Medical Emergency",
+    "name": "Pasil Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09177744371"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=4",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Pasil",
+    "service": "Power & Utilities",
+    "name": "KAELCO Customer Hotline",
+    "numbers": [
+      "09464920495"
+    ],
+    "source": {
+      "url": "https://brownoutba.com/utility/kaelco",
+      "label": "KAELCO outage contact directory (secondary source)",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Peñarrubia",
+    "service": "Crime",
+    "name": "Peñarrubia Municipal Police Station",
+    "numbers": [
+      "09985987706"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Peñarrubia",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pidigan",
+    "service": "Crime",
+    "name": "Pidigan Municipal Police Station",
+    "numbers": [
+      "09985987708"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Pidigan",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pilar (Abra)",
+    "service": "Crime",
+    "name": "Pilar Municipal Police Station",
+    "numbers": [
+      "09985987709"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Pilar (Abra)",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pinukpuk",
+    "service": "Crime",
+    "name": "Pinukpuk Municipal Police Station",
+    "numbers": [
+      "09057044703"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Pinukpuk",
+    "service": "Medical Emergency",
+    "name": "Pinukpuk Rural Health Unit II (Facility Contact)",
+    "numbers": [
+      "09399083717"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=4",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Pinukpuk",
+    "service": "Power & Utilities",
+    "name": "KAELCO Customer Hotline",
+    "numbers": [
+      "09464920495"
+    ],
+    "source": {
+      "url": "https://brownoutba.com/utility/kaelco",
+      "label": "KAELCO outage contact directory (secondary source)",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pudtol",
+    "service": "Crime",
+    "name": "Pudtol Municipal Police Station",
+    "numbers": [
+      "09985987731"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Pudtol",
+    "service": "Medical Emergency",
+    "name": "Pudtol Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09454863160"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=2",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Pudtol",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II Customer Hotline",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/contact.php",
+      "label": "CAGELCO II service area and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rizal (Kalinga)",
+    "service": "Crime",
+    "name": "Rizal Municipal Police Station",
+    "numbers": [
+      "09985987823"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Rizal (Kalinga)",
+    "service": "Medical Emergency",
+    "name": "Juan M. Duyan Memorial District Hospital (Facility Contact)",
+    "numbers": [
+      "09274036017"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=2",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Rizal (Kalinga)",
+    "service": "Power & Utilities",
+    "name": "KAELCO Customer Hotline",
+    "numbers": [
+      "09464920495"
+    ],
+    "source": {
+      "url": "https://brownoutba.com/utility/kaelco",
+      "label": "KAELCO outage contact directory (secondary source)",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sabangan",
+    "service": "Crime",
+    "name": "Sabangan Municipal Police Station",
+    "numbers": [
+      "09985987838"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Sabangan",
+    "service": "Power & Utilities",
+    "name": "Mountain Province Electric Cooperative (MOPRECO)",
+    "numbers": [
+      "0746040305",
+      "09199913369"
+    ],
+    "source": {
+      "url": "https://www.mopreco.com.ph/contact.html",
+      "label": "MOPRECO hotline and trunk line",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sablan",
+    "service": "Crime",
+    "name": "Sablan Municipal Police Station",
+    "numbers": [
+      "09985987793"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Sablan",
+    "service": "Power & Utilities",
+    "name": "Benguet Electric Cooperative (BENECO)",
+    "numbers": [
+      "09088657202",
+      "09175921698"
+    ],
+    "source": {
+      "url": "https://beneco.com.ph/contact.php",
+      "label": "BENECO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sadanga",
+    "service": "Crime",
+    "name": "Sadanga Municipal Police Station",
+    "numbers": [
+      "09985987839"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Sadanga",
+    "service": "Power & Utilities",
+    "name": "Mountain Province Electric Cooperative (MOPRECO)",
+    "numbers": [
+      "0746040305",
+      "09199913369"
+    ],
+    "source": {
+      "url": "https://www.mopreco.com.ph/contact.html",
+      "label": "MOPRECO hotline and trunk line",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sagada",
+    "service": "Crime",
+    "name": "Sagada Municipal Police Station",
+    "numbers": [
+      "09985987840"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Sagada",
+    "service": "Power & Utilities",
+    "name": "Mountain Province Electric Cooperative (MOPRECO)",
+    "numbers": [
+      "0746040305",
+      "09199913369"
+    ],
+    "source": {
+      "url": "https://www.mopreco.com.ph/contact.html",
+      "label": "MOPRECO hotline and trunk line",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sallapadan",
+    "service": "Crime",
+    "name": "Sallapadan Municipal Police Station",
+    "numbers": [
+      "09163716105"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Sallapadan",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Isidro (Abra)",
+    "service": "Crime",
+    "name": "San Isidro Municipal Police Station",
+    "numbers": [
+      "09985987712"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Isidro (Abra)",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Juan (Abra)",
+    "service": "Crime",
+    "name": "San Juan Municipal Police Station",
+    "numbers": [
+      "09985987713"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Juan (Abra)",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Quintin (Abra)",
+    "service": "Crime",
+    "name": "San Quintin Municipal Police Station",
+    "numbers": [
+      "09985987714"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "San Quintin (Abra)",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Marcela",
+    "service": "Crime",
+    "name": "Santa Marcela Municipal Police Station",
+    "numbers": [
+      "09985987732"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santa Marcela",
+    "service": "Medical Emergency",
+    "name": "Santa Marcela Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09615761702"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=2",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Santa Marcela",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II Customer Hotline",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/contact.php",
+      "label": "CAGELCO II service area and office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tabuk",
+    "service": "Crime",
+    "name": "PNP Tabuk City Hotline",
+    "numbers": [
+      "09985987824"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Tabuk",
+    "service": "Fire",
+    "name": "BFP Agbannawag Station",
+    "numbers": [
+      "09129263045"
+    ],
+    "source": {
+      "url": "https://www.gurupress-cordillera.com/post/kalinga-fires-up-by-190-grassfires-lead-surge-in-first-half-of-2026",
+      "label": "Guru Press Cordillera 2026 BFP Kalinga hotline report",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tabuk",
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (BFP) Tabuk City",
+    "numbers": [
+      "09773607633"
+    ],
+    "source": {
+      "url": "https://www.gurupress-cordillera.com/post/kalinga-fires-up-by-190-grassfires-lead-surge-in-first-half-of-2026",
+      "label": "Guru Press Cordillera 2026 BFP Kalinga hotline report",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tabuk",
+    "service": "Power & Utilities",
+    "name": "KAELCO (Kalinga-Apayao Electric Cooperative, Inc.)",
+    "numbers": [
+      "09464920495"
+    ],
+    "source": {
+      "url": "https://brownoutba.com/utility/kaelco",
+      "label": "KAELCO outage contact directory (secondary source)",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tadian",
+    "service": "Crime",
+    "name": "Tadian Municipal Police Station",
+    "numbers": [
+      "09985987841"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Tadian",
+    "service": "Power & Utilities",
+    "name": "Mountain Province Electric Cooperative (MOPRECO)",
+    "numbers": [
+      "0746040305",
+      "09199913369"
+    ],
+    "source": {
+      "url": "https://www.mopreco.com.ph/contact.html",
+      "label": "MOPRECO hotline and trunk line",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tanudan",
+    "service": "Crime",
+    "name": "Tanudan Municipal Police Station",
+    "numbers": [
+      "09985987826"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Tanudan",
+    "service": "Power & Utilities",
+    "name": "KAELCO Customer Hotline",
+    "numbers": [
+      "09464920495"
+    ],
+    "source": {
+      "url": "https://brownoutba.com/utility/kaelco",
+      "label": "KAELCO outage contact directory (secondary source)",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tayum",
+    "service": "Crime",
+    "name": "Tayum Municipal Police Station",
+    "numbers": [
+      "09985987715"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Tayum",
+    "service": "Medical Emergency",
+    "name": "Tayum Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "0746140671"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=1",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Tayum",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tineg",
+    "service": "Crime",
+    "name": "Tineg Municipal Police Station",
+    "numbers": [
+      "09273639631"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Tineg",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tinglayan",
+    "service": "Crime",
+    "name": "Tinglayan Municipal Police Station",
+    "numbers": [
+      "09275692703"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Tinglayan",
+    "service": "Power & Utilities",
+    "name": "KAELCO Customer Hotline",
+    "numbers": [
+      "09464920495"
+    ],
+    "source": {
+      "url": "https://brownoutba.com/utility/kaelco",
+      "label": "KAELCO outage contact directory (secondary source)",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tinoc",
+    "service": "Crime",
+    "name": "Tinoc Municipal Police Station",
+    "numbers": [
+      "09985987813"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Tinoc",
+    "service": "Medical Emergency",
+    "name": "Tinoc District Hospital (Facility Contact)",
+    "numbers": [
+      "09673250037"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=2",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Tinoc",
+    "service": "Power & Utilities",
+    "name": "Ifugao Electric Cooperative (IFELCO) Office",
+    "numbers": [
+      "0743822092"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tuba",
+    "service": "Crime",
+    "name": "Tuba Municipal Police Station",
+    "numbers": [
+      "09985987794"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Tuba",
+    "service": "Power & Utilities",
+    "name": "Benguet Electric Cooperative (BENECO)",
+    "numbers": [
+      "09088657202",
+      "09175921698"
+    ],
+    "source": {
+      "url": "https://beneco.com.ph/contact.php",
+      "label": "BENECO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tublay",
+    "service": "Crime",
+    "name": "Tublay Municipal Police Station",
+    "numbers": [
+      "09985987795"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Tublay",
+    "service": "Medical Emergency",
+    "name": "Divine Providence Infirmary and Diagnostic Center (Facility Contact)",
+    "numbers": [
+      "09207295946"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=2",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Tublay",
+    "service": "Power & Utilities",
+    "name": "Benguet Electric Cooperative (BENECO)",
+    "numbers": [
+      "09088657202",
+      "09175921698"
+    ],
+    "source": {
+      "url": "https://beneco.com.ph/contact.php",
+      "label": "BENECO contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tubo",
+    "service": "Crime",
+    "name": "Tubo Municipal Police Station",
+    "numbers": [
+      "09279489502"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Tubo",
+    "service": "Medical Emergency",
+    "name": "Tubo Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09177043335"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=1",
+      "label": "PhilHealth September 2026 maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Tubo",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Villaviciosa",
+    "service": "Crime",
+    "name": "Villaviciosa Municipal Police Station",
+    "numbers": [
+      "09985987718"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Villaviciosa",
+    "service": "Power & Utilities",
+    "name": "Abra Electric Cooperative (ABRECO) Office",
+    "numbers": [
+      "0747528086"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+      "label": "Department of Energy distribution development plan",
+      "checkedOn": "2026-12-12"
+    }
+  }
+]

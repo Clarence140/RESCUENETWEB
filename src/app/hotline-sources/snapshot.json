@@ -64840,6 +64840,2024 @@
     },
     {
       "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Bangued",
+      "id": "c9fcb66d58b1ad2564e1",
+      "service": "Crime",
+      "district": "Bangued - Municipality-wide",
+      "name": "Bangued Municipal Police Station",
+      "numbers": [
+        "0998-598-7690"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7690"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Bangued",
+      "id": "b3475a50e9f8a3496330",
+      "service": "Medical Emergency",
+      "district": "Bangued - Municipality-wide",
+      "name": "Dr. Petronilo V. Seares Sr. Memorial Hospital (Facility Contact)",
+      "numbers": [
+        "0935-338-8157"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=1",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0935-338-8157"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Bangued",
+      "id": "34e21aa3403c17f52ab8",
+      "service": "Power & Utilities",
+      "district": "Bangued - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Boliney",
+      "id": "9826e8cef39d0ecdb168",
+      "service": "Crime",
+      "district": "Boliney - Municipality-wide",
+      "name": "Boliney Municipal Police Station",
+      "numbers": [
+        "0915-856-3847"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0915-856-3847"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Boliney",
+      "id": "8c5ef4583057f9e6f1cb",
+      "service": "Power & Utilities",
+      "district": "Boliney - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Bucay",
+      "id": "dec4bf3febde80703515",
+      "service": "Crime",
+      "district": "Bucay - Municipality-wide",
+      "name": "Bucay Municipal Police Station",
+      "numbers": [
+        "0998-598-7692"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7692"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Bucay",
+      "id": "053a316d1daa2f3f9ffd",
+      "service": "Power & Utilities",
+      "district": "Bucay - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Bucloc",
+      "id": "564a9ba67121071f08f4",
+      "service": "Crime",
+      "district": "Bucloc - Municipality-wide",
+      "name": "Bucloc Municipal Police Station",
+      "numbers": [
+        "0995-260-4892"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0995-260-4892"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Bucloc",
+      "id": "9cb5ada88ee846b5dbf5",
+      "service": "Power & Utilities",
+      "district": "Bucloc - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Daguioman",
+      "id": "51c613c1f4a2b2a442c6",
+      "service": "Crime",
+      "district": "Daguioman - Municipality-wide",
+      "name": "Daguioman Municipal Police Station",
+      "numbers": [
+        "0917-427-3103"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0917-427-3103"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Daguioman",
+      "id": "67c4f8d6caac35718eba",
+      "service": "Power & Utilities",
+      "district": "Daguioman - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Danglas",
+      "id": "59c517392e269f5f3005",
+      "service": "Crime",
+      "district": "Danglas - Municipality-wide",
+      "name": "Danglas Municipal Police Station",
+      "numbers": [
+        "0998-598-7695"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7695"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Danglas",
+      "id": "92371204515d18277666",
+      "service": "Power & Utilities",
+      "district": "Danglas - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Dolores (Abra)",
+      "id": "9c9e76314967ba0228b7",
+      "service": "Crime",
+      "district": "Dolores - Municipality-wide",
+      "name": "Dolores Municipal Police Station",
+      "numbers": [
+        "0998-598-7696"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7696"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Dolores (Abra)",
+      "id": "eb22e1424d7dc7ca757b",
+      "service": "Medical Emergency",
+      "district": "Dolores - Municipality-wide",
+      "name": "Dolores Rural Health Unit (Facility Contact)",
+      "numbers": [
+        "0927-385-8485",
+        "0906-266-7629"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 YAKAP clinic directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=1",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0927-385-8485",
+            "0906-266-7629"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Dolores (Abra)",
+      "id": "3b815b0c59e6b7753f3a",
+      "service": "Power & Utilities",
+      "district": "Dolores - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "La Paz (Abra)",
+      "id": "6fb9f3ffe316cc49015e",
+      "service": "Crime",
+      "district": "La Paz - Municipality-wide",
+      "name": "La Paz Municipal Police Station",
+      "numbers": [
+        "0998-598-7697"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7697"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "La Paz (Abra)",
+      "id": "be307c1ca290e9a2223a",
+      "service": "Medical Emergency",
+      "district": "La Paz - Municipality-wide",
+      "name": "La Paz District Hospital (Facility Contact)",
+      "numbers": [
+        "0956-457-3024"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=1",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0956-457-3024"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "La Paz (Abra)",
+      "id": "1a247d1aade430d69716",
+      "service": "Power & Utilities",
+      "district": "La Paz - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Lacub",
+      "id": "612274f64a4fb0d74082",
+      "service": "Crime",
+      "district": "Lacub - Municipality-wide",
+      "name": "Lacub Municipal Police Station",
+      "numbers": [
+        "0936-817-6059"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0936-817-6059"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Lacub",
+      "id": "930fd07dd838e919bd5f",
+      "service": "Power & Utilities",
+      "district": "Lacub - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Lagangilang",
+      "id": "4004b9f64d191cef51e6",
+      "service": "Crime",
+      "district": "Lagangilang - Municipality-wide",
+      "name": "Lagangilang Municipal Police Station",
+      "numbers": [
+        "0998-598-7699"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7699"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Lagangilang",
+      "id": "74687eed27d499022217",
+      "service": "Medical Emergency",
+      "district": "Lagangilang - Municipality-wide",
+      "name": "Lagangilang Rural Health Unit (Facility Contact)",
+      "numbers": [
+        "0917-570-0234"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 maternity care clinic directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=1",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0917-570-0234"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Lagangilang",
+      "id": "89b1a9dad15e168dcd98",
+      "service": "Power & Utilities",
+      "district": "Lagangilang - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Lagayan",
+      "id": "a564cc53d0f597b3e15e",
+      "service": "Crime",
+      "district": "Lagayan - Municipality-wide",
+      "name": "Lagayan Municipal Police Station",
+      "numbers": [
+        "0995-397-2124"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0995-397-2124"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Lagayan",
+      "id": "9d1f7e60ad97de8809f2",
+      "service": "Power & Utilities",
+      "district": "Lagayan - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Langiden",
+      "id": "05a5c1c4e040925b3367",
+      "service": "Crime",
+      "district": "Langiden - Municipality-wide",
+      "name": "Langiden Municipal Police Station",
+      "numbers": [
+        "0998-598-7702"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7702"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Langiden",
+      "id": "425defbe928b602fbaaa",
+      "service": "Power & Utilities",
+      "district": "Langiden - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Licuan-Baay",
+      "id": "73783001dda031e2bbd3",
+      "service": "Crime",
+      "district": "Licuan-Baay - Municipality-wide",
+      "name": "Licuan-Baay Municipal Police Station",
+      "numbers": [
+        "0998-598-7689"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7689"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Licuan-Baay",
+      "id": "bc376ffaf49693f2a5a4",
+      "service": "Power & Utilities",
+      "district": "Licuan-Baay - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Luba",
+      "id": "bdd58a92a6167036c80c",
+      "service": "Crime",
+      "district": "Luba - Municipality-wide",
+      "name": "Luba Municipal Police Station",
+      "numbers": [
+        "0998-598-7703"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7703"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Luba",
+      "id": "4cf49df179db4d0361ba",
+      "service": "Medical Emergency",
+      "district": "Luba - Municipality-wide",
+      "name": "Luba Municipal Health Office (Facility Contact)",
+      "numbers": [
+        "0917-825-7359"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 YAKAP clinic directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=1",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0917-825-7359"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Luba",
+      "id": "da0c9c18e67509c62739",
+      "service": "Power & Utilities",
+      "district": "Luba - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Malibcong",
+      "id": "d78a9826f72868db52d7",
+      "service": "Crime",
+      "district": "Malibcong - Municipality-wide",
+      "name": "Malibcong Municipal Police Station",
+      "numbers": [
+        "0977-213-8068"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0977-213-8068"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Malibcong",
+      "id": "bd7d4bad724bbbb096e3",
+      "service": "Power & Utilities",
+      "district": "Malibcong - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Manabo",
+      "id": "ab08d287d0280803b0de",
+      "service": "Crime",
+      "district": "Manabo - Municipality-wide",
+      "name": "Manabo Municipal Police Station",
+      "numbers": [
+        "0998-598-7705"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7705"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Manabo",
+      "id": "bc3c1085c7b8289842fd",
+      "service": "Medical Emergency",
+      "district": "Manabo - Municipality-wide",
+      "name": "Manabo Rural Health Unit (Facility Contact)",
+      "numbers": [
+        "0917-844-8639"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 YAKAP clinic directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=1",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0917-844-8639"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Manabo",
+      "id": "f7f00a90cb524c5b602d",
+      "service": "Power & Utilities",
+      "district": "Manabo - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Peñarrubia",
+      "id": "1d191e80026755e950cf",
+      "service": "Crime",
+      "district": "Peñarrubia - Municipality-wide",
+      "name": "Peñarrubia Municipal Police Station",
+      "numbers": [
+        "0998-598-7706"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7706"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Peñarrubia",
+      "id": "98cd201cd4ee01b8b603",
+      "service": "Power & Utilities",
+      "district": "Peñarrubia - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Pidigan",
+      "id": "7217694d496d51e28aa2",
+      "service": "Crime",
+      "district": "Pidigan - Municipality-wide",
+      "name": "Pidigan Municipal Police Station",
+      "numbers": [
+        "0998-598-7708"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7708"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Pidigan",
+      "id": "4bf2c889718391269600",
+      "service": "Power & Utilities",
+      "district": "Pidigan - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Pilar (Abra)",
+      "id": "d41ed9d33a66956f61ad",
+      "service": "Crime",
+      "district": "Pilar - Municipality-wide",
+      "name": "Pilar Municipal Police Station",
+      "numbers": [
+        "0998-598-7709"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7709"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Pilar (Abra)",
+      "id": "b3b60098036bbeb5ef53",
+      "service": "Power & Utilities",
+      "district": "Pilar - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Sallapadan",
+      "id": "faf67bca1ee0e4be1744",
+      "service": "Crime",
+      "district": "Sallapadan - Municipality-wide",
+      "name": "Sallapadan Municipal Police Station",
+      "numbers": [
+        "0916-371-6105"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0916-371-6105"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Sallapadan",
+      "id": "9ed9b034e9d3e4b7a549",
+      "service": "Power & Utilities",
+      "district": "Sallapadan - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "San Isidro (Abra)",
+      "id": "48768acbc4b29243d37d",
+      "service": "Crime",
+      "district": "San Isidro - Municipality-wide",
+      "name": "San Isidro Municipal Police Station",
+      "numbers": [
+        "0998-598-7712"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7712"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "San Isidro (Abra)",
+      "id": "4681e9407938175ca6bf",
+      "service": "Power & Utilities",
+      "district": "San Isidro - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "San Juan (Abra)",
+      "id": "36677b139a0d0cef3b35",
+      "service": "Crime",
+      "district": "San Juan - Municipality-wide",
+      "name": "San Juan Municipal Police Station",
+      "numbers": [
+        "0998-598-7713"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7713"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "San Juan (Abra)",
+      "id": "24d68fa6d26a6122b5ec",
+      "service": "Power & Utilities",
+      "district": "San Juan - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "San Quintin (Abra)",
+      "id": "9f85838a9438391c13bd",
+      "service": "Crime",
+      "district": "San Quintin - Municipality-wide",
+      "name": "San Quintin Municipal Police Station",
+      "numbers": [
+        "0998-598-7714"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7714"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "San Quintin (Abra)",
+      "id": "028051922dfc320464ac",
+      "service": "Power & Utilities",
+      "district": "San Quintin - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Tayum",
+      "id": "8018f7d50134d939bd5e",
+      "service": "Crime",
+      "district": "Tayum - Municipality-wide",
+      "name": "Tayum Municipal Police Station",
+      "numbers": [
+        "0998-598-7715"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7715"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Tayum",
+      "id": "65f085584e076af6f5ae",
+      "service": "Medical Emergency",
+      "district": "Tayum - Municipality-wide",
+      "name": "Tayum Municipal Health Office (Facility Contact)",
+      "numbers": [
+        "074 614-0671"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 YAKAP clinic directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=1",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 614-0671"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Tayum",
+      "id": "6cf955b63025a2943022",
+      "service": "Power & Utilities",
+      "district": "Tayum - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Tineg",
+      "id": "0817c499b6b8ec2aacdb",
+      "service": "Crime",
+      "district": "Tineg - Municipality-wide",
+      "name": "Tineg Municipal Police Station",
+      "numbers": [
+        "0927-363-9631"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0927-363-9631"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Tineg",
+      "id": "feff67194fcfb9bfea30",
+      "service": "Power & Utilities",
+      "district": "Tineg - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Tubo",
+      "id": "942fbb572ba46b17ef23",
+      "service": "Crime",
+      "district": "Tubo - Municipality-wide",
+      "name": "Tubo Municipal Police Station",
+      "numbers": [
+        "0927-948-9502"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0927-948-9502"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Tubo",
+      "id": "06fea069a77028a48fb5",
+      "service": "Medical Emergency",
+      "district": "Tubo - Municipality-wide",
+      "name": "Tubo Municipal Health Office (Facility Contact)",
+      "numbers": [
+        "0917-704-3335"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 maternity care clinic directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=1",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0917-704-3335"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Tubo",
+      "id": "c26a83418d296bdfbbc4",
+      "service": "Power & Utilities",
+      "district": "Tubo - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Villaviciosa",
+      "id": "6ebbb25bbfd5a81b6c0e",
+      "service": "Crime",
+      "district": "Villaviciosa - Municipality-wide",
+      "name": "Villaviciosa Municipal Police Station",
+      "numbers": [
+        "0998-598-7718"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7718"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Abra",
+      "locality": "Villaviciosa",
+      "id": "f41b9f392c3a4dd9379b",
+      "service": "Power & Utilities",
+      "district": "Villaviciosa - Municipality-wide",
+      "name": "Abra Electric Cooperative (ABRECO) Office",
+      "numbers": [
+        "074 752-8086"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=27",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 752-8086"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Calanasan",
+      "id": "a5ff25e502c009c04f24",
+      "service": "Crime",
+      "district": "Calanasan - Municipality-wide",
+      "name": "Calanasan Municipal Police Station",
+      "numbers": [
+        "0998-598-7725"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7725"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Calanasan",
+      "id": "b95a3b80e0e6c4cbf2a5",
+      "service": "Rescue",
+      "district": "Calanasan - Municipality-wide",
+      "name": "Calanasan MDRRMO Emergency Operations Center",
+      "numbers": [
+        "0997-763-2050"
+      ],
+      "sources": [
+        {
+          "label": "Calanasan municipal emergency operations portal",
+          "url": "https://calanasan-mdrrmo-portal.web.app/index.html",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0997-763-2050"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Calanasan",
+      "id": "ffde41c95b96b2e1ae4a",
+      "service": "Medical Emergency",
+      "district": "Calanasan - Municipality-wide",
+      "name": "Apayao District Hospital (Facility Contact)",
+      "numbers": [
+        "0935-358-1439"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=1",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0935-358-1439"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Calanasan",
+      "id": "eaf0f3761e7e2dd064ed",
+      "service": "Power & Utilities",
+      "district": "Calanasan - Municipality-wide",
+      "name": "KAELCO Customer Hotline",
+      "numbers": [
+        "0946-492-0495"
+      ],
+      "sources": [
+        {
+          "label": "KAELCO outage contact directory (secondary source)",
+          "url": "https://brownoutba.com/utility/kaelco",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0946-492-0495"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Conner",
+      "id": "fd17b37afa6d6f13d5cb",
+      "service": "Crime",
+      "district": "Conner - Municipality-wide",
+      "name": "Conner Municipal Police Station",
+      "numbers": [
+        "0998-598-7726"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7726"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Conner",
+      "id": "c6a7b47a4c3416f7e874",
+      "service": "Medical Emergency",
+      "district": "Conner - Municipality-wide",
+      "name": "Conner District Hospital (Facility Contact)",
+      "numbers": [
+        "0965-395-9281"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=1",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0965-395-9281"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Conner",
+      "id": "b2f133565e178ccb692d",
+      "service": "Power & Utilities",
+      "district": "Conner - Municipality-wide",
+      "name": "KAELCO Customer Hotline",
+      "numbers": [
+        "0946-492-0495"
+      ],
+      "sources": [
+        {
+          "label": "KAELCO outage contact directory (secondary source)",
+          "url": "https://brownoutba.com/utility/kaelco",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0946-492-0495"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Flora",
+      "id": "b9ee8e410c5de9e50ae8",
+      "service": "Crime",
+      "district": "Flora - Municipality-wide",
+      "name": "Flora Municipal Police Station",
+      "numbers": [
+        "0998-598-7728"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7728"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Flora",
+      "id": "96df10e3fce44e074aa1",
+      "service": "Medical Emergency",
+      "district": "Flora - Municipality-wide",
+      "name": "Flora Rural Health Unit (Facility Contact)",
+      "numbers": [
+        "0917-791-8968"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 YAKAP clinic directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=2",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0917-791-8968"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Flora",
+      "id": "7d6fbe499e8f3631bf52",
+      "service": "Power & Utilities",
+      "district": "Flora - Municipality-wide",
+      "name": "CAGELCO II Customer Hotline",
+      "numbers": [
+        "078 888-2940"
+      ],
+      "sources": [
+        {
+          "label": "CAGELCO II service area and office directory",
+          "url": "https://cagelco2.org.ph/contact.php",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "078 888-2940"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Kabugao",
+      "id": "4db258eb7928132b0a23",
+      "service": "Crime",
+      "district": "Kabugao - Municipality-wide",
+      "name": "Kabugao Municipal Police Station",
+      "numbers": [
+        "0998-598-7729"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7729"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Kabugao",
+      "id": "bad4a99ecc272940b284",
+      "service": "Medical Emergency",
+      "district": "Kabugao - Municipality-wide",
+      "name": "Apayao Provincial Hospital (Facility Contact)",
+      "numbers": [
+        "0945-771-5427"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=1",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0945-771-5427"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Kabugao",
+      "id": "5b67dfcc4024834c8b77",
+      "service": "Power & Utilities",
+      "district": "Kabugao - Municipality-wide",
+      "name": "KAELCO Customer Hotline",
+      "numbers": [
+        "0946-492-0495"
+      ],
+      "sources": [
+        {
+          "label": "KAELCO outage contact directory (secondary source)",
+          "url": "https://brownoutba.com/utility/kaelco",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0946-492-0495"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Luna (Apayao)",
+      "id": "96f33943359ad9807a0c",
+      "service": "Crime",
+      "district": "Luna - Municipality-wide",
+      "name": "Luna Municipal Police Station",
+      "numbers": [
+        "0998-598-7730"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7730"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Luna (Apayao)",
+      "id": "bafe67b81532965ec281",
+      "service": "Medical Emergency",
+      "district": "Luna - Municipality-wide",
+      "name": "Far North Luzon General Hospital and Training Center (Facility Contact)",
+      "numbers": [
+        "0939-903-2159"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 YAKAP clinic directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=1",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0939-903-2159"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Luna (Apayao)",
+      "id": "9360ec947dc8f5bf56ca",
+      "service": "Power & Utilities",
+      "district": "Luna - Municipality-wide",
+      "name": "CAGELCO II Customer Hotline",
+      "numbers": [
+        "078 888-2940"
+      ],
+      "sources": [
+        {
+          "label": "CAGELCO II service area and office directory",
+          "url": "https://cagelco2.org.ph/contact.php",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "078 888-2940"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Pudtol",
+      "id": "5299b2bc035a6a8a9ede",
+      "service": "Crime",
+      "district": "Pudtol - Municipality-wide",
+      "name": "Pudtol Municipal Police Station",
+      "numbers": [
+        "0998-598-7731"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7731"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Pudtol",
+      "id": "6eaa7f85b21dd59f75b5",
+      "service": "Medical Emergency",
+      "district": "Pudtol - Municipality-wide",
+      "name": "Pudtol Rural Health Unit (Facility Contact)",
+      "numbers": [
+        "0945-486-3160"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 YAKAP clinic directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=2",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0945-486-3160"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Pudtol",
+      "id": "f278df37865b0f78fda6",
+      "service": "Power & Utilities",
+      "district": "Pudtol - Municipality-wide",
+      "name": "CAGELCO II Customer Hotline",
+      "numbers": [
+        "078 888-2940"
+      ],
+      "sources": [
+        {
+          "label": "CAGELCO II service area and office directory",
+          "url": "https://cagelco2.org.ph/contact.php",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "078 888-2940"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Santa Marcela",
+      "id": "410c49165f975ce23d11",
+      "service": "Crime",
+      "district": "Santa Marcela - Municipality-wide",
+      "name": "Santa Marcela Municipal Police Station",
+      "numbers": [
+        "0998-598-7732"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7732"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Santa Marcela",
+      "id": "0e88c59d09fb4a105c82",
+      "service": "Medical Emergency",
+      "district": "Santa Marcela - Municipality-wide",
+      "name": "Santa Marcela Rural Health Unit (Facility Contact)",
+      "numbers": [
+        "0961-576-1702"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 YAKAP clinic directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=2",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0961-576-1702"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Apayao",
+      "locality": "Santa Marcela",
+      "id": "88de003006dfc5f53384",
+      "service": "Power & Utilities",
+      "district": "Santa Marcela - Municipality-wide",
+      "name": "CAGELCO II Customer Hotline",
+      "numbers": [
+        "078 888-2940"
+      ],
+      "sources": [
+        {
+          "label": "CAGELCO II service area and office directory",
+          "url": "https://cagelco2.org.ph/contact.php",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "078 888-2940"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Baguio",
+      "id": "5291e59899693e5df86d",
+      "service": "Fire",
+      "district": "Baguio City",
+      "name": "Baguio Central Fire Station",
+      "numbers": [
+        "074 442-2222",
+        "074 443-7089",
+        "0912-409-6114"
+      ],
+      "sources": [
+        {
+          "label": "Department of Tourism Baguio emergency directory",
+          "url": "https://www.tourism.gov.ph/sports/venues/camp-john-hay",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 442-2222",
+            "074 443-7089",
+            "0912-409-6114"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Baguio",
+      "id": "32d8863879d3780d6813",
+      "service": "Rescue",
+      "district": "Baguio City",
+      "name": "Baguio CDRRMO (Administration and Operations)",
+      "numbers": [
+        "074 661-1455"
+      ],
+      "sources": [
+        {
+          "label": "Baguio CDRRMO office contact page",
+          "url": "https://www.cdrrmo.baguio.gov.ph/contact-us",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 661-1455"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Baguio",
+      "id": "d803a716bccd73e28c8f",
+      "service": "Crime",
+      "district": "Baguio City",
+      "name": "Baguio City Police Office (BCPO) Tactical Operations Center",
+      "numbers": [
+        "074 661-1471",
+        "0998-598-7739"
+      ],
+      "sources": [
+        {
+          "label": "Department of Tourism Baguio emergency directory",
+          "url": "https://www.tourism.gov.ph/sports/venues/camp-john-hay",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 661-1471"
+          ]
+        },
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7739"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Baguio",
+      "id": "5b71fdc41286db1cf353",
+      "service": "Medical Emergency",
+      "district": "Baguio City",
+      "name": "Baguio City Emergency Medical Services (BCEMS)",
+      "numbers": [
+        "074 442-1911",
+        "0905-555-1911"
+      ],
+      "sources": [
+        {
+          "label": "Department of Tourism Baguio emergency directory",
+          "url": "https://www.tourism.gov.ph/sports/venues/camp-john-hay",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 442-1911",
+            "0905-555-1911"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
       "province": "Benguet",
       "locality": "Baguio",
       "id": "e5e178ed9eaa14e78437",
@@ -64847,7 +66865,9 @@
       "district": "Baguio City",
       "name": "BENECO (Benguet Electric Cooperative)",
       "numbers": [
-        "074 637-4400"
+        "074 637-4400",
+        "0908-865-7202",
+        "0917-592-1698"
       ],
       "sources": [
         {
@@ -64855,7 +66875,32 @@
           "url": "https://beneco.com.ph/contact.php",
           "checkedOn": "2026-12-10",
           "numbers": [
-            "074 637-4400"
+            "074 637-4400",
+            "0908-865-7202",
+            "0917-592-1698"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Atok",
+      "id": "5d49aafa74141b21f184",
+      "service": "Crime",
+      "district": "Atok - Municipality-wide",
+      "name": "Atok Municipal Police Station",
+      "numbers": [
+        "0998-598-7781"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7781"
           ]
         }
       ]
@@ -64886,12 +66931,38 @@
       "region": "Cordillera Administrative Region (CAR)",
       "province": "Benguet",
       "locality": "Atok",
+      "id": "b041bbbb7c6ace7c0e9d",
+      "service": "Medical Emergency",
+      "district": "Atok - Municipality-wide",
+      "name": "Atok District Hospital (Facility Contact)",
+      "numbers": [
+        "0918-500-6111"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=1",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0918-500-6111"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Atok",
       "id": "86fc2004648a55c6917c",
       "service": "Power & Utilities",
       "district": "Atok - Municipality-wide",
       "name": "Benguet Electric Cooperative (BENECO)",
       "numbers": [
-        "074 637-4400"
+        "074 637-4400",
+        "0908-865-7202",
+        "0917-592-1698"
       ],
       "sources": [
         {
@@ -64899,7 +66970,32 @@
           "url": "https://beneco.com.ph/contact.php",
           "checkedOn": "2026-12-10",
           "numbers": [
-            "074 637-4400"
+            "074 637-4400",
+            "0908-865-7202",
+            "0917-592-1698"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Bakun",
+      "id": "837a8054a4564fb87808",
+      "service": "Crime",
+      "district": "Bakun - Municipality-wide",
+      "name": "Bakun Municipal Police Station",
+      "numbers": [
+        "0998-598-7782"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7782"
           ]
         }
       ]
@@ -64935,7 +67031,9 @@
       "district": "Bakun - Municipality-wide",
       "name": "Benguet Electric Cooperative (BENECO)",
       "numbers": [
-        "074 637-4400"
+        "074 637-4400",
+        "0908-865-7202",
+        "0917-592-1698"
       ],
       "sources": [
         {
@@ -64943,7 +67041,54 @@
           "url": "https://beneco.com.ph/contact.php",
           "checkedOn": "2026-12-10",
           "numbers": [
-            "074 637-4400"
+            "074 637-4400",
+            "0908-865-7202",
+            "0917-592-1698"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Bokod",
+      "id": "6918f5db53b641074299",
+      "service": "Crime",
+      "district": "Bokod - Municipality-wide",
+      "name": "Bokod Municipal Police Station",
+      "numbers": [
+        "0998-598-7783"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7783"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Bokod",
+      "id": "be8ec724100eb22a11a5",
+      "service": "Rescue",
+      "district": "Bokod - Municipality-wide",
+      "name": "Bokod MDRRMO Emergency Operation Center",
+      "numbers": [
+        "0998-330-9455"
+      ],
+      "sources": [
+        {
+          "label": "Bokod Citizen’s Charter emergency operations contacts",
+          "url": "https://bokodbenguet.gov.ph/wp-content/uploads/2024/04/CITIZENS-CHARTER-REENGINEERED-PLAN-BOKOD-UPDATED-2024.pdf#page=5",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-330-9455"
           ]
         }
       ]
@@ -65001,7 +67146,9 @@
       "district": "Bokod - Municipality-wide",
       "name": "Benguet Electric Cooperative (BENECO)",
       "numbers": [
-        "074 637-4400"
+        "074 637-4400",
+        "0908-865-7202",
+        "0917-592-1698"
       ],
       "sources": [
         {
@@ -65009,7 +67156,32 @@
           "url": "https://beneco.com.ph/contact.php",
           "checkedOn": "2026-12-10",
           "numbers": [
-            "074 637-4400"
+            "074 637-4400",
+            "0908-865-7202",
+            "0917-592-1698"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Buguias",
+      "id": "344b54b7a5efd9dce41e",
+      "service": "Crime",
+      "district": "Buguias - Municipality-wide",
+      "name": "Buguias Municipal Police Station",
+      "numbers": [
+        "0998-598-7784"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7784"
           ]
         }
       ]
@@ -65040,12 +67212,39 @@
       "region": "Cordillera Administrative Region (CAR)",
       "province": "Benguet",
       "locality": "Buguias",
+      "id": "952cde619a592298e61f",
+      "service": "Medical Emergency",
+      "district": "Buguias - Municipality-wide",
+      "name": "Northern Benguet District Hospital (Facility Contact)",
+      "numbers": [
+        "0930-455-9926",
+        "0956-253-9103"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "Benguet provincial hospital contact directory",
+          "url": "https://benguet.gov.ph/contact-us/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0930-455-9926",
+            "0956-253-9103"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Buguias",
       "id": "5918a7b50a97fc532b62",
       "service": "Power & Utilities",
       "district": "Buguias - Municipality-wide",
       "name": "Benguet Electric Cooperative (BENECO)",
       "numbers": [
-        "074 637-4400"
+        "074 637-4400",
+        "0908-865-7202",
+        "0917-592-1698"
       ],
       "sources": [
         {
@@ -65053,7 +67252,32 @@
           "url": "https://beneco.com.ph/contact.php",
           "checkedOn": "2026-12-10",
           "numbers": [
-            "074 637-4400"
+            "074 637-4400",
+            "0908-865-7202",
+            "0917-592-1698"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Itogon",
+      "id": "a47dbd152dbd2c4dafc1",
+      "service": "Crime",
+      "district": "Itogon - Municipality-wide",
+      "name": "Itogon Municipal Police Station",
+      "numbers": [
+        "0998-598-7785"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7785"
           ]
         }
       ]
@@ -65084,12 +67308,38 @@
       "region": "Cordillera Administrative Region (CAR)",
       "province": "Benguet",
       "locality": "Itogon",
+      "id": "cfa4d486afaad3f1ac98",
+      "service": "Medical Emergency",
+      "district": "Itogon - Municipality-wide",
+      "name": "Itogon District Hospital (Facility Contact)",
+      "numbers": [
+        "0951-706-9035"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=2",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0951-706-9035"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Itogon",
       "id": "eac3c2317af0935abef3",
       "service": "Power & Utilities",
       "district": "Itogon - Municipality-wide",
       "name": "Benguet Electric Cooperative (BENECO)",
       "numbers": [
-        "074 637-4400"
+        "074 637-4400",
+        "0908-865-7202",
+        "0917-592-1698"
       ],
       "sources": [
         {
@@ -65097,7 +67347,32 @@
           "url": "https://beneco.com.ph/contact.php",
           "checkedOn": "2026-12-10",
           "numbers": [
-            "074 637-4400"
+            "074 637-4400",
+            "0908-865-7202",
+            "0917-592-1698"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Kabayan",
+      "id": "e199e26fb28df1d7f347",
+      "service": "Crime",
+      "district": "Kabayan - Municipality-wide",
+      "name": "Kabayan Municipal Police Station",
+      "numbers": [
+        "0998-598-7786"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7786"
           ]
         }
       ]
@@ -65133,7 +67408,9 @@
       "district": "Kabayan - Municipality-wide",
       "name": "Benguet Electric Cooperative (BENECO)",
       "numbers": [
-        "074 637-4400"
+        "074 637-4400",
+        "0908-865-7202",
+        "0917-592-1698"
       ],
       "sources": [
         {
@@ -65141,7 +67418,32 @@
           "url": "https://beneco.com.ph/contact.php",
           "checkedOn": "2026-12-10",
           "numbers": [
-            "074 637-4400"
+            "074 637-4400",
+            "0908-865-7202",
+            "0917-592-1698"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Kapangan",
+      "id": "d215501b728d6ccce2b4",
+      "service": "Crime",
+      "district": "Kapangan - Municipality-wide",
+      "name": "Kapangan Municipal Police Station",
+      "numbers": [
+        "0998-598-7789"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7789"
           ]
         }
       ]
@@ -65172,12 +67474,38 @@
       "region": "Cordillera Administrative Region (CAR)",
       "province": "Benguet",
       "locality": "Kapangan",
+      "id": "c862f42995138320abdf",
+      "service": "Medical Emergency",
+      "district": "Kapangan - Municipality-wide",
+      "name": "Kapangan District Hospital (Facility Contact)",
+      "numbers": [
+        "0921-232-2823"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=2",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0921-232-2823"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Kapangan",
       "id": "ed77d19fb9ee348400da",
       "service": "Power & Utilities",
       "district": "Kapangan - Municipality-wide",
       "name": "Benguet Electric Cooperative (BENECO)",
       "numbers": [
-        "074 637-4400"
+        "074 637-4400",
+        "0908-865-7202",
+        "0917-592-1698"
       ],
       "sources": [
         {
@@ -65185,7 +67513,32 @@
           "url": "https://beneco.com.ph/contact.php",
           "checkedOn": "2026-12-10",
           "numbers": [
-            "074 637-4400"
+            "074 637-4400",
+            "0908-865-7202",
+            "0917-592-1698"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Kibungan",
+      "id": "143b8cda9bc031eb2fa8",
+      "service": "Crime",
+      "district": "Kibungan - Municipality-wide",
+      "name": "Kibungan Municipal Police Station",
+      "numbers": [
+        "0998-598-7790"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7790"
           ]
         }
       ]
@@ -65221,7 +67574,9 @@
       "district": "Kibungan - Municipality-wide",
       "name": "Benguet Electric Cooperative (BENECO)",
       "numbers": [
-        "074 637-4400"
+        "074 637-4400",
+        "0908-865-7202",
+        "0917-592-1698"
       ],
       "sources": [
         {
@@ -65229,7 +67584,57 @@
           "url": "https://beneco.com.ph/contact.php",
           "checkedOn": "2026-12-10",
           "numbers": [
-            "074 637-4400"
+            "074 637-4400",
+            "0908-865-7202",
+            "0917-592-1698"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "La Trinidad",
+      "id": "5c222454adf0a6670c74",
+      "service": "Fire",
+      "district": "La Trinidad - Municipality-wide",
+      "name": "La Trinidad Fire Station / EMS",
+      "numbers": [
+        "074 422-1131",
+        "0910-320-7446"
+      ],
+      "sources": [
+        {
+          "label": "La Trinidad MDRRMO emergency contact directory",
+          "url": "https://ltdrrmo.ph/contacts/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 422-1131",
+            "0910-320-7446"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "La Trinidad",
+      "id": "c2cc81dad48c26c43c16",
+      "service": "Crime",
+      "district": "La Trinidad - Municipality-wide",
+      "name": "La Trinidad Municipal Police Station",
+      "numbers": [
+        "0907-117-9901",
+        "0927-486-3602"
+      ],
+      "sources": [
+        {
+          "label": "La Trinidad MDRRMO emergency contact directory",
+          "url": "https://ltdrrmo.ph/contacts/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0907-117-9901",
+            "0927-486-3602"
           ]
         }
       ]
@@ -65243,7 +67648,9 @@
       "district": "La Trinidad - Municipality-wide",
       "name": "La Trinidad MDRRMO Operations Center",
       "numbers": [
-        "074 665-3856"
+        "074 665-3856",
+        "0930-316-1388",
+        "0939-350-6636"
       ],
       "sources": [
         {
@@ -65251,7 +67658,9 @@
           "url": "https://ltdrrmo.ph/contacts/",
           "checkedOn": "2026-12-10",
           "numbers": [
-            "074 665-3856"
+            "074 665-3856",
+            "0930-316-1388",
+            "0939-350-6636"
           ]
         }
       ]
@@ -65282,12 +67691,38 @@
       "region": "Cordillera Administrative Region (CAR)",
       "province": "Benguet",
       "locality": "La Trinidad",
+      "id": "00f7834cdc6c4549a3d1",
+      "service": "Medical Emergency",
+      "district": "La Trinidad - Municipality-wide",
+      "name": "Benguet General Hospital (Emergency Room)",
+      "numbers": [
+        "074 422-4721",
+        "0920-924-9083"
+      ],
+      "sources": [
+        {
+          "label": "La Trinidad MDRRMO emergency contact directory",
+          "url": "https://ltdrrmo.ph/contacts/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 422-4721",
+            "0920-924-9083"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "La Trinidad",
       "id": "d49e6fbcdb9f01f472a0",
       "service": "Power & Utilities",
       "district": "La Trinidad - Municipality-wide",
       "name": "Benguet Electric Cooperative (BENECO)",
       "numbers": [
-        "074 637-4400"
+        "074 637-4400",
+        "0908-865-7202",
+        "0917-592-1698"
       ],
       "sources": [
         {
@@ -65295,7 +67730,56 @@
           "url": "https://beneco.com.ph/contact.php",
           "checkedOn": "2026-12-10",
           "numbers": [
-            "074 637-4400"
+            "074 637-4400",
+            "0908-865-7202",
+            "0917-592-1698"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "La Trinidad",
+      "id": "44cc1bd58b42c0d21fea",
+      "service": "Power & Utilities",
+      "district": "La Trinidad - Municipality-wide",
+      "name": "La Trinidad Water District",
+      "numbers": [
+        "0998-555-0093",
+        "0998-555-0062"
+      ],
+      "sources": [
+        {
+          "label": "La Trinidad MDRRMO emergency contact directory",
+          "url": "https://ltdrrmo.ph/contacts/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-555-0093",
+            "0998-555-0062"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Mankayan",
+      "id": "8f55b23e08671d92fd99",
+      "service": "Crime",
+      "district": "Mankayan - Municipality-wide",
+      "name": "Mankayan Municipal Police Station",
+      "numbers": [
+        "0998-598-7792"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7792"
           ]
         }
       ]
@@ -65326,12 +67810,40 @@
       "region": "Cordillera Administrative Region (CAR)",
       "province": "Benguet",
       "locality": "Mankayan",
+      "id": "87b23530cb5240996fc9",
+      "service": "Medical Emergency",
+      "district": "Mankayan - Municipality-wide",
+      "name": "Lepanto Consolidated Mining Company Hospital (Facility Contact)",
+      "numbers": [
+        "0921-314-3503",
+        "0956-006-5431"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=2",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0921-314-3503",
+            "0956-006-5431"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Mankayan",
       "id": "eb6766ba6fff6e5d0683",
       "service": "Power & Utilities",
       "district": "Mankayan - Municipality-wide",
       "name": "Benguet Electric Cooperative (BENECO)",
       "numbers": [
-        "074 637-4400"
+        "074 637-4400",
+        "0908-865-7202",
+        "0917-592-1698"
       ],
       "sources": [
         {
@@ -65339,7 +67851,32 @@
           "url": "https://beneco.com.ph/contact.php",
           "checkedOn": "2026-12-10",
           "numbers": [
-            "074 637-4400"
+            "074 637-4400",
+            "0908-865-7202",
+            "0917-592-1698"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Sablan",
+      "id": "b3e45321bff644294ae3",
+      "service": "Crime",
+      "district": "Sablan - Municipality-wide",
+      "name": "Sablan Municipal Police Station",
+      "numbers": [
+        "0998-598-7793"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7793"
           ]
         }
       ]
@@ -65375,7 +67912,9 @@
       "district": "Sablan - Municipality-wide",
       "name": "Benguet Electric Cooperative (BENECO)",
       "numbers": [
-        "074 637-4400"
+        "074 637-4400",
+        "0908-865-7202",
+        "0917-592-1698"
       ],
       "sources": [
         {
@@ -65383,7 +67922,32 @@
           "url": "https://beneco.com.ph/contact.php",
           "checkedOn": "2026-12-10",
           "numbers": [
-            "074 637-4400"
+            "074 637-4400",
+            "0908-865-7202",
+            "0917-592-1698"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Tuba",
+      "id": "af75edf97ac8ce2b3152",
+      "service": "Crime",
+      "district": "Tuba - Municipality-wide",
+      "name": "Tuba Municipal Police Station",
+      "numbers": [
+        "0998-598-7794"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7794"
           ]
         }
       ]
@@ -65419,7 +67983,9 @@
       "district": "Tuba - Municipality-wide",
       "name": "Benguet Electric Cooperative (BENECO)",
       "numbers": [
-        "074 637-4400"
+        "074 637-4400",
+        "0908-865-7202",
+        "0917-592-1698"
       ],
       "sources": [
         {
@@ -65427,7 +67993,32 @@
           "url": "https://beneco.com.ph/contact.php",
           "checkedOn": "2026-12-10",
           "numbers": [
-            "074 637-4400"
+            "074 637-4400",
+            "0908-865-7202",
+            "0917-592-1698"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Tublay",
+      "id": "0505faf795f36f706406",
+      "service": "Crime",
+      "district": "Tublay - Municipality-wide",
+      "name": "Tublay Municipal Police Station",
+      "numbers": [
+        "0998-598-7795"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7795"
           ]
         }
       ]
@@ -65458,12 +68049,38 @@
       "region": "Cordillera Administrative Region (CAR)",
       "province": "Benguet",
       "locality": "Tublay",
+      "id": "8b3b810980105c91689a",
+      "service": "Medical Emergency",
+      "district": "Tublay - Municipality-wide",
+      "name": "Divine Providence Infirmary and Diagnostic Center (Facility Contact)",
+      "numbers": [
+        "0920-729-5946"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=2",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-729-5946"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Benguet",
+      "locality": "Tublay",
       "id": "7ccb1d97e9a30554503b",
       "service": "Power & Utilities",
       "district": "Tublay - Municipality-wide",
       "name": "Benguet Electric Cooperative (BENECO)",
       "numbers": [
-        "074 637-4400"
+        "074 637-4400",
+        "0908-865-7202",
+        "0917-592-1698"
       ],
       "sources": [
         {
@@ -65471,7 +68088,1618 @@
           "url": "https://beneco.com.ph/contact.php",
           "checkedOn": "2026-12-10",
           "numbers": [
-            "074 637-4400"
+            "074 637-4400",
+            "0908-865-7202",
+            "0917-592-1698"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Aguinaldo",
+      "id": "38362b39bd6b40577fec",
+      "service": "Crime",
+      "district": "Aguinaldo - Municipality-wide",
+      "name": "Aguinaldo Municipal Police Station",
+      "numbers": [
+        "0998-598-7803"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7803"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Aguinaldo",
+      "id": "0241d97028931ae8eeb5",
+      "service": "Power & Utilities",
+      "district": "Aguinaldo - Municipality-wide",
+      "name": "Ifugao Electric Cooperative (IFELCO) Office",
+      "numbers": [
+        "074 382-2092"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 382-2092"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Alfonso Lista",
+      "id": "ad4d586c950c80b5fe87",
+      "service": "Crime",
+      "district": "Alfonso Lista - Municipality-wide",
+      "name": "Alfonso Lista Municipal Police Station",
+      "numbers": [
+        "0998-598-7804"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7804"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Alfonso Lista",
+      "id": "262b9c044ab46b69212a",
+      "service": "Medical Emergency",
+      "district": "Alfonso Lista - Municipality-wide",
+      "name": "Potia District Hospital (Facility Contact)",
+      "numbers": [
+        "0966-856-7706"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=2",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0966-856-7706"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Alfonso Lista",
+      "id": "90a4cfbbca6eb7b90713",
+      "service": "Power & Utilities",
+      "district": "Alfonso Lista - Municipality-wide",
+      "name": "Ifugao Electric Cooperative (IFELCO) Office",
+      "numbers": [
+        "074 382-2092"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 382-2092"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Asipulo",
+      "id": "8744f4a6de01c6c7dee0",
+      "service": "Crime",
+      "district": "Asipulo - Municipality-wide",
+      "name": "Asipulo Municipal Police Station",
+      "numbers": [
+        "0945-066-2890"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0945-066-2890"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Asipulo",
+      "id": "c3cacccd4f84b88f126c",
+      "service": "Power & Utilities",
+      "district": "Asipulo - Municipality-wide",
+      "name": "Ifugao Electric Cooperative (IFELCO) Office",
+      "numbers": [
+        "074 382-2092"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 382-2092"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Banaue",
+      "id": "893e4ffda3c2d7d10ecf",
+      "service": "Crime",
+      "district": "Banaue - Municipality-wide",
+      "name": "Banaue Municipal Police Station",
+      "numbers": [
+        "0998-598-7806"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7806"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Banaue",
+      "id": "d23826c0a0b03830902b",
+      "service": "Power & Utilities",
+      "district": "Banaue - Municipality-wide",
+      "name": "Ifugao Electric Cooperative (IFELCO) Office",
+      "numbers": [
+        "074 382-2092"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 382-2092"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Hingyon",
+      "id": "b0ca3aa482e5a1a73a80",
+      "service": "Crime",
+      "district": "Hingyon - Municipality-wide",
+      "name": "Hingyon Municipal Police Station",
+      "numbers": [
+        "0998-598-7807"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7807"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Hingyon",
+      "id": "2016cddcda082eb18082",
+      "service": "Power & Utilities",
+      "district": "Hingyon - Municipality-wide",
+      "name": "Ifugao Electric Cooperative (IFELCO) Office",
+      "numbers": [
+        "074 382-2092"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 382-2092"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Hungduan",
+      "id": "7419c52b218972623484",
+      "service": "Crime",
+      "district": "Hungduan - Municipality-wide",
+      "name": "Hungduan Municipal Police Station",
+      "numbers": [
+        "0967-236-7555"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0967-236-7555"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Hungduan",
+      "id": "ffc43ce5624380857c1f",
+      "service": "Power & Utilities",
+      "district": "Hungduan - Municipality-wide",
+      "name": "Ifugao Electric Cooperative (IFELCO) Office",
+      "numbers": [
+        "074 382-2092"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 382-2092"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Kiangan",
+      "id": "c54ff078b27a7d918a7b",
+      "service": "Crime",
+      "district": "Kiangan - Municipality-wide",
+      "name": "Kiangan Municipal Police Station",
+      "numbers": [
+        "0998-598-7809"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7809"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Kiangan",
+      "id": "77a4cf1c710bd6afe7e3",
+      "service": "Power & Utilities",
+      "district": "Kiangan - Municipality-wide",
+      "name": "Ifugao Electric Cooperative (IFELCO) Office",
+      "numbers": [
+        "074 382-2092"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 382-2092"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Lagawe",
+      "id": "e5b8867175da668e1e3e",
+      "service": "Crime",
+      "district": "Lagawe - Municipality-wide",
+      "name": "Lagawe Municipal Police Station",
+      "numbers": [
+        "0998-598-7810"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7810"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Lagawe",
+      "id": "68b01ab6c57dea4479b9",
+      "service": "Power & Utilities",
+      "district": "Lagawe - Municipality-wide",
+      "name": "Ifugao Electric Cooperative (IFELCO) Office",
+      "numbers": [
+        "074 382-2092"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 382-2092"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Lamut",
+      "id": "8d25e69519de55a851aa",
+      "service": "Crime",
+      "district": "Lamut - Municipality-wide",
+      "name": "Lamut Municipal Police Station",
+      "numbers": [
+        "0998-598-7811"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7811"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Lamut",
+      "id": "c92fff7eb368d2eabb9c",
+      "service": "Medical Emergency",
+      "district": "Lamut - Municipality-wide",
+      "name": "Lamut Rural Health Unit (Facility Contact)",
+      "numbers": [
+        "0917-109-1973"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 YAKAP clinic directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=3",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0917-109-1973"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Lamut",
+      "id": "a4807ad38a6e47eea646",
+      "service": "Power & Utilities",
+      "district": "Lamut - Municipality-wide",
+      "name": "Ifugao Electric Cooperative (IFELCO) Office",
+      "numbers": [
+        "074 382-2092"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 382-2092"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Mayoyao",
+      "id": "f47c2e441385f364c22e",
+      "service": "Crime",
+      "district": "Mayoyao - Municipality-wide",
+      "name": "Mayoyao Municipal Police Station",
+      "numbers": [
+        "0927-415-1811"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0927-415-1811"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Mayoyao",
+      "id": "79fb665ad4c043198559",
+      "service": "Power & Utilities",
+      "district": "Mayoyao - Municipality-wide",
+      "name": "Ifugao Electric Cooperative (IFELCO) Office",
+      "numbers": [
+        "074 382-2092"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 382-2092"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Tinoc",
+      "id": "e1f11889fc42fa9193b0",
+      "service": "Crime",
+      "district": "Tinoc - Municipality-wide",
+      "name": "Tinoc Municipal Police Station",
+      "numbers": [
+        "0998-598-7813"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7813"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Tinoc",
+      "id": "075039b3172633b83e43",
+      "service": "Medical Emergency",
+      "district": "Tinoc - Municipality-wide",
+      "name": "Tinoc District Hospital (Facility Contact)",
+      "numbers": [
+        "0967-325-0037"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=2",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0967-325-0037"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Ifugao",
+      "locality": "Tinoc",
+      "id": "7b0bbb3a4375b88ef6d5",
+      "service": "Power & Utilities",
+      "district": "Tinoc - Municipality-wide",
+      "name": "Ifugao Electric Cooperative (IFELCO) Office",
+      "numbers": [
+        "074 382-2092"
+      ],
+      "sources": [
+        {
+          "label": "Department of Energy distribution development plan",
+          "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/2023-2032-distribution-development-plan#page=29",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 382-2092"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Tabuk",
+      "id": "f68df3b810c3c76cadf3",
+      "service": "Crime",
+      "district": "Tabuk City",
+      "name": "PNP Tabuk City Hotline",
+      "numbers": [
+        "0998-598-7824"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7824"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Tabuk",
+      "id": "3bd619b09176477cef3a",
+      "service": "Power & Utilities",
+      "district": "Tabuk City",
+      "name": "KAELCO (Kalinga-Apayao Electric Cooperative, Inc.)",
+      "numbers": [
+        "0946-492-0495"
+      ],
+      "sources": [
+        {
+          "label": "KAELCO outage contact directory (secondary source)",
+          "url": "https://brownoutba.com/utility/kaelco",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0946-492-0495"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Tabuk",
+      "id": "44512fae58ce0fec5260",
+      "service": "Fire",
+      "district": "Tabuk City",
+      "name": "Bureau of Fire Protection (BFP) Tabuk City",
+      "numbers": [
+        "0977-360-7633"
+      ],
+      "sources": [
+        {
+          "label": "Guru Press Cordillera 2026 BFP Kalinga hotline report",
+          "url": "https://www.gurupress-cordillera.com/post/kalinga-fires-up-by-190-grassfires-lead-surge-in-first-half-of-2026",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0977-360-7633"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Tabuk",
+      "id": "f3cde766cb244e0ac056",
+      "service": "Fire",
+      "district": "Tabuk City",
+      "name": "BFP Agbannawag Station",
+      "numbers": [
+        "0912-926-3045"
+      ],
+      "sources": [
+        {
+          "label": "Guru Press Cordillera 2026 BFP Kalinga hotline report",
+          "url": "https://www.gurupress-cordillera.com/post/kalinga-fires-up-by-190-grassfires-lead-surge-in-first-half-of-2026",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0912-926-3045"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Balbalan",
+      "id": "348ad46569f033d4be3f",
+      "service": "Crime",
+      "district": "Balbalan - Municipality-wide",
+      "name": "Balbalan Municipal Police Station",
+      "numbers": [
+        "0935-841-4288"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0935-841-4288"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Balbalan",
+      "id": "0b935cebb80932f1fd44",
+      "service": "Power & Utilities",
+      "district": "Balbalan - Municipality-wide",
+      "name": "KAELCO Customer Hotline",
+      "numbers": [
+        "0946-492-0495"
+      ],
+      "sources": [
+        {
+          "label": "KAELCO outage contact directory (secondary source)",
+          "url": "https://brownoutba.com/utility/kaelco",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0946-492-0495"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Lubuagan",
+      "id": "7dca2b088179af2a1e7b",
+      "service": "Crime",
+      "district": "Lubuagan - Municipality-wide",
+      "name": "Lubuagan Municipal Police Station",
+      "numbers": [
+        "0998-598-7820"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7820"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Lubuagan",
+      "id": "aa2c3c16758ffebef9f9",
+      "service": "Power & Utilities",
+      "district": "Lubuagan - Municipality-wide",
+      "name": "KAELCO Customer Hotline",
+      "numbers": [
+        "0946-492-0495"
+      ],
+      "sources": [
+        {
+          "label": "KAELCO outage contact directory (secondary source)",
+          "url": "https://brownoutba.com/utility/kaelco",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0946-492-0495"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Pasil",
+      "id": "147520ce51b76ecc02a4",
+      "service": "Crime",
+      "district": "Pasil - Municipality-wide",
+      "name": "Pasil Municipal Police Station",
+      "numbers": [
+        "0998-598-7821"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7821"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Pasil",
+      "id": "19234697a354c5aa6734",
+      "service": "Medical Emergency",
+      "district": "Pasil - Municipality-wide",
+      "name": "Pasil Rural Health Unit (Facility Contact)",
+      "numbers": [
+        "0917-774-4371"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 YAKAP clinic directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=4",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0917-774-4371"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Pasil",
+      "id": "b3dfa43f82a95f24937d",
+      "service": "Power & Utilities",
+      "district": "Pasil - Municipality-wide",
+      "name": "KAELCO Customer Hotline",
+      "numbers": [
+        "0946-492-0495"
+      ],
+      "sources": [
+        {
+          "label": "KAELCO outage contact directory (secondary source)",
+          "url": "https://brownoutba.com/utility/kaelco",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0946-492-0495"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Pinukpuk",
+      "id": "c958f6935fc50ce84ca5",
+      "service": "Crime",
+      "district": "Pinukpuk - Municipality-wide",
+      "name": "Pinukpuk Municipal Police Station",
+      "numbers": [
+        "0905-704-4703"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0905-704-4703"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Pinukpuk",
+      "id": "f59b8d8dfce41ee1ca1f",
+      "service": "Medical Emergency",
+      "district": "Pinukpuk - Municipality-wide",
+      "name": "Pinukpuk Rural Health Unit II (Facility Contact)",
+      "numbers": [
+        "0939-908-3717"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 YAKAP clinic directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=4",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0939-908-3717"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Pinukpuk",
+      "id": "4c3b7acdd9ab0bdf3564",
+      "service": "Power & Utilities",
+      "district": "Pinukpuk - Municipality-wide",
+      "name": "KAELCO Customer Hotline",
+      "numbers": [
+        "0946-492-0495"
+      ],
+      "sources": [
+        {
+          "label": "KAELCO outage contact directory (secondary source)",
+          "url": "https://brownoutba.com/utility/kaelco",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0946-492-0495"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Rizal (Kalinga)",
+      "id": "7506d4f6cbf96a42a099",
+      "service": "Crime",
+      "district": "Rizal - Municipality-wide",
+      "name": "Rizal Municipal Police Station",
+      "numbers": [
+        "0998-598-7823"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7823"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Rizal (Kalinga)",
+      "id": "242dd85d3a5a43c81567",
+      "service": "Medical Emergency",
+      "district": "Rizal - Municipality-wide",
+      "name": "Juan M. Duyan Memorial District Hospital (Facility Contact)",
+      "numbers": [
+        "0927-403-6017"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=2",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0927-403-6017"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Rizal (Kalinga)",
+      "id": "d17850ee841ed4fa5be2",
+      "service": "Power & Utilities",
+      "district": "Rizal - Municipality-wide",
+      "name": "KAELCO Customer Hotline",
+      "numbers": [
+        "0946-492-0495"
+      ],
+      "sources": [
+        {
+          "label": "KAELCO outage contact directory (secondary source)",
+          "url": "https://brownoutba.com/utility/kaelco",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0946-492-0495"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Tanudan",
+      "id": "8533ceb5160f3dc58d4e",
+      "service": "Crime",
+      "district": "Tanudan - Municipality-wide",
+      "name": "Tanudan Municipal Police Station",
+      "numbers": [
+        "0998-598-7826"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7826"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Tanudan",
+      "id": "4f15d9c1d56736b15178",
+      "service": "Power & Utilities",
+      "district": "Tanudan - Municipality-wide",
+      "name": "KAELCO Customer Hotline",
+      "numbers": [
+        "0946-492-0495"
+      ],
+      "sources": [
+        {
+          "label": "KAELCO outage contact directory (secondary source)",
+          "url": "https://brownoutba.com/utility/kaelco",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0946-492-0495"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Tinglayan",
+      "id": "bc8718ac910654041d47",
+      "service": "Crime",
+      "district": "Tinglayan - Municipality-wide",
+      "name": "Tinglayan Municipal Police Station",
+      "numbers": [
+        "0927-569-2703"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0927-569-2703"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Kalinga",
+      "locality": "Tinglayan",
+      "id": "9f91ec169c91d0c21a67",
+      "service": "Power & Utilities",
+      "district": "Tinglayan - Municipality-wide",
+      "name": "KAELCO Customer Hotline",
+      "numbers": [
+        "0946-492-0495"
+      ],
+      "sources": [
+        {
+          "label": "KAELCO outage contact directory (secondary source)",
+          "url": "https://brownoutba.com/utility/kaelco",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0946-492-0495"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Barlig",
+      "id": "bbd63b94c978822fc87f",
+      "service": "Crime",
+      "district": "Barlig - Municipality-wide",
+      "name": "Barlig Municipal Police Station",
+      "numbers": [
+        "0995-538-3570"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0995-538-3570"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Barlig",
+      "id": "36a4bdb76843a91dd2e1",
+      "service": "Power & Utilities",
+      "district": "Barlig - Municipality-wide",
+      "name": "Mountain Province Electric Cooperative (MOPRECO)",
+      "numbers": [
+        "074 604-0305",
+        "0919-991-3369"
+      ],
+      "sources": [
+        {
+          "label": "MOPRECO hotline and trunk line",
+          "url": "https://www.mopreco.com.ph/contact.html",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 604-0305",
+            "0919-991-3369"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Bauko",
+      "id": "637297e91a268737da5b",
+      "service": "Crime",
+      "district": "Bauko - Municipality-wide",
+      "name": "Bauko Municipal Police Station",
+      "numbers": [
+        "0998-598-7833"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7833"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Bauko",
+      "id": "0fe35eb55c8220691b52",
+      "service": "Medical Emergency",
+      "district": "Bauko - Municipality-wide",
+      "name": "Luis Hora Memorial Regional Hospital (Facility Contact)",
+      "numbers": [
+        "0919-006-6588"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=3",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0919-006-6588"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Bauko",
+      "id": "0ddd04f7fb5a11bad556",
+      "service": "Power & Utilities",
+      "district": "Bauko - Municipality-wide",
+      "name": "Mountain Province Electric Cooperative (MOPRECO)",
+      "numbers": [
+        "074 604-0305",
+        "0919-991-3369"
+      ],
+      "sources": [
+        {
+          "label": "MOPRECO hotline and trunk line",
+          "url": "https://www.mopreco.com.ph/contact.html",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 604-0305",
+            "0919-991-3369"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Besao",
+      "id": "bb503e5b2e6bc8d19730",
+      "service": "Crime",
+      "district": "Besao - Municipality-wide",
+      "name": "Besao Municipal Police Station",
+      "numbers": [
+        "0998-598-7834"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7834"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Besao",
+      "id": "a962097ef06f3f5848b2",
+      "service": "Medical Emergency",
+      "district": "Besao - Municipality-wide",
+      "name": "Besao District Hospital (Facility Contact)",
+      "numbers": [
+        "0999-304-5458"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=3",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0999-304-5458"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Besao",
+      "id": "25c39dff3ba0cdbd39af",
+      "service": "Power & Utilities",
+      "district": "Besao - Municipality-wide",
+      "name": "Mountain Province Electric Cooperative (MOPRECO)",
+      "numbers": [
+        "074 604-0305",
+        "0919-991-3369"
+      ],
+      "sources": [
+        {
+          "label": "MOPRECO hotline and trunk line",
+          "url": "https://www.mopreco.com.ph/contact.html",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 604-0305",
+            "0919-991-3369"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Bontoc (Mountain Province)",
+      "id": "13315d9526519a636d00",
+      "service": "Crime",
+      "district": "Bontoc - Municipality-wide",
+      "name": "Bontoc Municipal Police Station",
+      "numbers": [
+        "0998-598-7835"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7835"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Bontoc (Mountain Province)",
+      "id": "c38e8f3ddedb14f74cf6",
+      "service": "Medical Emergency",
+      "district": "Bontoc - Municipality-wide",
+      "name": "Bontoc General Hospital (Facility Contact)",
+      "numbers": [
+        "0918-214-9980"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=3",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0918-214-9980"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Bontoc (Mountain Province)",
+      "id": "73d2f1b9a99931ce7873",
+      "service": "Power & Utilities",
+      "district": "Bontoc - Municipality-wide",
+      "name": "Mountain Province Electric Cooperative (MOPRECO)",
+      "numbers": [
+        "074 604-0305",
+        "0919-991-3369"
+      ],
+      "sources": [
+        {
+          "label": "MOPRECO hotline and trunk line",
+          "url": "https://www.mopreco.com.ph/contact.html",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 604-0305",
+            "0919-991-3369"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Natonin",
+      "id": "6661c8163dbe4dbb8842",
+      "service": "Crime",
+      "district": "Natonin - Municipality-wide",
+      "name": "Natonin Municipal Police Station",
+      "numbers": [
+        "0998-598-7836"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7836"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Natonin",
+      "id": "810a3a0a645f8afbd3ab",
+      "service": "Power & Utilities",
+      "district": "Natonin - Municipality-wide",
+      "name": "Mountain Province Electric Cooperative (MOPRECO)",
+      "numbers": [
+        "074 604-0305",
+        "0919-991-3369"
+      ],
+      "sources": [
+        {
+          "label": "MOPRECO hotline and trunk line",
+          "url": "https://www.mopreco.com.ph/contact.html",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 604-0305",
+            "0919-991-3369"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Paracelis",
+      "id": "442dcd47c6a74d53cfbe",
+      "service": "Crime",
+      "district": "Paracelis - Municipality-wide",
+      "name": "Paracelis Municipal Police Station",
+      "numbers": [
+        "0998-598-7837"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7837"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Paracelis",
+      "id": "f00ea8effbdc700deb50",
+      "service": "Medical Emergency",
+      "district": "Paracelis - Municipality-wide",
+      "name": "Paracelis District Hospital (Facility Contact)",
+      "numbers": [
+        "0927-849-4118"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "PhilHealth September 2026 hospital directory",
+          "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=3",
+          "publishedOn": "2026-09-30",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0927-849-4118"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Paracelis",
+      "id": "e68f57bce8bd608dd791",
+      "service": "Power & Utilities",
+      "district": "Paracelis - Municipality-wide",
+      "name": "Mountain Province Electric Cooperative (MOPRECO)",
+      "numbers": [
+        "074 604-0305",
+        "0919-991-3369"
+      ],
+      "sources": [
+        {
+          "label": "MOPRECO hotline and trunk line",
+          "url": "https://www.mopreco.com.ph/contact.html",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 604-0305",
+            "0919-991-3369"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Sabangan",
+      "id": "3077ab62ec1432ab71e3",
+      "service": "Crime",
+      "district": "Sabangan - Municipality-wide",
+      "name": "Sabangan Municipal Police Station",
+      "numbers": [
+        "0998-598-7838"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7838"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Sabangan",
+      "id": "b37507ee6ebae2bbcaa1",
+      "service": "Power & Utilities",
+      "district": "Sabangan - Municipality-wide",
+      "name": "Mountain Province Electric Cooperative (MOPRECO)",
+      "numbers": [
+        "074 604-0305",
+        "0919-991-3369"
+      ],
+      "sources": [
+        {
+          "label": "MOPRECO hotline and trunk line",
+          "url": "https://www.mopreco.com.ph/contact.html",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 604-0305",
+            "0919-991-3369"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Sadanga",
+      "id": "9e50e2190fdd3992aa36",
+      "service": "Crime",
+      "district": "Sadanga - Municipality-wide",
+      "name": "Sadanga Municipal Police Station",
+      "numbers": [
+        "0998-598-7839"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7839"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Sadanga",
+      "id": "341b4aeed65b43832cc8",
+      "service": "Power & Utilities",
+      "district": "Sadanga - Municipality-wide",
+      "name": "Mountain Province Electric Cooperative (MOPRECO)",
+      "numbers": [
+        "074 604-0305",
+        "0919-991-3369"
+      ],
+      "sources": [
+        {
+          "label": "MOPRECO hotline and trunk line",
+          "url": "https://www.mopreco.com.ph/contact.html",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 604-0305",
+            "0919-991-3369"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Sagada",
+      "id": "edac4cf36ffb96bed505",
+      "service": "Crime",
+      "district": "Sagada - Municipality-wide",
+      "name": "Sagada Municipal Police Station",
+      "numbers": [
+        "0998-598-7840"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7840"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Sagada",
+      "id": "84fe0c61f40da47ecd81",
+      "service": "Power & Utilities",
+      "district": "Sagada - Municipality-wide",
+      "name": "Mountain Province Electric Cooperative (MOPRECO)",
+      "numbers": [
+        "074 604-0305",
+        "0919-991-3369"
+      ],
+      "sources": [
+        {
+          "label": "MOPRECO hotline and trunk line",
+          "url": "https://www.mopreco.com.ph/contact.html",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 604-0305",
+            "0919-991-3369"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Tadian",
+      "id": "ab0807281e2cfc0175ae",
+      "service": "Crime",
+      "district": "Tadian - Municipality-wide",
+      "name": "Tadian Municipal Police Station",
+      "numbers": [
+        "0998-598-7841"
+      ],
+      "sources": [
+        {
+          "label": "June 2025 police contact directory (mirror)",
+          "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+          "publishedOn": "2025-06-05",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-598-7841"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Cordillera Administrative Region (CAR)",
+      "province": "Mountain Province",
+      "locality": "Tadian",
+      "id": "b8e480db7123c165c9a0",
+      "service": "Power & Utilities",
+      "district": "Tadian - Municipality-wide",
+      "name": "Mountain Province Electric Cooperative (MOPRECO)",
+      "numbers": [
+        "074 604-0305",
+        "0919-991-3369"
+      ],
+      "sources": [
+        {
+          "label": "MOPRECO hotline and trunk line",
+          "url": "https://www.mopreco.com.ph/contact.html",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "074 604-0305",
+            "0919-991-3369"
           ]
         }
       ]
