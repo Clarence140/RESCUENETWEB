@@ -72776,6 +72776,29 @@
       "region": "Bicol Region",
       "province": "Albay",
       "locality": "Tabaco City",
+      "id": "ecb2d9959ee93e5381b2",
+      "service": "Rescue",
+      "district": "Tabaco City - City-wide",
+      "name": "Tabaco 24/7 Ambulance & Rescue Dispatch",
+      "numbers": [
+        "0998-979-1607"
+      ],
+      "sources": [
+        {
+          "label": "BIR December 2025 bulletin, Tabaco hotline box",
+          "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/v16n52%20web%20final.pdf#page=8",
+          "publishedOn": "2025-12-26",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-979-1607"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Tabaco City",
       "id": "b61d02666ea31b6fe20f",
       "service": "Crime",
       "district": "Tabaco City - City-wide",
@@ -72815,6 +72838,28 @@
           "numbers": [
             "0908-677-3393",
             "0915-995-3455"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Albay",
+      "locality": "Tabaco City",
+      "id": "b0519bcd4f772d8ac256",
+      "service": "Power & Utilities",
+      "district": "Tabaco City - City-wide",
+      "name": "Tabaco City Water District (TAWAD)",
+      "numbers": [
+        "0945-296-2635"
+      ],
+      "sources": [
+        {
+          "label": "Tabaco City emergency directory",
+          "url": "https://tabacocity.com.ph/emergency-hotlines/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0945-296-2635"
           ]
         }
       ]
@@ -75077,6 +75122,28 @@
       "region": "Bicol Region",
       "province": "Camarines Norte",
       "locality": "Basud",
+      "id": "aa4d4105181b5cb78b78",
+      "service": "Rescue",
+      "district": "Basud - Municipality-wide",
+      "name": "Basud Municipal Emergency Hotline",
+      "numbers": [
+        "0995-131-0154"
+      ],
+      "sources": [
+        {
+          "label": "Camarines Norte municipal emergency directory",
+          "url": "https://camsnorte.com/emergency-hotlines/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0995-131-0154"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Basud",
       "id": "e7cf68206820114e575d",
       "service": "Rescue",
       "district": "Basud - Municipality-wide",
@@ -75170,6 +75237,30 @@
       "region": "Bicol Region",
       "province": "Camarines Norte",
       "locality": "Capalonga",
+      "id": "44839eb4df6afdf276e0",
+      "service": "Rescue",
+      "district": "Capalonga - Municipality-wide",
+      "name": "Capalonga Municipal Emergency Hotline",
+      "numbers": [
+        "0965-625-9345",
+        "0928-150-4446"
+      ],
+      "sources": [
+        {
+          "label": "Camarines Norte municipal emergency directory",
+          "url": "https://camsnorte.com/emergency-hotlines/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0965-625-9345",
+            "0928-150-4446"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Capalonga",
       "id": "46ad2689addd79e0b28b",
       "service": "Rescue",
       "district": "Capalonga - Municipality-wide",
@@ -75255,6 +75346,30 @@
           "checkedOn": "2026-12-12",
           "numbers": [
             "0998-598-5954"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Daet",
+      "id": "0d73476a064da835c001",
+      "service": "Rescue",
+      "district": "Daet - Municipality-wide",
+      "name": "Daet Municipal Emergency Hotline",
+      "numbers": [
+        "0977-802-3255",
+        "0912-855-5551"
+      ],
+      "sources": [
+        {
+          "label": "Camarines Norte municipal emergency directory",
+          "url": "https://camsnorte.com/emergency-hotlines/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0977-802-3255",
+            "0912-855-5551"
           ]
         }
       ]
@@ -75370,6 +75485,30 @@
           "checkedOn": "2026-12-12",
           "numbers": [
             "0998-598-5956"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Jose Panganiban",
+      "id": "762e85781e8d129c3bb1",
+      "service": "Rescue",
+      "district": "Jose Panganiban - Municipality-wide",
+      "name": "Jose Panganiban Municipal Emergency Hotline",
+      "numbers": [
+        "0920-652-2620",
+        "0961-716-3626"
+      ],
+      "sources": [
+        {
+          "label": "Camarines Norte municipal emergency directory",
+          "url": "https://camsnorte.com/emergency-hotlines/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0920-652-2620",
+            "0961-716-3626"
           ]
         }
       ]
@@ -75495,6 +75634,30 @@
       "region": "Bicol Region",
       "province": "Camarines Norte",
       "locality": "Labo",
+      "id": "366955f53af8bdae61a0",
+      "service": "Rescue",
+      "district": "Labo - Municipality-wide",
+      "name": "Labo Municipal Emergency Hotline",
+      "numbers": [
+        "0950-868-7045",
+        "0907-673-1131"
+      ],
+      "sources": [
+        {
+          "label": "Camarines Norte municipal emergency directory",
+          "url": "https://camsnorte.com/emergency-hotlines/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0950-868-7045",
+            "0907-673-1131"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Labo",
       "id": "11d7de25a6c452a76343",
       "service": "Rescue",
       "district": "Labo - Municipality-wide",
@@ -75580,6 +75743,28 @@
           "checkedOn": "2026-12-12",
           "numbers": [
             "0998-598-5958"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Mercedes (Camarines Norte)",
+      "id": "b75f345b9c980100c88a",
+      "service": "Rescue",
+      "district": "Mercedes - Municipality-wide",
+      "name": "Mercedes Municipal Emergency Hotline",
+      "numbers": [
+        "0929-709-0494"
+      ],
+      "sources": [
+        {
+          "label": "Camarines Norte municipal emergency directory",
+          "url": "https://camsnorte.com/emergency-hotlines/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0929-709-0494"
           ]
         }
       ]
@@ -75681,6 +75866,30 @@
       "region": "Bicol Region",
       "province": "Camarines Norte",
       "locality": "Paracale",
+      "id": "1d4992e75852688ca666",
+      "service": "Rescue",
+      "district": "Paracale - Municipality-wide",
+      "name": "Paracale Municipal Emergency Hotline",
+      "numbers": [
+        "0998-435-8769",
+        "0946-998-7576"
+      ],
+      "sources": [
+        {
+          "label": "Camarines Norte municipal emergency directory",
+          "url": "https://camsnorte.com/emergency-hotlines/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-435-8769",
+            "0946-998-7576"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Paracale",
       "id": "d38ccd4c202c7114c6b6",
       "service": "Rescue",
       "district": "Paracale - Municipality-wide",
@@ -75766,6 +75975,28 @@
           "checkedOn": "2026-12-12",
           "numbers": [
             "0998-598-5961"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "San Lorenzo Ruiz",
+      "id": "8c647d500206821df8d9",
+      "service": "Rescue",
+      "district": "San Lorenzo Ruiz - Municipality-wide",
+      "name": "San Lorenzo Ruiz Municipal Emergency Hotline",
+      "numbers": [
+        "0950-356-2460"
+      ],
+      "sources": [
+        {
+          "label": "Camarines Norte municipal emergency directory",
+          "url": "https://camsnorte.com/emergency-hotlines/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0950-356-2460"
           ]
         }
       ]
@@ -75867,6 +76098,30 @@
       "region": "Bicol Region",
       "province": "Camarines Norte",
       "locality": "San Vicente (Camarines Norte)",
+      "id": "26cee8c43cb1317934a1",
+      "service": "Rescue",
+      "district": "San Vicente - Municipality-wide",
+      "name": "San Vicente Municipal Emergency Hotline",
+      "numbers": [
+        "0910-228-0646",
+        "0998-577-3706"
+      ],
+      "sources": [
+        {
+          "label": "Camarines Norte municipal emergency directory",
+          "url": "https://camsnorte.com/emergency-hotlines/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0910-228-0646",
+            "0998-577-3706"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "San Vicente (Camarines Norte)",
       "id": "f85d9a51204cd3077fb5",
       "service": "Rescue",
       "district": "San Vicente - Municipality-wide",
@@ -75952,6 +76207,30 @@
           "checkedOn": "2026-12-12",
           "numbers": [
             "0998-598-5963"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Santa Elena (Camarines Norte)",
+      "id": "71ea1248bccba5bdf3ac",
+      "service": "Rescue",
+      "district": "Santa Elena - Municipality-wide",
+      "name": "Santa Elena Municipal Emergency Hotline",
+      "numbers": [
+        "0908-355-7659",
+        "0977-473-0923"
+      ],
+      "sources": [
+        {
+          "label": "Camarines Norte municipal emergency directory",
+          "url": "https://camsnorte.com/emergency-hotlines/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0908-355-7659",
+            "0977-473-0923"
           ]
         }
       ]
@@ -76053,6 +76332,30 @@
       "region": "Bicol Region",
       "province": "Camarines Norte",
       "locality": "Talisay (Camarines Norte)",
+      "id": "388784e7b453b88a8d65",
+      "service": "Rescue",
+      "district": "Talisay - Municipality-wide",
+      "name": "Talisay Municipal Emergency Hotline",
+      "numbers": [
+        "0908-103-3540",
+        "0909-063-5567"
+      ],
+      "sources": [
+        {
+          "label": "Camarines Norte municipal emergency directory",
+          "url": "https://camsnorte.com/emergency-hotlines/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0908-103-3540",
+            "0909-063-5567"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Talisay (Camarines Norte)",
       "id": "516b94ebf66ce8ebed6b",
       "service": "Rescue",
       "district": "Talisay - Municipality-wide",
@@ -76138,6 +76441,30 @@
           "checkedOn": "2026-12-12",
           "numbers": [
             "0998-598-5965"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Camarines Norte",
+      "locality": "Vinzons",
+      "id": "65a8fd877c932cc80283",
+      "service": "Rescue",
+      "district": "Vinzons - Municipality-wide",
+      "name": "Vinzons Municipal Emergency Hotline",
+      "numbers": [
+        "0998-544-0115",
+        "0929-261-3031"
+      ],
+      "sources": [
+        {
+          "label": "Camarines Norte municipal emergency directory",
+          "url": "https://camsnorte.com/emergency-hotlines/",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0998-544-0115",
+            "0929-261-3031"
           ]
         }
       ]
@@ -80928,6 +81255,29 @@
       "region": "Bicol Region",
       "province": "Sorsogon",
       "locality": "Sorsogon City",
+      "id": "f5a9aebe0dd15665a6fd",
+      "service": "Rescue",
+      "district": "Sorsogon City - City-wide",
+      "name": "Sorsogon City CDRRMO",
+      "numbers": [
+        "0929-431-7493"
+      ],
+      "sources": [
+        {
+          "label": "Sorsogon State University emergency advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0929-431-7493"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Sorsogon City",
       "id": "ee234b7c09ade6e396a1",
       "service": "Crime",
       "district": "Sorsogon City - City-wide",
@@ -80943,6 +81293,30 @@
           "checkedOn": "2026-12-12",
           "numbers": [
             "0998-598-6061"
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Bicol Region",
+      "province": "Sorsogon",
+      "locality": "Sorsogon City",
+      "id": "86465f866a739a445282",
+      "service": "Medical Emergency",
+      "district": "Sorsogon City - City-wide",
+      "name": "Sorsogon City Health Office",
+      "numbers": [
+        "0917-538-0362"
+      ],
+      "facilityDirectory": true,
+      "sources": [
+        {
+          "label": "Sorsogon State University emergency advisory",
+          "url": "https://sorsu.edu.ph/emergency-hotlines/",
+          "publishedOn": "2025-01-10",
+          "checkedOn": "2026-12-12",
+          "numbers": [
+            "0917-538-0362"
           ]
         }
       ]

@@ -433,6 +433,19 @@
   {
     "city": "Basud",
     "service": "Rescue",
+    "name": "Basud Municipal Emergency Hotline",
+    "numbers": [
+      "09951310154"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Basud",
+    "service": "Rescue",
     "name": "Camarines Norte PDRRMO",
     "numbers": [
       "09985615388",
@@ -983,6 +996,20 @@
     }
   },
   {
+    "city": "Capalonga",
+    "service": "Rescue",
+    "name": "Capalonga Municipal Emergency Hotline",
+    "numbers": [
+      "09656259345",
+      "09281504446"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
     "city": "Caramoan",
     "service": "Crime",
     "name": "Caramoan Municipal Police Station",
@@ -1313,6 +1340,20 @@
     "source": {
       "url": "https://camsnorte.com/emergency-hotlines/",
       "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Daet",
+    "service": "Rescue",
+    "name": "Daet Municipal Emergency Hotline",
+    "numbers": [
+      "09778023255",
+      "09128555551"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte municipal emergency directory",
       "checkedOn": "2026-12-12"
     }
   },
@@ -1934,6 +1975,20 @@
     }
   },
   {
+    "city": "Jose Panganiban",
+    "service": "Rescue",
+    "name": "Jose Panganiban Municipal Emergency Hotline",
+    "numbers": [
+      "09206522620",
+      "09617163626"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
     "city": "Jovellar",
     "service": "Crime",
     "name": "Albay APSEMO Emergency Assistance",
@@ -2096,6 +2151,20 @@
     "source": {
       "url": "https://camsnorte.com/emergency-hotlines/",
       "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Labo",
+    "service": "Rescue",
+    "name": "Labo Municipal Emergency Hotline",
+    "numbers": [
+      "09508687045",
+      "09076731131"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte municipal emergency directory",
       "checkedOn": "2026-12-12"
     }
   },
@@ -2851,6 +2920,19 @@
     }
   },
   {
+    "city": "Mercedes (Camarines Norte)",
+    "service": "Rescue",
+    "name": "Mercedes Municipal Emergency Hotline",
+    "numbers": [
+      "09297090494"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
     "city": "Milagros",
     "service": "Crime",
     "name": "Milagros Municipal Police Station",
@@ -3543,6 +3625,20 @@
     "source": {
       "url": "https://camsnorte.com/emergency-hotlines/",
       "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Paracale",
+    "service": "Rescue",
+    "name": "Paracale Municipal Emergency Hotline",
+    "numbers": [
+      "09984358769",
+      "09469987576"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte municipal emergency directory",
       "checkedOn": "2026-12-12"
     }
   },
@@ -4349,6 +4445,19 @@
     }
   },
   {
+    "city": "San Lorenzo Ruiz",
+    "service": "Rescue",
+    "name": "San Lorenzo Ruiz Municipal Emergency Hotline",
+    "numbers": [
+      "09503562460"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
     "city": "San Miguel (Catanduanes)",
     "service": "Crime",
     "name": "San Miguel Municipal Police Station",
@@ -4486,6 +4595,20 @@
     }
   },
   {
+    "city": "San Vicente (Camarines Norte)",
+    "service": "Rescue",
+    "name": "San Vicente Municipal Emergency Hotline",
+    "numbers": [
+      "09102280646",
+      "09985773706"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte municipal emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
     "city": "Santa Elena (Camarines Norte)",
     "service": "Crime",
     "name": "Santa Elena Municipal Police Station",
@@ -4537,6 +4660,20 @@
     "source": {
       "url": "https://camsnorte.com/emergency-hotlines/",
       "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Elena (Camarines Norte)",
+    "service": "Rescue",
+    "name": "Santa Elena Municipal Emergency Hotline",
+    "numbers": [
+      "09083557659",
+      "09774730923"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte municipal emergency directory",
       "checkedOn": "2026-12-12"
     }
   },
@@ -4735,6 +4872,35 @@
     }
   },
   {
+    "city": "Sorsogon City",
+    "service": "Medical Emergency",
+    "name": "Sorsogon City Health Office",
+    "numbers": [
+      "09175380362"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Sorsogon City",
+    "service": "Rescue",
+    "name": "Sorsogon City CDRRMO (Sorsogon 911)",
+    "numbers": [
+      "09294317493"
+    ],
+    "source": {
+      "url": "https://sorsu.edu.ph/emergency-hotlines/",
+      "label": "Sorsogon State University emergency advisory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-01-10"
+    }
+  },
+  {
     "city": "Tabaco City",
     "service": "Crime",
     "name": "Tabaco PNP Station",
@@ -4764,6 +4930,19 @@
   },
   {
     "city": "Tabaco City",
+    "service": "Power & Utilities",
+    "name": "Tabaco City Water District (TAWAD)",
+    "numbers": [
+      "09452962635"
+    ],
+    "source": {
+      "url": "https://tabacocity.com.ph/emergency-hotlines/",
+      "label": "Tabaco City emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tabaco City",
     "service": "Rescue",
     "name": "CDRRMO Tabaco City",
     "numbers": [
@@ -4774,6 +4953,20 @@
       "url": "https://tabacocity.com.ph/cdrrmo-cdu/",
       "label": "Tabaco City DRRM directory",
       "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tabaco City",
+    "service": "Rescue",
+    "name": "Tabaco 24/7 Ambulance & Rescue Dispatch",
+    "numbers": [
+      "09989791607"
+    ],
+    "source": {
+      "url": "https://bir-cdn.bir.gov.ph/BIR/pdf/v16n52%20web%20final.pdf#page=8",
+      "label": "BIR December 2025 bulletin, Tabaco hotline box",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-12-26"
     }
   },
   {
@@ -4828,6 +5021,20 @@
     "source": {
       "url": "https://camsnorte.com/emergency-hotlines/",
       "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Talisay (Camarines Norte)",
+    "service": "Rescue",
+    "name": "Talisay Municipal Emergency Hotline",
+    "numbers": [
+      "09081033540",
+      "09090635567"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte municipal emergency directory",
       "checkedOn": "2026-12-12"
     }
   },
@@ -5189,6 +5396,20 @@
     "source": {
       "url": "https://camsnorte.com/emergency-hotlines/",
       "label": "Camarines Norte provincial DRRM directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Vinzons",
+    "service": "Rescue",
+    "name": "Vinzons Municipal Emergency Hotline",
+    "numbers": [
+      "09985440115",
+      "09292613031"
+    ],
+    "source": {
+      "url": "https://camsnorte.com/emergency-hotlines/",
+      "label": "Camarines Norte municipal emergency directory",
       "checkedOn": "2026-12-12"
     }
   },

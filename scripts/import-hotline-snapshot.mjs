@@ -146,7 +146,8 @@ if (onlineReview) {
         // Roadside operators use city and route coverage regardless of the selected district.
         const district = service === "Roadside" && citywideRoadsideRegions.has(area.region) ? "" : runtimeDistrict;
         for (const contact of services) {
-          if (!contact.name || !publicName(contact.name) || nationalFallback.test(contact.name) || research.isEvidenceD(contact)) continue;
+          const name = contact.name?.replace(/\s+\([^()]*\b911\b[^()]*\)$/, "");
+          if (!name || !publicName(name) || nationalFallback.test(name) || research.isEvidenceD(contact)) continue;
           const candidates = numbersFor(contact);
           if (!candidates.length) continue;
           const id = JSON.stringify([city, district, service, contact.name, candidates]);
@@ -160,6 +161,8 @@ if (onlineReview) {
             const key = evidenceKey(city, service, contact.name, number);
             const reviewedSource = reviewed.get(key);
             if (reviewedSource) unmatched.delete(key);
+            // A local line on a card with a short-code label requires an explicit review.
+            if (name !== contact.name && !reviewedSource) continue;
             const hit = reviewedSource ?? evidence(area, service, contact, number);
             if (!hit || !publicName(hit.url)) continue;
             numbers.push(number);
@@ -173,7 +176,7 @@ if (onlineReview) {
           if (!numbers.length) continue;
           covered.add(city);
           const coverage = service === "Roadside" && publicName(contact.coverage_scope) ? contact.coverage_scope : undefined;
-          records.push({ ...area, id: createHash("sha256").update(id).digest("hex").slice(0, 20), service, district, name: contact.name, numbers, address, coverage, facilityDirectory: facilityDirectory || undefined, sources: [...sources.values()] });
+          records.push({ ...area, id: createHash("sha256").update(id).digest("hex").slice(0, 20), service, district, name, numbers, address, coverage, facilityDirectory: facilityDirectory || undefined, sources: [...sources.values()] });
         }
       }
     }
