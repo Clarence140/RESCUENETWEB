@@ -659,21 +659,6 @@
   },
   {
     "city": "Manila",
-    "service": "Rescue",
-    "name": "Manila City DRRM Emergency Dispatch",
-    "numbers": [
-      "0285686909",
-      "09326622322",
-      "09507003710"
-    ],
-    "source": {
-      "url": "https://www.tourism.gov.ph/sports/venues/rizal-memorial-coliseum",
-      "label": "Department of Tourism Manila emergency directory",
-      "checkedOn": "2026-12-11"
-    }
-  },
-  {
-    "city": "Manila",
     "service": "Roadside",
     "name": "AAP Central Emergency Roadside Service",
     "numbers": [

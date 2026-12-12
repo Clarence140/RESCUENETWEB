@@ -119,6 +119,7 @@ if (onlineReview) {
     ["Bicol Region", "./bicol-reviewed-sources.json"],
   ];
   const citywideRoadsideRegions = new Set(["National Capital Region (NCR)", "CALABARZON"]);
+  const runtimeNumbersByContact = new Map();
   for (const [region, path] of reviews) {
     for (const { city, service, name, numbers, source } of readJson(new URL(path, import.meta.url))) {
       const link = new URL(source.url);
@@ -150,6 +151,10 @@ if (onlineReview) {
           if (!name || !publicName(name) || nationalFallback.test(name) || research.isEvidenceD(contact)) continue;
           const candidates = numbersFor(contact);
           if (!candidates.length) continue;
+          const runtimeKey = JSON.stringify([area.region, area.province, area.locality, district, service, name]);
+          const runtimeNumbers = runtimeNumbersByContact.get(runtimeKey) ?? new Set();
+          candidates.forEach((number) => runtimeNumbers.add(number.replace(/\D/g, "")));
+          runtimeNumbersByContact.set(runtimeKey, runtimeNumbers);
           const id = JSON.stringify([city, district, service, contact.name, candidates]);
           if (eligible.has(id)) continue;
           eligible.add(id);
@@ -214,6 +219,10 @@ if (onlineReview) {
       for (const district of districts) {
         const record = { ...area, district, ...contact };
         const key = contactKey(record);
+        const runtimeNumbers = runtimeNumbersByContact.get(key);
+        if (!runtimeNumbers) throw new Error(`Website contact has no matching mobile runtime card: ${city}, ${district}, ${service}, ${name}`);
+        const unmatchedNumbers = numbers.filter((number) => !runtimeNumbers.has(number.replace(/\D/g, "")));
+        if (unmatchedNumbers.length) throw new Error(`Website contact contains numbers absent from its mobile runtime card: ${city}, ${district}, ${service}, ${name}: ${unmatchedNumbers.join(", ")}`);
         if (websiteKeys.has(key)) throw new Error(`Duplicate website contact: ${city}, ${district}, ${name}`);
         websiteKeys.add(key);
         const index = recordIndexes.get(key);
@@ -268,5 +277,5 @@ for (const [index, entry] of (approval?.entries ?? []).entries()) {
   records.push({ ...area, id, service, district, name, numbers, address: locationOnly ? undefined : address, coverage, sources: publishedSources });
 }
 
-writeFileSync(new URL("../src/app/hotline-sources/snapshot.json", import.meta.url), JSON.stringify({ areas, approved: Boolean(approval), records }, null, 2) + "\n");
+writeFileSync(new URL("../src/app/hotline-sources/snapshot.json", import.meta.url), JSON.stringify({ areas, approved: Boolean(approval), mobileCommit: git("rev-parse", "HEAD"), records }, null, 2) + "\n");
 console.log(`Imported ${areas.filter(({ locality }) => locality).length} localities, ${areas.filter(({ locality }) => !locality).length} province-level routes, and ${records.length} source-backed records.`);

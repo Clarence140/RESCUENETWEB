@@ -1,28 +1,36 @@
 # Luzon directory review closeout
 
-December 12, 2026. The website directory review is complete for all eight Luzon regions and all six services. The release baseline contains 3,653 public-source listings. All 771 cities and municipalities have a source-backed police listing. The source check matched the added numbers to their published services and locations. No calls or texts were made.
+December 12, 2026. A full snapshot-to-runtime parity audit compared the website directory with RescueNet Mobile commit `f82b73acdf07b99e661eb8f17ecd6b5f06c49769`: all **3,532 remaining records** and **5,081 phone values** match a service/contact/location in the app, and every displayed value has a source citation. The website snapshot has **779 routes** (771 cities or municipalities plus eight province routes) and **3,711 source references**. No hotline was called or texted.
 
-The coverage gaps below are accepted for release. They reflect the public sources and service areas documented during the review. They represent zero remaining directory tasks for this release. Add a contact in routine maintenance when a reachable public source supports the number, service, and locality.
+The initial 3,653-record snapshot had 103 rows without an exact app card and 15 number placements not present on the corresponding app card. The review also moved six Manila City DRRM rows out of the public snapshot because their Tourism venue citation did not support the hotline and the app's number set conflicts with the current Manila MCDRRMD page; the only matching poster evidence is from 2024. The resulting **152 held number and location entries** are recorded in [`website-hotline-hold.json`](../scripts/website-hotline-hold.json). They are excluded until the app entry and a current source agree.
 
-The website can proceed to **Finish website and release checks**. The mobile release can proceed independently of the website's directory coverage.
+Parity is complete for the current local snapshot. The live Vercel site still serves its previous deployment until this website change is deployed. The APK download remains approval-gated. The source-link audit is separate: a blocked or undated link is not proof that a contact is wrong, but the specific claim stays on hold until a suitable source is reachable and supports it.
 
-The website uses RescueNet Mobile commit `845ed1d1d344d0d2278d714edb414eb2af3aa327` as a read-only reference. Website additions and corrections are maintained with their citations in [the website source records](../scripts/website-reviewed-contacts.json).
+Website additions and corrections retained for the current snapshot are in [the website source records](../scripts/website-reviewed-contacts.json). This local snapshot is not an APK approval and must be regenerated against the exact mobile commit selected for release.
 
 ## Coverage at closeout
 
-The service columns count cities and municipalities with no listing for that service. A shared provincial or provider contact counts where its published coverage supports the locality. A medical listing may be a facility contact. Roadside listings depend on documented operator coverage and eligibility.
+The service columns count cities and municipalities with no source-backed listing for that service; a shared provincial or provider contact counts only where the snapshot records that locality. `Listings` counts directory rows, including province-level rows. A medical listing may be a facility contact. Roadside listings depend on documented operator coverage and eligibility. Unconfirmed contacts are held and are not counted.
 
 | Region | Listings | Fire | Rescue | Police | Medical | Utilities | Roadside |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| NCR | 241 | 0 | 2 | 0 | 1 | 6 | 0 |
-| Ilocos Region | 587 | 80 | 50 | 0 | 28 | 0 | 57 |
+| NCR | 201 | 0 | 3 | 0 | 2 | 16 | 0 |
+| Ilocos Region | 584 | 81 | 52 | 0 | 28 | 0 | 57 |
 | Cagayan Valley | 608 | 30 | 3 | 0 | 3 | 0 | 93 |
-| Central Luzon | 592 | 18 | 49 | 0 | 62 | 66 | 76 |
-| CALABARZON | 572 | 81 | 28 | 0 | 84 | 105 | 131 |
+| Central Luzon | 584 | 18 | 49 | 2 | 62 | 66 | 76 |
+| CALABARZON | 550 | 81 | 28 | 1 | 84 | 119 | 131 |
 | MIMAROPA | 387 | 58 | 15 | 0 | 8 | 0 | 73 |
-| Bicol Region | 449 | 77 | 36 | 0 | 74 | 0 | 114 |
-| Cordillera | 217 | 71 | 60 | 0 | 43 | 0 | 77 |
-| **Total** | **3,653** | **415** | **243** | **0** | **303** | **177** | **621** |
+| Bicol Region | 408 | 82 | 51 | 0 | 74 | 0 | 114 |
+| Cordillera | 210 | 74 | 62 | 0 | 43 | 0 | 77 |
+| **Total** | **3,532** | **424** | **263** | **3** | **304** | **201** | **621** |
+
+The three localities without a published police listing in this snapshot are Olongapo City, Masinloc, and Binangonan. No contact is invented to fill these gaps.
+
+### Flagged source-link follow-up
+
+The November link audit listed 46 URLs that could not be read by its web reader. A December 12 recheck found the two URLs still cited by this snapshot indexed with the corresponding current hotline content: the [Marinduque provincial emergency directory](https://marinduque.gov.ph/emergency-contacts/) and [Better Cabanatuan hotline directory](https://bettercabanatuan.org/hotlines). The Cabanatuan police landline and 0935 mobile also appear in a [May 2025 PNP directory mirror](https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025). Direct page extraction remains limited for both local directories, so retain the cited links and make the source limitation visible. The other 44 flagged URLs are no longer cited by this reconciled website snapshot. This closes the old link-audit follow-up for current website citations; it does not claim a fresh direct-page fetch of all 3,711 references.
+
+The six Manila City DRRM district rows remain excluded: the previous Tourism venue URL did not support the contact, and the current city DRRM page conflicts with the legacy app set supported by 2024 posters. Those hotline values remain in the hold log until a current, matching source is found.
 
 ## Direct fire and rescue findings
 
@@ -35,7 +43,9 @@ The service columns count cities and municipalities with no listing for that ser
 | Pateros, Metro Manila | Accepted coverage gap | Earlier reports listed dispatch numbers. The review found no reachable current citation for those numbers. |
 | San Juan, Metro Manila | Accepted coverage gap | The city emergency operations directory provides a short code. The review found no current public source for a full-length voice dispatch number. [San Juan City directory](https://www.sanjuancity.gov.ph/Makabagong_SJ_Directory) |
 
-## Regional review
+## Research history and source limitations
+
+The notes below preserve historical regional research. Some contacts described there were not part of the current app snapshot; those unmatched items are held as recorded above.
 
 The regional notes are a record of the review and its source limitations.
 
