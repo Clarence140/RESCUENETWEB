@@ -325,19 +325,6 @@
   },
   {
     "city": "Makati",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
-    }
-  },
-  {
-    "city": "Makati",
     "service": "Rescue",
     "name": "Makati Rescue (C3)",
     "numbers": [
@@ -561,19 +548,6 @@
   },
   {
     "city": "Mandaluyong",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
-    }
-  },
-  {
-    "city": "Mandaluyong",
     "service": "Rescue",
     "name": "Mandaluyong CDRRMO - Disaster and Rescue",
     "numbers": [
@@ -685,19 +659,6 @@
   },
   {
     "city": "Manila",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
-    }
-  },
-  {
-    "city": "Manila",
     "service": "Rescue",
     "name": "Manila City DRRM Emergency Dispatch",
     "numbers": [
@@ -777,19 +738,6 @@
       "url": "https://www.marikinavalley.net/contactus",
       "label": "Marikina Valley Medical Center emergency contacts",
       "checkedOn": "2026-12-11"
-    }
-  },
-  {
-    "city": "Marikina",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -1077,19 +1025,6 @@
   },
   {
     "city": "Parañaque",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
-    }
-  },
-  {
-    "city": "Parañaque",
     "service": "Rescue",
     "name": "Parañaque CDRRMO",
     "numbers": [
@@ -1255,19 +1190,6 @@
   },
   {
     "city": "Pasig",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
-    }
-  },
-  {
-    "city": "Pasig",
     "service": "Rescue",
     "name": "Pasig City DRRMO Emergency Dispatch",
     "numbers": [
@@ -1320,19 +1242,6 @@
       "label": "Pateros fire station notice (mirror)",
       "publishedOn": "2026-11-09",
       "checkedOn": "2026-12-11"
-    }
-  },
-  {
-    "city": "Pateros",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -1635,77 +1544,6 @@
   {
     "city": "Quezon City",
     "service": "Fire",
-    "name": "BFP - Fairview Fire Station",
-    "numbers": [
-      "09761343510"
-    ],
-    "source": {
-      "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
-      "label": "Quezon City Fire District directory",
-      "checkedOn": "2026-12-12",
-      "publishedOn": "2026-12-07"
-    }
-  },
-  {
-    "city": "Quezon City",
-    "service": "Fire",
-    "name": "BFP - Holy Spirit Fire Station",
-    "numbers": [
-      "09243079304"
-    ],
-    "source": {
-      "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
-      "label": "Quezon City Fire District directory",
-      "checkedOn": "2026-12-12",
-      "publishedOn": "2026-12-07"
-    }
-  },
-  {
-    "city": "Quezon City",
-    "service": "Fire",
-    "name": "BFP - New Era Fire Station",
-    "numbers": [
-      "09764061539"
-    ],
-    "source": {
-      "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
-      "label": "Quezon City Fire District directory",
-      "checkedOn": "2026-12-12",
-      "publishedOn": "2026-12-07"
-    }
-  },
-  {
-    "city": "Quezon City",
-    "service": "Fire",
-    "name": "BFP - Novaliches Fire Station",
-    "numbers": [
-      "0282811982",
-      "09945732251"
-    ],
-    "source": {
-      "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
-      "label": "Quezon City Fire District directory",
-      "checkedOn": "2026-12-12",
-      "publishedOn": "2026-12-07"
-    }
-  },
-  {
-    "city": "Quezon City",
-    "service": "Fire",
-    "name": "BFP - Quirino 2A Fire Station",
-    "numbers": [
-      "0283636846"
-    ],
-    "source": {
-      "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
-      "label": "Quezon City Fire District directory",
-      "checkedOn": "2026-12-12",
-      "publishedOn": "2026-12-07"
-    }
-  },
-  {
-    "city": "Quezon City",
-    "service": "Fire",
     "name": "Bureau of Fire Protection (BFP) - Central Fire Station",
     "numbers": [
       "0282875823"
@@ -1715,20 +1553,6 @@
       "label": "Quezon City Fire District directory",
       "publishedOn": "2026-12-07",
       "checkedOn": "2026-12-11"
-    }
-  },
-  {
-    "city": "Quezon City",
-    "service": "Fire",
-    "name": "Bureau of Fire Protection (BFP) - Project 6 Fire Station",
-    "numbers": [
-      "0282875822"
-    ],
-    "source": {
-      "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
-      "label": "Quezon City Fire District directory",
-      "checkedOn": "2026-12-12",
-      "publishedOn": "2026-12-07"
     }
   },
   {
@@ -1759,19 +1583,6 @@
       "checkedOn": "2026-12-11",
       "publishedOn": "2026-09-30",
       "facilityDirectory": true
-    }
-  },
-  {
-    "city": "Quezon City",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -1840,33 +1651,6 @@
       "label": "San Juan City government directory",
       "url": "https://www.sanjuancity.gov.ph/Makabagong_SJ_Directory",
       "checkedOn": "2026-12-11"
-    }
-  },
-  {
-    "city": "San Juan",
-    "service": "Medical Emergency",
-    "name": "San Juan Medical Center (Facility Contact)",
-    "numbers": [
-      "0287243266"
-    ],
-    "source": {
-      "url": "https://www.sanjuancity.gov.ph/Makabagong_SJ_SJMC",
-      "label": "San Juan City Medical Center directory",
-      "checkedOn": "2026-12-12",
-      "facilityDirectory": true
-    }
-  },
-  {
-    "city": "San Juan",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -1950,19 +1734,6 @@
       "publishedOn": "2026-09-30",
       "checkedOn": "2026-12-11",
       "facilityDirectory": true
-    }
-  },
-  {
-    "city": "Taguig",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
     }
   },
   {

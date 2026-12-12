@@ -11,7 +11,7 @@ Open the local URL printed by Next.js. To test the production build, run `npm ru
 
 ## Hotline data
 
-The online preview was generated from RescueNet Mobile commit `845ed1d1d344d0d2278d714edb414eb2af3aa327` plus the December 12, 2026 registry corrections documented in the mobile project's `reports/hotlines/LUZON-DIRECTORY-FOLLOW-UP.md`. See the [Luzon follow-up](docs/luzon-directory-follow-up.md) for the current counts and remaining issues. The directory includes local, provincial, and regional entries whose displayed numbers match reachable public citations. It excludes national fallback listings and short codes. Each source shows its date when documented and the date its link was checked. Areas, services, and alternate numbers without a matching public citation are omitted from the results.
+The website uses RescueNet Mobile commit `845ed1d1d344d0d2278d714edb414eb2af3aa327` as a read-only reference for locality and contact data. The website's source records carry its reviewed listings, including public contacts added or corrected during the December 12, 2026 pass. See the [Luzon follow-up](docs/luzon-directory-follow-up.md) for current counts and remaining issues. The directory publishes local, provincial, and regional entries supported by reachable citations. It excludes national fallback listings and short codes. Each source shows its date when documented and the link-check date.
 
 To refresh the online directory, use a fresh private cache outside the website’s public directories. Python with `pdfplumber` is needed for the optional PhilHealth roster check.
 
@@ -21,7 +21,7 @@ python scripts/check-hotline-pdfs.py "<path to RescueNet Mobile>" "<private audi
 node scripts/import-hotline-snapshot.mjs "<path to RescueNet Mobile>" --online-audit "<private audit directory>"
 ```
 
-The online audit uses the regional `scripts/*-reviewed-sources.json` files for numbers confirmed against public sources, including pages that omit local area codes. Each entry identifies a locality or province route, service, exact mobile card name, and the specific numbers supported by the link. Recheck these links when refreshing the directory. Record a publication date only when the source gives one.
+The online audit uses the regional `scripts/*-reviewed-sources.json` files for numbers that match the reference data. Website additions and corrections are in `scripts/website-reviewed-contacts.json`. Each website entry specifies the applicable localities and districts and cites the exact numbers that appear on the site. The website entry takes precedence when it identifies the same locality, district, service, and contact name. Recheck the links when refreshing the directory. Record a publication date when the source provides one.
 
 See the [NCR](docs/ncr-hotline-audit.md), [CALABARZON](docs/calabarzon-hotline-audit.md), [Central Luzon](docs/central-luzon-hotline-audit.md), [Ilocos Region](docs/ilocos-hotline-audit.md), [Cagayan Valley](docs/cagayan-valley-hotline-audit.md), [Cordillera](docs/cordillera-hotline-audit.md), [MIMAROPA](docs/mimaropa-hotline-audit.md), and [Bicol](docs/bicol-hotline-audit.md) audits for coverage and contacts still awaiting confirmation.
 

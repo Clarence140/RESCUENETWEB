@@ -1,12 +1,12 @@
 # Luzon directory follow-up
 
-December 12, 2026. The preview contains 3,626 listings, up from 3,469. Every one of the 771 cities and municipalities in the mobile registry now has a source-backed police listing. Other services still have coverage gaps. The source check compared published contacts and their service areas against the app. No calls or texts were made.
+December 12, 2026. The preview contains 3,626 listings, up from 3,469. All 771 cities and municipalities in the website directory have a source-backed police listing. Other services still have coverage gaps. The source check matched each listed number to its published service and location. No calls or texts were made.
 
-The preview uses the mobile registry at base commit `845ed1d1d344d0d2278d714edb414eb2af3aa327` plus the verified changes in the current RescueNet Mobile checkout. The data was imported from a clean validation copy with Git tree `81a6cf2933e882175409c09bddbdc365cde0a8b6`. The changed files in the validation copy and the mobile checkout were compared before publishing the preview.
+The website uses RescueNet Mobile commit `845ed1d1d344d0d2278d714edb414eb2af3aa327` as a read-only reference. Website additions and corrections are maintained with their citations in [the website source records](../scripts/website-reviewed-contacts.json).
 
 ## Remaining website coverage
 
-The service columns count cities and municipalities with no listing for that service. A shared provincial or provider contact counts where the mobile registry and public source support that route. A medical listing may be a facility contact. Roadside listings depend on documented operator coverage and eligibility.
+The service columns count cities and municipalities with no listing for that service. A shared provincial or provider contact counts where its published coverage supports the locality. A medical listing may be a facility contact. Roadside listings depend on documented operator coverage and eligibility.
 
 | Region | Listings | Fire | Rescue | Police | Medical | Utilities | Roadside |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |

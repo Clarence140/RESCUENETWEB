@@ -1,0 +1,1196 @@
+[
+  {
+    "service": "Power & Utilities",
+    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
+    "numbers": [
+      "02 7917-5900"
+    ],
+    "sources": [
+      {
+        "label": "Manila Water customer service report, extension 1520",
+        "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "02 7917-5900"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Manila",
+        "districts": [
+          "District 1",
+          "District 2",
+          "District 3",
+          "District 4",
+          "District 5",
+          "District 6"
+        ]
+      },
+      {
+        "city": "Quezon City",
+        "districts": [
+          "District 1",
+          "District 2",
+          "District 3",
+          "District 4",
+          "District 5",
+          "District 6"
+        ]
+      },
+      {
+        "city": "Makati",
+        "districts": [
+          "District 1",
+          "District 2"
+        ]
+      },
+      {
+        "city": "Mandaluyong",
+        "districts": [
+          "Mandaluyong (Lone District of San Juan–Mandaluyong)",
+          "San Juan (Lone District of San Juan–Mandaluyong)"
+        ]
+      },
+      {
+        "city": "Marikina",
+        "districts": [
+          "Marikina (1st District)",
+          "Marikina (2nd District)"
+        ]
+      },
+      {
+        "city": "Parañaque",
+        "districts": [
+          "Parañaque (Lone District)",
+          "District 2"
+        ]
+      },
+      {
+        "city": "Pasig",
+        "districts": [
+          "Pasig (Lone District)",
+          "District 2"
+        ]
+      },
+      {
+        "city": "San Juan",
+        "districts": [
+          "San Juan (Lone District of San Juan–Mandaluyong)"
+        ]
+      },
+      {
+        "city": "Taguig",
+        "districts": [
+          "Pateros (Lone District of Pateros–Taguig)",
+          "Taguig (Lone District of Pateros–Taguig)"
+        ]
+      },
+      {
+        "city": "Pateros",
+        "districts": [
+          "Pateros - City-wide"
+        ]
+      },
+      {
+        "city": "Antipolo",
+        "districts": [
+          "Antipolo City - City-wide / District 1"
+        ]
+      },
+      {
+        "city": "Angono",
+        "districts": [
+          "Angono - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Baras (Rizal)",
+        "districts": [
+          "Baras - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Binangonan",
+        "districts": [
+          "Binangonan - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Cainta",
+        "districts": [
+          "Cainta - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Cardona",
+        "districts": [
+          "Cardona - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Jalajala",
+        "districts": [
+          "Jalajala - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Morong (Rizal)",
+        "districts": [
+          "Morong - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Pililla",
+        "districts": [
+          "Pililla - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Rodriguez",
+        "districts": [
+          "Rodriguez - Municipality-wide"
+        ]
+      },
+      {
+        "city": "San Mateo (Rizal)",
+        "districts": [
+          "San Mateo - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Tanay",
+        "districts": [
+          "Tanay - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Taytay (Rizal)",
+        "districts": [
+          "Taytay - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Teresa",
+        "districts": [
+          "Teresa - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "Bureau of Fire Protection (BFP) - Project 6 Fire Station",
+    "numbers": [
+      "02 8287-5822"
+    ],
+    "sources": [
+      {
+        "label": "Quezon City Fire District directory",
+        "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+        "publishedOn": "2026-12-07",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "02 8287-5822"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Quezon City",
+        "districts": [
+          "District 1"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "BFP - Holy Spirit Fire Station",
+    "numbers": [
+      "0924-307-9304"
+    ],
+    "sources": [
+      {
+        "label": "Quezon City Fire District directory",
+        "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+        "publishedOn": "2026-12-07",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0924-307-9304"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Quezon City",
+        "districts": [
+          "District 2"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "BFP - Quirino 2A Fire Station",
+    "numbers": [
+      "02 8363-6846"
+    ],
+    "sources": [
+      {
+        "label": "Quezon City Fire District directory",
+        "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+        "publishedOn": "2026-12-07",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "02 8363-6846"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Quezon City",
+        "districts": [
+          "District 3"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "BFP - Novaliches Fire Station",
+    "numbers": [
+      "02 8281-1982",
+      "0994-573-2251"
+    ],
+    "sources": [
+      {
+        "label": "Quezon City Fire District directory",
+        "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+        "publishedOn": "2026-12-07",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "02 8281-1982",
+          "0994-573-2251"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Quezon City",
+        "districts": [
+          "District 4",
+          "District 5"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "BFP - Fairview Fire Station",
+    "numbers": [
+      "0976-134-3510"
+    ],
+    "sources": [
+      {
+        "label": "Quezon City Fire District directory",
+        "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+        "publishedOn": "2026-12-07",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0976-134-3510"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Quezon City",
+        "districts": [
+          "District 5"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "BFP - New Era Fire Station",
+    "numbers": [
+      "0976-406-1539"
+    ],
+    "sources": [
+      {
+        "label": "Quezon City Fire District directory",
+        "url": "https://quezoncity.gov.ph/departments/quezon-city-fire-station/",
+        "publishedOn": "2026-12-07",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0976-406-1539"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Quezon City",
+        "districts": [
+          "District 6"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Medical Emergency",
+    "name": "San Juan Medical Center (Facility Contact)",
+    "numbers": [
+      "02 8724-3266"
+    ],
+    "facilityDirectory": true,
+    "sources": [
+      {
+        "label": "San Juan City Medical Center directory",
+        "url": "https://www.sanjuancity.gov.ph/Makabagong_SJ_SJMC",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "02 8724-3266"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "San Juan",
+        "districts": [
+          "San Juan (Lone District of San Juan–Mandaluyong)"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Power & Utilities",
+    "name": "AURELCO (Baler Service Center)",
+    "numbers": [
+      "0921-869-1859"
+    ],
+    "sources": [
+      {
+        "label": "Aurora Electric Cooperative service center directory",
+        "url": "https://www.aurelcomain.com/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0921-869-1859"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Baler",
+        "districts": [
+          "Baler - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Power & Utilities",
+    "name": "AURELCO (Casiguran Service Center)",
+    "numbers": [
+      "0961-862-2590",
+      "0954-355-7849",
+      "0953-643-2428"
+    ],
+    "sources": [
+      {
+        "label": "Aurora Electric Cooperative service center directory",
+        "url": "https://www.aurelcomain.com/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0961-862-2590",
+          "0954-355-7849",
+          "0953-643-2428"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Casiguran",
+        "districts": [
+          "Casiguran - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Power & Utilities",
+    "name": "AURELCO (Dingalan Service Center)",
+    "numbers": [
+      "0949-869-1859"
+    ],
+    "sources": [
+      {
+        "label": "Aurora Electric Cooperative service center directory",
+        "url": "https://www.aurelcomain.com/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0949-869-1859"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Dingalan",
+        "districts": [
+          "Dingalan - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Power & Utilities",
+    "name": "AURELCO (Dipaculao Service Center)",
+    "numbers": [
+      "0999-977-2732"
+    ],
+    "sources": [
+      {
+        "label": "Aurora Electric Cooperative service center directory",
+        "url": "https://www.aurelcomain.com/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0999-977-2732"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Dipaculao",
+        "districts": [
+          "Dipaculao - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Power & Utilities",
+    "name": "AURELCO (Maria Aurora Service Center)",
+    "numbers": [
+      "0999-977-2731"
+    ],
+    "sources": [
+      {
+        "label": "Aurora Electric Cooperative service center directory",
+        "url": "https://www.aurelcomain.com/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0999-977-2731"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Maria Aurora",
+        "districts": [
+          "Maria Aurora - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Power & Utilities",
+    "name": "AURELCO (San Luis Service Center)",
+    "numbers": [
+      "0920-952-6544",
+      "0921-681-0199"
+    ],
+    "sources": [
+      {
+        "label": "Aurora Electric Cooperative service center directory",
+        "url": "https://www.aurelcomain.com/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0920-952-6544",
+          "0921-681-0199"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "San Luis",
+        "districts": [
+          "San Luis - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Crime",
+    "name": "Olongapo City Police Tactical Operations Center",
+    "numbers": [
+      "047 222-4782",
+      "0998-598-5546"
+    ],
+    "sources": [
+      {
+        "label": "May 2025 PNP operations center directory (mirror)",
+        "url": "https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "047 222-4782",
+          "0998-598-5546"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Olongapo City",
+        "districts": [
+          "Olongapo City (Lone District)"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Crime",
+    "name": "Masinloc Municipal Police Station",
+    "numbers": [
+      "0908-869-7905"
+    ],
+    "sources": [
+      {
+        "label": "May 2025 PNP station directory (mirror)",
+        "url": "https://www.scribd.com/document/883302874/For-Website-Pnp-Telephone-Directory-as-of-May-2025",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0908-869-7905"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Masinloc",
+        "districts": [
+          "Masinloc - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Crime",
+    "name": "Binangonan Municipal Police Station",
+    "numbers": [
+      "0963-473-3347"
+    ],
+    "sources": [
+      {
+        "label": "Binangonan municipal emergency guide",
+        "url": "https://www.mahalkongbinangonan.com/services/emergency",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0963-473-3347"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Binangonan",
+        "districts": [
+          "Binangonan - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "One Cainta Rescue 131",
+    "numbers": [
+      "02 8535-0131"
+    ],
+    "sources": [
+      {
+        "label": "Cainta municipal rescue directory",
+        "url": "https://www.cainta.gov.ph/contact-us/1000",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "02 8535-0131"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Cainta",
+        "districts": [
+          "Cainta - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "Tabaco BFP Station",
+    "numbers": [
+      "0915-837-5720",
+      "0939-915-1789"
+    ],
+    "sources": [
+      {
+        "label": "Tabaco City emergency directory",
+        "url": "https://tabacocity.com.ph/emergency-hotlines/",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0915-837-5720",
+          "0939-915-1789"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Tabaco City",
+        "districts": [
+          "Tabaco City - City-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Sorsogon City CDRRMO",
+    "numbers": [
+      "0929-431-7493",
+      "0917-135-4376"
+    ],
+    "sources": [
+      {
+        "label": "Sorsogon State University emergency advisory",
+        "url": "https://sorsu.edu.ph/emergency-hotlines/",
+        "publishedOn": "2025-01-10",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0929-431-7493",
+          "0917-135-4376"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Sorsogon City",
+        "districts": [
+          "Sorsogon City - City-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Barcelona Municipal Emergency Hotline",
+    "numbers": [
+      "0998-562-3136"
+    ],
+    "sources": [
+      {
+        "label": "Sorsogon State University municipal emergency advisory",
+        "url": "https://sorsu.edu.ph/emergency-hotlines/",
+        "publishedOn": "2025-01-10",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0998-562-3136"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Barcelona",
+        "districts": [
+          "Barcelona - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Sorsogon SPDRRMO (Provincial Operations Center)",
+    "numbers": [
+      "0920-960-4349"
+    ],
+    "sources": [
+      {
+        "label": "Sorsogon State University provincial dispatch advisory",
+        "url": "https://sorsu.edu.ph/emergency-hotlines/",
+        "publishedOn": "2025-01-10",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0920-960-4349"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Barcelona",
+        "districts": [
+          "Barcelona - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Bulan",
+        "districts": [
+          "Bulan - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Bulusan",
+        "districts": [
+          "Bulusan - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Casiguran (Sorsogon)",
+        "districts": [
+          "Casiguran - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Castilla",
+        "districts": [
+          "Castilla - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Donsol",
+        "districts": [
+          "Donsol - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Gubat",
+        "districts": [
+          "Gubat - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Irosin",
+        "districts": [
+          "Irosin - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Juban",
+        "districts": [
+          "Juban - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Magallanes (Sorsogon)",
+        "districts": [
+          "Magallanes - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Matnog",
+        "districts": [
+          "Matnog - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Pilar (Sorsogon)",
+        "districts": [
+          "Pilar - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Prieto Diaz",
+        "districts": [
+          "Prieto Diaz - Municipality-wide"
+        ]
+      },
+      {
+        "city": "Santa Magdalena",
+        "districts": [
+          "Santa Magdalena - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Bulan Municipal Emergency Hotline",
+    "numbers": [
+      "0998-539-0485"
+    ],
+    "sources": [
+      {
+        "label": "Sorsogon State University municipal emergency advisory",
+        "url": "https://sorsu.edu.ph/emergency-hotlines/",
+        "publishedOn": "2025-01-10",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0998-539-0485"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Bulan",
+        "districts": [
+          "Bulan - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Bulusan Municipal Emergency Hotline",
+    "numbers": [
+      "0998-556-0863"
+    ],
+    "sources": [
+      {
+        "label": "Sorsogon State University municipal emergency advisory",
+        "url": "https://sorsu.edu.ph/emergency-hotlines/",
+        "publishedOn": "2025-01-10",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0998-556-0863"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Bulusan",
+        "districts": [
+          "Bulusan - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Casiguran Municipal Emergency Hotline",
+    "numbers": [
+      "0998-553-5802"
+    ],
+    "sources": [
+      {
+        "label": "Sorsogon State University municipal emergency advisory",
+        "url": "https://sorsu.edu.ph/emergency-hotlines/",
+        "publishedOn": "2025-01-10",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0998-553-5802"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Casiguran (Sorsogon)",
+        "districts": [
+          "Casiguran - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Castilla Municipal Emergency Hotline",
+    "numbers": [
+      "0998-520-5452"
+    ],
+    "sources": [
+      {
+        "label": "Sorsogon State University municipal emergency advisory",
+        "url": "https://sorsu.edu.ph/emergency-hotlines/",
+        "publishedOn": "2025-01-10",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0998-520-5452"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Castilla",
+        "districts": [
+          "Castilla - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Donsol Municipal Emergency Hotline",
+    "numbers": [
+      "0998-995-0870"
+    ],
+    "sources": [
+      {
+        "label": "Sorsogon State University municipal emergency advisory",
+        "url": "https://sorsu.edu.ph/emergency-hotlines/",
+        "publishedOn": "2025-01-10",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0998-995-0870"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Donsol",
+        "districts": [
+          "Donsol - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Gubat Municipal Emergency Hotline",
+    "numbers": [
+      "0998-957-3825"
+    ],
+    "sources": [
+      {
+        "label": "Sorsogon State University municipal emergency advisory",
+        "url": "https://sorsu.edu.ph/emergency-hotlines/",
+        "publishedOn": "2025-01-10",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0998-957-3825"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Gubat",
+        "districts": [
+          "Gubat - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Irosin Municipal Emergency Hotline",
+    "numbers": [
+      "0998-970-5574"
+    ],
+    "sources": [
+      {
+        "label": "Sorsogon State University municipal emergency advisory",
+        "url": "https://sorsu.edu.ph/emergency-hotlines/",
+        "publishedOn": "2025-01-10",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0998-970-5574"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Irosin",
+        "districts": [
+          "Irosin - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Juban Municipal Emergency Hotline",
+    "numbers": [
+      "0998-970-5572"
+    ],
+    "sources": [
+      {
+        "label": "Sorsogon State University municipal emergency advisory",
+        "url": "https://sorsu.edu.ph/emergency-hotlines/",
+        "publishedOn": "2025-01-10",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0998-970-5572"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Juban",
+        "districts": [
+          "Juban - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Magallanes Municipal Emergency Hotline",
+    "numbers": [
+      "0948-468-7942"
+    ],
+    "sources": [
+      {
+        "label": "Sorsogon State University municipal emergency advisory",
+        "url": "https://sorsu.edu.ph/emergency-hotlines/",
+        "publishedOn": "2025-01-10",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0948-468-7942"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Magallanes (Sorsogon)",
+        "districts": [
+          "Magallanes - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Matnog Municipal Emergency Hotline",
+    "numbers": [
+      "0998-545-7781"
+    ],
+    "sources": [
+      {
+        "label": "Sorsogon State University municipal emergency advisory",
+        "url": "https://sorsu.edu.ph/emergency-hotlines/",
+        "publishedOn": "2025-01-10",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0998-545-7781"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Matnog",
+        "districts": [
+          "Matnog - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Prieto Diaz Municipal Emergency Hotline",
+    "numbers": [
+      "0998-954-8336"
+    ],
+    "sources": [
+      {
+        "label": "Sorsogon State University municipal emergency advisory",
+        "url": "https://sorsu.edu.ph/emergency-hotlines/",
+        "publishedOn": "2025-01-10",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0998-954-8336"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Prieto Diaz",
+        "districts": [
+          "Prieto Diaz - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "Calanasan Fire Station",
+    "numbers": [
+      "0977-843-6678"
+    ],
+    "sources": [
+      {
+        "label": "Calanasan emergency operations portal",
+        "url": "https://calanasan-mdrrmo-portal.web.app/index.html",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0977-843-6678"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Calanasan",
+        "districts": [
+          "Calanasan - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Medical Emergency",
+    "name": "Calanasan Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "0997-823-8504"
+    ],
+    "facilityDirectory": true,
+    "sources": [
+      {
+        "label": "Calanasan emergency operations portal",
+        "url": "https://calanasan-mdrrmo-portal.web.app/index.html",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0997-823-8504"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Calanasan",
+        "districts": [
+          "Calanasan - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Fire",
+    "name": "Bontoc Fire Station",
+    "numbers": [
+      "0949-905-4568"
+    ],
+    "sources": [
+      {
+        "label": "Department of Tourism Bontoc emergency directory",
+        "url": "https://www.tourism.gov.ph/sports/venues/bontoc-trails",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0949-905-4568"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Bontoc (Mountain Province)",
+        "districts": [
+          "Bontoc - Municipality-wide"
+        ]
+      }
+    ]
+  },
+  {
+    "service": "Rescue",
+    "name": "Bontoc Emergency Response Team",
+    "numbers": [
+      "0922-830-3587"
+    ],
+    "sources": [
+      {
+        "label": "Department of Tourism Bontoc emergency directory",
+        "url": "https://www.tourism.gov.ph/sports/venues/bontoc-trails",
+        "checkedOn": "2026-12-12",
+        "numbers": [
+          "0922-830-3587"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "city": "Bontoc (Mountain Province)",
+        "districts": [
+          "Bontoc - Municipality-wide"
+        ]
+      }
+    ]
+  }
+]

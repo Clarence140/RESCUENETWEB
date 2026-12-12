@@ -225,6 +225,8 @@ if (onlineReview) {
       }
     }
   }
+  const areaOrder = new Map(areas.map(({ locality, province }, index) => [locality || province, index]));
+  records.sort((a, b) => areaOrder.get(a.locality || a.province) - areaOrder.get(b.locality || b.province));
 }
 
 for (const [index, entry] of (approval?.entries ?? []).entries()) {

@@ -543,19 +543,6 @@
   },
   {
     "city": "Bontoc (Mountain Province)",
-    "service": "Fire",
-    "name": "Bontoc Fire Station",
-    "numbers": [
-      "09499054568"
-    ],
-    "source": {
-      "url": "https://www.tourism.gov.ph/sports/venues/bontoc-trails",
-      "label": "Department of Tourism Bontoc emergency directory",
-      "checkedOn": "2026-12-12"
-    }
-  },
-  {
-    "city": "Bontoc (Mountain Province)",
     "service": "Medical Emergency",
     "name": "Bontoc General Hospital (Facility Contact)",
     "numbers": [
@@ -580,19 +567,6 @@
     "source": {
       "url": "https://www.mopreco.com.ph/contact.html",
       "label": "MOPRECO hotline and trunk line",
-      "checkedOn": "2026-12-12"
-    }
-  },
-  {
-    "city": "Bontoc (Mountain Province)",
-    "service": "Rescue",
-    "name": "Bontoc Emergency Response Team",
-    "numbers": [
-      "09228303587"
-    ],
-    "source": {
-      "url": "https://www.tourism.gov.ph/sports/venues/bontoc-trails",
-      "label": "Department of Tourism Bontoc emergency directory",
       "checkedOn": "2026-12-12"
     }
   },
@@ -709,19 +683,6 @@
   },
   {
     "city": "Calanasan",
-    "service": "Fire",
-    "name": "Calanasan Fire Station",
-    "numbers": [
-      "09778436678"
-    ],
-    "source": {
-      "url": "https://calanasan-mdrrmo-portal.web.app/index.html",
-      "label": "Calanasan emergency operations portal",
-      "checkedOn": "2026-12-12"
-    }
-  },
-  {
-    "city": "Calanasan",
     "service": "Medical Emergency",
     "name": "Apayao District Hospital (Facility Contact)",
     "numbers": [
@@ -732,20 +693,6 @@
       "label": "PhilHealth September 2026 hospital directory",
       "checkedOn": "2026-12-12",
       "publishedOn": "2026-09-30",
-      "facilityDirectory": true
-    }
-  },
-  {
-    "city": "Calanasan",
-    "service": "Medical Emergency",
-    "name": "Calanasan Municipal Health Office (Facility Contact)",
-    "numbers": [
-      "09978238504"
-    ],
-    "source": {
-      "url": "https://calanasan-mdrrmo-portal.web.app/index.html",
-      "label": "Calanasan emergency operations portal",
-      "checkedOn": "2026-12-12",
       "facilityDirectory": true
     }
   },

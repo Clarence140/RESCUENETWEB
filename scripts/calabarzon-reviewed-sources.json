@@ -296,19 +296,6 @@
   },
   {
     "city": "Angono",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
-    }
-  },
-  {
-    "city": "Angono",
     "service": "Rescue",
     "name": "Rizal Provincial DRRMO",
     "numbers": [
@@ -345,19 +332,6 @@
       "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
       "label": "Angono government agencies directory",
       "checkedOn": "2026-12-11"
-    }
-  },
-  {
-    "city": "Antipolo",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -604,19 +578,6 @@
       "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
       "label": "Angono government agencies directory",
       "checkedOn": "2026-12-11"
-    }
-  },
-  {
-    "city": "Baras (Rizal)",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -922,19 +883,6 @@
   },
   {
     "city": "Binangonan",
-    "service": "Crime",
-    "name": "Binangonan Municipal Police Station",
-    "numbers": [
-      "09634733347"
-    ],
-    "source": {
-      "url": "https://www.mahalkongbinangonan.com/services/emergency",
-      "label": "Binangonan municipal emergency guide",
-      "checkedOn": "2026-12-12"
-    }
-  },
-  {
-    "city": "Binangonan",
     "service": "Fire",
     "name": "Binangonan Fire Station",
     "numbers": [
@@ -945,19 +893,6 @@
       "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
       "label": "Angono government agencies directory",
       "checkedOn": "2026-12-11"
-    }
-  },
-  {
-    "city": "Binangonan",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -1124,19 +1059,6 @@
   },
   {
     "city": "Cainta",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
-    }
-  },
-  {
-    "city": "Cainta",
     "service": "Rescue",
     "name": "Cainta MDRRMO",
     "numbers": [
@@ -1146,19 +1068,6 @@
       "url": "https://www.onecaintaligtas.com/emergency-hotlines",
       "label": "OneCaintaLigtas emergency directory",
       "checkedOn": "2026-12-11"
-    }
-  },
-  {
-    "city": "Cainta",
-    "service": "Rescue",
-    "name": "One Cainta Rescue 131",
-    "numbers": [
-      "0285350131"
-    ],
-    "source": {
-      "url": "https://www.cainta.gov.ph/contact-us/1000",
-      "label": "Cainta municipal rescue directory",
-      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -1454,19 +1363,6 @@
       "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
       "label": "Angono government agencies directory",
       "checkedOn": "2026-12-11"
-    }
-  },
-  {
-    "city": "Cardona",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -2409,19 +2305,6 @@
       "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
       "label": "Angono government agencies directory",
       "checkedOn": "2026-12-11"
-    }
-  },
-  {
-    "city": "Jalajala",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -3922,19 +3805,6 @@
   },
   {
     "city": "Morong (Rizal)",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
-    }
-  },
-  {
-    "city": "Morong (Rizal)",
     "service": "Rescue",
     "name": "Rizal Provincial DRRMO",
     "numbers": [
@@ -4522,19 +4392,6 @@
   },
   {
     "city": "Pililla",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
-    }
-  },
-  {
-    "city": "Pililla",
     "service": "Rescue",
     "name": "Rizal Provincial DRRMO",
     "numbers": [
@@ -4897,19 +4754,6 @@
       "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
       "label": "Angono government agencies directory",
       "checkedOn": "2026-12-11"
-    }
-  },
-  {
-    "city": "Rodriguez",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -5277,19 +5121,6 @@
       "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
       "label": "Angono government agencies directory",
       "checkedOn": "2026-12-11"
-    }
-  },
-  {
-    "city": "San Mateo (Rizal)",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
     }
   },
   {
@@ -6051,19 +5882,6 @@
   },
   {
     "city": "Tanay",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
-    }
-  },
-  {
-    "city": "Tanay",
     "service": "Rescue",
     "name": "Rizal Provincial DRRMO",
     "numbers": [
@@ -6244,19 +6062,6 @@
   },
   {
     "city": "Taytay (Rizal)",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
-    }
-  },
-  {
-    "city": "Taytay (Rizal)",
     "service": "Rescue",
     "name": "Rizal Provincial DRRMO",
     "numbers": [
@@ -6293,19 +6098,6 @@
       "url": "https://angono.gov.ph/about-angono/directory/government-agencies/",
       "label": "Angono government agencies directory",
       "checkedOn": "2026-12-11"
-    }
-  },
-  {
-    "city": "Teresa",
-    "service": "Power & Utilities",
-    "name": "Manila Water (East Zone Customer Service, ext. 1520)",
-    "numbers": [
-      "0279175900"
-    ],
-    "source": {
-      "url": "https://reports.manilawater.com/2024/downloads/Manila-Water-2024-Integrated-Report.pdf#page=125",
-      "label": "Manila Water customer service report, extension 1520",
-      "checkedOn": "2026-12-12"
     }
   },
   {
