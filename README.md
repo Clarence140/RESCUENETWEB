@@ -23,7 +23,7 @@ node scripts/import-hotline-snapshot.mjs "<path to RescueNet Mobile>" --online-a
 
 The online audit uses the regional `scripts/*-reviewed-sources.json` files for numbers confirmed against public sources, including pages that omit local area codes. Each entry identifies a locality or province route, service, exact mobile card name, and the specific numbers supported by the link. Recheck these links when refreshing the directory. Record a publication date only when the source gives one.
 
-See the [NCR](docs/ncr-hotline-audit.md), [CALABARZON](docs/calabarzon-hotline-audit.md), [Central Luzon](docs/central-luzon-hotline-audit.md), and [Ilocos Region](docs/ilocos-hotline-audit.md) audits for coverage and contacts still awaiting confirmation.
+See the [NCR](docs/ncr-hotline-audit.md), [CALABARZON](docs/calabarzon-hotline-audit.md), [Central Luzon](docs/central-luzon-hotline-audit.md), [Ilocos Region](docs/ilocos-hotline-audit.md), and [Cagayan Valley](docs/cagayan-valley-hotline-audit.md) audits for coverage and contacts still awaiting confirmation.
 
 For an APK-aligned release snapshot, use the exact clean mobile commit approved for the production APK. Supply an owner-approved manifest as the second argument:
 

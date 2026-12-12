@@ -1,0 +1,6448 @@
+[
+  {
+    "city": "Abulug",
+    "service": "Crime",
+    "name": "Abulug Municipal Police Station",
+    "numbers": [
+      "09066426468"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Abulug",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II (Customer Service)",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/lifeline-rate.php",
+      "label": "CAGELCO II customer service information",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Abulug",
+    "service": "Rescue",
+    "name": "Abulug MDRRMO (Office Directory)",
+    "numbers": [
+      "09166049452"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Abulug",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aglipay",
+    "service": "Crime",
+    "name": "Aglipay Municipal Police Station",
+    "numbers": [
+      "09176889840"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Aglipay",
+    "service": "Crime",
+    "name": "Quirino Police Provincial Office (Provincial Hotline)",
+    "numbers": [
+      "09175077605"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Aglipay",
+    "service": "Medical Emergency",
+    "name": "Aglipay District Hospital (Facility Contact)",
+    "numbers": [
+      "09363612474",
+      "09277143483"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=11",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Aglipay",
+    "service": "Power & Utilities",
+    "name": "QUIRELCO - Aglipay Service Hotline",
+    "numbers": [
+      "09973366877"
+    ],
+    "source": {
+      "url": "https://quirelco.com/contact-us/",
+      "label": "QUIRELCO service hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alcala (Cagayan)",
+    "service": "Crime",
+    "name": "Alcala Municipal Police Station",
+    "numbers": [
+      "09278602133"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Alcala (Cagayan)",
+    "service": "Medical Emergency",
+    "name": "Alcala Municipal Hospital (Facility Contact)",
+    "numbers": [
+      "09933846177"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=7",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Alcala (Cagayan)",
+    "service": "Power & Utilities",
+    "name": "CAGELCO I (Alcala, Amulung East, Baggao and Iguig Outage Line)",
+    "numbers": [
+      "09175782447"
+    ],
+    "source": {
+      "url": "https://www.cagelco1.org.ph/interruption-notice/cagelco-1-notice-scheduled-power-interruption-17",
+      "label": "CAGELCO I area outage advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alcala (Cagayan)",
+    "service": "Rescue",
+    "name": "Alcala MDRRMO (Office Directory)",
+    "numbers": [
+      "09267230229"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alcala (Cagayan)",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alfonso Castañeda",
+    "service": "Crime",
+    "name": "Alfonso Castañeda Municipal Police Station",
+    "numbers": [
+      "09291132100"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Alfonso Castañeda",
+    "service": "Fire",
+    "name": "Nueva Vizcaya BFP (Provincial Hotline)",
+    "numbers": [
+      "09812528589"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/DM-No.-121-s.-2025-OBSERVANCE-OF-THE-2025-FIRE-PREVENTION-MONTH.pdf#page=2",
+      "label": "DepEd Nueva Vizcaya March 2025 provincial fire contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alfonso Castañeda",
+    "service": "Medical Emergency",
+    "name": "Alfonso Castañeda Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09517074352"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=16",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Alfonso Castañeda",
+    "service": "Power & Utilities",
+    "name": "NUVELCO Headquarters (Office Contact)",
+    "numbers": [
+      "09173125775"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/2025-03-10-INVITATION-TO-THE-NUVELCO-QUIZ-BEE-CHALLENGE-TAGISAN-NG-TALINO-GRAND-FINALS.pdf#page=1",
+      "label": "NUVELCO main office notice published by DepEd",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alfonso Castañeda",
+    "service": "Rescue",
+    "name": "Nueva Vizcaya PDRRMO (Provincial Hotline)",
+    "numbers": [
+      "09171468624",
+      "09171227150"
+    ],
+    "source": {
+      "url": "https://nuevavizcaya.gov.ph/office-page-provincial-disaster-risk-reduction-and-management-office/",
+      "label": "Nueva Vizcaya PDRRMO hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alicia",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Alicia",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Alicia",
+    "service": "Medical Emergency",
+    "name": "Tomas-Cacal Medical Clinic and Hospital (Facility Contact)",
+    "numbers": [
+      "09362763116"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=16",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Alicia",
+    "service": "Power & Utilities",
+    "name": "ISELCO I (Alicia Office)",
+    "numbers": [
+      "09171800163"
+    ],
+    "source": {
+      "url": "https://www.iselcouno.com/index.php/news-events/power-interruptions/ngcp-notice-of-scheduled-power-interruption-3",
+      "label": "ISELCO I branch and outage contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alicia",
+    "service": "Power & Utilities",
+    "name": "ISELCO I (Main Office)",
+    "numbers": [
+      "09171800800"
+    ],
+    "source": {
+      "url": "https://www.iselcouno.com/index.php/news-events/power-interruptions/ngcp-notice-of-scheduled-power-interruption-3",
+      "label": "ISELCO I branch and outage contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Alicia",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Allacapan",
+    "service": "Crime",
+    "name": "Allacapan Municipal Police Station",
+    "numbers": [
+      "09068323322"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Allacapan",
+    "service": "Medical Emergency",
+    "name": "Allacapan Municipal Health Office Birthing Home (Facility Contact)",
+    "numbers": [
+      "09171477117"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=8",
+      "label": "PhilHealth September 2026 maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Allacapan",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II (Customer Service)",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/lifeline-rate.php",
+      "label": "CAGELCO II customer service information",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Allacapan",
+    "service": "Rescue",
+    "name": "Allacapan MDRRMO (Office Directory)",
+    "numbers": [
+      "09175177251"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Allacapan",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Ambaguio",
+    "service": "Crime",
+    "name": "Ambaguio Municipal Police Station",
+    "numbers": [
+      "09061675646"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Ambaguio",
+    "service": "Fire",
+    "name": "Nueva Vizcaya BFP (Provincial Hotline)",
+    "numbers": [
+      "09812528589"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/DM-No.-121-s.-2025-OBSERVANCE-OF-THE-2025-FIRE-PREVENTION-MONTH.pdf#page=2",
+      "label": "DepEd Nueva Vizcaya March 2025 provincial fire contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Ambaguio",
+    "service": "Medical Emergency",
+    "name": "Ambaguio Rural Health Unit and Birthing Clinic (Facility Contact)",
+    "numbers": [
+      "09279545894"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=16",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Ambaguio",
+    "service": "Power & Utilities",
+    "name": "NUVELCO Headquarters (Office Contact)",
+    "numbers": [
+      "09173125775"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/2025-03-10-INVITATION-TO-THE-NUVELCO-QUIZ-BEE-CHALLENGE-TAGISAN-NG-TALINO-GRAND-FINALS.pdf#page=1",
+      "label": "NUVELCO main office notice published by DepEd",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Ambaguio",
+    "service": "Rescue",
+    "name": "Nueva Vizcaya PDRRMO (Provincial Hotline)",
+    "numbers": [
+      "09171468624",
+      "09171227150"
+    ],
+    "source": {
+      "url": "https://nuevavizcaya.gov.ph/office-page-provincial-disaster-risk-reduction-and-management-office/",
+      "label": "Nueva Vizcaya PDRRMO hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Amulung",
+    "service": "Crime",
+    "name": "Amulung Municipal Police Station",
+    "numbers": [
+      "09364402120"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Amulung",
+    "service": "Medical Emergency",
+    "name": "Amulung Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "0783958724",
+      "09175780630"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=13",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Amulung",
+    "service": "Power & Utilities",
+    "name": "CAGELCO I (Alcala, Amulung East, Baggao and Iguig Outage Line)",
+    "numbers": [
+      "09175782447"
+    ],
+    "source": {
+      "url": "https://www.cagelco1.org.ph/interruption-notice/cagelco-1-notice-scheduled-power-interruption-17",
+      "label": "CAGELCO I area outage advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Amulung",
+    "service": "Power & Utilities",
+    "name": "CAGELCO I (Solana, Enrile, Peñablanca and Amulung West Outage Line)",
+    "numbers": [
+      "09175782448"
+    ],
+    "source": {
+      "url": "https://www.cagelco1.org.ph/interruption-notice/cagelco-1-notice-scheduled-power-interruption-17",
+      "label": "CAGELCO I area outage advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Amulung",
+    "service": "Rescue",
+    "name": "Amulung MDRRMO (Office Directory)",
+    "numbers": [
+      "09055790841"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Amulung",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Amulung",
+    "service": "Rescue",
+    "name": "Task Force Lingkod Cagayan - Amulung",
+    "numbers": [
+      "09358412344"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/directories/",
+      "label": "Cagayan PDRRMO Task Force rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Angadanan",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Angadanan",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Angadanan",
+    "service": "Medical Emergency",
+    "name": "Angadanan Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09175741693"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=11",
+      "label": "PhilHealth September 2026 maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Angadanan",
+    "service": "Power & Utilities",
+    "name": "ISELCO I (Angadanan Office)",
+    "numbers": [
+      "09171800358"
+    ],
+    "source": {
+      "url": "https://www.iselcouno.com/index.php/news-events/power-interruptions/ngcp-notice-of-scheduled-power-interruption-3",
+      "label": "ISELCO I branch and outage contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Angadanan",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aparri",
+    "service": "Crime",
+    "name": "Aparri Municipal Police Station",
+    "numbers": [
+      "09172032003"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Aparri",
+    "service": "Medical Emergency",
+    "name": "Aparri Provincial Hospital (Facility Contact)",
+    "numbers": [
+      "09171168339"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=7",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Aparri",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II (Customer Service)",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/lifeline-rate.php",
+      "label": "CAGELCO II customer service information",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aparri",
+    "service": "Rescue",
+    "name": "Aparri MDRRMO (Office Directory)",
+    "numbers": [
+      "09557982134"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aparri",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aritao",
+    "service": "Crime",
+    "name": "Aritao Municipal Police Station",
+    "numbers": [
+      "0783221030",
+      "09164956244"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Aritao",
+    "service": "Fire",
+    "name": "Nueva Vizcaya BFP (Provincial Hotline)",
+    "numbers": [
+      "09812528589"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/DM-No.-121-s.-2025-OBSERVANCE-OF-THE-2025-FIRE-PREVENTION-MONTH.pdf#page=2",
+      "label": "DepEd Nueva Vizcaya March 2025 provincial fire contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aritao",
+    "service": "Medical Emergency",
+    "name": "Aritao Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09673053125"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=16",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Aritao",
+    "service": "Power & Utilities",
+    "name": "NUVELCO Headquarters (Office Contact)",
+    "numbers": [
+      "09173125775"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/2025-03-10-INVITATION-TO-THE-NUVELCO-QUIZ-BEE-CHALLENGE-TAGISAN-NG-TALINO-GRAND-FINALS.pdf#page=1",
+      "label": "NUVELCO main office notice published by DepEd",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aritao",
+    "service": "Rescue",
+    "name": "Nueva Vizcaya PDRRMO (Provincial Hotline)",
+    "numbers": [
+      "09171468624",
+      "09171227150"
+    ],
+    "source": {
+      "url": "https://nuevavizcaya.gov.ph/office-page-provincial-disaster-risk-reduction-and-management-office/",
+      "label": "Nueva Vizcaya PDRRMO hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aurora (Isabela)",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Aurora (Isabela)",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Aurora (Isabela)",
+    "service": "Medical Emergency",
+    "name": "Aurora Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09173070396",
+      "09178814802"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=15",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Aurora (Isabela)",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Aurora (Isabela)",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bagabag",
+    "service": "Crime",
+    "name": "Bagabag Municipal Police Station",
+    "numbers": [
+      "0783222499",
+      "09977008181"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bagabag",
+    "service": "Fire",
+    "name": "Nueva Vizcaya BFP (Provincial Hotline)",
+    "numbers": [
+      "09812528589"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/DM-No.-121-s.-2025-OBSERVANCE-OF-THE-2025-FIRE-PREVENTION-MONTH.pdf#page=2",
+      "label": "DepEd Nueva Vizcaya March 2025 provincial fire contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bagabag",
+    "service": "Medical Emergency",
+    "name": "Bagabag District Hospital (Facility Contact)",
+    "numbers": [
+      "09175096761"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/ABPP_093026.pdf#page=8",
+      "label": "PhilHealth September 2026 animal bite provider directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Bagabag",
+    "service": "Power & Utilities",
+    "name": "NUVELCO Headquarters (Office Contact)",
+    "numbers": [
+      "09173125775"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/2025-03-10-INVITATION-TO-THE-NUVELCO-QUIZ-BEE-CHALLENGE-TAGISAN-NG-TALINO-GRAND-FINALS.pdf#page=1",
+      "label": "NUVELCO main office notice published by DepEd",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bagabag",
+    "service": "Rescue",
+    "name": "Nueva Vizcaya PDRRMO (Provincial Hotline)",
+    "numbers": [
+      "09171468624",
+      "09171227150"
+    ],
+    "source": {
+      "url": "https://nuevavizcaya.gov.ph/office-page-provincial-disaster-risk-reduction-and-management-office/",
+      "label": "Nueva Vizcaya PDRRMO hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baggao",
+    "service": "Crime",
+    "name": "Baggao Municipal Police Station",
+    "numbers": [
+      "09359869494"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Baggao",
+    "service": "Fire",
+    "name": "Baggao Fire Station",
+    "numbers": [
+      "09151902207"
+    ],
+    "source": {
+      "url": "https://endlessfuncagayan.com/guide_location/baggao/",
+      "label": "Cagayan Tourism Baggao emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baggao",
+    "service": "Medical Emergency",
+    "name": "Baggao District Hospital (Facility Contact)",
+    "numbers": [
+      "09177755087"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=8",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Baggao",
+    "service": "Power & Utilities",
+    "name": "CAGELCO I (Alcala, Amulung East, Baggao and Iguig Outage Line)",
+    "numbers": [
+      "09175782447"
+    ],
+    "source": {
+      "url": "https://www.cagelco1.org.ph/interruption-notice/cagelco-1-notice-scheduled-power-interruption-17",
+      "label": "CAGELCO I area outage advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baggao",
+    "service": "Power & Utilities",
+    "name": "CAGELCO I (Baggao Outage Line)",
+    "numbers": [
+      "09177055049"
+    ],
+    "source": {
+      "url": "https://www.cagelco1.org.ph/interruption-notice/cagelco-1-notice-scheduled-power-interruption-17",
+      "label": "CAGELCO I area outage advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baggao",
+    "service": "Rescue",
+    "name": "Baggao Integrated Command and Control Center",
+    "numbers": [
+      "09057511141"
+    ],
+    "source": {
+      "url": "https://endlessfuncagayan.com/guide_location/baggao/",
+      "label": "Cagayan Tourism Baggao emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baggao",
+    "service": "Rescue",
+    "name": "Baggao MDRRMO (Office Directory)",
+    "numbers": [
+      "09955169131"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Baggao",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Ballesteros",
+    "service": "Crime",
+    "name": "Ballesteros Municipal Police Station",
+    "numbers": [
+      "09277500799"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Ballesteros",
+    "service": "Medical Emergency",
+    "name": "Ballesteros District Hospital (Facility Contact)",
+    "numbers": [
+      "0782554683",
+      "09175788774"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=8",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Ballesteros",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II (Customer Service)",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/lifeline-rate.php",
+      "label": "CAGELCO II customer service information",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Ballesteros",
+    "service": "Rescue",
+    "name": "Ballesteros MDRRMO (Office Directory)",
+    "numbers": [
+      "09177916390",
+      "09190096835"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Ballesteros",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Ballesteros",
+    "service": "Rescue",
+    "name": "Task Force Lingkod Cagayan - Ballesteros",
+    "numbers": [
+      "09950844484"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/directories/",
+      "label": "Cagayan PDRRMO Task Force rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bambang",
+    "service": "Crime",
+    "name": "Bambang Municipal Police Station",
+    "numbers": [
+      "0788030998",
+      "09065630944"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bambang",
+    "service": "Fire",
+    "name": "Nueva Vizcaya BFP (Provincial Hotline)",
+    "numbers": [
+      "09812528589"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/DM-No.-121-s.-2025-OBSERVANCE-OF-THE-2025-FIRE-PREVENTION-MONTH.pdf#page=2",
+      "label": "DepEd Nueva Vizcaya March 2025 provincial fire contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bambang",
+    "service": "Power & Utilities",
+    "name": "NUVELCO Headquarters (Office Contact)",
+    "numbers": [
+      "09173125775"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/2025-03-10-INVITATION-TO-THE-NUVELCO-QUIZ-BEE-CHALLENGE-TAGISAN-NG-TALINO-GRAND-FINALS.pdf#page=1",
+      "label": "NUVELCO main office notice published by DepEd",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bambang",
+    "service": "Rescue",
+    "name": "Nueva Vizcaya PDRRMO (Provincial Hotline)",
+    "numbers": [
+      "09171468624",
+      "09171227150"
+    ],
+    "source": {
+      "url": "https://nuevavizcaya.gov.ph/office-page-provincial-disaster-risk-reduction-and-management-office/",
+      "label": "Nueva Vizcaya PDRRMO hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Basco",
+    "service": "Crime",
+    "name": "Basco Municipal Police Station",
+    "numbers": [
+      "09985985305"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Basco",
+    "service": "Crime",
+    "name": "Basco Municipal Police Station",
+    "numbers": [
+      "09190009600"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/basco-lighthouse",
+      "label": "Department of Tourism Basco emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Basco",
+    "service": "Fire",
+    "name": "Basco Fire Station",
+    "numbers": [
+      "09217559959"
+    ],
+    "source": {
+      "url": "https://breathtakingbatanes.com/emergency-hotlines/",
+      "label": "Breathtaking Batanes emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Basco",
+    "service": "Medical Emergency",
+    "name": "Batanes General Hospital (Facility Contact)",
+    "numbers": [
+      "09190996724",
+      "09999924960"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=7",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Basco",
+    "service": "Power & Utilities",
+    "name": "BATANELCO Main Office",
+    "numbers": [
+      "0783430011",
+      "09991864157",
+      "09199870854"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=1",
+      "label": "Department of Energy distribution utility directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Basco",
+    "service": "Rescue",
+    "name": "Basco MDRRMO",
+    "numbers": [
+      "09602714783"
+    ],
+    "source": {
+      "url": "https://www.tourism.gov.ph/sports/venues/basco-lighthouse",
+      "label": "Department of Tourism Basco emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bayombong",
+    "service": "Crime",
+    "name": "Bayombong Municipal Police Station",
+    "numbers": [
+      "0783212629",
+      "09153116455"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Bayombong",
+    "service": "Fire",
+    "name": "Nueva Vizcaya BFP (Provincial Hotline)",
+    "numbers": [
+      "09812528589"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/DM-No.-121-s.-2025-OBSERVANCE-OF-THE-2025-FIRE-PREVENTION-MONTH.pdf#page=2",
+      "label": "DepEd Nueva Vizcaya March 2025 provincial fire contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bayombong",
+    "service": "Power & Utilities",
+    "name": "NUVELCO Headquarters (Office Contact)",
+    "numbers": [
+      "09173125775"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/2025-03-10-INVITATION-TO-THE-NUVELCO-QUIZ-BEE-CHALLENGE-TAGISAN-NG-TALINO-GRAND-FINALS.pdf#page=1",
+      "label": "NUVELCO main office notice published by DepEd",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Bayombong",
+    "service": "Rescue",
+    "name": "Nueva Vizcaya PDRRMO (Provincial Hotline)",
+    "numbers": [
+      "09171468624",
+      "09171227150"
+    ],
+    "source": {
+      "url": "https://nuevavizcaya.gov.ph/office-page-provincial-disaster-risk-reduction-and-management-office/",
+      "label": "Nueva Vizcaya PDRRMO hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Benito Soliven",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Benito Soliven",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Benito Soliven",
+    "service": "Medical Emergency",
+    "name": "Benito Soliven Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09366248456"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=14",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Benito Soliven",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Benito Soliven",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Buguey",
+    "service": "Crime",
+    "name": "Buguey Municipal Police Station",
+    "numbers": [
+      "09152299200"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Buguey",
+    "service": "Medical Emergency",
+    "name": "Buguey Super Health Center (Facility Contact)",
+    "numbers": [
+      "0783758171",
+      "09365042316"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=12",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Buguey",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II (Customer Service)",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/lifeline-rate.php",
+      "label": "CAGELCO II customer service information",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Buguey",
+    "service": "Rescue",
+    "name": "Buguey MDRRMO (Office Directory)",
+    "numbers": [
+      "09303172390"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Buguey",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Burgos (Isabela)",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Burgos (Isabela)",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Burgos (Isabela)",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Burgos (Isabela)",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cabagan",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Cabagan",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Cabagan",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Cabagan Branch, Cooperative Hotline)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cabagan",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cabarroguis",
+    "service": "Crime",
+    "name": "Cabarroguis Municipal Police Station",
+    "numbers": [
+      "09175039416"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Cabarroguis",
+    "service": "Crime",
+    "name": "Quirino Police Provincial Office (Provincial Hotline)",
+    "numbers": [
+      "09175077605"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Cabarroguis",
+    "service": "Medical Emergency",
+    "name": "Quirino Province Medical Center (Facility Contact)",
+    "numbers": [
+      "09274260320"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=11",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Cabarroguis",
+    "service": "Power & Utilities",
+    "name": "QUIRELCO - Cabarroguis Service Hotline",
+    "numbers": [
+      "09367884889"
+    ],
+    "source": {
+      "url": "https://quirelco.com/contact-us/",
+      "label": "QUIRELCO service hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cabatuan",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Cabatuan",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Cabatuan",
+    "service": "Medical Emergency",
+    "name": "Cabatuan Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09175855831"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=14",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Cabatuan",
+    "service": "Power & Utilities",
+    "name": "ISELCO I (Cabatuan Office)",
+    "numbers": [
+      "09171800500"
+    ],
+    "source": {
+      "url": "https://www.iselcouno.com/index.php/news-events/power-interruptions/ngcp-notice-of-scheduled-power-interruption-3",
+      "label": "ISELCO I branch and outage contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cabatuan",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Calayan",
+    "service": "Crime",
+    "name": "Calayan Municipal Police Station",
+    "numbers": [
+      "09477558167"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Calayan",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Calayan",
+    "service": "Rescue",
+    "name": "Calayan MDRRMO (Office Directory)",
+    "numbers": [
+      "09286016381"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Camalaniugan",
+    "service": "Crime",
+    "name": "Camalaniugan Municipal Police Station",
+    "numbers": [
+      "09175146905"
+    ],
+    "source": {
+      "url": "https://camalaniugan.gov.ph/",
+      "label": "Camalaniugan municipal emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Camalaniugan",
+    "service": "Fire",
+    "name": "Camalaniugan Fire Station",
+    "numbers": [
+      "09171199139"
+    ],
+    "source": {
+      "url": "https://camalaniugan.gov.ph/",
+      "label": "Camalaniugan municipal emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Camalaniugan",
+    "service": "Medical Emergency",
+    "name": "Matilde A. Olivas District Hospital (Facility Contact)",
+    "numbers": [
+      "09668619798"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=13",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Camalaniugan",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II (Customer Service)",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/lifeline-rate.php",
+      "label": "CAGELCO II customer service information",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Camalaniugan",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Camalaniugan",
+    "service": "Rescue",
+    "name": "Camalaniugan Rescue Hotline",
+    "numbers": [
+      "09675260473"
+    ],
+    "source": {
+      "url": "https://camalaniugan.gov.ph/",
+      "label": "Camalaniugan municipal emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cauayan",
+    "service": "Crime",
+    "name": "Cauayan City Police Station",
+    "numbers": [
+      "09055588333"
+    ],
+    "source": {
+      "url": "https://www.cityofcauayan.gov.ph/contact",
+      "label": "Cauayan city hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cauayan",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Cauayan",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Cauayan",
+    "service": "Power & Utilities",
+    "name": "ISELCO I - Cauayan Outage Hotline",
+    "numbers": [
+      "09171800569"
+    ],
+    "source": {
+      "url": "https://www.iselcouno.com/index.php/news-events/power-interruptions/ngcp-notice-of-scheduled-power-interruption-3",
+      "label": "ISELCO I branch and outage contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cauayan",
+    "service": "Rescue",
+    "name": "CDRRMC Cauayan City (Rescue 922)",
+    "numbers": [
+      "09171278785",
+      "09997275090",
+      "09236765094"
+    ],
+    "source": {
+      "url": "https://www.cityofcauayan.gov.ph/contact",
+      "label": "Cauayan city hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cauayan",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Claveria",
+    "service": "Crime",
+    "name": "Claveria Municipal Police Station",
+    "numbers": [
+      "09064386222"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Claveria",
+    "service": "Medical Emergency",
+    "name": "Claveria Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09192449426",
+      "09957902425"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=12",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Claveria",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II (Customer Service)",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/lifeline-rate.php",
+      "label": "CAGELCO II customer service information",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Claveria",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Claveria",
+    "service": "Rescue",
+    "name": "Claveria MDRRMO (Office Directory)",
+    "numbers": [
+      "09773604187",
+      "09615037237"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cordon",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Cordon",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Cordon",
+    "service": "Medical Emergency",
+    "name": "Cordon Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09950743074",
+      "09269169567"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=14",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Cordon",
+    "service": "Power & Utilities",
+    "name": "ISELCO I (Cordon Office)",
+    "numbers": [
+      "09171800521"
+    ],
+    "source": {
+      "url": "https://www.iselcouno.com/index.php/news-events/power-interruptions/ngcp-notice-of-scheduled-power-interruption-3",
+      "label": "ISELCO I branch and outage contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Cordon",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Delfin Albano",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Delfin Albano",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Delfin Albano",
+    "service": "Medical Emergency",
+    "name": "Delfin Albano Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09150491542"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=15",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Delfin Albano",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Delfin Albano",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Diadi",
+    "service": "Crime",
+    "name": "Diadi Municipal Police Station",
+    "numbers": [
+      "09171675707"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Diadi",
+    "service": "Fire",
+    "name": "Nueva Vizcaya BFP (Provincial Hotline)",
+    "numbers": [
+      "09812528589"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/DM-No.-121-s.-2025-OBSERVANCE-OF-THE-2025-FIRE-PREVENTION-MONTH.pdf#page=2",
+      "label": "DepEd Nueva Vizcaya March 2025 provincial fire contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Diadi",
+    "service": "Medical Emergency",
+    "name": "Diadi Emergency Hospital (Facility Contact)",
+    "numbers": [
+      "09175246654"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=11",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Diadi",
+    "service": "Power & Utilities",
+    "name": "NUVELCO Headquarters (Office Contact)",
+    "numbers": [
+      "09173125775"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/2025-03-10-INVITATION-TO-THE-NUVELCO-QUIZ-BEE-CHALLENGE-TAGISAN-NG-TALINO-GRAND-FINALS.pdf#page=1",
+      "label": "NUVELCO main office notice published by DepEd",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Diadi",
+    "service": "Rescue",
+    "name": "Nueva Vizcaya PDRRMO (Provincial Hotline)",
+    "numbers": [
+      "09171468624",
+      "09171227150"
+    ],
+    "source": {
+      "url": "https://nuevavizcaya.gov.ph/office-page-provincial-disaster-risk-reduction-and-management-office/",
+      "label": "Nueva Vizcaya PDRRMO hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Diffun",
+    "service": "Crime",
+    "name": "Diffun Municipal Police Station",
+    "numbers": [
+      "09063622496"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Diffun",
+    "service": "Crime",
+    "name": "Quirino Police Provincial Office (Provincial Hotline)",
+    "numbers": [
+      "09175077605"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Diffun",
+    "service": "Fire",
+    "name": "Diffun Fire Station",
+    "numbers": [
+      "09676018131"
+    ],
+    "source": {
+      "url": "https://diffunquirino.gov.ph/2023/11/01/lgu-diffun-pnp-bfp-ligtas-undas-2023/",
+      "label": "Diffun municipal emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Diffun",
+    "service": "Medical Emergency",
+    "name": "Diffun District Hospital (Facility Contact)",
+    "numbers": [
+      "0786928212",
+      "09175732484"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=11",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Diffun",
+    "service": "Power & Utilities",
+    "name": "QUIRELCO - Diffun Service Hotline",
+    "numbers": [
+      "09677752619"
+    ],
+    "source": {
+      "url": "https://quirelco.com/contact-us/",
+      "label": "QUIRELCO service hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Diffun",
+    "service": "Rescue",
+    "name": "Diffun MDRRMO - Rescue 702",
+    "numbers": [
+      "09774065702",
+      "09491588123"
+    ],
+    "source": {
+      "url": "https://diffunquirino.gov.ph/2023/11/01/lgu-diffun-pnp-bfp-ligtas-undas-2023/",
+      "label": "Diffun municipal emergency advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dinapigue",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Dinapigue",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Dinapigue",
+    "service": "Medical Emergency",
+    "name": "Dinapigue Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09998896520"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=14",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Dinapigue",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Divilacan",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Divilacan",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Divilacan",
+    "service": "Medical Emergency",
+    "name": "Divilacan Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09464986888"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=11",
+      "label": "PhilHealth September 2026 maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Divilacan",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Divilacan",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dupax del Norte",
+    "service": "Crime",
+    "name": "Dupax del Norte Municipal Police Station",
+    "numbers": [
+      "0788080238",
+      "09352529918"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Dupax del Norte",
+    "service": "Fire",
+    "name": "Nueva Vizcaya BFP (Provincial Hotline)",
+    "numbers": [
+      "09812528589"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/DM-No.-121-s.-2025-OBSERVANCE-OF-THE-2025-FIRE-PREVENTION-MONTH.pdf#page=2",
+      "label": "DepEd Nueva Vizcaya March 2025 provincial fire contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dupax del Norte",
+    "service": "Medical Emergency",
+    "name": "Dupax District Hospital (Facility Contact)",
+    "numbers": [
+      "09175751202"
+    ],
+    "source": {
+      "url": "https://nuevavizcaya.gov.ph/office-page-dupax-district-hospital/",
+      "label": "Nueva Vizcaya provincial hospital directory",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Dupax del Norte",
+    "service": "Power & Utilities",
+    "name": "NUVELCO Headquarters (Office Contact)",
+    "numbers": [
+      "09173125775"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/2025-03-10-INVITATION-TO-THE-NUVELCO-QUIZ-BEE-CHALLENGE-TAGISAN-NG-TALINO-GRAND-FINALS.pdf#page=1",
+      "label": "NUVELCO main office notice published by DepEd",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dupax del Norte",
+    "service": "Rescue",
+    "name": "Nueva Vizcaya PDRRMO (Provincial Hotline)",
+    "numbers": [
+      "09171468624",
+      "09171227150"
+    ],
+    "source": {
+      "url": "https://nuevavizcaya.gov.ph/office-page-provincial-disaster-risk-reduction-and-management-office/",
+      "label": "Nueva Vizcaya PDRRMO hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dupax del Sur",
+    "service": "Crime",
+    "name": "Dupax del Sur Municipal Police Station",
+    "numbers": [
+      "09171021323"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Dupax del Sur",
+    "service": "Fire",
+    "name": "Nueva Vizcaya BFP (Provincial Hotline)",
+    "numbers": [
+      "09812528589"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/DM-No.-121-s.-2025-OBSERVANCE-OF-THE-2025-FIRE-PREVENTION-MONTH.pdf#page=2",
+      "label": "DepEd Nueva Vizcaya March 2025 provincial fire contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dupax del Sur",
+    "service": "Medical Emergency",
+    "name": "Dupax del Sur Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09650432484"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=16",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Dupax del Sur",
+    "service": "Power & Utilities",
+    "name": "NUVELCO Headquarters (Office Contact)",
+    "numbers": [
+      "09173125775"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/2025-03-10-INVITATION-TO-THE-NUVELCO-QUIZ-BEE-CHALLENGE-TAGISAN-NG-TALINO-GRAND-FINALS.pdf#page=1",
+      "label": "NUVELCO main office notice published by DepEd",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Dupax del Sur",
+    "service": "Rescue",
+    "name": "Nueva Vizcaya PDRRMO (Provincial Hotline)",
+    "numbers": [
+      "09171468624",
+      "09171227150"
+    ],
+    "source": {
+      "url": "https://nuevavizcaya.gov.ph/office-page-provincial-disaster-risk-reduction-and-management-office/",
+      "label": "Nueva Vizcaya PDRRMO hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Echague",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Echague",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Echague",
+    "service": "Power & Utilities",
+    "name": "ISELCO I (Echague Office)",
+    "numbers": [
+      "09171800387"
+    ],
+    "source": {
+      "url": "https://www.iselcouno.com/index.php/news-events/power-interruptions/ngcp-notice-of-scheduled-power-interruption-3",
+      "label": "ISELCO I branch and outage contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Echague",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Enrile",
+    "service": "Crime",
+    "name": "Enrile Municipal Police Station",
+    "numbers": [
+      "09069723081"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Enrile",
+    "service": "Medical Emergency",
+    "name": "Enrile Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09971887838"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=12",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Enrile",
+    "service": "Power & Utilities",
+    "name": "CAGELCO I (Solana, Enrile, Peñablanca and Amulung West Outage Line)",
+    "numbers": [
+      "09175782448"
+    ],
+    "source": {
+      "url": "https://www.cagelco1.org.ph/interruption-notice/cagelco-1-notice-scheduled-power-interruption-17",
+      "label": "CAGELCO I area outage advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Enrile",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Enrile",
+    "service": "Rescue",
+    "name": "Enrile MDRRMO (Office Directory)",
+    "numbers": [
+      "09053817538"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gamu",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Gamu",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Gamu",
+    "service": "Medical Emergency",
+    "name": "Gamu Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09975363101"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=14",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Gamu",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gamu",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gattaran",
+    "service": "Crime",
+    "name": "Gattaran Municipal Police Station",
+    "numbers": [
+      "09165177702"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Gattaran",
+    "service": "Medical Emergency",
+    "name": "Dr. Tomas L. Nolasco Sr. Memorial Hospital – Reproductive Health Center (Facility Contact)",
+    "numbers": [
+      "09275149145",
+      "09053268370"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=8",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Gattaran",
+    "service": "Medical Emergency",
+    "name": "Gattaran Emergency Hospital (Facility Contact)",
+    "numbers": [
+      "09279094125",
+      "09453092811"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=8",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Gattaran",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II (Customer Service)",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/lifeline-rate.php",
+      "label": "CAGELCO II customer service information",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gattaran",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gattaran",
+    "service": "Rescue",
+    "name": "Gattaran MDRRMO (Office Directory)",
+    "numbers": [
+      "09266526027"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gonzaga",
+    "service": "Crime",
+    "name": "Gonzaga Municipal Police Station",
+    "numbers": [
+      "09178996216"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Gonzaga",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II (Customer Service)",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/lifeline-rate.php",
+      "label": "CAGELCO II customer service information",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gonzaga",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gonzaga",
+    "service": "Rescue",
+    "name": "Gonzaga MDRRMO (Office Directory)",
+    "numbers": [
+      "09357467300",
+      "09688593791"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Gonzaga",
+    "service": "Rescue",
+    "name": "Task Force Lingkod Cagayan - Gonzaga",
+    "numbers": [
+      "09978920110"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/directories/",
+      "label": "Cagayan PDRRMO Task Force rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Iguig",
+    "service": "Crime",
+    "name": "Iguig Municipal Police Station",
+    "numbers": [
+      "09068407329"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Iguig",
+    "service": "Medical Emergency",
+    "name": "Iguig Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09062349477"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=13",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Iguig",
+    "service": "Power & Utilities",
+    "name": "CAGELCO I (Alcala, Amulung East, Baggao and Iguig Outage Line)",
+    "numbers": [
+      "09175782447"
+    ],
+    "source": {
+      "url": "https://www.cagelco1.org.ph/interruption-notice/cagelco-1-notice-scheduled-power-interruption-17",
+      "label": "CAGELCO I area outage advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Iguig",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Iguig",
+    "service": "Rescue",
+    "name": "Iguig MDRRMO (Office Directory)",
+    "numbers": [
+      "09455061438"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Ilagan",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Ilagan",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Ilagan",
+    "service": "Power & Utilities",
+    "name": "City of Ilagan Water District (Office Contact)",
+    "numbers": [
+      "0786240097",
+      "0786242083"
+    ],
+    "source": {
+      "url": "https://www.cityofilaganwaterdistrict.gov.ph/",
+      "label": "City of Ilagan Water District office contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Ilagan",
+    "service": "Power & Utilities",
+    "name": "ISELCO II - Official Hotlines",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Ilagan",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Itbayat",
+    "service": "Crime",
+    "name": "Itbayat Municipal Police Station",
+    "numbers": [
+      "09985985310"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Itbayat",
+    "service": "Fire",
+    "name": "Itbayat Fire Station",
+    "numbers": [
+      "09292306828"
+    ],
+    "source": {
+      "url": "https://breathtakingbatanes.com/emergency-hotlines/",
+      "label": "Breathtaking Batanes emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Itbayat",
+    "service": "Medical Emergency",
+    "name": "Itbayat District Hospital (Facility Contact)",
+    "numbers": [
+      "09617626722",
+      "09776574788"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=7",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Itbayat",
+    "service": "Power & Utilities",
+    "name": "BATANELCO Main Office",
+    "numbers": [
+      "0783430011",
+      "09991864157",
+      "09199870854"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=1",
+      "label": "Department of Energy distribution utility directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Itbayat",
+    "service": "Rescue",
+    "name": "Coast Guard Itbayat (Maritime Rescue)",
+    "numbers": [
+      "09466440757"
+    ],
+    "source": {
+      "url": "https://breathtakingbatanes.com/emergency-hotlines/",
+      "label": "Breathtaking Batanes emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Ivana",
+    "service": "Crime",
+    "name": "Ivana Municipal Police Station",
+    "numbers": [
+      "09199854733"
+    ],
+    "source": {
+      "url": "https://breathtakingbatanes.com/emergency-hotlines/",
+      "label": "Breathtaking Batanes emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Ivana",
+    "service": "Crime",
+    "name": "Ivana Municipal Police Station",
+    "numbers": [
+      "09985985307"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Ivana",
+    "service": "Fire",
+    "name": "Ivana Fire Station",
+    "numbers": [
+      "09605779210"
+    ],
+    "source": {
+      "url": "https://breathtakingbatanes.com/emergency-hotlines/",
+      "label": "Breathtaking Batanes emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Ivana",
+    "service": "Medical Emergency",
+    "name": "Ivana Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09554225099"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/DOTS_093026.pdf#page=10",
+      "label": "PhilHealth September 2026 TB-DOTS facility directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Ivana",
+    "service": "Medical Emergency",
+    "name": "Ivana Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09474627239"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=11",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Ivana",
+    "service": "Power & Utilities",
+    "name": "BATANELCO Main Office",
+    "numbers": [
+      "0783430011",
+      "09991864157",
+      "09199870854"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=1",
+      "label": "Department of Energy distribution utility directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Jones",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Jones",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Jones",
+    "service": "Medical Emergency",
+    "name": "Jones Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09066426334"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=15",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Jones",
+    "service": "Power & Utilities",
+    "name": "ISELCO I (Jones Office)",
+    "numbers": [
+      "09171800462"
+    ],
+    "source": {
+      "url": "https://www.iselcouno.com/index.php/news-events/power-interruptions/ngcp-notice-of-scheduled-power-interruption-3",
+      "label": "ISELCO I branch and outage contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Jones",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Kasibu",
+    "service": "Crime",
+    "name": "Kasibu Municipal Police Station",
+    "numbers": [
+      "09453778787"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Kasibu",
+    "service": "Fire",
+    "name": "Nueva Vizcaya BFP (Provincial Hotline)",
+    "numbers": [
+      "09812528589"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/DM-No.-121-s.-2025-OBSERVANCE-OF-THE-2025-FIRE-PREVENTION-MONTH.pdf#page=2",
+      "label": "DepEd Nueva Vizcaya March 2025 provincial fire contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Kasibu",
+    "service": "Medical Emergency",
+    "name": "Kasibu Municipal Hospital (Facility Contact)",
+    "numbers": [
+      "09166325580"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=11",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Kasibu",
+    "service": "Power & Utilities",
+    "name": "NUVELCO Headquarters (Office Contact)",
+    "numbers": [
+      "09173125775"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/2025-03-10-INVITATION-TO-THE-NUVELCO-QUIZ-BEE-CHALLENGE-TAGISAN-NG-TALINO-GRAND-FINALS.pdf#page=1",
+      "label": "NUVELCO main office notice published by DepEd",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Kasibu",
+    "service": "Rescue",
+    "name": "Nueva Vizcaya PDRRMO (Provincial Hotline)",
+    "numbers": [
+      "09171468624",
+      "09171227150"
+    ],
+    "source": {
+      "url": "https://nuevavizcaya.gov.ph/office-page-provincial-disaster-risk-reduction-and-management-office/",
+      "label": "Nueva Vizcaya PDRRMO hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Kayapa",
+    "service": "Crime",
+    "name": "Kayapa Municipal Police Station",
+    "numbers": [
+      "09386131992"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Kayapa",
+    "service": "Fire",
+    "name": "Nueva Vizcaya BFP (Provincial Hotline)",
+    "numbers": [
+      "09812528589"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/DM-No.-121-s.-2025-OBSERVANCE-OF-THE-2025-FIRE-PREVENTION-MONTH.pdf#page=2",
+      "label": "DepEd Nueva Vizcaya March 2025 provincial fire contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Kayapa",
+    "service": "Power & Utilities",
+    "name": "NUVELCO Headquarters (Office Contact)",
+    "numbers": [
+      "09173125775"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/2025-03-10-INVITATION-TO-THE-NUVELCO-QUIZ-BEE-CHALLENGE-TAGISAN-NG-TALINO-GRAND-FINALS.pdf#page=1",
+      "label": "NUVELCO main office notice published by DepEd",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Kayapa",
+    "service": "Rescue",
+    "name": "Nueva Vizcaya PDRRMO (Provincial Hotline)",
+    "numbers": [
+      "09171468624",
+      "09171227150"
+    ],
+    "source": {
+      "url": "https://nuevavizcaya.gov.ph/office-page-provincial-disaster-risk-reduction-and-management-office/",
+      "label": "Nueva Vizcaya PDRRMO hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lal-Lo",
+    "service": "Crime",
+    "name": "Lal-Lo Municipal Police Station",
+    "numbers": [
+      "09052011953"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Lal-Lo",
+    "service": "Medical Emergency",
+    "name": "Lal-Lo Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09176205685"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=13",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Lal-Lo",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II (Customer Service)",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/lifeline-rate.php",
+      "label": "CAGELCO II customer service information",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lal-Lo",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lal-Lo",
+    "service": "Rescue",
+    "name": "Lal-Lo MDRRMO (Office Directory)",
+    "numbers": [
+      "09178020971"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lal-Lo",
+    "service": "Rescue",
+    "name": "Task Force Lingkod Cagayan - Lal-Lo",
+    "numbers": [
+      "09151589800"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/directories/",
+      "label": "Cagayan PDRRMO Task Force rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lasam",
+    "service": "Crime",
+    "name": "Lasam Municipal Police Station",
+    "numbers": [
+      "09057955955"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Lasam",
+    "service": "Medical Emergency",
+    "name": "Lasam District Hospital (Facility Contact)",
+    "numbers": [
+      "09177758988"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=8",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Lasam",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II (Customer Service)",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/lifeline-rate.php",
+      "label": "CAGELCO II customer service information",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Lasam",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Luna (Isabela)",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Luna (Isabela)",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Luna (Isabela)",
+    "service": "Medical Emergency",
+    "name": "Luna Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09178001635"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=15",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Luna (Isabela)",
+    "service": "Power & Utilities",
+    "name": "ISELCO I (Luna Office)",
+    "numbers": [
+      "09171800566"
+    ],
+    "source": {
+      "url": "https://www.iselcouno.com/index.php/news-events/power-interruptions/ngcp-notice-of-scheduled-power-interruption-3",
+      "label": "ISELCO I branch and outage contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Luna (Isabela)",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Maconacon",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Maconacon",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Maconacon",
+    "service": "Medical Emergency",
+    "name": "Maconacon Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09471810079",
+      "09515430392"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=15",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Maconacon",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Maconacon",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Maddela",
+    "service": "Crime",
+    "name": "Maddela Municipal Police Station",
+    "numbers": [
+      "09753068606"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Maddela",
+    "service": "Crime",
+    "name": "Quirino Police Provincial Office (Provincial Hotline)",
+    "numbers": [
+      "09175077605"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Maddela",
+    "service": "Medical Emergency",
+    "name": "Maddela District Hospital (Facility Contact)",
+    "numbers": [
+      "09178650834",
+      "09310973046"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=11",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Maddela",
+    "service": "Power & Utilities",
+    "name": "QUIRELCO - Maddela Service Hotline",
+    "numbers": [
+      "09356417523"
+    ],
+    "source": {
+      "url": "https://quirelco.com/contact-us/",
+      "label": "QUIRELCO service hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mahatao",
+    "service": "Crime",
+    "name": "Mahatao Municipal Police Station",
+    "numbers": [
+      "09993635871"
+    ],
+    "source": {
+      "url": "https://breathtakingbatanes.com/emergency-hotlines/",
+      "label": "Breathtaking Batanes emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mahatao",
+    "service": "Crime",
+    "name": "Mahatao Municipal Police Station",
+    "numbers": [
+      "09985985306"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Mahatao",
+    "service": "Fire",
+    "name": "Mahatao Fire Station",
+    "numbers": [
+      "09996621452"
+    ],
+    "source": {
+      "url": "https://breathtakingbatanes.com/emergency-hotlines/",
+      "label": "Breathtaking Batanes emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mahatao",
+    "service": "Medical Emergency",
+    "name": "Mahatao Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09569308160",
+      "09620726708"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/DOTS_093026.pdf#page=10",
+      "label": "PhilHealth September 2026 TB-DOTS facility directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Mahatao",
+    "service": "Power & Utilities",
+    "name": "BATANELCO Main Office",
+    "numbers": [
+      "0783430011",
+      "09991864157",
+      "09199870854"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=1",
+      "label": "Department of Energy distribution utility directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mallig",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Mallig",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Mallig",
+    "service": "Medical Emergency",
+    "name": "Mallig Integrated Rural Health Unit and Birthing Center (Facility Contact)",
+    "numbers": [
+      "09171242390"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=15",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Mallig",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Mallig",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Nagtipunan",
+    "service": "Crime",
+    "name": "Nagtipunan Municipal Police Station",
+    "numbers": [
+      "09175909270"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Nagtipunan",
+    "service": "Crime",
+    "name": "Quirino Police Provincial Office (Provincial Hotline)",
+    "numbers": [
+      "09175077605"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Nagtipunan",
+    "service": "Medical Emergency",
+    "name": "Nagtipunan Rural Health Unit and Birthing Center (Facility Contact)",
+    "numbers": [
+      "09178550948"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=17",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Nagtipunan",
+    "service": "Power & Utilities",
+    "name": "QUIRELCO - Nagtipunan Service Hotline",
+    "numbers": [
+      "09057573098"
+    ],
+    "source": {
+      "url": "https://quirelco.com/contact-us/",
+      "label": "QUIRELCO service hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Naguilian (Isabela)",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Naguilian (Isabela)",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Naguilian (Isabela)",
+    "service": "Medical Emergency",
+    "name": "Naguilian Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09171663103"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=15",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Naguilian (Isabela)",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Naguilian (Isabela)",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Palanan",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Palanan",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Palanan",
+    "service": "Medical Emergency",
+    "name": "Palanan Station Hospital (Facility Contact)",
+    "numbers": [
+      "09678393252"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/ABPP_093026.pdf#page=8",
+      "label": "PhilHealth September 2026 animal bite provider directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Palanan",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Palanan",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pamplona",
+    "service": "Crime",
+    "name": "Pamplona Municipal Police Station",
+    "numbers": [
+      "09057969547"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Pamplona",
+    "service": "Medical Emergency",
+    "name": "Pamplona Rural Health Unit and Birthing Center (Facility Contact)",
+    "numbers": [
+      "09155623332",
+      "09175198893"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=13",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Pamplona",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II (Customer Service)",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/lifeline-rate.php",
+      "label": "CAGELCO II customer service information",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pamplona",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Pamplona",
+    "service": "Rescue",
+    "name": "Pamplona MDRRMO (Office Directory)",
+    "numbers": [
+      "09673328798",
+      "09173002410"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Peñablanca",
+    "service": "Crime",
+    "name": "Peñablanca Municipal Police Station",
+    "numbers": [
+      "09261712844"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Peñablanca",
+    "service": "Medical Emergency",
+    "name": "Peñablanca Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09178870865"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=13",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Peñablanca",
+    "service": "Power & Utilities",
+    "name": "CAGELCO I (Solana, Enrile, Peñablanca and Amulung West Outage Line)",
+    "numbers": [
+      "09175782448"
+    ],
+    "source": {
+      "url": "https://www.cagelco1.org.ph/interruption-notice/cagelco-1-notice-scheduled-power-interruption-17",
+      "label": "CAGELCO I area outage advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Peñablanca",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Peñablanca",
+    "service": "Rescue",
+    "name": "Peñablanca MDRRMO (Office Directory)",
+    "numbers": [
+      "09152571043",
+      "09560768412"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Piat",
+    "service": "Crime",
+    "name": "Piat Municipal Police Station",
+    "numbers": [
+      "09262938628"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Piat",
+    "service": "Power & Utilities",
+    "name": "CAGELCO I (Piat, Tuao, Rizal and Santo Niño Outage Line)",
+    "numbers": [
+      "09175782454"
+    ],
+    "source": {
+      "url": "https://www.cagelco1.org.ph/interruption-notice/cagelco-1-notice-scheduled-power-interruption-17",
+      "label": "CAGELCO I area outage advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Piat",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Piat",
+    "service": "Rescue",
+    "name": "Piat MDRRMO (Office Directory)",
+    "numbers": [
+      "09058578998"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Quezon (Isabela)",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Quezon (Isabela)",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Quezon (Isabela)",
+    "service": "Medical Emergency",
+    "name": "Quezon Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09173260529"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/ABPP_093026.pdf#page=8",
+      "label": "PhilHealth September 2026 animal bite provider directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Quezon (Isabela)",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Quezon (Isabela)",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Quezon (Nueva Vizcaya)",
+    "service": "Crime",
+    "name": "Quezon Municipal Police Station",
+    "numbers": [
+      "09351346735"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Quezon (Nueva Vizcaya)",
+    "service": "Fire",
+    "name": "Nueva Vizcaya BFP (Provincial Hotline)",
+    "numbers": [
+      "09812528589"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/DM-No.-121-s.-2025-OBSERVANCE-OF-THE-2025-FIRE-PREVENTION-MONTH.pdf#page=2",
+      "label": "DepEd Nueva Vizcaya March 2025 provincial fire contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Quezon (Nueva Vizcaya)",
+    "service": "Medical Emergency",
+    "name": "Quezon Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09164397335",
+      "09654077540"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=16",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Quezon (Nueva Vizcaya)",
+    "service": "Power & Utilities",
+    "name": "NUVELCO Headquarters (Office Contact)",
+    "numbers": [
+      "09173125775"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/2025-03-10-INVITATION-TO-THE-NUVELCO-QUIZ-BEE-CHALLENGE-TAGISAN-NG-TALINO-GRAND-FINALS.pdf#page=1",
+      "label": "NUVELCO main office notice published by DepEd",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Quezon (Nueva Vizcaya)",
+    "service": "Rescue",
+    "name": "Nueva Vizcaya PDRRMO (Provincial Hotline)",
+    "numbers": [
+      "09171468624",
+      "09171227150"
+    ],
+    "source": {
+      "url": "https://nuevavizcaya.gov.ph/office-page-provincial-disaster-risk-reduction-and-management-office/",
+      "label": "Nueva Vizcaya PDRRMO hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Quirino (Isabela)",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Quirino (Isabela)",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Quirino (Isabela)",
+    "service": "Medical Emergency",
+    "name": "Quirino Rural Health Unit and Birthing Center (Facility Contact)",
+    "numbers": [
+      "09052221050"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/ABPP_093026.pdf#page=8",
+      "label": "PhilHealth September 2026 animal bite provider directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Quirino (Isabela)",
+    "service": "Medical Emergency",
+    "name": "Quirino Rural Health Unit and Birthing Center (Facility Contact)",
+    "numbers": [
+      "09176835125"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=15",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Quirino (Isabela)",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Quirino (Isabela)",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Ramon",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Ramon",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Ramon",
+    "service": "Medical Emergency",
+    "name": "Ramon Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09274433113"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=15",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Ramon",
+    "service": "Power & Utilities",
+    "name": "ISELCO I (Ramon Office)",
+    "numbers": [
+      "09171800341"
+    ],
+    "source": {
+      "url": "https://www.iselcouno.com/index.php/news-events/power-interruptions/ngcp-notice-of-scheduled-power-interruption-3",
+      "label": "ISELCO I branch and outage contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Ramon",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Reina Mercedes",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Reina Mercedes",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Reina Mercedes",
+    "service": "Medical Emergency",
+    "name": "Reina Mercedes Rural Health Unit and Birthing Center (Facility Contact)",
+    "numbers": [
+      "09171494339"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=15",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Reina Mercedes",
+    "service": "Power & Utilities",
+    "name": "ISELCO I (Reina Mercedes Office)",
+    "numbers": [
+      "09171800452"
+    ],
+    "source": {
+      "url": "https://www.iselcouno.com/index.php/news-events/power-interruptions/ngcp-notice-of-scheduled-power-interruption-3",
+      "label": "ISELCO I branch and outage contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Reina Mercedes",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rizal (Cagayan)",
+    "service": "Crime",
+    "name": "Rizal Municipal Police Station",
+    "numbers": [
+      "09985985217"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Rizal (Cagayan)",
+    "service": "Medical Emergency",
+    "name": "Rizal Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09351379169"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=13",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Rizal (Cagayan)",
+    "service": "Power & Utilities",
+    "name": "CAGELCO I (Piat, Tuao, Rizal and Santo Niño Outage Line)",
+    "numbers": [
+      "09175782454"
+    ],
+    "source": {
+      "url": "https://www.cagelco1.org.ph/interruption-notice/cagelco-1-notice-scheduled-power-interruption-17",
+      "label": "CAGELCO I area outage advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rizal (Cagayan)",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Rizal (Cagayan)",
+    "service": "Rescue",
+    "name": "Rizal MDRRMO (Office Directory)",
+    "numbers": [
+      "09970728403"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Roxas",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Roxas",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Roxas",
+    "service": "Medical Emergency",
+    "name": "Manuel A. Roxas District Hospital (Emergency Room)",
+    "numbers": [
+      "0786420031"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/directory/",
+      "label": "Isabela provincial hospital emergency room directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Roxas",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Roxas",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sabtang",
+    "service": "Crime",
+    "name": "Sabtang Municipal Police Station",
+    "numbers": [
+      "09393875073"
+    ],
+    "source": {
+      "url": "https://breathtakingbatanes.com/emergency-hotlines/",
+      "label": "Breathtaking Batanes emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sabtang",
+    "service": "Crime",
+    "name": "Sabtang Municipal Police Station",
+    "numbers": [
+      "09985985309"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Sabtang",
+    "service": "Fire",
+    "name": "Sabtang Fire Station",
+    "numbers": [
+      "09518928285"
+    ],
+    "source": {
+      "url": "https://breathtakingbatanes.com/emergency-hotlines/",
+      "label": "Breathtaking Batanes emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sabtang",
+    "service": "Medical Emergency",
+    "name": "Sabtang Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09686142634"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/DOTS_093026.pdf#page=10",
+      "label": "PhilHealth September 2026 TB-DOTS facility directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Sabtang",
+    "service": "Power & Utilities",
+    "name": "BATANELCO Main Office",
+    "numbers": [
+      "0783430011",
+      "09991864157",
+      "09199870854"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=1",
+      "label": "Department of Energy distribution utility directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sabtang",
+    "service": "Rescue",
+    "name": "Coast Guard Sabtang (Maritime Rescue)",
+    "numbers": [
+      "09488689086"
+    ],
+    "source": {
+      "url": "https://breathtakingbatanes.com/emergency-hotlines/",
+      "label": "Breathtaking Batanes emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Saguday",
+    "service": "Crime",
+    "name": "Quirino Police Provincial Office (Provincial Hotline)",
+    "numbers": [
+      "09175077605"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Saguday",
+    "service": "Crime",
+    "name": "Saguday Municipal Police Station",
+    "numbers": [
+      "09173278087"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Saguday",
+    "service": "Medical Emergency",
+    "name": "Saguday Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09171366351"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=17",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Saguday",
+    "service": "Power & Utilities",
+    "name": "QUIRELCO - Saguday Service Hotline",
+    "numbers": [
+      "09357203173"
+    ],
+    "source": {
+      "url": "https://quirelco.com/contact-us/",
+      "label": "QUIRELCO service hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Agustin",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "San Agustin",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "San Agustin",
+    "service": "Medical Emergency",
+    "name": "San Agustin Super Health Center (Facility Contact)",
+    "numbers": [
+      "09670751636"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=11",
+      "label": "PhilHealth September 2026 maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Agustin",
+    "service": "Medical Emergency",
+    "name": "San Agustin Super Health Center (Facility Contact)",
+    "numbers": [
+      "09085117973"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=15",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Agustin",
+    "service": "Power & Utilities",
+    "name": "ISELCO I (San Agustin Office)",
+    "numbers": [
+      "09171800465"
+    ],
+    "source": {
+      "url": "https://www.iselcouno.com/index.php/news-events/power-interruptions/ngcp-notice-of-scheduled-power-interruption-3",
+      "label": "ISELCO I branch and outage contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Agustin",
+    "service": "Power & Utilities",
+    "name": "QUIRELCO (San Agustin Outage Line)",
+    "numbers": [
+      "09772452027"
+    ],
+    "source": {
+      "url": "https://quirelco.com/contact-us/",
+      "label": "QUIRELCO service hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Agustin",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Guillermo",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "San Guillermo",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "San Guillermo",
+    "service": "Medical Emergency",
+    "name": "San Guillermo Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09602639419"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=15",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Guillermo",
+    "service": "Power & Utilities",
+    "name": "ISELCO I (San Guillermo Office)",
+    "numbers": [
+      "09171800568"
+    ],
+    "source": {
+      "url": "https://www.iselcouno.com/index.php/news-events/power-interruptions/ngcp-notice-of-scheduled-power-interruption-3",
+      "label": "ISELCO I branch and outage contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Guillermo",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Isidro",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "San Isidro",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "San Isidro",
+    "service": "Medical Emergency",
+    "name": "San Isidro Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09688883316"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=15",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Isidro",
+    "service": "Power & Utilities",
+    "name": "ISELCO I (San Isidro Office)",
+    "numbers": [
+      "09171800435"
+    ],
+    "source": {
+      "url": "https://www.iselcouno.com/index.php/news-events/power-interruptions/ngcp-notice-of-scheduled-power-interruption-3",
+      "label": "ISELCO I branch and outage contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Isidro",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Manuel",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "San Manuel",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "San Manuel",
+    "service": "Medical Emergency",
+    "name": "San Manuel Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09175421205"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=16",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "San Manuel",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Manuel",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Mariano",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "San Mariano",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "San Mariano",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Mariano",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Mateo",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "San Mateo",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "San Mateo",
+    "service": "Power & Utilities",
+    "name": "ISELCO I (San Mateo Office)",
+    "numbers": [
+      "09171800542"
+    ],
+    "source": {
+      "url": "https://www.iselcouno.com/index.php/news-events/power-interruptions/ngcp-notice-of-scheduled-power-interruption-3",
+      "label": "ISELCO I branch and outage contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Mateo",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Pablo (Isabela)",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "San Pablo (Isabela)",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "San Pablo (Isabela)",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "San Pablo (Isabela)",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sanchez Mira",
+    "service": "Crime",
+    "name": "Sanchez Mira Municipal Police Station",
+    "numbers": [
+      "09777418426"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Sanchez Mira",
+    "service": "Medical Emergency",
+    "name": "Northern Cagayan District Hospital (Facility Contact)",
+    "numbers": [
+      "09455995241",
+      "09064884728"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/ABPP_093026.pdf#page=7",
+      "label": "PhilHealth September 2026 animal bite provider directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Sanchez Mira",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II (Customer Service)",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/lifeline-rate.php",
+      "label": "CAGELCO II customer service information",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sanchez Mira",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sanchez Mira",
+    "service": "Rescue",
+    "name": "Sanchez Mira MDRRMO (Office Directory)",
+    "numbers": [
+      "09156632246"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Sanchez Mira",
+    "service": "Rescue",
+    "name": "Task Force Lingkod Cagayan - Sanchez Mira",
+    "numbers": [
+      "09355555037"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/directories/",
+      "label": "Cagayan PDRRMO Task Force rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Ana",
+    "service": "Crime",
+    "name": "Santa Ana Municipal Police Station",
+    "numbers": [
+      "09274352980"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santa Ana",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II (Customer Service)",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/lifeline-rate.php",
+      "label": "CAGELCO II customer service information",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Ana",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Ana",
+    "service": "Rescue",
+    "name": "Santa Ana MDRRMO (Office Directory)",
+    "numbers": [
+      "09265354376"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Fe",
+    "service": "Crime",
+    "name": "Santa Fe Municipal Police Station",
+    "numbers": [
+      "09164625062"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santa Fe",
+    "service": "Fire",
+    "name": "Nueva Vizcaya BFP (Provincial Hotline)",
+    "numbers": [
+      "09812528589"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/DM-No.-121-s.-2025-OBSERVANCE-OF-THE-2025-FIRE-PREVENTION-MONTH.pdf#page=2",
+      "label": "DepEd Nueva Vizcaya March 2025 provincial fire contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Fe",
+    "service": "Medical Emergency",
+    "name": "Santa Fe Main Health Center (Facility Contact)",
+    "numbers": [
+      "09171265468"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=17",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Santa Fe",
+    "service": "Power & Utilities",
+    "name": "NUVELCO Headquarters (Office Contact)",
+    "numbers": [
+      "09173125775"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/2025-03-10-INVITATION-TO-THE-NUVELCO-QUIZ-BEE-CHALLENGE-TAGISAN-NG-TALINO-GRAND-FINALS.pdf#page=1",
+      "label": "NUVELCO main office notice published by DepEd",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Fe",
+    "service": "Rescue",
+    "name": "Nueva Vizcaya PDRRMO (Provincial Hotline)",
+    "numbers": [
+      "09171468624",
+      "09171227150"
+    ],
+    "source": {
+      "url": "https://nuevavizcaya.gov.ph/office-page-provincial-disaster-risk-reduction-and-management-office/",
+      "label": "Nueva Vizcaya PDRRMO hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Maria (Isabela)",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Santa Maria (Isabela)",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Santa Maria (Isabela)",
+    "service": "Medical Emergency",
+    "name": "Santa Maria Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09691415131"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=15",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Santa Maria (Isabela)",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Maria (Isabela)",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Praxedes",
+    "service": "Crime",
+    "name": "Santa Praxedes Municipal Police Station",
+    "numbers": [
+      "09177713861"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santa Praxedes",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II (Customer Service)",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/lifeline-rate.php",
+      "label": "CAGELCO II customer service information",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Praxedes",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Praxedes",
+    "service": "Rescue",
+    "name": "Santa Praxedes MDRRMO (Office Directory)",
+    "numbers": [
+      "09559464330"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Teresita",
+    "service": "Crime",
+    "name": "Santa Teresita Municipal Police Station",
+    "numbers": [
+      "09262591257"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santa Teresita",
+    "service": "Medical Emergency",
+    "name": "Santa Teresita Municipal Health Center (Facility Contact)",
+    "numbers": [
+      "09366521709"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=13",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Santa Teresita",
+    "service": "Power & Utilities",
+    "name": "CAGELCO II (Customer Service)",
+    "numbers": [
+      "0788882940"
+    ],
+    "source": {
+      "url": "https://cagelco2.org.ph/lifeline-rate.php",
+      "label": "CAGELCO II customer service information",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Teresita",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santa Teresita",
+    "service": "Rescue",
+    "name": "Santa Teresita MDRRMO (Office Directory)",
+    "numbers": [
+      "09777369132"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santiago",
+    "service": "Medical Emergency",
+    "name": "De Vera Medical Center (Facility Contact)",
+    "numbers": [
+      "0783052787",
+      "09536897851"
+    ],
+    "source": {
+      "url": "https://dvmci.com/contact-us",
+      "label": "De Vera Medical Center contact page",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Santiago",
+    "service": "Medical Emergency",
+    "name": "Southern Isabela Medical Center (Facility Contact)",
+    "numbers": [
+      "0783052002",
+      "0783072637"
+    ],
+    "source": {
+      "url": "https://simc.doh.gov.ph/wp-content/uploads/2026/04/2026-SIMC-Certificate-of-Compliance.pdf",
+      "label": "Southern Isabela Medical Center facility certificate",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Santiago",
+    "service": "Power & Utilities",
+    "name": "ISELCO I - Santiago Outage Hotline",
+    "numbers": [
+      "09171800491"
+    ],
+    "source": {
+      "url": "https://www.iselcouno.com/index.php/news-events/power-interruptions/ngcp-notice-of-scheduled-power-interruption-3",
+      "label": "ISELCO I branch and outage contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Niño",
+    "service": "Crime",
+    "name": "Santo Niño Municipal Police Station",
+    "numbers": [
+      "09063466951"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Santo Niño",
+    "service": "Medical Emergency",
+    "name": "Santo Niño Municipal Health Office Birthing Center (Facility Contact)",
+    "numbers": [
+      "09531948128",
+      "09778244710"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCC_093026.pdf#page=9",
+      "label": "PhilHealth September 2026 maternity care clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Santo Niño",
+    "service": "Power & Utilities",
+    "name": "CAGELCO I (Piat, Tuao, Rizal and Santo Niño Outage Line)",
+    "numbers": [
+      "09175782454"
+    ],
+    "source": {
+      "url": "https://www.cagelco1.org.ph/interruption-notice/cagelco-1-notice-scheduled-power-interruption-17",
+      "label": "CAGELCO I area outage advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Niño",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Tomas (Isabela)",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Santo Tomas (Isabela)",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Santo Tomas (Isabela)",
+    "service": "Medical Emergency",
+    "name": "Santo Tomas Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09177140723"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=16",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Santo Tomas (Isabela)",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Outages and Customer Service)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Santo Tomas (Isabela)",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Solana",
+    "service": "Crime",
+    "name": "Solana Municipal Police Station",
+    "numbers": [
+      "09175932574"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Solana",
+    "service": "Medical Emergency",
+    "name": "Solana Municipal Health Office (Facility Contact)",
+    "numbers": [
+      "09173093871"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=13",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Solana",
+    "service": "Power & Utilities",
+    "name": "CAGELCO I (Solana, Enrile, Peñablanca and Amulung West Outage Line)",
+    "numbers": [
+      "09175782448"
+    ],
+    "source": {
+      "url": "https://www.cagelco1.org.ph/interruption-notice/cagelco-1-notice-scheduled-power-interruption-17",
+      "label": "CAGELCO I area outage advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Solana",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Solana",
+    "service": "Rescue",
+    "name": "Solana MDRRMO (Office Directory)",
+    "numbers": [
+      "09273572789",
+      "09274201350"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Solano",
+    "service": "Crime",
+    "name": "Solano Municipal Police Station",
+    "numbers": [
+      "0783267489",
+      "09274008033"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Solano",
+    "service": "Fire",
+    "name": "Nueva Vizcaya BFP (Provincial Hotline)",
+    "numbers": [
+      "09812528589"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/DM-No.-121-s.-2025-OBSERVANCE-OF-THE-2025-FIRE-PREVENTION-MONTH.pdf#page=2",
+      "label": "DepEd Nueva Vizcaya March 2025 provincial fire contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Solano",
+    "service": "Fire",
+    "name": "Solano Fire Station",
+    "numbers": [
+      "09360620305"
+    ],
+    "source": {
+      "url": "https://sangguniangbayan.solano.gov.ph/index.php?page=contactus",
+      "label": "Solano municipal emergency contact directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Solano",
+    "service": "Medical Emergency",
+    "name": "Medical Mission Group Hospital and Health Services Cooperative (Facility Contact)",
+    "numbers": [
+      "09288101193"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=11",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Solano",
+    "service": "Power & Utilities",
+    "name": "NUVELCO Headquarters (Office Contact)",
+    "numbers": [
+      "09173125775"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/2025-03-10-INVITATION-TO-THE-NUVELCO-QUIZ-BEE-CHALLENGE-TAGISAN-NG-TALINO-GRAND-FINALS.pdf#page=1",
+      "label": "NUVELCO main office notice published by DepEd",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Solano",
+    "service": "Rescue",
+    "name": "Nueva Vizcaya PDRRMO (Provincial Hotline)",
+    "numbers": [
+      "09171468624",
+      "09171227150"
+    ],
+    "source": {
+      "url": "https://nuevavizcaya.gov.ph/office-page-provincial-disaster-risk-reduction-and-management-office/",
+      "label": "Nueva Vizcaya PDRRMO hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tuao",
+    "service": "Crime",
+    "name": "Tuao Municipal Police Station",
+    "numbers": [
+      "09175656717"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Tuao",
+    "service": "Medical Emergency",
+    "name": "Tuao District Hospital (Facility Contact)",
+    "numbers": [
+      "09173125706"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=560",
+      "label": "Cagayan 2025 Citizen’s Charter hospital directory",
+      "checkedOn": "2026-12-12",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Tuao",
+    "service": "Power & Utilities",
+    "name": "CAGELCO I (Piat, Tuao, Rizal and Santo Niño Outage Line)",
+    "numbers": [
+      "09175782454"
+    ],
+    "source": {
+      "url": "https://www.cagelco1.org.ph/interruption-notice/cagelco-1-notice-scheduled-power-interruption-17",
+      "label": "CAGELCO I area outage advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tuao",
+    "service": "Rescue",
+    "name": "Cagayan PDRRMO (Provincial 24/7 Rescue)",
+    "numbers": [
+      "09754348083",
+      "09666422340"
+    ],
+    "source": {
+      "url": "https://cagayan.gov.ph/wp-content/uploads/2025/03/PGCagayan-Citizen_s-Charter-2025-1st-Edition.pdf#page=487",
+      "label": "Cagayan 2025 Citizen’s Charter emergency contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tuao",
+    "service": "Rescue",
+    "name": "Task Force Lingkod Cagayan - Tuao",
+    "numbers": [
+      "09533511380"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/directories/",
+      "label": "Cagayan PDRRMO Task Force rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tuao",
+    "service": "Rescue",
+    "name": "Tuao MDRRMO (Office Directory)",
+    "numbers": [
+      "09972937661"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/cagayan-mdrrmos/",
+      "label": "Cagayan PDRRMO municipal DRRM office directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tuguegarao",
+    "service": "Crime",
+    "name": "Tuguegarao City Police Station",
+    "numbers": [
+      "09058005118"
+    ],
+    "source": {
+      "url": "https://police.contactnumbersph.com/tuguegarao-city-police-station/",
+      "label": "Tuguegarao City Police Station contact listing",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tuguegarao",
+    "service": "Crime",
+    "name": "Tuguegarao City Police Station",
+    "numbers": [
+      "0788442004"
+    ],
+    "source": {
+      "url": "https://www.rescue-portal.ph/emergency-hotlines",
+      "label": "Cagayan Valley emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tuguegarao",
+    "service": "Medical Emergency",
+    "name": "Cagayan United Doctors Medical Center (Facility Contact)",
+    "numbers": [
+      "09178664031",
+      "09171555244"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/HOSP_093026.pdf#page=8",
+      "label": "PhilHealth September 2026 hospital directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Tuguegarao",
+    "service": "Power & Utilities",
+    "name": "CAGELCO I - Tuguegarao Outage Hotline",
+    "numbers": [
+      "09175782437"
+    ],
+    "source": {
+      "url": "https://www.cagelco1.org.ph/interruption-notice/cagelco-1-notice-scheduled-power-interruption-17",
+      "label": "CAGELCO I area outage advisory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tuguegarao",
+    "service": "Rescue",
+    "name": "Task Force Lingkod Cagayan - Capitol Quick Response Team",
+    "numbers": [
+      "09970732292"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/directories/",
+      "label": "Cagayan PDRRMO Task Force rescue directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tuguegarao",
+    "service": "Rescue",
+    "name": "Tuguegarao City Centralized Command Center",
+    "numbers": [
+      "09168872897",
+      "09171113500"
+    ],
+    "source": {
+      "url": "https://pdrrmo.cagayan.gov.ph/centralized-command-center-city-of-tuguegarao/",
+      "label": "Cagayan PDRRMO Tuguegarao command center",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tumauini",
+    "service": "Crime",
+    "name": "Isabela Police Provincial Office (Provincial Police)",
+    "numbers": [
+      "09175018212"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Tumauini",
+    "service": "Fire",
+    "name": "BFP Isabela Provincial Office (Provincial Fire)",
+    "numbers": [
+      "09165562881"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/emergency-hotlines/",
+      "label": "Isabela provincial emergency hotline directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-07-01"
+    }
+  },
+  {
+    "city": "Tumauini",
+    "service": "Medical Emergency",
+    "name": "Tumauini Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09154325442"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=15",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Tumauini",
+    "service": "Power & Utilities",
+    "name": "ISELCO II (Tumauini Branch, Cooperative Hotline)",
+    "numbers": [
+      "09569946944",
+      "09296634511"
+    ],
+    "source": {
+      "url": "https://sanmanuelisabela.gov.ph/",
+      "label": "San Manuel municipal directory of ISELCO II hotlines",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Tumauini",
+    "service": "Rescue",
+    "name": "Isabela DART Rescue 831 (Provincial Rescue)",
+    "numbers": [
+      "09178526698",
+      "09215852341"
+    ],
+    "source": {
+      "url": "https://provinceofisabela.gov.ph/department/provincial-disaster-risk-reduction-and-management-office-pdrrmo/",
+      "label": "Isabela PDRRMO contact page",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Uyugan",
+    "service": "Crime",
+    "name": "Uyugan Municipal Police Station",
+    "numbers": [
+      "09295957149"
+    ],
+    "source": {
+      "url": "https://breathtakingbatanes.com/emergency-hotlines/",
+      "label": "Breathtaking Batanes emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Uyugan",
+    "service": "Crime",
+    "name": "Uyugan Municipal Police Station",
+    "numbers": [
+      "09985985308"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Uyugan",
+    "service": "Fire",
+    "name": "Uyugan Fire Station",
+    "numbers": [
+      "09682535790"
+    ],
+    "source": {
+      "url": "https://breathtakingbatanes.com/emergency-hotlines/",
+      "label": "Breathtaking Batanes emergency directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Uyugan",
+    "service": "Medical Emergency",
+    "name": "Uyugan Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09625315010",
+      "09524813159"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=12",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Uyugan",
+    "service": "Power & Utilities",
+    "name": "BATANELCO Main Office",
+    "numbers": [
+      "0783430011",
+      "09991864157",
+      "09199870854"
+    ],
+    "source": {
+      "url": "https://prod-cms.doe.gov.ph/documents/d/epimb/program-partners-distribution-utilities-pdf#page=1",
+      "label": "Department of Energy distribution utility directory",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Villaverde",
+    "service": "Crime",
+    "name": "Villaverde Municipal Police Station",
+    "numbers": [
+      "09062683761"
+    ],
+    "source": {
+      "url": "https://www.scribd.com/document/895469058/Callsigns-and-Contact-Numbers-of-Police-Units-as-of-June-5-2025-With-PRO-NIR",
+      "label": "June 2025 police contact directory (mirror)",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2025-06-05"
+    }
+  },
+  {
+    "city": "Villaverde",
+    "service": "Fire",
+    "name": "Nueva Vizcaya BFP (Provincial Hotline)",
+    "numbers": [
+      "09812528589"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/DM-No.-121-s.-2025-OBSERVANCE-OF-THE-2025-FIRE-PREVENTION-MONTH.pdf#page=2",
+      "label": "DepEd Nueva Vizcaya March 2025 provincial fire contacts",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Villaverde",
+    "service": "Medical Emergency",
+    "name": "Villaverde Rural Health Unit (Facility Contact)",
+    "numbers": [
+      "09352760855"
+    ],
+    "source": {
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf#page=17",
+      "label": "PhilHealth September 2026 YAKAP clinic directory",
+      "checkedOn": "2026-12-12",
+      "publishedOn": "2026-09-30",
+      "facilityDirectory": true
+    }
+  },
+  {
+    "city": "Villaverde",
+    "service": "Power & Utilities",
+    "name": "NUVELCO Headquarters (Office Contact)",
+    "numbers": [
+      "09173125775"
+    ],
+    "source": {
+      "url": "https://sdonuevavizcaya.com/wp-content/uploads/2025/03/2025-03-10-INVITATION-TO-THE-NUVELCO-QUIZ-BEE-CHALLENGE-TAGISAN-NG-TALINO-GRAND-FINALS.pdf#page=1",
+      "label": "NUVELCO main office notice published by DepEd",
+      "checkedOn": "2026-12-12"
+    }
+  },
+  {
+    "city": "Villaverde",
+    "service": "Rescue",
+    "name": "Nueva Vizcaya PDRRMO (Provincial Hotline)",
+    "numbers": [
+      "09171468624",
+      "09171227150"
+    ],
+    "source": {
+      "url": "https://nuevavizcaya.gov.ph/office-page-provincial-disaster-risk-reduction-and-management-office/",
+      "label": "Nueva Vizcaya PDRRMO hotline directory",
+      "checkedOn": "2026-12-12"
+    }
+  }
+]
