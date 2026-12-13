@@ -3,7 +3,7 @@ import Link from "next/link";
 import rescueNetLogo from "./rescuenet-logo.png";
 import { EmergencyStrip, PageHeading, SourcesLink, Steps } from "./content";
 import { Icon } from "./icons";
-import { displayReleaseDate, release } from "./release";
+import { androidRelease, displayReleaseDate } from "./release";
 import { sitePath, translator, type Language } from "./language";
 import { Directory } from "./hotline-sources/directory";
 import snapshot from "./hotline-sources/snapshot.json";
@@ -18,10 +18,9 @@ export function Home({ language }: { language: Language }) {
           <h1 id="hero-title">{t("Find the right", "Hanapin ang tamang")}<br className="hero-break" /> <span>{t("emergency contact.", "emergency contact.")}</span></h1>
           <p className="hero-description">{t("RescueNet is an independent Android app for finding emergency hotlines and safety guides in supported areas of Luzon.", "Ang RescueNet ay isang independent na Android app para sa mga emergency hotline at gabay sa kaligtasan sa mga sakop na lugar sa Luzon.")}</p>
           <div className="hero-actions">
-            <Link href={sitePath(language, "/download")} className="button button-primary"><Icon name="download" size={19} /> {release ? t("Get RescueNet", "Kunin ang RescueNet") : t("View Android release", "Tingnan ang Android release")}</Link>
+            <Link href={sitePath(language, "/download")} className="button button-primary"><Icon name="download" size={19} /> {t("Get RescueNet", "Kunin ang RescueNet")}</Link>
             <Link href={sitePath(language, "/hotline-sources")} className="button button-secondary">{t("Hotline Sources", "Mga Hotline")} <Icon name="arrow" size={17} /></Link>
           </div>
-          {!release && <p className="release-note"><Icon name="clock" size={16} /> {t("Android download pending release approval.", "Hinihintay pa ang approval para sa Android download.")}</p>}
         </div>
         <div className="hero-art" aria-hidden="true">
           <span className="orbit orbit-outer" /><span className="orbit orbit-inner" />
@@ -96,15 +95,21 @@ export function Updates({ language }: { language: Language }) {
   const t = translator(language);
   return (
     <div className="container interior">
-      <PageHeading title={t("Release updates", "Mga update sa release")} description={t("Follow the official Android release and read the release notes as they become available.", "Tingnan dito ang mga update sa opisyal na Android release at ang release notes kapag available na.")} />
-      <section className="card download-card update-card">
-        <span className="icon-box"><Icon name="clock" /></span>
-        {release?.notes?.length ? <>
-          <h2>RescueNet {release.version}</h2>
-          <time dateTime={release.date}>{displayReleaseDate(release.date, language)}</time>
-          <ul className="install-list">{release.notes.map((note) => <li key={note}>{note}</li>)}</ul>
-        </> : <><h2>{t("No release notes yet", "Wala pang release notes")}</h2><p>{t("Approved release notes will appear here when they’re available.", "Dito lalabas ang release notes kapag aprubado na.")}</p></>}
-        <Link href={sitePath(language, "/download")} className="text-link">{t("Check Android availability", "Tingnan kung available na sa Android")} <Icon name="arrow" size={17} /></Link>
+      <PageHeading title={t("Release updates", "Mga update sa release")} description={t("See what changed in RescueNet for Android.", "Tingnan kung ano ang bago sa RescueNet para sa Android.")} />
+      <section className="card release-card update-card">
+        <div className="release-card-heading">
+          <span className="icon-box"><Icon name="clock" /></span>
+          <div>
+            <h2>RescueNet {androidRelease.version}</h2>
+            <time dateTime={androidRelease.date}>{displayReleaseDate(androidRelease.date, language)}</time>
+          </div>
+        </div>
+        <div className="release-changes">
+          <p>{t("First Android release on the RescueNet website.", "Unang Android release sa RescueNet website.")}</p>
+          <h3>{t("What’s new", "Ano ang bago")}</h3>
+          <ul>{androidRelease.notes[language].map((note) => <li key={note}>{note}</li>)}</ul>
+        </div>
+        <Link href={sitePath(language, "/download")} className="text-link">{t("Go to Download", "Pumunta sa Download")} <Icon name="arrow" size={17} /></Link>
       </section>
     </div>
   );
@@ -112,39 +117,45 @@ export function Updates({ language }: { language: Language }) {
 
 export function Download({ language }: { language: Language }) {
   const t = translator(language);
+  const sizeInMegabytes = (androidRelease.bytes / 1_000_000).toFixed(2);
   return (
     <div className="container interior">
-      <PageHeading title={t("Download RescueNet", "I-download ang RescueNet")} description={t("Get the Android app for emergency contact information and safety guides in supported areas of Luzon.", "Kunin ang Android app para sa mga emergency contact at gabay sa kaligtasan sa mga sakop na lugar sa Luzon.")} />
+      <PageHeading title={t("Download RescueNet", "I-download ang RescueNet")} description={t("Emergency hotlines and safety guides for supported areas in Luzon.", "Mga emergency hotline at gabay sa kaligtasan para sa mga sakop na lugar sa Luzon.")} />
       <div className="download-grid">
-        <section className="card download-card">
-          <span className="icon-box"><Icon name="download" /></span>
-          <h2>{t("RescueNet for Android", "RescueNet para sa Android")}</h2>
-          {release ? <>
-            <dl className="release-details">
-              <dt>{t("Version", "Version")}</dt><dd>{release.version}</dd>
-              <dt>{t("Release date", "Petsa ng release")}</dt><dd><time dateTime={release.date}>{displayReleaseDate(release.date, language)}</time></dd>
-              <dt>{t("File size", "Laki ng file")}</dt><dd>{release.fileSize}</dd>
-              <dt>{t("Supported devices", "Mga suportadong device")}</dt><dd>{release.devices}</dd>
-              {release.sha256 && <><dt>SHA-256</dt><dd><code>{release.sha256}</code></dd></>}
-            </dl>
-            <a className="button button-primary" href={release.url} download><Icon name="download" /> {t("Download APK", "I-download ang APK")}</a>
-          </> : <>
-            <p>{t("The Android download will be available after release approval.", "Mada-download ang Android app kapag aprubado na ang release.")}</p>
-            
-          </>}
-          <Link href={sitePath(language, "/updates")} className="text-link">{t("View release updates", "Tingnan ang mga update sa release")} <Icon name="arrow" size={17} /></Link>
+        <section className="card release-card">
+          <div className="release-card-heading">
+            <span className="icon-box"><Icon name="download" /></span>
+            <h2>{t("RescueNet for Android", "RescueNet para sa Android")}</h2>
+          </div>
+          <dl className="release-details">
+            <div><dt>Version</dt><dd>{androidRelease.version}</dd></div>
+            <div><dt>{t("File size", "Laki ng file")}</dt><dd>{sizeInMegabytes} MB</dd></div>
+            <div><dt>{t("Requires", "Kailangan")}</dt><dd>{t(`Android ${androidRelease.minimumAndroid} or later`, `Android ${androidRelease.minimumAndroid} pataas`)}</dd></div>
+          </dl>
+          <div className="release-actions">
+            <a className="button button-primary" href={androidRelease.url}><Icon name="download" size={18} /> {t("Download APK", "I-download ang APK")}</a>
+            <Link href={sitePath(language, "/updates")} className="text-link">{t("What’s new", "Ano ang bago")} <Icon name="arrow" size={17} /></Link>
+          </div>
         </section>
-        <section className="card detail-card">
-          <span className="icon-box"><Icon name="shield" /></span>
-          <h2>{t("Installing the app", "Paano i-install ang app")}</h2>
+        <section className="card release-card">
+          <div className="release-card-heading">
+            <span className="icon-box"><Icon name="list" /></span>
+            <h2>{t("How to install", "Paano i-install")}</h2>
+          </div>
           <ol className="install-list">
-            <li>{t("Once the release is available, check the device requirements and download the APK from this page.", "Kapag available na ang release, tingnan ang mga kailangan sa device at i-download ang APK sa page na ito.")}</li>
-            <li>{t("Open the downloaded file and follow Android’s installation prompts.", "Buksan ang na-download na file at sundin ang mga tagubilin sa screen.")}</li>
-            <li>{t("Launch RescueNet, choose a language, review the first-run information, and select your area.", "Buksan ang RescueNet, pumili ng wika, basahin ang impormasyon sa unang pagbukas, at piliin ang lugar mo.")}</li>
+            <li>{t("On your Android phone, download the APK and open it from Downloads.", "Sa Android phone mo, i-download ang APK at buksan ito mula sa Downloads.")}</li>
+            <li>{t("If Android asks, tap Settings and turn on Allow from this source for the browser or Files app you used. Follow the prompts to install.", "Kung magtanong ang Android, i-tap ang Settings at i-on ang Allow from this source para sa browser o Files app na ginamit mo. Sundin ang mga hakbang sa screen para mag-install.")}</li>
+            <li>{t("Open RescueNet, choose your language, and select your area.", "Buksan ang RescueNet, piliin ang wika mo, at piliin ang lugar mo.")}</li>
           </ol>
         </section>
+        <aside className="card release-card release-trust">
+          <span className="icon-box"><Icon name="shield" /></span>
+          <div>
+            <h2>{t("Official RescueNet APK", "Opisyal na RescueNet APK")}</h2>
+            <p>{t("This release is signed by the RescueNet developer. Keep Google Play Protect on and follow any security warnings from Android.", "May digital signature ang APK mula sa developer ng RescueNet. Panatilihing naka-on ang Google Play Protect at sundin ang anumang security warning ng Android.")}</p>
+          </div>
+        </aside>
       </div>
-      <div className="notice"><Icon name="book" /><div><h2>{t("Looking for hotline references?", "Naghahanap ng mga hotline?")}</h2><p>{t("See the published sources for emergency contacts and their service coverage.", "Tingnan ang mga source ng emergency contact at ang mga lugar na sakop ng serbisyo nila.")}</p><SourcesLink language={language} /></div></div>
     </div>
   );
 }

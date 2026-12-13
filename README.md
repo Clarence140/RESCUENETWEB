@@ -42,4 +42,4 @@ The manifest contains a full Git `commit` hash and an `entries` array. Each entr
 
 ## Android release
 
-The download stays unavailable until the project owner supplies and approves a production APK, its public URL, and confirmed version, date, file size, and device requirements. Use the approved values in `src/app/release.ts` and include the SHA-256 and release notes when supplied. Verify the served file matches the approved artifact before making the link available. APK packaging and signing are handled in the mobile project as a separate release task.
+The Download and Updates pages share the release details in `src/app/release.ts`. For each new release, attach the approved signed APK to its own GitHub Release on the public distribution repo. Download the asset as a signed-out visitor and compare its SHA-256 with the signed build, then update the version-specific URL, app requirements, file size, and bilingual notes in the website release config together. APK packaging and signing are handled in the mobile project.
