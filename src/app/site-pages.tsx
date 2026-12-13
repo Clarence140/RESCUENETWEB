@@ -94,23 +94,20 @@ export function HotlineSources({ language }: { language: Language }) {
 export function Updates({ language }: { language: Language }) {
   const t = translator(language);
   return (
-    <div className="container interior">
-      <PageHeading title={t("Release updates", "Mga update sa release")} description={t("See what changed in RescueNet for Android.", "Tingnan kung ano ang bago sa RescueNet para sa Android.")} />
-      <section className="card release-card update-card">
-        <div className="release-card-heading">
-          <span className="icon-box"><Icon name="clock" /></span>
-          <div>
-            <h2>RescueNet {androidRelease.version}</h2>
-            <time dateTime={androidRelease.date}>{displayReleaseDate(androidRelease.date, language)}</time>
-          </div>
-        </div>
-        <div className="release-changes">
-          <p>{t("First Android release on the RescueNet website.", "Unang Android release sa RescueNet website.")}</p>
-          <h3>{t("What’s new", "Ano ang bago")}</h3>
-          <ul>{androidRelease.notes[language].map((note) => <li key={note}>{note}</li>)}</ul>
-        </div>
-        <Link href={sitePath(language, "/download")} className="text-link">{t("Go to Download", "Pumunta sa Download")} <Icon name="arrow" size={17} /></Link>
-      </section>
+    <div className="container interior release-page">
+      <header className="page-heading"><h1>{t("Release notes", "Mga update")}</h1></header>
+      <article className="release-entry" aria-labelledby="release-version">
+        <header className="release-entry-heading">
+          <h2 id="release-version">Version {androidRelease.version}</h2>
+          <time dateTime={androidRelease.date}>{displayReleaseDate(androidRelease.date, language)}</time>
+        </header>
+        <p>{t(
+          "RescueNet for Android provides emergency contacts and safety guides for all eight regions of Luzon. Available contacts vary by location and service.",
+          "May mga emergency contact at gabay sa kaligtasan ang RescueNet para sa walong rehiyon ng Luzon. Depende sa lugar at serbisyo ang mga numerong available.",
+        )}</p>
+        {androidRelease.notes[language].map((note) => <p key={note}>{note}</p>)}
+        <Link href={sitePath(language, "/download")} className="text-link">{t("Download RescueNet for Android", "I-download ang RescueNet para sa Android")}</Link>
+      </article>
     </div>
   );
 }
@@ -119,43 +116,29 @@ export function Download({ language }: { language: Language }) {
   const t = translator(language);
   const sizeInMegabytes = (androidRelease.bytes / 1_000_000).toFixed(2);
   return (
-    <div className="container interior">
-      <PageHeading title={t("Download RescueNet", "I-download ang RescueNet")} description={t("Emergency hotlines and safety guides for supported areas in Luzon.", "Mga emergency hotline at gabay sa kaligtasan para sa mga sakop na lugar sa Luzon.")} />
-      <div className="download-grid">
-        <section className="card release-card">
-          <div className="release-card-heading">
-            <span className="icon-box"><Icon name="download" /></span>
-            <h2>{t("RescueNet for Android", "RescueNet para sa Android")}</h2>
-          </div>
-          <dl className="release-details">
+    <div className="container interior release-page">
+      <header className="page-heading"><h1>{t("Download RescueNet", "I-download ang RescueNet")}</h1></header>
+      <section className="card release-card" aria-labelledby="apk-title">
+        <h2 id="apk-title">Android APK</h2>
+        <dl className="release-details">
             <div><dt>Version</dt><dd>{androidRelease.version}</dd></div>
             <div><dt>{t("File size", "Laki ng file")}</dt><dd>{sizeInMegabytes} MB</dd></div>
             <div><dt>{t("Requires", "Kailangan")}</dt><dd>{t(`Android ${androidRelease.minimumAndroid} or later`, `Android ${androidRelease.minimumAndroid} pataas`)}</dd></div>
-          </dl>
-          <div className="release-actions">
-            <a className="button button-primary" href={androidRelease.url}><Icon name="download" size={18} /> {t("Download APK", "I-download ang APK")}</a>
-            <Link href={sitePath(language, "/updates")} className="text-link">{t("What’s new", "Ano ang bago")} <Icon name="arrow" size={17} /></Link>
-          </div>
-        </section>
-        <section className="card release-card">
-          <div className="release-card-heading">
-            <span className="icon-box"><Icon name="list" /></span>
-            <h2>{t("How to install", "Paano i-install")}</h2>
-          </div>
-          <ol className="install-list">
-            <li>{t("On your Android phone, download the APK and open it from Downloads.", "Sa Android phone mo, i-download ang APK at buksan ito mula sa Downloads.")}</li>
-            <li>{t("If Android asks, tap Settings and turn on Allow from this source for the browser or Files app you used. Follow the prompts to install.", "Kung magtanong ang Android, i-tap ang Settings at i-on ang Allow from this source para sa browser o Files app na ginamit mo. Sundin ang mga hakbang sa screen para mag-install.")}</li>
-            <li>{t("Open RescueNet, choose your language, and select your area.", "Buksan ang RescueNet, piliin ang wika mo, at piliin ang lugar mo.")}</li>
-          </ol>
-        </section>
-        <aside className="card release-card release-trust">
-          <span className="icon-box"><Icon name="shield" /></span>
-          <div>
-            <h2>{t("Official RescueNet APK", "Opisyal na RescueNet APK")}</h2>
-            <p>{t("This release is signed by the RescueNet developer. Keep Google Play Protect on and follow any security warnings from Android.", "May digital signature ang APK mula sa developer ng RescueNet. Panatilihing naka-on ang Google Play Protect at sundin ang anumang security warning ng Android.")}</p>
-          </div>
-        </aside>
-      </div>
+        </dl>
+        <div className="release-actions">
+          <a className="button button-primary" href={androidRelease.url}>{t("Download APK", "I-download ang APK")}</a>
+          <Link href={sitePath(language, "/updates")} className="text-link">{t("Release notes", "Mga update")}</Link>
+        </div>
+      </section>
+      <section className="release-install" aria-labelledby="installation-title">
+        <h2 id="installation-title">{t("How to install", "Paano i-install")}</h2>
+        <ol className="install-list">
+          <li>{t("Download the APK on your Android phone, then open it from Downloads.", "I-download ang APK sa Android phone mo, tapos buksan ito sa Downloads.")}</li>
+          <li>{t("If Android asks for permission, tap Settings and enable Allow from this source for the app you used to open the APK.", "Kung humingi ng permission ang Android, i-tap ang Settings at i-on ang Allow from this source para sa app na ginamit mong buksan ang APK.")}</li>
+          <li>{t("Tap Install. Open RescueNet and choose your language and area.", "I-tap ang Install. Buksan ang RescueNet at piliin ang wika at lugar mo.")}</li>
+        </ol>
+        <p>{t("This APK is signed by the RescueNet developer. Keep Google Play Protect on during installation.", "Signed ng developer ng RescueNet ang APK na ito. Panatilihing naka-on ang Google Play Protect habang nag-i-install.")}</p>
+      </section>
     </div>
   );
 }
