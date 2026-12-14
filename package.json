@@ -15,6 +15,11 @@
     "react-dom": "19.3.1",
     "server-only": "^0.0.1"
   },
+  "overrides": {
+    "jwks-rsa": {
+      "jose": "^5.10.0"
+    }
+  },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
