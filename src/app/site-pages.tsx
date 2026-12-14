@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Suspense } from "react";
 import rescueNetLogo from "./rescuenet-logo.png";
 import { EmergencyStrip, PageHeading, SourcesLink, Steps } from "./content";
 import { Icon } from "./icons";
@@ -7,6 +8,7 @@ import { androidRelease, displayReleaseDate } from "./release";
 import { sitePath, translator, type Language } from "./language";
 import { Directory } from "./hotline-sources/directory";
 import snapshot from "./hotline-sources/snapshot.json";
+import { FeedbackForm, FeedbackWithStatus, type FeedbackSearch } from "./feedback-form";
 
 export function Home({ language }: { language: Language }) {
   const t = translator(language);
@@ -112,7 +114,7 @@ export function Updates({ language }: { language: Language }) {
   );
 }
 
-export function Download({ language }: { language: Language }) {
+export function Download({ language, searchParams }: { language: Language; searchParams: FeedbackSearch }) {
   const t = translator(language);
   const sizeInMegabytes = (androidRelease.bytes / 1_000_000).toFixed(2);
   return (
@@ -126,7 +128,9 @@ export function Download({ language }: { language: Language }) {
             <div><dt>{t("Requires", "Kailangan")}</dt><dd>{t(`Android ${androidRelease.minimumAndroid} or later`, `Android ${androidRelease.minimumAndroid} pataas`)}</dd></div>
         </dl>
         <div className="release-actions">
-          <a className="button button-primary" href={androidRelease.url}>{t("Download APK", "I-download ang APK")}</a>
+          <form action="/api/download" method="post">
+            <button className="button button-primary">{t("Download APK", "I-download ang APK")}</button>
+          </form>
           <Link href={sitePath(language, "/updates")} className="text-link">{t("Release notes", "Mga update")}</Link>
         </div>
       </section>
@@ -139,6 +143,9 @@ export function Download({ language }: { language: Language }) {
         </ol>
         <p>{t("This APK is signed by the RescueNet developer. Keep Google Play Protect on during installation.", "Signed ng developer ng RescueNet ang APK na ito. Panatilihing naka-on ang Google Play Protect habang nag-i-install.")}</p>
       </section>
+      <Suspense fallback={<FeedbackForm language={language} />}>
+        <FeedbackWithStatus language={language} searchParams={searchParams} />
+      </Suspense>
     </div>
   );
 }

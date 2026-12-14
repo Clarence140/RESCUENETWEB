@@ -8,6 +8,16 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   reactCompiler: true,
+  async headers() {
+    return [{
+      source: "/cwcadmin",
+      headers: [
+        { key: "Cache-Control", value: "private, no-store" },
+        { key: "X-Frame-Options", value: "DENY" },
+        { key: "Referrer-Policy", value: "no-referrer" },
+      ],
+    }];
+  },
   turbopack: {
     rules: {
       "*.css": {

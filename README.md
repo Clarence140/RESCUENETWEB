@@ -43,3 +43,29 @@ The manifest contains a full Git `commit` hash and an `entries` array. Each entr
 ## Android release
 
 The Download and Updates pages share the release details in `src/app/release.ts`. For each new release, attach the approved signed APK to its own GitHub Release on the public distribution repo. Download the asset as a signed-out visitor and compare its SHA-256 with the signed build, then update the version-specific URL, app requirements, file size, and bilingual notes in the website release config together. APK packaging and signing are handled in the mobile project.
+
+## Firebase admin, feedback, and downloads
+
+Environment variables are settings loaded by the server when the app runs. Next.js reads `.env.local` at the project root on your computer. Vercel uses the values you save in its project settings. The variables below are server-only. Keep `.env.local` and downloaded service account files out of Git.
+
+### Configure Firebase and local testing
+
+1. In Firebase Console, enable **Authentication → Sign-in method → Email/Password**. In **Authentication → Users**, create your admin account and copy its **User UID**. Enter your password on the site's admin sign-in page.
+2. Create the **default Cloud Firestore database** in production mode if it does not exist. In the Firestore **Rules** tab, publish the rules from [firestore.rules](firestore.rules) for this website-only project. Browser clients are denied direct access. The backend uses the Firebase Admin SDK with service account permissions.
+3. In **Project settings → Service accounts** get the Admin SDK service account credentials. Store the JSON file outside this repo. Add the values below to `.env.local`, one variable per line. Use a single line of JSON for `FIREBASE_SERVICE_ACCOUNT_JSON`. In PowerShell, `Get-Content -Raw -LiteralPath 'C:\path\to\service-account.json' | ConvertFrom-Json | ConvertTo-Json -Compress` can format it. Run that command only in your own private terminal because its output contains the private key.
+
+| Variable | Value |
+| --- | --- |
+| `FIREBASE_PROJECT_ID` | Firebase Console project ID |
+| `FIREBASE_WEB_API_KEY` | Web app API key from the Firebase project |
+| `FIREBASE_ADMIN_UID` | Your admin user's UID from Firebase Authentication |
+| `FIREBASE_SERVICE_ACCOUNT_JSON` | Single-line Admin SDK credentials JSON |
+| `FEEDBACK_RATE_SECRET` | The random server secret already generated locally, or generate one with `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"` |
+
+4. Start or restart the local server with `npm run dev`. Open `/cwcadmin` and sign in. Submit a sample message and download the APK from `/download`. Reload the dashboard to see the feedback and the request count. Try the dashboard in a signed-out window and confirm that only the login form appears.
+
+### Set the variables in Vercel and redeploy
+
+1. In Vercel, open **the RescueNet project → Settings → Environment Variables**. Add the five names above with their values. For **Production**, mark the service account JSON and rate-limit secret as **Sensitive**. Paste only the value in the Value field. Give Preview deployments separate credentials if they should use a separate test database.
+2. Save the settings. Deploy the commit containing this feature through your normal Git integration. If the correct commit is already deployed, go to **Deployments**, open the menu for that production deployment, and choose **Redeploy**. An existing deployment uses its previous environment values until redeployed.
+3. On the production URL, verify the signed-out admin page, sign in, submit feedback, and make one APK download request. Check that the APK arrives and both actions appear in the dashboard. The counter measures website requests by release version, including repeats. Feedback is limited to three accepted submissions per IP address per UTC hour and 200 per UTC day across the site.
