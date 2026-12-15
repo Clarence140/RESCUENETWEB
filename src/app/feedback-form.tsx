@@ -41,8 +41,8 @@ export function FeedbackPage({ language, searchParams }: { language: Language; s
       <header className="page-heading">
         <h1>{t("Share your feedback", "Magbigay ng feedback")}</h1>
         <p>{t(
-          "Tell us what could improve in the RescueNet app or website. If something went wrong, include where it happened.",
-          "Sabihin sa amin kung ano ang puwedeng ayusin sa RescueNet app o website. Kung may problema, sabihin kung saan ito nangyari.",
+          "Every suggestion or issue report helps us decide what to improve and keep RescueNet going. If you ran into a problem, tell us where it happened in the app or on the website.",
+          "Malaking tulong ang mga suhestiyon at report mo para malaman namin kung ano ang dapat ayusin at maipagpatuloy ang RescueNet. Kung may napansin kang problema, sabihin kung saan ito nangyari sa app o website.",
         )}</p>
       </header>
       <Suspense fallback={<FeedbackForm language={language} />}>

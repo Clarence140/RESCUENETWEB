@@ -85,7 +85,10 @@ export function Footer({ language }: { language: Language }) {
         <div className="footer-grid">
           <section className="footer-feedback" aria-labelledby="footer-feedback-title">
             <h2 id="footer-feedback-title">{t("Share your feedback", "Magbigay ng feedback")}</h2>
-            <p>{t("Share a suggestion or report an issue with RescueNet.", "May suhestiyon o napansing problema sa RescueNet?")}</p>
+            <p>{t(
+              "Your feedback helps us improve RescueNet and keep the project going.",
+              "Malaking tulong ang feedback mo para mas mapaganda at maipagpatuloy ang RescueNet.",
+            )}</p>
             <Link className="button button-primary" href={sitePath(language, "/feedback")}>{t("Give feedback", "Magpadala ng feedback")}</Link>
           </section>
           <nav className="footer-links" aria-labelledby="footer-quick-links">
