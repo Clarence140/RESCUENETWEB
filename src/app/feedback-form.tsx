@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import { FeedbackMessage } from "./feedback-message";
+import { FeedbackThankYou } from "./feedback-thank-you";
 import { translator, type Language } from "./language";
 
 export type FeedbackSearch = Promise<{ feedback?: string | string[] }>;
@@ -14,8 +15,9 @@ async function FeedbackStatus({ language, searchParams }: { language: Language; 
     unavailable: t("Feedback is temporarily unavailable. Try again later.", "Hindi muna makapagpadala ng feedback. Subukan ulit mamaya."),
   };
 
+  if (status === "sent") return <FeedbackThankYou message={messages.sent} />;
   return typeof status === "string" && Object.hasOwn(messages, status)
-    ? <p role={status === "sent" ? "status" : "alert"}>{messages[status]}</p>
+    ? <p role="alert">{messages[status]}</p>
     : null;
 }
 
