@@ -82,11 +82,19 @@ export function Footer({ language }: { language: Language }) {
   return (
     <footer className="site-footer">
       <div className="container footer-inner">
-        <div><Brand language={language} /><p>{t("Independent emergency reference for Luzon, Philippines.", "Independent na gabay sa emergency sa Luzon, Pilipinas.")}</p></div>
+        <div className="footer-about">
+          <Brand language={language} />
+          <p>{t("Independent emergency reference for Luzon, Philippines.", "Independent na gabay sa emergency sa Luzon, Pilipinas.")}</p>
+        </div>
         <nav aria-label={t("Footer navigation", "Menu sa ibaba")}>
           {pages.slice(1).map(([href, english, filipino]) => <Link key={href} href={sitePath(language, href)}>{t(english, filipino)}</Link>)}
           <Link href={sitePath(language, "/download")}>Download</Link>
         </nav>
+        <section className="footer-feedback" aria-labelledby="footer-feedback-title">
+          <h2 id="footer-feedback-title">Feedback</h2>
+          <p>{t("Share a suggestion or report an issue with RescueNet.", "May suhestiyon o napansing problema sa RescueNet?")}</p>
+          <Link className="text-link" href={sitePath(language, "/feedback")}>{t("Give feedback", "Magbigay ng feedback")}</Link>
+        </section>
       </div>
     </footer>
   );

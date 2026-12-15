@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Suspense } from "react";
 import rescueNetLogo from "./rescuenet-logo.png";
 import { EmergencyStrip, PageHeading, SourcesLink, Steps } from "./content";
 import { Icon } from "./icons";
@@ -8,7 +7,6 @@ import { androidRelease, displayReleaseDate } from "./release";
 import { sitePath, translator, type Language } from "./language";
 import { Directory } from "./hotline-sources/directory";
 import snapshot from "./hotline-sources/snapshot.json";
-import { FeedbackForm, FeedbackWithStatus, type FeedbackSearch } from "./feedback-form";
 
 export function Home({ language }: { language: Language }) {
   const t = translator(language);
@@ -114,7 +112,7 @@ export function Updates({ language }: { language: Language }) {
   );
 }
 
-export function Download({ language, searchParams }: { language: Language; searchParams: FeedbackSearch }) {
+export function Download({ language }: { language: Language }) {
   const t = translator(language);
   const sizeInMegabytes = (androidRelease.bytes / 1_000_000).toFixed(2);
   return (
@@ -143,9 +141,11 @@ export function Download({ language, searchParams }: { language: Language; searc
         </ol>
         <p>{t("This APK is signed by the RescueNet developer. Keep Google Play Protect on during installation.", "Signed ng developer ng RescueNet ang APK na ito. Panatilihing naka-on ang Google Play Protect habang nag-i-install.")}</p>
       </section>
-      <Suspense fallback={<FeedbackForm language={language} />}>
-        <FeedbackWithStatus language={language} searchParams={searchParams} />
-      </Suspense>
+      <div id="feedback" className="download-feedback">
+        <Link href={sitePath(language, "/feedback")} className="text-link">
+          {t("Give feedback about RescueNet", "Magbigay ng feedback tungkol sa RescueNet")}
+        </Link>
+      </div>
     </div>
   );
 }

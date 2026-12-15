@@ -1,6 +1,7 @@
 import { createHmac } from "node:crypto";
 import { isIP } from "node:net";
 import { FieldValue } from "firebase-admin/firestore";
+import { sitePath } from "../../language";
 import { getFirebase } from "../../../lib/firebase";
 import { isSameOrigin, readForm, redirectAfterPost } from "../../../lib/website-request";
 
@@ -8,7 +9,7 @@ export async function POST(request: Request) {
   if (!isSameOrigin(request)) return new Response(null, { status: 403 });
   const form = await readForm(request);
   const language = form?.get("language") === "fil" ? "fil" : "en";
-  const page = language === "fil" ? "/fil/download" : "/download";
+  const page = sitePath(language, "/feedback");
   const result = (status: string) => redirectAfterPost(`${page}?feedback=${status}#feedback`);
   const message = form?.get("message")?.trim();
   if (!message || message.length > 1000) return result("invalid");
