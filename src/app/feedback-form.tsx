@@ -1,4 +1,5 @@
 import { Suspense } from "react";
+import { feedbackTopics, regions } from "./feedback-options";
 import { translator, type Language } from "./language";
 
 export type FeedbackSearch = Promise<{ feedback?: string | string[] }>;
@@ -18,11 +19,37 @@ function FeedbackForm({ language, status }: { language: Language; status?: strin
       <form action="/api/feedback" method="post">
         <input type="hidden" name="language" value={language} />
         <div hidden><label>Website<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
+        <div className="feedback-fields">
+          <label>
+            {t("Your region (optional)", "Rehiyon mo (opsyonal)")}
+            <select name="region" defaultValue="">
+              <option value="">{t("Choose a region", "Pumili ng rehiyon")}</option>
+              {Object.entries(regions).filter(([key]) => key !== "unknown" && key !== "outside")
+                .sort(([, a], [, b]) => a.localeCompare(b)).map(([key, label]) => (
+                  <option key={key} value={key}>{label}</option>
+                ))}
+              <option value="outside">{t("Outside the Philippines", "Sa labas ng Pilipinas")}</option>
+            </select>
+          </label>
+          <label>
+            {t("Topic (optional)", "Paksa (opsyonal)")}
+            <select name="topic" defaultValue="">
+              <option value="">{t("Choose a topic", "Pumili ng paksa")}</option>
+              {Object.entries(feedbackTopics).filter(([key]) => key !== "unknown").map(([key, [en, fil]]) => (
+                <option key={key} value={key}>{t(en, fil)}</option>
+              ))}
+            </select>
+          </label>
+        </div>
         <label>
           {t("Your message", "Mensahe mo")}
           <textarea name="message" required maxLength={1000} rows={8} aria-describedby="feedback-guide" />
         </label>
         <p id="feedback-guide">{t("Up to 1,000 characters. Leave out phone numbers and personal details.", "Hanggang 1,000 character. Iwasang maglagay ng phone number o personal na detalye.")}</p>
+        <p>{t(
+          "Messages are kept for about a week. Weekly summaries keep counts by region and topic.",
+          "Tinatago ang mga mensahe nang mga isang linggo. Bilang ayon sa rehiyon at paksa ang naiiwan sa lingguhang summary.",
+        )}</p>
         <button className="button button-primary">{t("Send feedback", "Ipadala ang feedback")}</button>
       </form>
     </section>

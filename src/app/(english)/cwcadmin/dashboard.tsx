@@ -5,7 +5,10 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Suspense } from "react";
 import { adminCookieName, getFirebase, isAdminSession } from "../../../lib/firebase";
+import { feedbackReportLines } from "../../../lib/feedback-reports";
+import { feedbackTopics, readRegion, readTopic, regions } from "../../feedback-options";
 import { PasswordField } from "./password-field";
+import { WeeklyFeedback } from "./weekly-feedback";
 
 const pages = {
   Overview: "/cwcadmin",
@@ -51,7 +54,7 @@ async function readDownloads(db: Firestore) {
   return snapshots.docs.flatMap((doc) => {
     const requests = doc.get("requests");
     return Number.isSafeInteger(requests) && requests > 0
-      ? [{ version: doc.id, requests: requests as number }]
+      ? [{ version: doc.id, requests: requests as number, byRegion: doc.get("byRegion") }]
       : [];
   }).sort((a, b) => b.version.localeCompare(a.version, "en", { numeric: true }));
 }
@@ -74,7 +77,7 @@ async function Overview({ db }: { db: Firestore }) {
         <Link className="text-link" href={pages.Downloads} prefetch={false}>View downloads</Link>
       </section>
       <section className="card admin-panel">
-        <h2>Feedback received</h2>
+        <h2>Messages in the feedback inbox</h2>
         <p className="admin-metric">{messages === null ? "Unavailable" : formatNumber.format(messages)}</p>
         <Link className="text-link" href={pages.Feedback} prefetch={false}>View feedback</Link>
       </section>
@@ -88,16 +91,35 @@ async function Downloads({ db }: { db: Firestore }) {
   if (!versions.length) return <p className="card admin-panel admin-note">No download requests recorded yet.</p>;
 
   return (
-    <div className="card admin-table-wrap">
-      <table className="admin-table">
-        <thead><tr><th scope="col">Version</th><th scope="col">Requests</th></tr></thead>
-        <tbody>
-          {versions.map(({ version, requests }) => (
-            <tr key={version}><th scope="row">v{version}</th><td>{formatNumber.format(requests)}</td></tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+    <>
+      <div className="card admin-table-wrap">
+        <table className="admin-table">
+          <thead><tr><th scope="col">Version</th><th scope="col">Requests</th></tr></thead>
+          <tbody>
+            {versions.map(({ version, requests }) => (
+              <tr key={version}><th scope="row">v{version}</th><td>{formatNumber.format(requests)}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <section className="card admin-panel admin-report" aria-labelledby="download-regions">
+        <h2 id="download-regions">Requests by region</h2>
+        <p className="admin-note">Regions are estimated from the visitor’s network. Earlier requests have no recorded region.</p>
+        {versions.map(({ version, requests, byRegion }) => {
+          const lines = feedbackReportLines("region", byRegion);
+          const earlier = requests - lines.reduce((total, row) => total + row.count, 0);
+          return (
+            <div key={version}>
+              <h3>v{version}</h3>
+              <dl className="admin-breakdown">
+                {lines.map(({ label, count }) => <div key={label}><dt>{label}</dt><dd>{formatNumber.format(count)}</dd></div>)}
+                {earlier > 0 && <div><dt>Earlier requests</dt><dd>{formatNumber.format(earlier)}</dd></div>}
+              </dl>
+            </div>
+          );
+        })}
+      </section>
+    </>
   );
 }
 
@@ -114,7 +136,10 @@ async function Feedback({ db, after }: { db: Firestore; after?: string }) {
   const last = results.at(-1);
   const hasMore = entries.docs.length > pageSize;
   return (
-    <div className="card admin-panel">
+    <section className="card admin-panel admin-report" aria-labelledby="feedback-inbox">
+      <h2 id="feedback-inbox">Feedback inbox</h2>
+      <p className="admin-note">Messages expire after seven days and are removed by the daily cleanup.</p>
+      {results.length > 0 && <a href="/api/admin/feedback-export?type=messages" className="text-link">Download messages from the last 7 days (CSV)</a>}
       {results.length > 0 ? (
         <ul className="admin-feedback" role="list">
           {results.map((doc) => {
@@ -123,6 +148,7 @@ async function Feedback({ db, after }: { db: Firestore; after?: string }) {
             return (
               <li key={doc.id}>
                 {date && <time dateTime={date.toISOString()}>{formatDate.format(date)}</time>}
+                <p className="admin-note">{regions[readRegion(doc.get("region"))]} · {feedbackTopics[readTopic(doc.get("topic"))][0]}</p>
                 <p lang={doc.get("language") === "fil" ? "fil" : "en"}>{String(doc.get("message") ?? "")}</p>
               </li>
             );
@@ -137,7 +163,7 @@ async function Feedback({ db, after }: { db: Firestore; after?: string }) {
           )}
         </nav>
       )}
-    </div>
+    </section>
   );
 }
 
@@ -177,7 +203,7 @@ async function Dashboard({ section, searchParams }: AdminPageProps) {
           <Suspense fallback={<p role="status">Loading data…</p>}>
             {section === "Overview" && <Overview db={db} />}
             {section === "Downloads" && <Downloads db={db} />}
-            {section === "Feedback" && <Feedback db={db} after={after} />}
+            {section === "Feedback" && <><WeeklyFeedback db={db} /><Feedback db={db} after={after} /></>}
           </Suspense>
         ) : <p className="card admin-panel" role="alert">Dashboard data is temporarily unavailable.</p>}
       </section>

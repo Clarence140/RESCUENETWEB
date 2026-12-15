@@ -1,6 +1,6 @@
 # RescueNet website
 
-Local preview for the RescueNet Android release. The five routes are Home, How it works, Hotline Sources, Updates, and Download.
+Local preview for RescueNet Philippines and its Android release. The public pages are Home, How it works, Hotline Sources, Updates, Download, and Feedback.
 
 ```text
 npm ci
@@ -69,3 +69,11 @@ Environment variables are settings loaded by the server when the app runs. Next.
 1. In Vercel, open **the RescueNet project → Settings → Environment Variables**. Add the five names above with their values. For **Production**, mark the service account JSON and rate-limit secret as **Sensitive**. Paste only the value in the Value field. Give Preview deployments separate credentials if they should use a separate test database.
 2. Save the settings. Deploy the commit containing this feature through your normal Git integration. If the correct commit is already deployed, go to **Deployments**, open the menu for that production deployment, and choose **Redeploy**. An existing deployment uses its previous environment values until redeployed.
 3. On the production URL, verify the signed-out admin page, sign in, submit feedback, and make one APK download request. Check that the APK arrives and both actions appear in the dashboard. The counter measures website requests by release version, including repeats. Feedback is limited to three accepted submissions per IP address per UTC hour and 200 per UTC day across the site.
+
+### Weekly feedback reports and cleanup
+
+1. Before deploying this update, add a Production-only **Sensitive** environment variable named `CRON_SECRET` in Vercel. Generate a separate random value with `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"` and paste it privately. Vercel sends this secret when it runs the job in [vercel.json](vercel.json).
+2. Deploy, then check **Settings → Cron Jobs** for `/api/maintenance/feedback`. It runs daily in the 3 a.m. Philippine time window and removes messages at least seven days old. A failed run leaves those messages eligible for the next run. The handler rejects requests without a valid secret.
+3. In **Admin → Feedback**, use **Download all summaries (CSV)** to save the weekly totals by region and topic. Use **Download messages from the last 7 days (CSV)** when you need the original wording before cleanup. Summaries are updated on submission. Older records are counted in their original week when the cleanup job processes them.
+
+Feedback uses the region selected by the visitor. Download requests use the supported region estimated by Vercel. Previous download requests remain under **Earlier requests** in the regional breakdown. The download documents store counters and do not store IP addresses.

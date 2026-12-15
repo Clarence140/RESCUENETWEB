@@ -16,7 +16,7 @@ export function Home({ language }: { language: Language }) {
         <div className="hero-copy">
           <p className="eyebrow"><Icon name="pin" size={15} /> {t("Emergency reference for Luzon", "Gabay sa emergency sa Luzon")}</p>
           <h1 id="hero-title">{t("Find the right", "Hanapin ang tamang")}<br className="hero-break" /> <span>{t("emergency contact.", "emergency contact.")}</span></h1>
-          <p className="hero-description">{t("RescueNet is an independent Android app for finding emergency hotlines and safety guides in supported areas of Luzon.", "Ang RescueNet ay isang independent na Android app para sa mga emergency hotline at gabay sa kaligtasan sa mga sakop na lugar sa Luzon.")}</p>
+          <p className="hero-description">{t("RescueNet Philippines is an independent Android app for emergency hotlines and safety guides. Its directory currently covers supported areas in Luzon.", "Ang RescueNet Philippines ay isang independent na Android app para sa mga emergency hotline at gabay sa kaligtasan. Sa ngayon, mga lugar sa Luzon muna ang sakop ng directory.")}</p>
           <div className="hero-actions">
             <Link href={sitePath(language, "/download")} className="button button-primary"><Icon name="download" size={19} /> {t("Get RescueNet", "Kunin ang RescueNet")}</Link>
             <Link href={sitePath(language, "/hotline-sources")} className="button button-secondary">{t("Hotline Sources", "Mga Hotline")} <Icon name="arrow" size={17} /></Link>
@@ -108,6 +108,18 @@ export function Updates({ language }: { language: Language }) {
         {androidRelease.notes[language].map((note) => <p key={note}>{note}</p>)}
         <Link href={sitePath(language, "/download")} className="text-link">{t("Download RescueNet for Android", "I-download ang RescueNet para sa Android")}</Link>
       </article>
+      <section className="release-install" aria-labelledby="project-coverage">
+        <h2 id="project-coverage">{t("About RescueNet Philippines", "Tungkol sa RescueNet Philippines")}</h2>
+        <p>{t(
+          "Luzon is the first area covered. If feedback shows RescueNet is helping people, I may expand the directory to more parts of the Philippines as I find reliable sources.",
+          "Luzon muna ang sakop ng RescueNet. Kung makita ko sa feedback na nakakatulong ang app, puwede ko itong palawakin sa ibang bahagi ng Pilipinas kapag may maaasahang sources na.",
+        )}</p>
+        <p>{t(
+          "I look for updated hotline information every month. I maintain RescueNet on my own, so some changes take time to research and verify. Thank you for your patience.",
+          "Buwan-buwan akong naghahanap ng bagong impormasyon tungkol sa mga hotline. Mag-isa kong inaasikaso ang RescueNet, kaya may mga update na mas matagal saliksikin at i-check. Salamat sa pag-unawa.",
+        )}</p>
+        <Link href={sitePath(language, "/feedback")} className="text-link">{t("Share your feedback", "Magbigay ng feedback")}</Link>
+      </section>
     </div>
   );
 }

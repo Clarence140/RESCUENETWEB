@@ -17,7 +17,7 @@ const poppins = localFont({
 export function siteMetadata(language: Language): Metadata {
   const t = translator(language);
   return {
-    title: { default: t("RescueNet | Emergency contacts for Luzon", "RescueNet | Mga emergency contact sa Luzon"), template: "%s | RescueNet" },
+    title: { default: t("RescueNet Philippines | Emergency contacts for Luzon", "RescueNet Philippines | Mga emergency contact sa Luzon"), template: "%s | RescueNet Philippines" },
     description: t(
       "Explore RescueNet, an independent Android app for emergency contacts and safety guides in supported areas of Luzon.",
       "Kilalanin ang RescueNet, isang Android app para sa mga emergency contact at gabay sa kaligtasan sa Luzon.",

@@ -103,7 +103,7 @@ export function Footer({ language }: { language: Language }) {
         </div>
         <div className="footer-brand-row">
           <Brand language={language} />
-          <p>{t("Independent emergency reference for Luzon, Philippines.", "Independent na gabay sa emergency sa Luzon, Pilipinas.")}</p>
+          <p>{t("Made by", "Gawa ni")}: <a className="text-link" href="https://github.com/Clarence140" target="_blank" rel="noopener noreferrer">CodeWithClarence</a></p>
         </div>
       </div>
     </footer>

@@ -98,7 +98,7 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
 .footer-links h2 { margin-bottom: 5px; font-size: 15px; letter-spacing: 0; }
 .footer-links a { display: inline-flex; align-items: center; min-height: 44px; max-width: 100%; color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
 .footer-links a:hover { color: var(--red-ink); text-decoration: underline; text-underline-offset: 4px; }
-.footer-brand-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+.footer-brand-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 20px; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
 @media (min-width: 640px) {
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 30px; }
   .footer-feedback { grid-column: span 2; }
@@ -142,7 +142,7 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
 .website-form h1 { font-size: clamp(24px, 5vw, 36px); }
 .website-form form, .website-form label { display: grid; gap: 8px; }
 .website-form form { gap: 12px; }
-.website-form input:not([type="hidden"]), .website-form textarea { width: 100%; min-width: 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: white; font: inherit; }
+.website-form input:not([type="hidden"]), .website-form textarea, .website-form select { width: 100%; min-width: 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); font: inherit; }
 .website-form textarea { resize: vertical; }
 .website-form button { justify-self: start; }
 .admin-password-field { display: grid; gap: 8px; }
@@ -154,6 +154,11 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
 .admin-password-control button:focus-visible { outline-offset: -3px; }
 .website-form p, .admin-feedback time { color: var(--muted); font-size: 14px; }
 .feedback-form, .download-feedback { scroll-margin-top: calc(var(--site-header-height) + 12px); }
+.feedback-fields { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.feedback-fields select { min-height: 44px; text-overflow: ellipsis; }
+@media (min-width: 560px) {
+  .feedback-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 .download-feedback { margin-top: 18px; }
 .admin-sign-in { max-width: 460px; margin-inline: auto; }
 .admin-shell, .admin-content, .admin-metrics { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; align-content: start; }
@@ -170,6 +175,13 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
 .admin-heading p, .admin-note { color: var(--muted); font-size: 14px; }
 .admin-panel { padding: clamp(14px, 3vw, 22px); }
 .admin-panel h2 { font-size: 16px; letter-spacing: 0; }
+.admin-report { display: grid; gap: 10px; }
+.admin-report details { padding-block: 8px; border-top: 1px solid var(--line); }
+.admin-report summary { cursor: pointer; min-height: 44px; padding-block: 10px; overflow-wrap: anywhere; }
+.admin-breakdown { margin: 4px 0 0; font-size: 14px; }
+.admin-breakdown div { display: flex; justify-content: space-between; gap: 12px; padding-block: 6px; border-bottom: 1px solid var(--line); }
+.admin-breakdown dt { overflow-wrap: anywhere; }
+.admin-breakdown dd { margin: 0; font-variant-numeric: tabular-nums; }
 .admin-metric { margin-block: 8px 2px; font-weight: 600; font-size: clamp(24px, 4vw, 34px); line-height: 1.2; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
 .admin-table-wrap { overflow: hidden; }
 .admin-table { width: 100%; border-collapse: collapse; table-layout: fixed; text-align: start; }
