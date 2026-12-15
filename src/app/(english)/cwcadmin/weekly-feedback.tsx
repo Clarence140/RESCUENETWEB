@@ -8,26 +8,30 @@ export async function WeeklyFeedback({ db }: { db: Firestore }) {
   return (
     <section className="card admin-panel admin-report" aria-labelledby="weekly-reports">
       <h2 id="weekly-reports">Weekly summaries</h2>
-      <p className="admin-note">Counts by region and topic are kept after individual messages expire. Weeks start on Mondays in Philippine time.</p>
+      <p className="admin-note">Regional totals are kept after individual messages expire. Weeks start on Mondays in Philippine time.</p>
       {summaries === null ? <p role="alert">Weekly summaries are temporarily unavailable.</p>
         : summaries.empty ? <p className="admin-note">No weekly summaries yet.</p>
-          : summaries.docs.map((doc) => (
-            <details key={doc.id}>
-              <summary>Week of {doc.id} · {doc.get("total")} submissions</summary>
-              <div className="admin-metrics">
-                {(["region", "topic"] as const).map((group) => (
-                  <div key={group}>
-                    <h3>{group === "region" ? "By region" : "By topic"}</h3>
-                    <dl className="admin-breakdown">
-                      {feedbackReportLines(group, doc.get(group === "region" ? "byRegion" : "byTopic")).map(({ label, count }) => (
-                        <div key={label}><dt>{label}</dt><dd>{count}</dd></div>
-                      ))}
-                    </dl>
-                  </div>
-                ))}
-              </div>
-            </details>
-          ))}
+          : summaries.docs.map((doc) => {
+            const groups = [
+              { heading: "By region", rows: feedbackReportLines("region", doc.get("byRegion")) },
+              { heading: "Previously selected topics", rows: feedbackReportLines("topic", doc.get("byTopic")) },
+            ].filter(({ rows }) => rows.length);
+            return (
+              <details key={doc.id}>
+                <summary>Week of {doc.id} · {doc.get("total")} submissions</summary>
+                <div className="admin-metrics">
+                  {groups.map(({ heading, rows }) => (
+                    <div key={heading}>
+                      <h3>{heading}</h3>
+                      <dl className="admin-breakdown">
+                        {rows.map(({ label, count }) => <div key={label}><dt>{label}</dt><dd>{count}</dd></div>)}
+                      </dl>
+                    </div>
+                  ))}
+                </div>
+              </details>
+            );
+          })}
       {summaries && !summaries.empty && <a href="/api/admin/feedback-export" className="text-link">Download all summaries (CSV)</a>}
     </section>
   );

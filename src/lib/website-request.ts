@@ -1,5 +1,13 @@
 import "server-only";
 import { NextResponse } from "next/server";
+import { readRegion } from "../app/feedback-options";
+
+export function estimateRequestRegion(request: Request) {
+  if (process.env.VERCEL !== "1") return "unknown";
+  const country = request.headers.get("x-vercel-ip-country");
+  if (country === "PH") return readRegion(request.headers.get("x-vercel-ip-country-region"));
+  return country && /^[A-Z]{2}$/.test(country) ? "outside" : "unknown";
+}
 
 export function isSameOrigin(request: Request) {
   const host = request.headers.get("host");

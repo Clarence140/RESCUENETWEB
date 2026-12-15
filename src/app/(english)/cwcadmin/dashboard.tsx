@@ -138,17 +138,18 @@ async function Feedback({ db, after }: { db: Firestore; after?: string }) {
   return (
     <section className="card admin-panel admin-report" aria-labelledby="feedback-inbox">
       <h2 id="feedback-inbox">Feedback inbox</h2>
-      <p className="admin-note">Messages expire after seven days and are removed by the daily cleanup.</p>
+      <p className="admin-note">New feedback uses the region estimated from the visitor’s network. Messages expire after seven days and are removed by the daily cleanup.</p>
       {results.length > 0 && <a href="/api/admin/feedback-export?type=messages" className="text-link">Download messages from the last 7 days (CSV)</a>}
       {results.length > 0 ? (
         <ul className="admin-feedback" role="list">
           {results.map((doc) => {
             const timestamp = doc.get("receivedAt");
             const date = timestamp instanceof Timestamp ? timestamp.toDate() : null;
+            const topic = readTopic(doc.get("topic"));
             return (
               <li key={doc.id}>
                 {date && <time dateTime={date.toISOString()}>{formatDate.format(date)}</time>}
-                <p className="admin-note">{regions[readRegion(doc.get("region"))]} · {feedbackTopics[readTopic(doc.get("topic"))][0]}</p>
+                <p className="admin-note">{regions[readRegion(doc.get("region"))]}{topic !== "unknown" && ` · ${feedbackTopics[topic][0]}`}</p>
                 <p lang={doc.get("language") === "fil" ? "fil" : "en"}>{String(doc.get("message") ?? "")}</p>
               </li>
             );

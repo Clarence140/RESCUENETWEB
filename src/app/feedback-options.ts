@@ -1,3 +1,5 @@
+export const feedbackMessageLimit = 1000;
+
 export const regions = {
   "00": "National Capital Region (NCR)",
   "15": "Cordillera Administrative Region (CAR)",
@@ -18,7 +20,7 @@ export const regions = {
   "13": "Caraga",
   "14": "Bangsamoro (BARMM)",
   outside: "Outside the Philippines",
-  unknown: "Region not specified",
+  unknown: "Region unavailable",
 } as const;
 
 export const feedbackTopics = {

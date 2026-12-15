@@ -1,11 +1,11 @@
 import { createHmac } from "node:crypto";
 import { isIP } from "node:net";
 import { FieldValue, Timestamp } from "firebase-admin/firestore";
-import { readRegion, readTopic } from "../../feedback-options";
+import { feedbackMessageLimit } from "../../feedback-options";
 import { sitePath } from "../../language";
 import { feedbackWeekStart, recordFeedbackSummary } from "../../../lib/feedback-reports";
 import { getFirebase } from "../../../lib/firebase";
-import { isSameOrigin, readForm, redirectAfterPost } from "../../../lib/website-request";
+import { estimateRequestRegion, isSameOrigin, readForm, redirectAfterPost } from "../../../lib/website-request";
 
 export async function POST(request: Request) {
   if (!isSameOrigin(request)) return new Response(null, { status: 403 });
@@ -14,10 +14,9 @@ export async function POST(request: Request) {
   const page = sitePath(language, "/feedback");
   const result = (status: string) => redirectAfterPost(`${page}?feedback=${status}#feedback`);
   const message = form?.get("message")?.trim();
-  if (!message || message.length > 1000) return result("invalid");
+  if (!message || message.length > feedbackMessageLimit) return result("invalid");
   if (form?.get("website")) return result("sent");
-  const region = readRegion(form?.get("region"));
-  const topic = readTopic(form?.get("topic"));
+  const region = estimateRequestRegion(request);
 
   try {
     const firebase = getFirebase();
@@ -40,8 +39,8 @@ export async function POST(request: Request) {
       const count = { count: FieldValue.increment(1) };
       transaction.set(perVisitor, count, { merge: true });
       transaction.set(daily, count, { merge: true });
-      transaction.set(entry, { message, language, region, topic, receivedAt: Timestamp.fromDate(now), includedInWeeklySummary: true });
-      recordFeedbackSummary(transaction, firebase.db, feedbackWeekStart(now), region, topic);
+      transaction.set(entry, { message, language, region, receivedAt: Timestamp.fromDate(now), includedInWeeklySummary: true });
+      recordFeedbackSummary(transaction, firebase.db, feedbackWeekStart(now), region);
       return true;
     });
     return result(accepted ? "sent" : "limited");

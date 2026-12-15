@@ -18,19 +18,20 @@ export function feedbackReportLines(group: "region" | "topic", counts: unknown) 
     Object.entries(feedbackTopics).map(([key, label]) => [key, label[0]]),
   );
   return Object.entries(labels).flatMap(([key, label]) => {
-    if (!counts || typeof counts !== "object" || !Object.hasOwn(counts, key)) return [];
+    if ((group === "topic" && key === "unknown") || !counts || typeof counts !== "object" || !Object.hasOwn(counts, key)) return [];
     const count = (counts as Record<string, unknown>)[key];
     return typeof count === "number" && Number.isSafeInteger(count) && count > 0 ? [{ label, count }] : [];
   }).sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
 }
 
 export function recordFeedbackSummary(
-  transaction: Transaction, db: Firestore, week: string, region: unknown, topic: unknown,
+  transaction: Transaction, db: Firestore, week: string, region: unknown, topic?: unknown,
 ) {
+  const knownTopic = readTopic(topic);
   transaction.set(db.collection(feedbackSummaries).doc(week), {
     total: FieldValue.increment(1),
     byRegion: { [readRegion(region)]: FieldValue.increment(1) },
-    byTopic: { [readTopic(topic)]: FieldValue.increment(1) },
+    ...(knownTopic === "unknown" ? {} : { byTopic: { [knownTopic]: FieldValue.increment(1) } }),
   }, { merge: true });
 }
 

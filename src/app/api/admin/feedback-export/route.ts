@@ -30,10 +30,11 @@ async function currentRows(db: Firestore) {
     ["Received at (UTC)", "Region", "Topic", "Language", "Message"],
     ...entries.docs.map((doc) => {
       const timestamp = doc.get("receivedAt");
+      const topic = readTopic(doc.get("topic"));
       return [
         timestamp instanceof Timestamp ? timestamp.toDate().toISOString() : "",
         regions[readRegion(doc.get("region"))],
-        feedbackTopics[readTopic(doc.get("topic"))][0],
+        topic === "unknown" ? "" : feedbackTopics[topic][0],
         doc.get("language"),
         doc.get("message"),
       ];
