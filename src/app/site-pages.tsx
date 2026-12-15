@@ -37,6 +37,18 @@ export function Home({ language }: { language: Language }) {
         </div>
         <Steps language={language} />
       </section>
+      <section className="container home-tutorial" aria-labelledby="home-tutorial-title">
+        <div className="home-tutorial-media">
+          <p>{t("Tutorial video coming soon", "Malapit nang mapanood ang tutorial")}</p>
+        </div>
+        <div className="home-tutorial-copy">
+          <h2 id="home-tutorial-title">{t("RescueNet app tutorial", "Tutorial sa RescueNet app")}</h2>
+          <p>{t(
+            "Follow along from your first time opening the app. See how to choose your area, find the right hotline, and use the safety guides.",
+            "Sundan ang tutorial mula sa unang pagbukas ng app. Alamin kung paano pumili ng lugar, hanapin ang tamang hotline, at gamitin ang mga gabay sa kaligtasan.",
+          )}</p>
+        </div>
+      </section>
       <section className="container coverage" aria-labelledby="coverage-title">
         <div className="coverage-panel">
           <span className="icon-box"><Icon name="book" /></span>
