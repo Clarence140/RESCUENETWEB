@@ -7,7 +7,10 @@ export async function WeeklyFeedback({ db }: { db: Firestore }) {
 
   return (
     <section className="card admin-panel admin-report" aria-labelledby="weekly-reports">
-      <h2 id="weekly-reports">Weekly summaries</h2>
+      <div className="admin-panel-heading">
+        <h2 id="weekly-reports">Weekly summaries</h2>
+        {summaries && !summaries.empty && <a href="/api/admin/feedback-export" className="text-link">Download all summaries (CSV)</a>}
+      </div>
       <p className="admin-note">Regional totals are kept after individual messages expire. Weeks start on Mondays in Philippine time.</p>
       {summaries === null ? <p role="alert">Weekly summaries are temporarily unavailable.</p>
         : summaries.empty ? <p className="admin-note">No weekly summaries yet.</p>
@@ -32,7 +35,6 @@ export async function WeeklyFeedback({ db }: { db: Firestore }) {
               </details>
             );
           })}
-      {summaries && !summaries.empty && <a href="/api/admin/feedback-export" className="text-link">Download all summaries (CSV)</a>}
     </section>
   );
 }

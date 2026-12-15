@@ -156,7 +156,7 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
 .admin-password-control button { position: absolute; inset-block: 1px; inset-inline-end: 1px; display: grid; place-items: center; width: 44px; border-radius: 7px; color: var(--muted); }
 .admin-password-control button:hover { color: var(--ink); background: var(--background); }
 .admin-password-control button:focus-visible { outline-offset: -3px; }
-.website-form p, .admin-feedback time { color: var(--muted); font-size: 14px; }
+.website-form p { color: var(--muted); font-size: 14px; }
 .feedback-form, .download-feedback { scroll-margin-top: calc(var(--site-header-height) + 12px); }
 .feedback-message { display: grid; gap: 8px; }
 .feedback-message-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; }
@@ -181,7 +181,9 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
 .admin-heading p, .admin-note { color: var(--muted); font-size: 14px; }
 .admin-panel { padding: clamp(14px, 3vw, 22px); }
 .admin-panel h2 { font-size: 16px; letter-spacing: 0; }
-.admin-report { display: grid; gap: 10px; }
+.admin-report { display: grid; gap: 12px; }
+.admin-panel-heading, .admin-inbox-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px; }
+.admin-metrics > .admin-panel { display: grid; grid-template-rows: auto 1fr auto; overflow-wrap: anywhere; }
 .admin-report details { padding-block: 8px; border-top: 1px solid var(--line); }
 .admin-report summary { cursor: pointer; min-height: 44px; padding-block: 10px; overflow-wrap: anywhere; }
 .admin-breakdown { margin: 4px 0 0; font-size: 14px; }
@@ -195,18 +197,32 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
 .admin-table thead { background: var(--background); color: var(--muted); font-size: 13px; }
 .admin-table tbody tr { border-top: 1px solid var(--line); }
 .admin-table tr > :last-child { text-align: end; font-variant-numeric: tabular-nums; }
-.admin-feedback { display: grid; gap: 14px; }
-.admin-feedback li + li { border-top: 1px solid var(--line); padding-top: 12px; }
-.admin-feedback p { white-space: pre-wrap; overflow-wrap: anywhere; }
-.admin-pagination { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 12px; border-top: 1px solid var(--line); }
+.admin-inbox { scroll-margin-top: calc(var(--site-header-height) + 12px); }
+.admin-inbox-filters { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--background); }
+.admin-inbox-filters label { display: grid; gap: 5px; min-width: 0; font-size: 13px; font-weight: 600; }
+.admin-inbox-filters select { width: 100%; min-width: 0; min-height: 44px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); text-overflow: ellipsis; }
+.admin-filter-actions, .admin-pagination { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.admin-filter-actions { align-self: end; }
+.admin-filter-actions .button, .admin-pagination .button { min-height: 44px; }
+.admin-feedback { display: grid; border: 1px solid var(--line); border-radius: 10px; }
+.admin-feedback li, .admin-inbox-empty { padding: clamp(12px, 2vw, 16px); }
+.admin-inbox-empty { border: 1px dashed var(--line); border-radius: 10px; color: var(--muted); font-size: 14px; }
+.admin-feedback li + li { border-top: 1px solid var(--line); }
+.admin-feedback-meta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2px 12px; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
+.admin-feedback-meta p { font-weight: 600; }
+.admin-feedback-message { margin-top: 6px; white-space: pre-wrap; overflow-wrap: anywhere; }
 @media (min-width: 560px) {
   .admin-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .admin-inbox-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 800px) {
   .admin-shell { grid-template-columns: 200px minmax(0, 1fr); align-items: start; gap: 24px; }
   .admin-sidebar { position: sticky; top: calc(var(--site-header-height) + 16px); }
   .admin-sidebar nav { display: grid; }
   .admin-sidebar .button { width: 100%; }
+}
+@media (min-width: 1024px) {
+  .admin-inbox-filters { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(85px, .5fr) auto; }
 }
 @media (min-width: 560px) {
   .release-details { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }

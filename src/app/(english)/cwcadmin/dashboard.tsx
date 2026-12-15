@@ -1,19 +1,20 @@
 import "server-only";
-import { FieldPath, Timestamp, type Firestore } from "firebase-admin/firestore";
+import type { Firestore } from "firebase-admin/firestore";
 import { cookies } from "next/headers";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Suspense } from "react";
 import { adminCookieName, getFirebase, isAdminSession } from "../../../lib/firebase";
+import { feedbackFilters, feedbackInboxPath, type FeedbackSearch } from "../../../lib/feedback-inbox";
 import { feedbackReportLines } from "../../../lib/feedback-reports";
-import { feedbackTopics, readRegion, readTopic, regions } from "../../feedback-options";
+import { FeedbackInbox } from "./feedback-inbox";
 import { PasswordField } from "./password-field";
 import { WeeklyFeedback } from "./weekly-feedback";
 
 const pages = {
   Overview: "/cwcadmin",
   Downloads: "/cwcadmin/downloads",
-  Feedback: "/cwcadmin/feedback",
+  Feedback: feedbackInboxPath,
 } as const;
 
 const headings = {
@@ -23,15 +24,8 @@ const headings = {
 };
 
 const formatNumber = new Intl.NumberFormat("en-PH");
-const formatDate = new Intl.DateTimeFormat("en-PH", {
-  dateStyle: "medium",
-  timeStyle: "short",
-  timeZone: "Asia/Manila",
-});
-const pageSize = 25;
-
 type Section = keyof typeof pages;
-export type AdminSearchParams = Promise<{ status?: string | string[]; after?: string | string[] }>;
+export type AdminSearchParams = Promise<FeedbackSearch>;
 type AdminPageProps = { section: Section; searchParams?: AdminSearchParams };
 
 function SignIn({ status }: { status?: string | string[] }) {
@@ -123,51 +117,6 @@ async function Downloads({ db }: { db: Firestore }) {
   );
 }
 
-async function Feedback({ db, after }: { db: Firestore; after?: string }) {
-  const feedback = db.collection("websiteFeedback");
-  const recent = feedback.orderBy("receivedAt", "desc").orderBy(FieldPath.documentId(), "desc");
-  const entries = await (async () => {
-    const cursor = after ? await feedback.doc(after).get() : null;
-    return (cursor?.exists ? recent.startAfter(cursor) : recent).limit(pageSize + 1).get();
-  })().catch(() => null);
-  if (!entries) return <p className="card admin-panel" role="alert">Feedback is temporarily unavailable.</p>;
-
-  const results = entries.docs.slice(0, pageSize);
-  const last = results.at(-1);
-  const hasMore = entries.docs.length > pageSize;
-  return (
-    <section className="card admin-panel admin-report" aria-labelledby="feedback-inbox">
-      <h2 id="feedback-inbox">Feedback inbox</h2>
-      <p className="admin-note">New feedback uses the region estimated from the visitor’s network. Messages expire after seven days and are removed by the daily cleanup.</p>
-      {results.length > 0 && <a href="/api/admin/feedback-export?type=messages" className="text-link">Download messages from the last 7 days (CSV)</a>}
-      {results.length > 0 ? (
-        <ul className="admin-feedback" role="list">
-          {results.map((doc) => {
-            const timestamp = doc.get("receivedAt");
-            const date = timestamp instanceof Timestamp ? timestamp.toDate() : null;
-            const topic = readTopic(doc.get("topic"));
-            return (
-              <li key={doc.id}>
-                {date && <time dateTime={date.toISOString()}>{formatDate.format(date)}</time>}
-                <p className="admin-note">{regions[readRegion(doc.get("region"))]}{topic !== "unknown" && ` · ${feedbackTopics[topic][0]}`}</p>
-                <p lang={doc.get("language") === "fil" ? "fil" : "en"}>{String(doc.get("message") ?? "")}</p>
-              </li>
-            );
-          })}
-        </ul>
-      ) : <p className="admin-note">{after ? "No more feedback." : "No feedback received yet."}</p>}
-      {(after || hasMore) && (
-        <nav className="admin-pagination" aria-label="Feedback pages">
-          {after && <Link href={pages.Feedback} className="text-link" prefetch={false}>Newest feedback</Link>}
-          {hasMore && last && (
-            <Link href={`${pages.Feedback}?after=${last.id}`} className="text-link" prefetch={false}>Older feedback</Link>
-          )}
-        </nav>
-      )}
-    </section>
-  );
-}
-
 async function Dashboard({ section, searchParams }: AdminPageProps) {
   const [session, filters] = await Promise.all([cookies(), searchParams]);
   if (!await isAdminSession(session.get(adminCookieName)?.value)) {
@@ -204,7 +153,7 @@ async function Dashboard({ section, searchParams }: AdminPageProps) {
           <Suspense fallback={<p role="status">Loading data…</p>}>
             {section === "Overview" && <Overview db={db} />}
             {section === "Downloads" && <Downloads db={db} />}
-            {section === "Feedback" && <><WeeklyFeedback db={db} /><Feedback db={db} after={after} /></>}
+            {section === "Feedback" && <><FeedbackInbox db={db} filters={feedbackFilters(filters)} /><WeeklyFeedback db={db} /></>}
           </Suspense>
         ) : <p className="card admin-panel" role="alert">Dashboard data is temporarily unavailable.</p>}
       </section>
