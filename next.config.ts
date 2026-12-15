@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
   reactCompiler: true,
   async headers() {
     return [{
-      source: "/cwcadmin",
+      source: "/cwcadmin/:path*",
       headers: [
         { key: "Cache-Control", value: "private, no-store" },
         { key: "X-Frame-Options", value: "DENY" },
