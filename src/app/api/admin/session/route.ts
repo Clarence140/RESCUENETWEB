@@ -1,6 +1,10 @@
 import { adminCookieName, adminSessionMs, getFirebase } from "../../../../lib/firebase";
 import { isSameOrigin, readForm, redirectAfterPost } from "../../../../lib/website-request";
 
+export function GET() {
+  return redirectAfterPost("/cwcadmin");
+}
+
 export async function POST(request: Request) {
   if (!isSameOrigin(request)) return new Response(null, { status: 403 });
   const invalid = () => redirectAfterPost("/cwcadmin?status=invalid");

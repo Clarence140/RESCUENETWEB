@@ -14,7 +14,8 @@ const nextConfig: NextConfig = {
       headers: [
         { key: "Cache-Control", value: "private, no-store" },
         { key: "X-Frame-Options", value: "DENY" },
-        { key: "Referrer-Policy", value: "no-referrer" },
+        // Keep the Origin on same-origin browser form submissions.
+        { key: "Referrer-Policy", value: "same-origin" },
       ],
     }];
   },
