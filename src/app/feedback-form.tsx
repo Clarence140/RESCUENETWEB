@@ -11,7 +11,14 @@ async function FeedbackStatus({ language, searchParams }: { language: Language; 
   const messages: Record<string, string> = {
     sent: t("Thanks. Your feedback was sent.", "Salamat. Naipadala na ang feedback mo."),
     invalid: t("Enter a message up to 1,000 characters.", "Maglagay ng mensaheng hanggang 1,000 character."),
-    limited: t("The feedback limit has been reached. Try again later.", "Naabot na ang limit sa pagpapadala ng feedback. Subukan ulit mamaya."),
+    limited: t(
+      "This connection has sent 3 messages in the last 24 hours. Please wait up to 24 hours before sending more feedback.",
+      "Naka-3 mensahe na ang koneksyong ito sa nakalipas na 24 oras. Maghintay nang hanggang 24 oras bago magpadala ulit.",
+    ),
+    full: t(
+      "The site has reached its daily feedback limit. Please try again later.",
+      "Naabot na ang feedback limit ng website para sa araw na ito. Subukan ulit mamaya.",
+    ),
     unavailable: t("Feedback is temporarily unavailable. Try again later.", "Hindi muna makapagpadala ng feedback. Subukan ulit mamaya."),
   };
 

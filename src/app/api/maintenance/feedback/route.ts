@@ -1,4 +1,5 @@
 import { timingSafeEqual } from "node:crypto";
+import { Timestamp } from "firebase-admin/firestore";
 import { cleanUpFeedback } from "../../../../lib/feedback-reports";
 import { getFirebase } from "../../../../lib/firebase";
 
@@ -16,8 +17,15 @@ export async function GET(request: Request) {
   try {
     const firebase = getFirebase();
     if (firebase) {
-      const removed = await cleanUpFeedback(firebase.db, new Date());
-      return Response.json({ removed }, { headers });
+      const now = new Date();
+      const removed = await cleanUpFeedback(firebase.db, now);
+      const expired = firebase.db.collection("feedbackLimits").where("expiresAt", "<=", Timestamp.fromDate(now)).limit(400);
+      const expiredLimits = await firebase.db.runTransaction(async (transaction) => {
+        const records = await transaction.get(expired);
+        for (const record of records.docs) transaction.delete(record.ref);
+        return records.size;
+      });
+      return Response.json({ removed, expiredLimits }, { headers });
     }
   } catch {
     console.error("RescueNet feedback cleanup failed.");
