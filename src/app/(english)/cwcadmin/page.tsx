@@ -5,6 +5,7 @@ import { Suspense } from "react";
 import { FieldPath, Timestamp } from "firebase-admin/firestore";
 import { adminCookieName, getFirebase, isAdminSession } from "../../../lib/firebase";
 import { androidRelease } from "../../release";
+import { PasswordField } from "./password-field";
 
 export const metadata: Metadata = {
   title: "RescueNet admin",
@@ -21,7 +22,7 @@ function SignIn({ status }: { status?: string }) {
       {status === "unavailable" && <p role="alert">Sign-in is temporarily unavailable.</p>}
       <form action="/api/admin/session" method="post">
         <label>Email<input type="email" name="email" autoComplete="username" required maxLength={254} /></label>
-        <label>Password<input type="password" name="password" autoComplete="current-password" required maxLength={256} /></label>
+        <PasswordField />
         <button className="button button-primary">Sign in</button>
       </form>
     </section>

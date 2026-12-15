@@ -14,6 +14,8 @@ const paths = {
   filter: "M4 6h16M7 12h10m-7 6h4",
   menu: "M4 6h16M4 12h16M4 18h16",
   close: "m6 6 12 12M18 6 6 18",
+  eye: "M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Zm13 0a3 3 0 1 0-6 0 3 3 0 0 0 6 0Z",
+  eyeOff: "m3 3 18 18M10.6 6.1A12 12 0 0 1 12 6c6.4 0 10 6 10 6a14 14 0 0 1-3 3.4m-3.5 2.1A11 11 0 0 1 12 18c-6.4 0-10-6-10-6a14 14 0 0 1 4.1-4.2M10 10a2.8 2.8 0 0 0 4 4",
 } as const;
 
 export type IconName = keyof typeof paths;

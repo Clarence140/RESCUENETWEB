@@ -131,6 +131,13 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
 .website-form input:not([type="hidden"]), .website-form textarea { width: 100%; min-width: 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: white; font: inherit; }
 .website-form textarea { resize: vertical; }
 .website-form button { justify-self: start; }
+.admin-password-field { display: grid; gap: 8px; }
+.admin-password-control { position: relative; }
+.website-form .admin-password-control input { min-height: 46px; padding-inline-end: 52px; }
+.admin-password-control input::-ms-reveal { display: none; }
+.admin-password-control button { position: absolute; inset-block: 1px; inset-inline-end: 1px; display: grid; place-items: center; width: 44px; border-radius: 7px; color: var(--muted); }
+.admin-password-control button:hover { color: var(--ink); background: var(--background); }
+.admin-password-control button:focus-visible { outline-offset: -3px; }
 .website-form p, .admin-feedback time { color: var(--muted); font-size: 14px; }
 .feedback-form { margin-top: 32px; scroll-margin-top: calc(var(--site-header-height) + 12px); }
 .admin-page { display: grid; gap: 16px; align-content: start; }
