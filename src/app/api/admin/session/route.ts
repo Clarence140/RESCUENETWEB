@@ -1,3 +1,4 @@
+import { startAdminSession } from "../../../../lib/admin-session";
 import { adminCookieName, adminSessionMs, getFirebase } from "../../../../lib/firebase";
 import { isSameOrigin, readForm, redirectAfterPost } from "../../../../lib/website-request";
 
@@ -36,6 +37,7 @@ export async function POST(request: Request) {
     if (token.localId !== uid || typeof token.idToken !== "string") return invalid();
 
     const value = await firebase.auth.createSessionCookie(token.idToken, { expiresIn: adminSessionMs });
+    await startAdminSession(firebase.db, value);
     const response = redirectAfterPost("/cwcadmin");
     response.cookies.set(adminCookieName, value, {
       httpOnly: true,

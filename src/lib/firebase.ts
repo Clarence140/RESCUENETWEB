@@ -19,14 +19,15 @@ export function getFirebase() {
   return { auth: getAuth(app), db: getFirestore(app) };
 }
 
-export async function isAdminSession(session?: string) {
+export async function verifyAdminSession(session: string) {
   const uid = process.env.FIREBASE_ADMIN_UID;
-  if (!uid || !session) return false;
+  if (!uid) return null;
 
   try {
     const firebase = getFirebase();
-    return !!firebase && (await firebase.auth.verifySessionCookie(session, true)).uid === uid;
+    if (firebase && (await firebase.auth.verifySessionCookie(session, true)).uid === uid) return firebase.db;
   } catch {
-    return false;
+    return null;
   }
+  return null;
 }

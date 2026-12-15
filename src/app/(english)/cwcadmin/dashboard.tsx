@@ -4,11 +4,13 @@ import { cookies } from "next/headers";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Suspense } from "react";
-import { adminCookieName, getFirebase, isAdminSession } from "../../../lib/firebase";
+import { readAdminSession } from "../../../lib/admin-session";
+import { adminCookieName } from "../../../lib/firebase";
 import { feedbackFilters, feedbackInboxPath, type FeedbackSearch } from "../../../lib/feedback-inbox";
 import { feedbackReportLines } from "../../../lib/feedback-reports";
 import { FeedbackInbox } from "./feedback-inbox";
 import { PasswordField } from "./password-field";
+import { AdminSessionControls } from "./session-controls";
 import { WeeklyFeedback } from "./weekly-feedback";
 
 const pages = {
@@ -34,6 +36,9 @@ function SignIn({ status }: { status?: string | string[] }) {
       <h1>Admin sign-in</h1>
       {status === "invalid" && <p role="alert">Sign-in failed. Check your email and password.</p>}
       {status === "unavailable" && <p role="alert">Sign-in is temporarily unavailable.</p>}
+      {status === "signed-out" && <p role="status">You’ve signed out.</p>}
+      {status === "signed-out-local" && <p role="status">You’ve signed out on this browser. The server could not close the session early.</p>}
+      {status === "expired" && <p role="status">Your admin session ended. Sign in again to continue.</p>}
       <form action="/api/admin/session" method="post">
         <label>Email<input type="email" name="email" autoComplete="username" required maxLength={254} /></label>
         <PasswordField />
@@ -119,16 +124,19 @@ async function Downloads({ db }: { db: Firestore }) {
 
 async function Dashboard({ section, searchParams }: AdminPageProps) {
   const [session, filters] = await Promise.all([cookies(), searchParams]);
-  if (!await isAdminSession(session.get(adminCookieName)?.value)) {
-    if (section !== "Overview") redirect(pages.Overview);
-    return <SignIn status={filters?.status} />;
+  const cookie = session.get(adminCookieName)?.value;
+  const active = await readAdminSession(cookie).catch(() => null);
+  if (!active) {
+    const status = filters?.status ?? (cookie ? "expired" : undefined);
+    if (section !== "Overview") redirect(cookie ? `${pages.Overview}?status=expired` : pages.Overview);
+    return <SignIn status={status} />;
   }
 
   const cursor = filters?.after;
   const after = typeof cursor === "string" && /^[a-zA-Z0-9]{20}$/.test(cursor) ? cursor : undefined;
   if (section === "Overview" && after) redirect(`${pages.Feedback}?after=${after}`);
 
-  const db = getFirebase()?.db;
+  const { db, remainingMs } = active;
   return (
     <div className="admin-shell">
       <aside className="card admin-sidebar">
@@ -140,22 +148,18 @@ async function Dashboard({ section, searchParams }: AdminPageProps) {
             </Link>
           ))}
         </nav>
-        <form action="/api/admin/logout" method="post">
-          <button className="button button-secondary">Sign out</button>
-        </form>
+        <AdminSessionControls remainingMs={remainingMs} />
       </aside>
       <section className="admin-content" aria-labelledby="admin-title">
         <header className="admin-heading">
           <h1 id="admin-title">{headings[section]}</h1>
           {section === "Downloads" && <p>Requests through the website’s download button, including repeat requests.</p>}
         </header>
-        {db ? (
-          <Suspense fallback={<p role="status">Loading data…</p>}>
-            {section === "Overview" && <Overview db={db} />}
-            {section === "Downloads" && <Downloads db={db} />}
-            {section === "Feedback" && <><FeedbackInbox db={db} filters={feedbackFilters(filters)} /><WeeklyFeedback db={db} /></>}
-          </Suspense>
-        ) : <p className="card admin-panel" role="alert">Dashboard data is temporarily unavailable.</p>}
+        <Suspense fallback={<p role="status">Loading data…</p>}>
+          {section === "Overview" && <Overview db={db} />}
+          {section === "Downloads" && <Downloads db={db} />}
+          {section === "Feedback" && <><FeedbackInbox db={db} filters={feedbackFilters(filters)} /><WeeklyFeedback db={db} /></>}
+        </Suspense>
       </section>
     </div>
   );

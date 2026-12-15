@@ -1,5 +1,6 @@
 import { timingSafeEqual } from "node:crypto";
 import { Timestamp } from "firebase-admin/firestore";
+import { cleanUpAdminSessions } from "../../../../lib/admin-session";
 import { cleanUpFeedback } from "../../../../lib/feedback-reports";
 import { getFirebase } from "../../../../lib/firebase";
 
@@ -25,7 +26,8 @@ export async function GET(request: Request) {
         for (const record of records.docs) transaction.delete(record.ref);
         return records.size;
       });
-      return Response.json({ removed, expiredLimits }, { headers });
+      const expiredAdminSessions = await cleanUpAdminSessions(firebase.db, now);
+      return Response.json({ removed, expiredLimits, expiredAdminSessions }, { headers });
     }
   } catch {
     console.error("RescueNet feedback cleanup failed.");

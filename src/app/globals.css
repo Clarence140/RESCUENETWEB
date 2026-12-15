@@ -174,8 +174,14 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
 .admin-sidebar nav a { display: flex; align-items: center; min-height: 44px; padding-inline: 8px; color: var(--muted); border-radius: 8px; font-size: 13px; font-weight: 600; }
 .admin-sidebar nav a:hover { background: var(--background); color: var(--ink); }
 .admin-sidebar nav a[aria-current="page"] { background: var(--blush); color: var(--red-ink); }
-.admin-sidebar form { padding-top: 12px; border-top: 1px solid var(--line); }
+.admin-session-controls { padding-top: 12px; border-top: 1px solid var(--line); }
 .admin-sidebar .button { min-height: 44px; }
+.admin-sign-out-dialog { position: fixed; inset: 0; margin: auto; width: min(calc(100% - 32px), 390px); max-height: calc(100dvh - 32px); padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); }
+.admin-sign-out-dialog::backdrop { background: #17203380; }
+.admin-sign-out-dialog h2 { font-size: 20px; }
+.admin-sign-out-dialog p { margin-top: 8px; color: var(--muted); font-size: 14px; }
+.admin-sign-out-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; margin-top: 18px; }
+.admin-sign-out-dialog .admin-sign-out-actions .button { width: auto; }
 .admin-heading h1 { font-size: clamp(28px, 4.2vw, 44px); overflow-wrap: anywhere; }
 .admin-heading p { margin-top: 7px; }
 .admin-heading p, .admin-note { color: var(--muted); font-size: 14px; }

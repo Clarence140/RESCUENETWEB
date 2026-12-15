@@ -1,7 +1,8 @@
 import { FieldPath, Timestamp, type Firestore } from "firebase-admin/firestore";
 import { cookies } from "next/headers";
 import { feedbackTopics, readRegion, readTopic, regions } from "../../../feedback-options";
-import { adminCookieName, getFirebase, isAdminSession } from "../../../../lib/firebase";
+import { readAdminSession } from "../../../../lib/admin-session";
+import { adminCookieName } from "../../../../lib/firebase";
 import { feedbackReportLines, feedbackSummaries } from "../../../../lib/feedback-reports";
 
 function csvCell(value: unknown) {
@@ -44,21 +45,19 @@ async function currentRows(db: Firestore) {
 
 export async function GET(request: Request) {
   const headers = { "Cache-Control": "private, no-store", "X-Content-Type-Options": "nosniff" };
-  if (!await isAdminSession((await cookies()).get(adminCookieName)?.value)) {
-    return new Response(null, { status: 401, headers });
-  }
-
+  const value = (await cookies()).get(adminCookieName)?.value;
   try {
-    const firebase = getFirebase();
-    if (firebase) {
+    const session = await readAdminSession(value);
+    if (session) {
       const current = new URL(request.url).searchParams.get("type") === "messages";
-      const rows = await (current ? currentRows(firebase.db) : weeklyRows(firebase.db));
+      const rows = await (current ? currentRows(session.db) : weeklyRows(session.db));
       const filename = current ? "rescuenet-feedback-messages.csv" : "rescuenet-feedback-weekly.csv";
       const csv = rows.map((row) => row.map(csvCell).join(",")).join("\r\n");
       return new Response(`\uFEFF${csv}\r\n`, {
         headers: { ...headers, "Content-Type": "text/csv; charset=utf-8", "Content-Disposition": `attachment; filename="${filename}"` },
       });
     }
+    return new Response(null, { status: 401, headers });
   } catch {
     console.error("RescueNet feedback export failed.");
   }
