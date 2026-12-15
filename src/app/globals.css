@@ -131,7 +131,7 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
 .release-details { display: grid; margin: 0; border-block: 1px solid var(--line); }
 .release-details > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); align-items: baseline; gap: 8px; padding-block: 8px; }
 .release-details > div + div { border-top: 1px solid var(--line); }
-.release-details dt, .release-entry time { color: var(--muted); font-size: 13px; }
+.release-details dt, .release-entry-heading time { color: var(--muted); font-size: 13px; }
 .release-details dd { margin: 0; font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
 .release-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; }
 .release-actions > * { max-width: 100%; }
@@ -142,6 +142,9 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
 .release-install p { margin-top: 14px; }
 .release-entry { display: grid; gap: 12px; padding-block: 20px; border-block: 1px solid var(--line); }
 .release-entry-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+.download-release-notes { margin-top: clamp(24px, 4vw, 38px); scroll-margin-top: calc(var(--site-header-height) + 16px); }
+.release-note-list { margin: 0; padding-inline-start: 1.3em; list-style: disc; color: var(--muted); font-size: 14px; }
+.release-note-list li + li { margin-top: 8px; }
 .website-form { display: grid; gap: 12px; padding: clamp(16px, 4vw, 24px); }
 .website-form h1 { font-size: clamp(24px, 5vw, 36px); }
 .website-form form, .website-form label { display: grid; gap: 8px; }
