@@ -11,6 +11,12 @@ function sessionRecord(db: Firestore, value: string) {
   return db.collection(sessionCollection).doc(id);
 }
 
+function sessionDeadline(expires: unknown, absolute: unknown) {
+  return expires instanceof Timestamp && absolute instanceof Timestamp
+    ? Math.min(expires.toMillis(), absolute.toMillis())
+    : 0;
+}
+
 export async function startAdminSession(db: Firestore, value: string, now = Date.now()) {
   await sessionRecord(db, value).set({
     expiresAt: Timestamp.fromMillis(now + idleMs),
@@ -28,9 +34,8 @@ export async function readAdminSession(value?: string, renew = false) {
     return db.runTransaction(async (transaction) => {
       const record = await transaction.get(ref);
       const now = Date.now();
-      const expires = record.get("expiresAt");
       const absolute = record.get("absoluteExpiresAt");
-      if (!(expires instanceof Timestamp) || !(absolute instanceof Timestamp) || expires.toMillis() <= now || absolute.toMillis() <= now) return null;
+      if (!(absolute instanceof Timestamp) || sessionDeadline(record.get("expiresAt"), absolute) <= now) return null;
 
       const next = Math.min(now + idleMs, absolute.toMillis());
       transaction.update(ref, { expiresAt: Timestamp.fromMillis(next) });
@@ -39,8 +44,7 @@ export async function readAdminSession(value?: string, renew = false) {
   }
 
   const record = await ref.get();
-  const expires = record.get("expiresAt");
-  const remainingMs = expires instanceof Timestamp ? expires.toMillis() - Date.now() : 0;
+  const remainingMs = sessionDeadline(record.get("expiresAt"), record.get("absoluteExpiresAt")) - Date.now();
   return remainingMs > 0 ? { db, remainingMs } : null;
 }
 

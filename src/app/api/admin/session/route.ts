@@ -1,6 +1,9 @@
 import { startAdminSession } from "../../../../lib/admin-session";
 import { adminCookieName, adminSessionMs, getFirebase } from "../../../../lib/firebase";
+import { recentRequests, recordRequest, requestLimitKey, requestLimitsCollection } from "../../../../lib/request-limits";
 import { isSameOrigin, readForm, redirectAfterPost } from "../../../../lib/website-request";
+
+const loginWindowMs = 15 * 60 * 1000;
 
 export function GET() {
   return redirectAfterPost("/cwcadmin");
@@ -20,7 +23,19 @@ export async function POST(request: Request) {
     const key = process.env.FIREBASE_WEB_API_KEY;
     const uid = process.env.FIREBASE_ADMIN_UID;
     const firebase = getFirebase();
-    if (!key || !uid || !firebase) return unavailable();
+    const visitor = requestLimitKey(request, "admin-login");
+    if (!key || !uid || !firebase || !visitor) return unavailable();
+
+    const attempts = firebase.db.collection(requestLimitsCollection).doc(`login-${visitor}`);
+    const allowed = await firebase.db.runTransaction(async (transaction) => {
+      const record = await transaction.get(attempts);
+      const now = Date.now();
+      const recent = recentRequests(record, now, loginWindowMs);
+      if (recent.length >= 8) return false;
+      transaction.set(attempts, recordRequest(recent, now, loginWindowMs));
+      return true;
+    });
+    if (!allowed) return redirectAfterPost("/cwcadmin?status=limited");
 
     const url = new URL("https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword");
     url.searchParams.set("key", key);
@@ -32,6 +47,7 @@ export async function POST(request: Request) {
       signal: AbortSignal.timeout(8000),
     });
 
+    if (result.status === 429) return redirectAfterPost("/cwcadmin?status=limited");
     if (!result.ok) return result.status >= 500 ? unavailable() : invalid();
     const token = await result.json();
     if (token.localId !== uid || typeof token.idToken !== "string") return invalid();

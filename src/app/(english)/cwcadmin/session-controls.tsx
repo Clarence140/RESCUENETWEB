@@ -8,8 +8,8 @@ export function AdminSessionControls({ remainingMs }: { remainingMs: number }) {
   const confirmation = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
-    let deadline = Date.now() + remainingMs;
-    let renewedAt = 0;
+    let deadline = performance.now() + remainingMs;
+    let renewedAt = -Infinity;
     let checking = false;
     let stopped = false;
     let expiryTimer: number;
@@ -18,7 +18,7 @@ export function AdminSessionControls({ remainingMs }: { remainingMs: number }) {
 
     function scheduleCheck() {
       window.clearTimeout(expiryTimer);
-      expiryTimer = window.setTimeout(() => void checkSession(), Math.max(0, deadline - Date.now()));
+      expiryTimer = window.setTimeout(() => void checkSession(), Math.max(0, deadline - performance.now()));
     }
 
     async function checkSession(renew = false) {
@@ -41,24 +41,24 @@ export function AdminSessionControls({ remainingMs }: { remainingMs: number }) {
         if (typeof result.remainingMs !== "number" || !Number.isFinite(result.remainingMs) || result.remainingMs <= 0) {
           throw new Error("Invalid session expiry.");
         }
-        deadline = Date.now() + result.remainingMs;
+        deadline = performance.now() + result.remainingMs;
         scheduleCheck();
       } catch {
         // Leave the current deadline in place when the network is unavailable.
       } finally {
         checking = false;
-        if (!stopped && Date.now() >= deadline) window.location.replace("/cwcadmin?status=expired");
+        if (!stopped && performance.now() >= deadline) window.location.replace("/cwcadmin?status=expired");
       }
     }
 
-    function onActivity() {
-      if (document.visibilityState !== "visible" || activityTimer !== undefined) return;
+    function onActivity(event: Event) {
+      if (!event.isTrusted || document.visibilityState !== "visible" || activityTimer !== undefined) return;
       activityTimer = window.setTimeout(() => {
         activityTimer = undefined;
         if (document.visibilityState !== "visible") return;
-        renewedAt = Date.now();
+        renewedAt = performance.now();
         void checkSession(renewedAt < deadline);
-      }, Math.max(0, renewedAt + renewalIntervalMs - Date.now()));
+      }, Math.max(0, renewedAt + renewalIntervalMs - performance.now()));
     }
 
     function onReturn() {

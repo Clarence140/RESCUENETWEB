@@ -35,6 +35,7 @@ function SignIn({ status }: { status?: string | string[] }) {
     <section className="card website-form admin-sign-in">
       <h1>Admin sign-in</h1>
       {status === "invalid" && <p role="alert">Sign-in failed. Check your email and password.</p>}
+      {status === "limited" && <p role="alert">Too many sign-in attempts from this connection. Try again in up to 15 minutes.</p>}
       {status === "unavailable" && <p role="alert">Sign-in is temporarily unavailable.</p>}
       {status === "signed-out" && <p role="status">You’ve signed out.</p>}
       {status === "signed-out-local" && <p role="status">You’ve signed out on this browser. The server could not close the session early.</p>}
