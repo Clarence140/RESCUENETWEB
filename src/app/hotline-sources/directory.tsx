@@ -40,13 +40,15 @@ function Select({ label, value, items, placeholder, onChange, disabled, itemLabe
   disabled?: boolean;
   itemLabel?: (item: string) => string;
 }) {
+  const id = useId();
   return (
-    <label className="directory-label">{label}
-      <select value={value} disabled={disabled} onChange={(event) => onChange(event.target.value)}>
+    <div className="directory-label">
+      <label htmlFor={id}>{label}</label>
+      <select id={id} value={value} disabled={disabled} onChange={(event) => onChange(event.target.value)}>
         <option value="">{placeholder}</option>
         {items.map((item) => <option key={item} value={item}>{itemLabel ? itemLabel(item) : item}</option>)}
       </select>
-    </label>
+    </div>
   );
 }
 
@@ -59,7 +61,9 @@ export function Directory({ areas, records, language }: { areas: Area[]; records
   const [pageSize, setPageSize] = useState(24);
   const [filtersOpen, setFiltersOpen] = useState(false);
   const filtersId = useId();
+  const pageSizeId = useId();
   const controls = useRef<HTMLDivElement>(null);
+  const filterToggle = useRef<HTMLButtonElement>(null);
   const resultSummary = useRef<HTMLParagraphElement>(null);
   const tableScroll = useRef<HTMLDivElement>(null);
 
@@ -115,30 +119,47 @@ export function Directory({ areas, records, language }: { areas: Area[]; records
     resultSummary.current?.focus();
   };
 
+  const toggleFilters = () => {
+    setFiltersOpen(!filtersOpen);
+    if (filtersOpen) return;
+    requestAnimationFrame(() => {
+      const bar = controls.current;
+      if (bar && bar.getBoundingClientRect().top < Number.parseFloat(getComputedStyle(bar).scrollMarginBlockStart)) {
+        bar.scrollIntoView({ block: "start" });
+      }
+    });
+  };
+
   return (
     <section className="directory" aria-label={t("Hotline directory", "Listahan ng mga hotline")}>
-      <div className="card directory-controls" ref={controls}>
+      <div className="card directory-controls" ref={controls} onKeyDown={(event) => {
+        if (event.key === "Escape" && filtersOpen && filterToggle.current?.offsetWidth) {
+          setFiltersOpen(false);
+          filterToggle.current.focus();
+        }
+      }}>
         <div className="directory-tools">
           <label className="directory-label directory-search">{t("Search directory", "Maghanap ng hotline")}
             <input type="search" value={query} placeholder={t("Name, place, phone", "Lugar, pangalan, #")} onChange={(event) => update({ query: event.target.value })} />
           </label>
-          <button type="button" className="button button-secondary directory-filter-toggle" aria-expanded={filtersOpen} aria-controls={filtersId} onClick={() => setFiltersOpen(!filtersOpen)}>
-            <Icon name="filter" size={17} /> <span>{t("Filters", "Mga filter")}{activeFilterCount > 0 && ` (${activeFilterCount})`}</span>
+          <button ref={filterToggle} type="button" className="button button-secondary directory-filter-toggle" aria-expanded={filtersOpen} aria-controls={filtersId} onClick={toggleFilters}>
+            <Icon name={filtersOpen ? "close" : "filter"} size={17} /> <span>{filtersOpen ? t("Hide filters", "Itago ang mga filter") : t("Filters", "Mga filter")}{!filtersOpen && activeFilterCount > 0 && ` (${activeFilterCount})`}</span>
           </button>
         </div>
         <div id={filtersId} className="directory-filter-panel" data-expanded={filtersOpen}>
           <div className="directory-selects">
             <Select label={t("Region", "Rehiyon")} value={region} items={options(areas.map((area) => area.region))} placeholder={t("All regions", "Lahat ng rehiyon")} onChange={(value) => update({ region: value, province: "", locality: "" })} />
             <Select label={t("Province", "Probinsya")} value={province} items={provinces} disabled={!provinces.length} placeholder={region && !provinces.length ? t("No province needed", "Walang kailangang probinsya") : t("All provinces", "Lahat ng probinsya")} onChange={(value) => update({ province: value, locality: "" })} />
-            <Select label={t("City or municipality", "Lungsod o bayan")} value={locality} items={localities} disabled={!localities.length} placeholder={region && provinces.length && !province ? t("Select a province first", "Pumili muna ng probinsya") : t("All cities and municipalities", "Lahat ng lungsod at bayan")} onChange={(value) => update({ locality: value })} />
+            <Select label={t("City or municipality", "Lungsod o bayan")} value={locality} items={localities} disabled={!localities.length} placeholder={region && provinces.length && !province ? t("Choose a province first", "Pumili muna ng probinsya") : t("All cities and towns", "Lahat ng lungsod at bayan")} onChange={(value) => update({ locality: value })} />
             <Select label={t("Emergency service", "Serbisyo")} value={service} items={services} placeholder={t("All services", "Lahat ng serbisyo")} itemLabel={serviceLabel} onChange={(value) => update({ service: value })} />
           </div>
           <div className="directory-filter-actions">
-            <label className="directory-label directory-page-size">{t("Rows per page", "Contact kada page")}
-              <select value={pageSize} onChange={(event) => changePageSize(Number(event.target.value))}>
+            <div className="directory-label">
+              <label htmlFor={pageSizeId}>{t("Rows per page", "Contact kada page")}</label>
+              <select id={pageSizeId} value={pageSize} onChange={(event) => changePageSize(Number(event.target.value))}>
                 {pageSizes.map((size) => <option key={size} value={size}>{size}</option>)}
               </select>
-            </label>
+            </div>
             <button type="button" className="button button-secondary directory-reset" onClick={() => update(initial)}>{t("Reset filters", "Alisin ang mga filter")}</button>
           </div>
         </div>
