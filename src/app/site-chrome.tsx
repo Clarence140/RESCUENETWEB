@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import mark from "./rescuenet-mark.svg";
+import launcher from "./icon.png";
 import { Icon } from "./icons";
 import { sitePath, translator, type Language } from "./language";
 
@@ -16,7 +16,7 @@ const pages = [
 ] as const;
 
 function Brand({ language, onClick }: { language: Language; onClick?: () => void }) {
-  return <Link href={sitePath(language, "/")} className="brand" onClick={onClick}><Image src={mark} alt="" width={36} height={36} unoptimized />RescueNet</Link>;
+  return <Link href={sitePath(language, "/")} className="brand" onClick={onClick}><Image src={launcher} alt="" width={36} height={36} unoptimized />RescueNet</Link>;
 }
 
 export function Header({ language }: { language: Language }) {

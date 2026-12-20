@@ -8,6 +8,8 @@ The live website has bilingual public pages, a source-backed hotline table, a ve
 
 Kappa gives visitors a short path from the headline to a hands-on demo, then shows actual screens with captions and explicit navigation. Its large illustration establishes the brand quickly and its section spacing helps the reader follow that sequence. For RescueNet, use the same principle of teaching one real action at a time. Give the app screen visual priority and use calm editorial illustration appropriate to an emergency reference. [Kappa reference](https://getkappa.vercel.app) · [Current RescueNet site](https://rescuenetweb.vercel.app)
 
+The supplied Kappa page was reviewed live in Edge. Relevant interaction references are its speech-bubble prompt, selectable sample values, and labeled app-screen tour. For RescueNet, use authentic app screens and feature descriptions. Do not add Kappa’s turtle or money simulator. Preserve the existing hotline directory/search, feedback form, and feedback admin behavior while updating the hero.
+
 ## Proposed experience
 
 | Section | What the visitor can do |

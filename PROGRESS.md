@@ -26,6 +26,17 @@ Suggested Phase 1 commit: `feat: redesign the RescueNet landing page`
 | RescueNet-only identity | ✅ Confirmed | No Kappa or turtle copy or assets are used on the RescueNet site. |
 | Live preview and targeted checks | ✅ Complete | In Edge, checked English and Filipino home routes, switched Home and Action Plan screenshots, opened a Filipino FAQ, and confirmed the footer FAQ and download links. Desktop layout looked good. ESLint and `tsc --noEmit --incremental false` passed. |
 | Responsive and full release regression | 🟡 Pending | The new sections still need narrow phone and tablet viewport checks, and the entire site still needs its release regression. No production deployment was made. |
-| Standalone header mark | ✅ Live verified | Replaced the header’s boxed app icon with a new RescueNet location and medical cross mark on a transparent background. Confirmed in the live Filipino Edge preview. |
+| Navigation header correction | ✅ Restored | Restored the original app icon in the small navigation header. The requested visual improvement is for the main hero phone presentation, not this navigation logo. |
 
-The Android preview image was copied from the user-provided RescueNet tutorial materials into `src/app/home-assets/action-plan.jpg`. The mobile repository was not modified. Suggested commit for the latest header update: `feat: add standalone RescueNet website mark`.
+The Android preview image was copied from the user-provided RescueNet tutorial materials into `src/app/home-assets/action-plan.jpg`. The mobile repository was not modified.
+
+## Website improvement plan · Hero and interaction
+
+| Phase 1 check | Status | Outcome |
+|---|---|---|
+| Restore navigation logo | ✅ Complete | Reverted the unrequested standalone mark and restored the existing app icon. |
+| Inspect current hero implementation | ✅ Complete | Identified the right-side phone preview and existing screenshot assets as the target area. |
+| Inspect reference interaction | ✅ Complete | Reviewed the supplied page live. Its engagement comes from a speech bubble, changeable sample values, and a selectable app-screen tour. Adapt these patterns to RescueNet’s real app flow; do not reuse Kappa branding or mascot. |
+| Phase 1 sign-off | ✅ Complete | Scope is confirmed: Phase 2 updates the main hero’s right-side phone presentation. Hotline search/table and feedback/admin behavior remain out of scope. |
+
+Suggested commit for Phase 1: `fix: restore RescueNet navigation logo`.
