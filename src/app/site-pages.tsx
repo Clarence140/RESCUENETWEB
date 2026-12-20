@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import rescueNetLogo from "./rescuenet-logo.png";
+import rescueNetLogo from "./rescuenet-logo-v2.png";
 import { EmergencyStrip, PageHeading, SourcesLink, Steps } from "./content";
 import { Icon } from "./icons";
 import { androidRelease, displayReleaseDate } from "./release";
@@ -23,10 +23,7 @@ export function Home({ language }: { language: Language }) {
           </div>
         </div>
         <div className="hero-art" aria-hidden="true">
-          <span className="orbit orbit-outer" /><span className="orbit orbit-inner" />
-          <span className="art-plus art-plus-top">+</span><span className="art-plus art-plus-bottom">+</span>
-          <span className="art-dot" />
-          <Image className="hero-logo" src={rescueNetLogo} alt="" sizes="(max-width: 680px) 220px, 365px" preload />
+          <Image className="hero-logo" src={rescueNetLogo} alt="" sizes="(max-width: 680px) 84vw, 360px" preload />
         </div>
       </section>
       <div className="container"><EmergencyStrip language={language} /></div>

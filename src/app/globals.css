@@ -56,15 +56,8 @@ h1 { font-weight: 700; font-size: clamp(34px, 5.2vw, 60px); line-height: 1.13; l
 .hero-break { display: none; }
 .hero-description { color: var(--muted); max-width: 490px; font-size: 15px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 23px; }
-.hero-art { isolation: isolate; display: grid; place-items: center; position: relative; height: clamp(245px, 50vw, 390px); overflow: hidden; background-color: #fceeed; border-radius: 20px; border: 1px solid #f5dcd9; }
-.hero-logo { position: relative; width: min(73%, 397px); height: auto; filter: drop-shadow(0 12px 22px #96332f28); }
-.orbit { position: absolute; aspect-ratio: 1; border: 1px solid #e7a5a0; border-radius: 50%; width: 65%; }
-.orbit-outer { width: 84%; border-style: dashed; opacity: .72; }
-.art-plus, .art-dot { position: absolute; color: #b94137; }
-.art-plus { font-weight: 500; font-size: 24px; line-height: 1; }
-.art-plus-top { top: 14%; right: 14%; }
-.art-plus-bottom { bottom: 15%; left: 13%; font-size: 19px; }
-.art-dot { top: 20%; left: 18%; width: 8px; height: 8px; border-radius: 50%; background: #e5a09b; }
+.hero-art { isolation: isolate; display: grid; place-items: center; position: relative; height: clamp(280px, 82vw, 390px); }
+.hero-logo { position: relative; width: min(86%, 360px); height: auto; filter: drop-shadow(0 14px 24px #183b6724); }
 .emergency-strip { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 10px 13px; padding: 14px; border: 1px solid #f2d1d0; background: #fff4f3; border-radius: 13px; }
 .emergency-strip strong { display: block; font-size: 15px; font-weight: 600; }
 .emergency-strip p { font-size: 13px; color: var(--muted); }
@@ -348,7 +341,7 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
   .hotline-table th, .hotline-table td { padding-inline: 8px; }
   .hotline-table thead th { top: calc(var(--site-header-height) + var(--directory-sticky-offset, var(--directory-controls-height, 90px))); }
   .hero { grid-template-columns: 1.07fr 1fr; gap: 34px; padding-block: 52px 26px; }
-  .hero-art { height: clamp(290px, 32vw, 390px); }
+  .hero-art { height: clamp(310px, 40vw, 430px); }
   .hero-break { display: block; }
   .hero-actions .button { padding-inline: 14px; }
   .content-section { padding-block: 44px; }
