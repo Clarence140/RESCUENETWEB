@@ -10,7 +10,7 @@
 | Website tutorial | Existing MP4 and Filipino SRT located in the prior tutorial export | Use as a supplementary guide if surfaced. Review visible UI labels against the redesign first. |
 | Original hero illustration | In use | [Optimized barangay WebP](src/app/home-assets/barangay.webp), 195 KB. Built-in ImageGen. The Android screenshot and UI copy render separately. |
 | Original feature and scenario artwork | Planned | Generate complementary illustrations for preparing at home, a roadside stop, and family coordination where they clarify the story. Use transparent crops if they integrate better with the layout. |
-| Android device presentation | Phase 1 hero in use | [Filipino Android home screen](src/app/home-assets/android-home.webp), 45 KB, extracted from the emulator tutorial recording using Tuguegarao City as the sample location. The screenshot tour is planned for Phase 2. |
+| Android device presentation | In use | [Filipino Android home screen](src/app/home-assets/android-home.webp), 45 KB, in the hero and [interactive tour](src/app/app-tour.tsx). [Action-plan screen](src/app/home-assets/action-plan.jpg), 10 KB at 640 × 360, copied from the user-provided Android tutorial preview. Both are labeled as actual app screens and the tour includes localized alt text and explanations. |
 | Social preview | Planned | Compose a bilingual or locale-specific 1200 × 630 image using the real screen and RescueNet branding. Check text and crop at share-card size. |
 
 Keep generation notes and selected asset variants with this inventory as production progresses. Validate source fidelity, image weight, transparent edges, compression, visual consistency, and alt text. The practice flow will use live HTML controls and copy.
