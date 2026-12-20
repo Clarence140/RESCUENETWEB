@@ -33,7 +33,7 @@ svg { flex: none; vertical-align: middle; }
 .language-switch a { display: grid; place-items: center; min-width: 44px; min-height: 44px; padding-inline: 5px; border-radius: 7px; color: var(--muted); font-size: 12px; font-weight: 600; }
 .language-switch a:hover, .language-switch a[aria-current="true"] { color: var(--red-ink); background: var(--blush); }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 700; letter-spacing: -.55px; white-space: nowrap; }
-.brand img { border-radius: 10px; }
+.brand img { display: block; object-fit: contain; }
 .nav { display: none; }
 .nav.open { display: grid; position: absolute; background: var(--surface); inset: 100% 0 auto; border-bottom: 1px solid var(--line); box-shadow: 0 14px 28px #17203314; padding: 10px 20px 20px; gap: 4px; max-height: max(0px, calc(100dvh - var(--site-header-height))); overflow: auto; overscroll-behavior: contain; }
 .nav > a:not(.button) { display: flex; align-items: center; min-height: 44px; color: var(--muted); font-size: 13px; font-weight: 500; }

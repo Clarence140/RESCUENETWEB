@@ -4,6 +4,7 @@
 | --- | --- | --- |
 | Existing responder emblem | Present in `src/app/rescuenet-logo.png` | Reuse the approved asset where its detail is legible. Keep its colors and proportions. |
 | Shield app icon and favicon | Present in `src/app/icon.png` | Use it in the header and favicon. Prepare smaller derivatives if needed and verify at 16 and 32 px. |
+| Website brand mark | New transparent SVG at `src/app/rescuenet-mark.svg` | Header and footer wordmark mark: a red location pin with a white medical cross. No background tile or outer container. Keep the app icon and favicon unchanged. |
 | Poppins | Present in `src/app/fonts/` | Continue using the app’s local font family. |
 | Existing emulator footage | Reviewed captures available from the Android tutorial | Extract or recapture launch/Home, location picker, contact results, guide, Panic Alarm, and Share Location. Capture in English and Filipino where supported, with sample locales and no personal data. |
 | Android tutorial | Existing MP4 and Filipino SRT located in the prior tutorial export | Prepare a compressed web rendition, poster, and WebVTT captions. Delay video loading until interaction or close to view. |
