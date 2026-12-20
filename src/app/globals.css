@@ -46,25 +46,7 @@ svg { flex: none; vertical-align: middle; }
 .button-secondary:hover { background: var(--blush); border-color: #fecaca; }
 .text-link { display: inline-flex; align-items: center; gap: 7px; width: fit-content; min-height: 44px; color: var(--red-ink); font-weight: 600; font-size: 13px; }
 .text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
-
-.hero { display: grid; gap: 28px; padding-block: 42px 25px; align-items: center; }
-.hero-copy { min-width: 0; }
-.eyebrow { display: inline-flex; align-items: center; gap: 7px; border: 1px solid #f8dcd9; color: var(--red-ink); background: var(--blush); padding: 5px 10px; border-radius: 30px; font-size: 11px; font-weight: 600; letter-spacing: .035em; }
 h1 { font-weight: 700; font-size: clamp(34px, 5.2vw, 60px); line-height: 1.13; letter-spacing: -.055em; }
-.hero h1 { margin-block: 15px 17px; }
-.hero h1 span { color: var(--red); }
-.hero-break { display: none; }
-.hero-description { color: var(--muted); max-width: 490px; font-size: 15px; }
-.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 23px; }
-.hero-art { isolation: isolate; display: grid; place-items: center; position: relative; height: clamp(245px, 50vw, 390px); overflow: hidden; background-color: #fceeed; border-radius: 20px; border: 1px solid #f5dcd9; }
-.hero-logo { position: relative; width: min(73%, 397px); height: auto; filter: drop-shadow(0 12px 22px #96332f28); }
-.orbit { position: absolute; aspect-ratio: 1; border: 1px solid #e7a5a0; border-radius: 50%; width: 65%; }
-.orbit-outer { width: 84%; border-style: dashed; opacity: .72; }
-.art-plus, .art-dot { position: absolute; color: #b94137; }
-.art-plus { font-weight: 500; font-size: 24px; line-height: 1; }
-.art-plus-top { top: 14%; right: 14%; }
-.art-plus-bottom { bottom: 15%; left: 13%; font-size: 19px; }
-.art-dot { top: 20%; left: 18%; width: 8px; height: 8px; border-radius: 50%; background: #e5a09b; }
 .emergency-strip { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 10px 13px; padding: 14px; border: 1px solid #f2d1d0; background: #fff4f3; border-radius: 13px; }
 .emergency-strip strong { display: block; font-size: 15px; font-weight: 600; }
 .emergency-strip p { font-size: 13px; color: var(--muted); }
@@ -76,21 +58,13 @@ h1 { font-weight: 700; font-size: clamp(34px, 5.2vw, 60px); line-height: 1.13; l
 .section-heading { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 4px 20px; margin-bottom: 16px; }
 h2 { font-size: clamp(23px, 3vw, 32px); line-height: 1.27; font-weight: 700; letter-spacing: -.04em; }
 h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018em; }
-.section-heading p, .coverage-panel p { color: var(--muted); margin-top: 5px; font-size: 14px; }
+.section-heading p { color: var(--muted); margin-top: 5px; font-size: 14px; }
 .step-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 13px; }
 .card { min-width: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
 .step-card, .detail-card { padding: 21px; }
 .step-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
 .step-number { color: #697387; font-size: 13px; font-weight: 600; }
 .step-card p, .detail-card p { margin-top: 7px; color: var(--muted); font-size: 14px; }
-.home-tutorial { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-areas: "media" "copy"; align-items: center; gap: clamp(16px, 4vw, 48px); margin-bottom: clamp(36px, 5vw, 56px); }
-.home-tutorial-copy { grid-area: copy; }
-.home-tutorial-copy p { max-width: 38ch; margin-top: 8px; color: var(--muted); }
-.home-tutorial-media { grid-area: media; aspect-ratio: 16 / 9; min-width: 0; display: grid; place-items: center; padding: 16px; border: 1px solid #f2d1d0; border-radius: 14px; background: var(--blush); color: var(--red-ink); text-align: center; font-size: 13px; font-weight: 500; overflow-wrap: anywhere; }
-.coverage { padding-bottom: 46px; }
-.coverage-panel { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; padding: 20px; border: 1px solid var(--line); background: white; border-radius: 14px; }
-.coverage-panel div { flex: 1 1 260px; min-width: 0; }
-.coverage-panel h2 { font-size: 21px; }
 .site-footer { background: var(--surface); border-top: 1px solid var(--line); }
 .footer-inner { padding-block: clamp(28px, 4vw, 48px) 24px; }
 .footer-grid { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; gap: 24px; }
@@ -311,7 +285,6 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
   .directory-tools { align-items: stretch; flex-direction: column; }
   .directory-filter-toggle { justify-content: start; width: 100%; }
   .emergency-call { grid-column: 1 / -1; }
-  .hero-actions .button { width: 100%; }
 }
 @media (max-width: 430px) {
   .directory-selects { grid-template-columns: minmax(0, 1fr); }
@@ -347,13 +320,8 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
   .hotline-table { min-width: 0; }
   .hotline-table th, .hotline-table td { padding-inline: 8px; }
   .hotline-table thead th { top: calc(var(--site-header-height) + var(--directory-sticky-offset, var(--directory-controls-height, 90px))); }
-  .hero { grid-template-columns: 1.07fr 1fr; gap: 34px; padding-block: 52px 26px; }
-  .hero-art { height: clamp(290px, 32vw, 390px); }
-  .hero-break { display: block; }
-  .hero-actions .button { padding-inline: 14px; }
   .content-section { padding-block: 44px; }
   .step-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .home-tutorial { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); grid-template-areas: "copy media"; }
   .step-card { min-height: 164px; }
   .details-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .interior { padding-block: 54px 66px; }
@@ -380,9 +348,6 @@ h3 { font-size: 16px; line-height: 1.36; font-weight: 600; letter-spacing: -.018
 }
 @media (min-width: 1040px) {
   .hotline-table th, .hotline-table td { padding-inline: 14px; }
-  .hero { gap: 51px; }
-  .hero-description { font-size: 16px; }
-  .hero-actions .button { padding-inline: 17px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .button { transition: none; }

@@ -1,4 +1,4 @@
-import { Home } from "../site-pages";
+import { Home } from "../home";
 
 export const metadata = {
   alternates: { languages: { en: "/", fil: "/fil" } },
