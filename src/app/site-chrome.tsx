@@ -94,7 +94,6 @@ export function Footer({ language }: { language: Language }) {
           <nav className="footer-links" aria-labelledby="footer-quick-links">
             <h2 id="footer-quick-links">{t("Quick links", "Mga link")}</h2>
             {pages.slice(0, 3).map(([href, english, filipino]) => <Link key={href} href={sitePath(language, href)}>{t(english, filipino)}</Link>)}
-            <Link href={sitePath(language, "/") + "#faq"}>{t("FAQ", "Mga tanong")}</Link>
           </nav>
           <nav className="footer-links" aria-labelledby="footer-app-links">
             <h2 id="footer-app-links">Android app</h2>
