@@ -1,0 +1,90 @@
+.home { background: #fffaf0; }
+.scene {
+  text-align: center;
+  background: #ceeee8 url("/responders/barangay.webp") center bottom / 100% 100% no-repeat;
+  padding: clamp(28px, 3.2vw, 56px) 0 clamp(16px, 2vw, 30px);
+  margin-bottom: 24px;
+}
+.kicker, .actions { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.kicker { color: #185358; font-size: 13px; font-weight: 600; }
+.scene h1 { font-size: clamp(36px, 4.65vw, 72px); margin: 12px auto; text-wrap: balance; }
+.scene h1 span { color: #b91c1c; }
+.intro { max-width: 610px; margin: auto; text-wrap: balance; color: #253c47; }
+.actions { margin-top: 20px; gap: 12px; flex-wrap: wrap; }
+.actions a { min-height: 48px; border-radius: 40px; padding-inline: 22px; box-shadow: 0 4px 0 #17203322; }
+.stage { width: min(100%, 54vw, 720px); margin: 0 auto; }
+.dialog { display: grid; align-items: end; min-height: 122px; padding: 10px 0 38px; font-size: 14px; }
+.dialog p { color: #244d51; font-weight: 500; font-size: 13px; }
+.bubble {
+  position: relative;
+  width: min(100%, 460px);
+  left: clamp(0px, var(--anchor) - 230px, max(0px, 100% - 460px));
+  background: white;
+  padding: 10px 14px;
+  border-radius: 20px;
+  box-shadow: 0 4px 0 #17203318;
+  animation: pop .2s ease-out;
+}
+.bubble strong { color: var(--red-ink); margin-right: 5px; }
+
+.stage { container-type: inline-size; }
+.bubble span { left: clamp(12%, calc(var(--target) - clamp(0px, var(--target) - 230px, max(0px, 100cqw - 460px))), 88%); position: absolute; bottom: -9px; width: 18px; height: 18px; background: white; transform: translateX(-50%) rotate(45deg); }
+.team { display: flex; aspect-ratio: 2.32; }
+.team button {
+  position: relative;
+  width: 20%;
+  border: 0;
+  border-radius: 16px;
+  background: transparent;
+  padding: 0;
+  touch-action: manipulation;
+  --tilt: -5deg;
+}
+.team button:nth-child(even) { --tilt: 5deg; }
+.team button:nth-child(2) { --tilt: 4deg; }
+.team button:nth-child(3) { --tilt: -1deg; }
+.team button:nth-child(4) { --tilt: -3deg; }
+.team button:nth-child(5) { --tilt: 6deg; }
+.team button::before { content: ""; position: absolute; inset: 95% 6% 0; background: #5d34193d; border-radius: 50%; filter: blur(2px); }
+.team img { object-fit: contain; object-position: center bottom; transform-origin: 50% 98%; transition: transform .24s ease; }
+.team button[aria-pressed=true] img { transform: translateY(-4%) rotate(var(--tilt)) scale(1.04); animation: greet .45s ease-out; }
+@media (prefers-reduced-motion: no-preference) {
+  .team button { transform-origin: center bottom; animation: welcome .65s ease-out backwards; }
+  .team button:nth-child(2) { animation-delay: .09s; }
+  .team button:nth-child(3) { animation-delay: .18s; }
+  .team button:nth-child(4) { animation-delay: .27s; }
+  .team button:nth-child(5) { animation-delay: .36s; }
+
+}
+@keyframes welcome { 45% { transform: translateY(-2%) rotate(2deg); } }
+@keyframes greet {
+  0% { transform: none; }
+  45% { transform: translateY(-6%) rotate(var(--tilt)) scale(1.05); }
+  75% { transform: translateY(-3%) rotate(var(--tilt)); }
+}
+@keyframes pop { from { opacity: .3; transform: translateY(5px); } }
+.home :global(.step-card) { border: none; background: transparent; padding: 14px 20px 14px 0; border-radius: 0; box-shadow: none; border-top: 2px solid #e3d7be; }
+.home :global(.step-number) { color: #ad442a; font-size: 20px; }
+.home :global(.home-tutorial-media) { background: #cbede7 url("/responders/barangay.webp") center / cover; border: none; color: #17434a; align-content: center; gap: 12px; }
+.home :global(.home-tutorial-copy) a { margin-top: 16px; }
+.home :global(.coverage-panel) { background: #fff; border-color: #e7dbc2; }
+@media (max-width: 950px) {
+  .scene { background-size: auto 100%; }
+  .stage { width: min(100%, 590px); }
+  .scene h1 { max-width: 17ch; }
+}
+@media (max-width: 680px) {
+  .scene { background-size: auto 100%; }
+  .scene .stage { width: 100%; }
+  .scene h1 { font-size: clamp(32px, 8vw, 44px); }
+  .intro { font-size: 14px; }
+  .actions { gap: 8px; }
+  .actions a { font-size: 13px; padding-inline: 12px; }
+  .dialog { font-size: 13px; min-height: 122px; padding-bottom: 28px; }
+  .dialog p { font-size: 12px; }
+  .bubble { padding: 8px 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .team button img, .team button[aria-pressed=true] img, .bubble { animation: none; transition: none; transform: none; }
+  .team button[aria-pressed=true] { outline: 2px solid #185358; }
+}

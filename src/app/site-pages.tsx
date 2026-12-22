@@ -1,6 +1,6 @@
-import Image from "next/image";
+import { Responders } from "./responders";
 import Link from "next/link";
-import rescueNetLogo from "./rescuenet-logo-v2.png";
+import styles from "./home.module.css";
 import { EmergencyStrip, PageHeading, SourcesLink, Steps } from "./content";
 import { Icon } from "./icons";
 import { androidRelease, displayReleaseDate } from "./release";
@@ -11,19 +11,17 @@ import snapshot from "./hotline-sources/snapshot.json";
 export function Home({ language }: { language: Language }) {
   const t = translator(language);
   return (
-    <>
-      <section className="container hero" aria-labelledby="hero-title">
-        <div className="hero-copy">
-          <p className="eyebrow"><Icon name="pin" size={15} /> {t("Emergency reference for Luzon", "Gabay sa emergency sa Luzon")}</p>
-          <h1 id="hero-title">{t("Find the right", "Hanapin ang tamang")}<br className="hero-break" /> <span>{t("emergency contact.", "emergency contact.")}</span></h1>
-          <p className="hero-description">{t("RescueNet Philippines is an independent Android app for emergency hotlines and safety guides. Its directory currently covers supported areas in Luzon.", "Ang RescueNet Philippines ay isang independent na Android app para sa mga emergency hotline at gabay sa kaligtasan. Sa ngayon, mga lugar sa Luzon muna ang sakop ng directory.")}</p>
-          <div className="hero-actions">
-            <Link href={sitePath(language, "/download")} className="button button-primary"><Icon name="download" size={19} /> {t("Get RescueNet", "Kunin ang RescueNet")}</Link>
-            <Link href={sitePath(language, "/hotline-sources")} className="button button-secondary">{t("Hotline Sources", "Mga Hotline")} <Icon name="arrow" size={17} /></Link>
+    <div className={styles.home}>
+      <section className={styles.scene} aria-labelledby="hero-title">
+        <div className="container">
+          <p className={styles.kicker}><Icon name="pin" size={16} /> {t("Emergency guide for Luzon", "Gabay sa emergency sa Luzon")}</p>
+          <h1 id="hero-title">{t("Find the right", "Hanapin ang tamang")} <span>{t("emergency contact.", "emergency contact.")}</span></h1>
+          <p className={styles.intro}>{t("Look up local hotlines or get safety guides on your phone with RescueNet, an independent Android app.", "Maghanap ng lokal na hotline at gabay sa kaligtasan gamit ang RescueNet, isang independent na Android app.")}</p>
+          <div className={styles.actions}>
+            <Link href={sitePath(language, "/hotline-sources")} className="button button-primary"><Icon name="phone" size={18} />{t("Find hotlines", "Mga hotline")}</Link>
+            <Link href={sitePath(language, "/download")} className="button button-secondary"><Icon name="download" size={18} />{t("Get the app", "Kunin ang app")}</Link>
           </div>
-        </div>
-        <div className="hero-art" aria-hidden="true">
-          <Image className="hero-logo" src={rescueNetLogo} alt="" sizes="(max-width: 680px) 84vw, 360px" preload />
+          <Responders language={language} />
         </div>
       </section>
       <div className="container"><EmergencyStrip language={language} /></div>
@@ -36,7 +34,7 @@ export function Home({ language }: { language: Language }) {
       </section>
       <section className="container home-tutorial" aria-labelledby="home-tutorial-title">
         <div className="home-tutorial-media">
-          <p>{t("Tutorial video coming soon", "Malapit nang mapanood ang tutorial")}</p>
+          <Icon name="book" size={40} /><p>{t("Tutorial video coming soon", "Malapit nang mapanood ang tutorial")}</p>
         </div>
         <div className="home-tutorial-copy">
           <h2 id="home-tutorial-title">{t("RescueNet app tutorial", "Tutorial sa RescueNet app")}</h2>
@@ -53,7 +51,7 @@ export function Home({ language }: { language: Language }) {
           <SourcesLink language={language} />
         </div>
       </section>
-    </>
+    </div>
   );
 }
 
