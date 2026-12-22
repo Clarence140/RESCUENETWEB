@@ -20,25 +20,15 @@
   letter-spacing: .06em;
   text-transform: uppercase;
 }
-.team {
-  width: 43%;
-  flex: none;
-  align-self: stretch;
-  display: flex;
-  align-items: end;
-  justify-content: center;
-  padding: 12px 3% 9px 4%;
-  background: linear-gradient(90deg,#d9f3ef,transparent 20%), url(/responders/barangay.webp) center / cover;
-}
-.team img { width: 20%; max-height: 186px; object-fit: contain; object-position: bottom; transform-origin: bottom; }
-.note { margin-top: 18px; }
-.help { margin: 12px 0 -10px; font-size: 14px; }
+.landscape { width:38%; flex:none; align-self:stretch; background:linear-gradient(90deg,#d9f3ef,transparent 35%),url(/responders/barangay.webp) right bottom / cover; }
+.note { margin-top: 24px; }
+.help { margin: 16px 0 0; font-size: 14px; }
 .help summary, .previous summary { cursor: pointer; color: #165956; font-weight: 600; padding: 9px 0; }
 .help p { color: var(--muted); max-width: 75ch; margin: 4px 0 10px; }
 .issue { background: #ffedbb; padding-right: 6%; }
 .issue img { width: 30%; max-width: 290px; height: auto; margin-block: 14px; }
 .issue .label { color: #98281b; }
-.columns { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 6%; align-items: start; margin-top: 38px; }
+.columns { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 6%; align-items: start; margin-top: clamp(32px, 5vw, 64px); }
 .timeline { margin-left: 9px; border-left: 2px solid #b2d4d0; }
 .timeline article, .previous { position: relative; margin-left: 28px; border: none; padding: 0 0 26px; }
 .timeline article::before, .previous::before {
@@ -54,26 +44,22 @@
 .previous summary { color: var(--ink); font-size: 20px; }
 .previous time { display: inline-block; margin-left: 12px; font-size: 13px; font-weight: 400; color: var(--muted); }
 .previous p, .about p { font-size: 14px; color: var(--muted); }
-.about { padding: 24px; background: white; border: 1px solid var(--line); border-radius: 20px; }
+.about { padding: 28px; background: white; border: 1px solid var(--line); border-radius: 20px; }
 .about h2 { font-size: 21px; }
 .about p, .about a { margin-top: 14px; }
 .about a { display: flex; width: fit-content; }
 @media (prefers-reduced-motion: no-preference) {
-  .team img, .issue img { transition: transform .25s ease; }
-  .team img:hover { transform: rotate(-4deg) translateY(-6px); }
+  .issue img { transition: transform .25s ease; }
   .issue:hover img { transform: rotate(5deg) scale(1.04); }
 }
 @media (max-width: 800px) {
   .columns { grid-template-columns: 1fr; gap: 24px; }
   .banner, .issue { gap: 4px; }
   .copy p:last-child { font-size: 14px; }
-  .team { padding-inline: 3% 1%; }
 }
 @media (max-width: 600px) {
   .banner { display: block; }
-  .banner .copy { padding: 18px 18px 0; }
-  .team { width: 100%; padding: 6px 12% 5px; background: linear-gradient(#d9f3ef,transparent 50%),url(/responders/barangay.webp) center bottom / cover; }
-  .team img { height: 88px; }
+  .banner .copy { padding: 22px; }
   .issue { position: relative; padding: 0; }
   .issue .copy { padding: 24px 18px; }
   .issue img { position: absolute; top: 0; right: 8px; width: 21%; }

@@ -27,7 +27,7 @@ export function EmergencyStrip({ language }: { language: Language }) {
     <aside className="emergency-strip" aria-label={t("Immediate emergencies", "Agarang tulong")}>
       <span className="icon-box"><Icon name="phone" /></span>
       <div><strong>{t("Looking for a local responder?", "Kailangan mo ba ng tulong sa lugar mo?")}</strong><p>{t("Check the service and location before using a listed number.", "Tingnan muna ang serbisyo at lugar na sakop bago tumawag.")}</p></div>
-      <Link className="emergency-call" href={sitePath(language, "/hotline-sources")}>{t("Find local hotlines", "Maghanap ng lokal na hotline")} <Icon name="arrow" size={17} /></Link>
+      <Link className="emergency-call" prefetch={false} href={sitePath(language, "/hotline-sources")}>{t("Find local hotlines", "Maghanap ng lokal na hotline")} <Icon name="arrow" size={17} /></Link>
     </aside>
   );
 }
@@ -37,5 +37,5 @@ export function PageHeading({ title, description }: { title: string; description
 }
 
 export function SourcesLink({ language }: { language: Language }) {
-  return <Link href={sitePath(language, "/hotline-sources")} className="text-link">{translator(language)("Explore Hotline Sources", "Tingnan ang mga hotline")} <Icon name="arrow" size={17} /></Link>;
+  return <Link prefetch={false} href={sitePath(language, "/hotline-sources")} className="text-link">{translator(language)("Explore Hotline Sources", "Tingnan ang mga hotline")} <Icon name="arrow" size={17} /></Link>;
 }

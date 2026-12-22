@@ -1,4 +1,4 @@
-.tour, .kit { display:grid; margin: 36px auto 56px; scroll-margin-top: 96px; }
+.tour, .kit { display:grid; margin: clamp(36px,5vw,68px) auto; scroll-margin-top: 96px; }
 .tour { grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr; gap: 20px 5%; align-items: start; }
 .copy { padding-top: 14px; }
 .label { font-size: 12px; letter-spacing:.12em; text-transform: uppercase; color:#a72922; font-weight:700; margin-bottom:8px; }
@@ -27,9 +27,8 @@
 .list input { flex:none; width:21px; height:21px; accent-color:#087868; }
 .list label:has(:checked) { color:#12665c; text-decoration:line-through; }
 .sources { margin-top:12px; font-size:12px; color:var(--muted); }
-.sources a { text-decoration:underline; text-underline-offset:3px; }
+.sources a { color:#125551; font-weight:600; }
 .guides :global(.detail-card) { overflow:hidden; }
-.guideArt { width:76px; height:136px; float:right; object-fit:contain; margin-left:14px; }
 @media(max-width:800px) {
   .tour,.kit { grid-template-columns:minmax(0,1fr); }
   .scene { grid-area:auto; padding:20px 0; }
@@ -45,8 +44,8 @@
   .list label { font-size:14px; }
 }
 
-.jump { display:flex; gap:8px 24px; flex-wrap:wrap; align-items:center; justify-content:center; margin:16px auto; font-size:14px; font-weight:600; }
-.jump a { color:#125551; text-decoration:underline; text-underline-offset:4px; padding:10px 0; }
+.jump { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin:24px auto; font-size:14px; font-weight:600; }
+.jump a { color:#125551; background:#e1f2ee; padding:12px 18px; border-radius:24px; }
 .jump a:hover { color:var(--red-ink); }
 .progress progress { appearance:none; border:0; border-radius:99px; overflow:hidden; background:#e4eee9; height:10px; }
 .progress progress::-webkit-progress-bar { background:#e4eee9; }
@@ -56,3 +55,9 @@
   .person { animation: enter .32s ease-out; transform-origin:bottom center; }
   @keyframes enter { from { opacity:0; transform:translateY(8px) rotate(4deg); } }
 }
+
+.guides { gap:22px; }
+.guides :global(.detail-card) { padding:clamp(22px,3vw,36px); }
+.guides :global(.detail-card) p { line-height:1.8; margin-top:12px; }
+.jump a:hover,.sources a:hover { color:var(--red-ink); }
+@media (max-width:480px) { .jump a { padding:12px; font-size:13px; } }

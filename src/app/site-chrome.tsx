@@ -44,10 +44,27 @@ export function Header({ language }: { language: Language }) {
     };
   }, []);
 
+  useEffect(() => {
+    if (!open) return;
+    const desktop = window.matchMedia("(min-width: 1024px)");
+    const close = () => setOpen(false);
+    function outside(event: Event) {
+      if (!header.current?.contains(event.target as Node)) close();
+    }
+    desktop.addEventListener("change", close);
+    document.addEventListener("pointerdown", outside);
+    document.addEventListener("focusin", outside);
+    return () => {
+      desktop.removeEventListener("change", close);
+      document.removeEventListener("pointerdown", outside);
+      document.removeEventListener("focusin", outside);
+    };
+  }, [open]);
+
   const closeMenu = () => setOpen(false);
 
   return (
-    <header className="site-header" ref={header} onKeyDown={(event) => {
+    <header className="site-header" data-public={!pagePath.startsWith("/cwcadmin") && pagePath !== "/feedback"} ref={header} onKeyDown={(event) => {
       if (event.key === "Escape" && open) {
         closeMenu();
         menuButton.current?.focus();
@@ -58,7 +75,7 @@ export function Header({ language }: { language: Language }) {
         <div className="header-actions">
           <nav className="language-switch" aria-label={t("Website language", "Wika ng website")}>
             {(["en", "fil"] as const).map((option) => (
-              <Link key={option} href={sitePath(option, pagePath)} hrefLang={option} lang={option} prefetch={false}
+              <Link key={option} href={sitePath(option, pagePath)} onClick={closeMenu} hrefLang={option} lang={option} prefetch={false}
                 aria-label={option === "en" ? "English" : "Filipino"} aria-current={option === language ? "true" : undefined}>
                 {option === "en" ? "EN" : "FIL"}
               </Link>
@@ -69,8 +86,8 @@ export function Header({ language }: { language: Language }) {
           </button>
         </div>
         <nav id="main-navigation" aria-label={t("Main navigation", "Pangunahing menu")} className={open ? "nav open" : "nav"}>
-          {pages.map(([href, english, filipino]) => <Link key={href} href={sitePath(language, href)} aria-current={pagePath === href ? "page" : undefined} onClick={closeMenu}>{t(english, filipino)}</Link>)}
-          <Link href={sitePath(language, "/download")} className="button button-primary nav-download" aria-current={pagePath === "/download" ? "page" : undefined} onClick={closeMenu}><Icon name="download" size={17} /> Download</Link>
+          {pages.map(([href, english, filipino]) => <Link key={href} prefetch={href === "/hotline-sources" ? false : null} href={sitePath(language, href)} aria-current={pagePath === href ? "page" : undefined} onClick={closeMenu}>{t(english, filipino)}</Link>)}
+          <Link href={sitePath(language, "/download")} className="button button-primary nav-download" aria-current={pagePath === "/download" ? "page" : undefined} onClick={closeMenu}>{t("Download", "I-download")}</Link>
         </nav>
       </div>
     </header>
@@ -93,7 +110,7 @@ export function Footer({ language }: { language: Language }) {
           </section>
           <nav className="footer-links" aria-labelledby="footer-quick-links">
             <h2 id="footer-quick-links">{t("Quick links", "Mga link")}</h2>
-            {pages.slice(0, 3).map(([href, english, filipino]) => <Link key={href} href={sitePath(language, href)}>{t(english, filipino)}</Link>)}
+            {pages.slice(0, 3).map(([href, english, filipino]) => <Link key={href} prefetch={href === "/hotline-sources" ? false : null} href={sitePath(language, href)}>{t(english, filipino)}</Link>)}
           </nav>
           <nav className="footer-links" aria-labelledby="footer-app-links">
             <h2 id="footer-app-links">Android app</h2>
