@@ -12,17 +12,20 @@ import { FeedbackInbox } from "./feedback-inbox";
 import { PasswordField } from "./password-field";
 import { AdminSessionControls } from "./session-controls";
 import { WeeklyFeedback } from "./weekly-feedback";
+import { CallFeedbackReport } from "./call-feedback-report";
 
 const pages = {
   Overview: "/cwcadmin",
   Downloads: "/cwcadmin/downloads",
   Feedback: feedbackInboxPath,
+  "Call feedback": "/cwcadmin/call-feedback",
 } as const;
 
 const headings = {
   Overview: "Overview",
   Downloads: "APK download requests",
   Feedback: "Website feedback",
+  "Call feedback": "Mobile call feedback",
 };
 
 const formatNumber = new Intl.NumberFormat("en-PH");
@@ -160,6 +163,7 @@ async function Dashboard({ section, searchParams }: AdminPageProps) {
           {section === "Overview" && <Overview db={db} />}
           {section === "Downloads" && <Downloads db={db} />}
           {section === "Feedback" && <><FeedbackInbox db={db} filters={feedbackFilters(filters)} /><WeeklyFeedback db={db} /></>}
+          {section === "Call feedback" && <CallFeedbackReport db={db} search={filters ?? {}} />}
         </Suspense>
       </section>
     </div>

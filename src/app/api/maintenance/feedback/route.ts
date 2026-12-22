@@ -3,6 +3,7 @@ import { Timestamp } from "firebase-admin/firestore";
 import { cleanUpAdminSessions } from "../../../../lib/admin-session";
 import { cleanUpFeedback } from "../../../../lib/feedback-reports";
 import { getFirebase } from "../../../../lib/firebase";
+import { cleanMobileCallFeedbackReceipts } from "../../../../lib/mobile-call-feedback";
 import { requestLimitsCollection } from "../../../../lib/request-limits";
 
 export const maxDuration = 60;
@@ -21,6 +22,7 @@ export async function GET(request: Request) {
     if (firebase) {
       const now = new Date();
       const removed = await cleanUpFeedback(firebase.db, now);
+      const removedCallFeedbackReceipts = await cleanMobileCallFeedbackReceipts(firebase.db, now);
       const expired = firebase.db.collection(requestLimitsCollection).where("expiresAt", "<=", Timestamp.fromDate(now)).limit(400);
       const expiredLimits = await firebase.db.runTransaction(async (transaction) => {
         const records = await transaction.get(expired);
@@ -28,7 +30,7 @@ export async function GET(request: Request) {
         return records.size;
       });
       const expiredAdminSessions = await cleanUpAdminSessions(firebase.db, now);
-      return Response.json({ removed, expiredLimits, expiredAdminSessions }, { headers });
+      return Response.json({ removed, removedCallFeedbackReceipts, expiredLimits, expiredAdminSessions }, { headers });
     }
   } catch {
     console.error("RescueNet feedback cleanup failed.");
