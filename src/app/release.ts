@@ -1,15 +1,15 @@
 import { dateLocale, type Language } from "./language";
 
 export const androidRelease = {
-  version: "1.4.5",
-  date: "2026-12-13",
-  bytes: 113890066,
+  version: "1.4.6",
+  date: "2026-12-22",
+  bytes: 113888902,
   minimumAndroid: "7.0",
-  url: "https://github.com/Clarence140/RESCUENETWEB/releases/download/v1.4.5/RescueNet-Android-v1.4.5-release.apk",
-  sha256: "5fc639f9d85e6026a07e91223ab963e04e2c021ced666e9f8f2c721098eebb35",
+  url: "https://github.com/Clarence140/RESCUENETWEB/releases/download/v1.4.6/RescueNet-Android-v1.4.6-release.apk",
+  sha256: "744fa34ba2dabf6ab1424bdf78ad91f0e385505f12f1d726ae853add1b2059cb",
   notes: {
-    en: ["The Privacy Policy now explains that RescueNet is maintained by one person and directs privacy questions or requests to the developer."],
-    fil: ["Nilinaw sa Privacy Policy na isang developer ang nag-aasikaso ng RescueNet at sa kanya puwedeng ipadala ang mga tanong o request tungkol sa privacy."],
+    en: ["Refined the About the Developer page with clearer sections and grouped links."],
+    fil: ["Inayos ang pahina ng Tungkol sa Developer at pinagsama-sama ang mga link."],
   },
 };
 
