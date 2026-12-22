@@ -1,0 +1,122 @@
+[
+  {
+    "version": "1.4.4",
+    "date": "2026-12-13",
+    "notes": {
+      "en": [
+        "Fixed clipped text and made reset buttons easier to read."
+      ],
+      "fil": [
+        "Inayos ang napuputol na teksto at mga button sa pag-reset."
+      ]
+    }
+  },
+  {
+    "version": "1.4.3",
+    "date": "2026-12-08",
+    "notes": {
+      "en": [
+        "Fixed saving a confirmed location and restored the app logo."
+      ],
+      "fil": [
+        "Inayos ang pag-save ng kinumpirmang lokasyon at ibinalik ang logo ng app."
+      ]
+    }
+  },
+  {
+    "version": "1.4.2",
+    "date": "2026-12-07",
+    "notes": {
+      "en": [
+        "Added custom voice recordings for the panic alarm."
+      ],
+      "fil": [
+        "Puwede nang mag-record ng sariling mensahe para sa alarm."
+      ]
+    }
+  },
+  {
+    "version": "1.4.1",
+    "date": "2026-12-07",
+    "notes": {
+      "en": [
+        "Added alarm sounds and fixed district selection."
+      ],
+      "fil": [
+        "Nagdagdag ng mga tunog ng alarm at inayos ang pagpili ng distrito."
+      ]
+    }
+  },
+  {
+    "version": "1.4.0",
+    "date": "2026-12-06",
+    "notes": {
+      "en": [
+        "Expanded hotline coverage in Ilocos, including Pangasinan."
+      ],
+      "fil": [
+        "Pinalawak ang sakop ng mga hotline sa Ilocos, kabilang ang Pangasinan."
+      ]
+    }
+  },
+  {
+    "version": "1.3.1",
+    "date": "2026-04-16",
+    "notes": {
+      "en": [
+        "Simplified Settings and removed the in-app version history."
+      ],
+      "fil": [
+        "Pinasimple ang Settings at inalis ang listahan ng mga bersyon sa app."
+      ]
+    }
+  },
+  {
+    "version": "1.3.0",
+    "date": "2026-04-09",
+    "notes": {
+      "en": [
+        "Added 31 Metro Manila hotlines and fixed emergency number banners."
+      ],
+      "fil": [
+        "Nagdagdag ng 31 hotline sa Metro Manila at inayos ang pagpapakita ng mga emergency number."
+      ]
+    }
+  },
+  {
+    "version": "1.2.0",
+    "date": "2026-04-07",
+    "notes": {
+      "en": [
+        "Added hotlines for 33 more cities and provinces."
+      ],
+      "fil": [
+        "Nagdagdag ng mga hotline para sa 33 pang lungsod at probinsya."
+      ]
+    }
+  },
+  {
+    "version": "1.1.0",
+    "date": "2026-03-02",
+    "notes": {
+      "en": [
+        "Added contacts for Caloocan, Makati and other Metro Manila cities."
+      ],
+      "fil": [
+        "Nagdagdag ng mga contact sa Caloocan, Makati at iba pang lungsod sa Metro Manila."
+      ]
+    }
+  },
+  {
+    "version": "1.0.0",
+    "date": "2026-01-01",
+    "notes": {
+      "en": [
+        "Introduced Metro Manila hotlines and emergency action guides."
+      ],
+      "fil": [
+        "Unang bersyon na may mga hotline sa Metro Manila at gabay sa emergency."
+      ]
+    }
+  }
+]

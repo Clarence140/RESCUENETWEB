@@ -7,6 +7,7 @@ import Link from "next/link";
 import styles from "./home.module.css";
 import { PageHeading, SourcesLink } from "./content";
 import { Icon } from "./icons";
+import archive from "./version-archive.json";
 import releases from "./android-builds.json";
 import { androidRelease, latestBuild, available, displayReleaseDate } from "./release";
 import { sitePath, translator, type Language } from "./language";
@@ -134,7 +135,7 @@ export function Updates({ language }: { language: Language }) {
             <ReleaseChanges language={language} />
             <Link href={sitePath(language, "/download")} className="button button-primary"><Icon name="download" size={18} />{t("Download RescueNet", "I-download ang RescueNet")} v{androidRelease.version}</Link>
           </article>
-          {releases.builds.slice(1).map(build => (
+          {[...releases.builds.slice(1), ...archive].map(build => (
             <details key={build.version} className={news.previous} open={build.version === androidRelease.version}>
               <summary>
                 <span>Version {build.version}</span>
