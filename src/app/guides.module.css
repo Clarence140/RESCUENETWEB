@@ -1,0 +1,58 @@
+.tour, .kit { display:grid; margin: 36px auto 56px; scroll-margin-top: 96px; }
+.tour { grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr; gap: 20px 5%; align-items: start; }
+.copy { padding-top: 14px; }
+.label { font-size: 12px; letter-spacing:.12em; text-transform: uppercase; color:#a72922; font-weight:700; margin-bottom:8px; }
+.note { color:var(--muted); font-size:14px; margin-top:8px; }
+.scene { grid-area:1/2/3/3; position:relative; border-radius:28px; background:#c4eee9 url(/responders/barangay.webp) center bottom / auto 100%; display:grid; place-items:center; padding:32px 0; overflow:hidden; align-self:stretch; }
+.phone { width:min(47%,242px); height:auto; border:8px solid #172033; border-radius:29px; box-shadow:0 9px 0 #17203326; }
+.person { position:absolute; height:auto; width:22%; max-height:63%; object-fit:contain; object-position:bottom; bottom:5%; right:3%; }
+.steps { margin-top:20px; display:grid; gap:5px; }
+.steps button { display:flex; align-items:center; gap:14px; text-align:left; padding:7px 12px; border-radius:12px; min-height:46px; }
+.steps span { flex:none; display:grid; place-items:center; width:32px; height:32px; border-radius:50%; background:#fff; border:1px solid #bfcfc9; font-weight:600; }
+.steps button:hover { background:#e5f5ef; }
+.steps button[aria-pressed=true] { color:#fff; background:#154f52; }
+.steps button[aria-pressed=true] span { color:#154f52; }
+.instructions h3 { font-size:18px; margin-bottom:6px; }
+.instructions p { color:var(--muted); font-size:14px; }
+.nav { margin-top:18px; display:flex; gap:10px; }
+.nav button:disabled { opacity:.5; cursor:default; }
+.kit { grid-template-columns: 40% 1fr; border:1px solid #e6dcc8; border-radius:28px; overflow:hidden; background:white; }
+.tip, .list { padding:clamp(24px,3vw,48px); }
+.tip { display:flex; flex-direction:column; justify-content:center; background:#ffebaf; }
+.tip p:nth-child(2) { font-weight:700; font-size:clamp(21px,2vw,30px); line-height:1.3; letter-spacing:-.035em; }
+.tip img { width:min(94%,320px); margin:32px auto 0; height:auto; transform:rotate(-5deg); }
+.progress { display:flex; gap:16px; align-items:center; margin:18px 0 10px; color:#125551; font-weight:700; }
+.progress progress { flex:1; min-width:0; height:14px; accent-color:#087868; }
+.list label { display:flex; align-items:center; gap:14px; min-height:45px; padding:8px 0; border-bottom:1px solid #e8eceb; cursor:pointer; }
+.list input { flex:none; width:21px; height:21px; accent-color:#087868; }
+.list label:has(:checked) { color:#12665c; text-decoration:line-through; }
+.sources { margin-top:12px; font-size:12px; color:var(--muted); }
+.sources a { text-decoration:underline; text-underline-offset:3px; }
+.guides :global(.detail-card) { overflow:hidden; }
+.guideArt { width:76px; height:136px; float:right; object-fit:contain; margin-left:14px; }
+@media(max-width:800px) {
+  .tour,.kit { grid-template-columns:minmax(0,1fr); }
+  .scene { grid-area:auto; padding:20px 0; }
+  .phone { width:min(52%,205px); border-width:6px; border-radius:22px; }
+  .person { width:min(21%,105px); }
+  .steps { grid-template-columns:repeat(5,1fr); gap:4px; }
+  .steps button { padding:4px; justify-content:center; }
+  .steps b { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  .tip { display:grid; grid-template-columns:1fr 31%; gap:4px 8px; }
+  .tip p:nth-child(2) { font-size:18px; }
+  .tip img { grid-area:1/2/3/3; align-self:center; margin:0; }
+  .list { padding:20px; }
+  .list label { font-size:14px; }
+}
+
+.jump { display:flex; gap:8px 24px; flex-wrap:wrap; align-items:center; justify-content:center; margin:16px auto; font-size:14px; font-weight:600; }
+.jump a { color:#125551; text-decoration:underline; text-underline-offset:4px; padding:10px 0; }
+.jump a:hover { color:var(--red-ink); }
+.progress progress { appearance:none; border:0; border-radius:99px; overflow:hidden; background:#e4eee9; height:10px; }
+.progress progress::-webkit-progress-bar { background:#e4eee9; }
+.progress progress::-webkit-progress-value { background:#087868; border-radius:99px; }
+.progress progress::-moz-progress-bar { background:#087868; }
+@media (prefers-reduced-motion:no-preference) {
+  .person { animation: enter .32s ease-out; transform-origin:bottom center; }
+  @keyframes enter { from { opacity:0; transform:translateY(8px) rotate(4deg); } }
+}

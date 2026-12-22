@@ -1,3 +1,6 @@
+import Image from "next/image";
+import { GuideLinks, Walkthrough, Preparedness } from "./guides";
+import guides from "./guides.module.css";
 import { Responders } from "./responders";
 import Link from "next/link";
 import styles from "./home.module.css";
@@ -24,7 +27,7 @@ export function Home({ language }: { language: Language }) {
           <Responders language={language} />
         </div>
       </section>
-      <div className="container"><EmergencyStrip language={language} /></div>
+      <div className="container"><EmergencyStrip language={language} /><GuideLinks language={language} /></div>
       <section className="container content-section" aria-labelledby="home-flow">
         <div className="section-heading">
           <div><h2 id="home-flow">{t("How it works", "Paano gamitin")}</h2><p>{t("Find contacts based on your area and the service you need.", "Maghanap ng contact ayon sa lugar mo at sa serbisyong kailangan mo.")}</p></div>
@@ -32,18 +35,10 @@ export function Home({ language }: { language: Language }) {
         </div>
         <Steps language={language} />
       </section>
-      <section className="container home-tutorial" aria-labelledby="home-tutorial-title">
-        <div className="home-tutorial-media">
-          <Icon name="book" size={40} /><p>{t("Tutorial video coming soon", "Malapit nang mapanood ang tutorial")}</p>
-        </div>
-        <div className="home-tutorial-copy">
-          <h2 id="home-tutorial-title">{t("RescueNet app tutorial", "Tutorial sa RescueNet app")}</h2>
-          <p>{t(
-            "Follow along from your first time opening the app. See how to choose your area, find the right hotline, and use the safety guides.",
-            "Sundan ang tutorial mula sa unang pagbukas ng app. Alamin kung paano pumili ng lugar, hanapin ang tamang hotline, at gamitin ang mga gabay sa kaligtasan.",
-          )}</p>
-        </div>
-      </section>
+      <div className="container">
+        <Walkthrough language={language} />
+        <Preparedness language={language} />
+      </div>
       <section className="container coverage" aria-labelledby="coverage-title">
         <div className="coverage-panel">
           <span className="icon-box"><Icon name="book" /></span>
@@ -60,14 +55,16 @@ export function HowItWorks({ language }: { language: Language }) {
   return (
     <div className="container interior">
       <PageHeading title={t("How it works", "Paano gamitin")} description={t("Choose your area, select a service, and review the contact card in RescueNet.", "Piliin ang lugar at serbisyong kailangan mo, tapos tingnan ang contact sa RescueNet.")} />
-      <Steps language={language} />
-      <section className="details-grid" aria-labelledby="using-rescuenet">
+      <GuideLinks language={language} />
+      <Walkthrough language={language} />
+      <section className={`details-grid ${guides.guides}`} aria-labelledby="using-rescuenet">
         <h2 id="using-rescuenet">{t("Using RescueNet", "Paggamit ng RescueNet")}</h2>
-        <article className="card detail-card"><span className="icon-box"><Icon name="pin" /></span><h3>{t("Location and Nearby District", "Lokasyon at kalapit na distrito")}</h3><p>{t("With permission, RescueNet can suggest a supported place from your device location. You can change it manually. If a district is needed, choose it yourself. When Nearby District appears, expand it to see contacts in nearby districts and check their coverage.", "Kung papayag ka, puwedeng magmungkahi ang RescueNet ng lugar gamit ang lokasyon ng device mo. Puwede mo itong palitan. Pumili ng distrito kung kailangan. Kapag lumabas ang Nearby District, buksan ito para makita ang mga contact sa kalapit na distrito at ang mga lugar na sakop nila.")}</p></article>
-        <article className="card detail-card"><span className="icon-box"><Icon name="road" /></span><h3>{t("Roadside emergency", "Emergency sa kalsada")}</h3><p>{t("Choose Public Road or Highway, or Toll Expressway when available. Then choose the situation to see the relevant contacts and safety guide. Check the road or operator on each card before calling.", "Piliin ang Public Road o Highway, o Toll Expressway kung available. Piliin ang sitwasyon para makita ang tamang contact at gabay sa kaligtasan. Tingnan muna ang kalsada o operator sa contact card bago tumawag.")}</p></article>
-        <article className="card detail-card"><span className="icon-box"><Icon name="phone" /></span><h3>{t("Calls and location sharing", "Pagtawag at pag-share ng lokasyon")}</h3><p>{t("Opening a contact card’s call action takes you to the phone app. Place the call yourself and wait for an answer. Calls depend on your phone and network. In Tools, Share Location lets you choose where and with whom to share your location.", "Kapag pinindot mo ang call button sa contact card, bubukas ang phone app. Ikaw ang tatawag at maghihintay ng sagot. Depende ang tawag sa phone at signal mo. Sa Tools, gamitin ang Share Location para piliin kung saan at kanino mo ipapadala ang lokasyon mo.")}</p></article>
-        <article className="card detail-card"><span className="icon-box"><Icon name="sound" /></span><h3>{t("Panic Alarm", "Panic Alarm")}</h3><p>{t("The alarm repeats a sound to get the attention of people nearby. Choose Sound 1, Sound 2, or Sound 3. You can also record up to 10 seconds or import an MP3, M4A, or WAV up to 15 seconds and 5 MB. Your custom sound stays on the phone. The alarm never calls or messages responders.", "Umuulit ang tunog ng alarm para mapansin ka ng mga taong malapit sa iyo. Pumili ng Sound 1, Sound 2, o Sound 3. Puwede ka ring mag-record nang hanggang 10 segundo o gumamit ng MP3, M4A, o WAV na hanggang 15 segundo at 5 MB. Sa phone mo lang naka-save ang sarili mong tunog. Walang awtomatikong tawag o message sa responders.")}</p></article>
+        <article className="card detail-card"><Image className={guides.guideArt} src="/responders/rescuer.webp" width={76} height={136} unoptimized alt="" /><span className="icon-box"><Icon name="pin" /></span><h3>{t("Location and Nearby District", "Lokasyon at kalapit na distrito")}</h3><p>{t("With permission, RescueNet can suggest a supported place from your device location. You can change it manually. If a district is needed, choose it yourself. When Nearby District appears, expand it to see contacts in nearby districts and check their coverage.", "Kung papayag ka, puwedeng magmungkahi ang RescueNet ng lugar gamit ang lokasyon ng device mo. Puwede mo itong palitan. Pumili ng distrito kung kailangan. Kapag lumabas ang Nearby District, buksan ito para makita ang mga contact sa kalapit na distrito at ang mga lugar na sakop nila.")}</p></article>
+        <article className="card detail-card"><Image className={guides.guideArt} src="/responders/aap-roadside.webp" width={76} height={136} unoptimized alt="" /><span className="icon-box"><Icon name="road" /></span><h3>{t("Roadside emergency", "Emergency sa kalsada")}</h3><p>{t("Choose Public Road or Highway, or Toll Expressway when available. Then choose the situation to see the relevant contacts and safety guide. Check the road or operator on each card before calling.", "Piliin ang Public Road o Highway, o Toll Expressway kung available. Piliin ang sitwasyon para makita ang tamang contact at gabay sa kaligtasan. Tingnan muna ang kalsada o operator sa contact card bago tumawag.")}</p></article>
+        <article className="card detail-card"><Image className={guides.guideArt} src="/responders/police.webp" width={76} height={136} unoptimized alt="" /><span className="icon-box"><Icon name="phone" /></span><h3>{t("Calls and location sharing", "Pagtawag at pag-share ng lokasyon")}</h3><p>{t("Opening a contact card’s call action takes you to the phone app. Place the call yourself and wait for an answer. Calls depend on your phone and network. In Tools, Share Location lets you choose where and with whom to share your location.", "Kapag pinindot mo ang call button sa contact card, bubukas ang phone app. Ikaw ang tatawag at maghihintay ng sagot. Depende ang tawag sa phone at signal mo. Sa Tools, gamitin ang Share Location para piliin kung saan at kanino mo ipapadala ang lokasyon mo.")}</p></article>
+        <article className="card detail-card"><Image className={guides.guideArt} src="/responders/medic.webp" width={76} height={136} unoptimized alt="" /><span className="icon-box"><Icon name="sound" /></span><h3>{t("Panic Alarm", "Panic Alarm")}</h3><p>{t("The alarm repeats a sound to get the attention of people nearby. Choose Sound 1, Sound 2, or Sound 3. You can also record up to 10 seconds or import an MP3, M4A, or WAV up to 15 seconds and 5 MB. Your custom sound stays on the phone. The alarm never calls or messages responders.", "Umuulit ang tunog ng alarm para mapansin ka ng mga taong malapit sa iyo. Pumili ng Sound 1, Sound 2, o Sound 3. Puwede ka ring mag-record nang hanggang 10 segundo o gumamit ng MP3, M4A, o WAV na hanggang 15 segundo at 5 MB. Sa phone mo lang naka-save ang sarili mong tunog. Walang awtomatikong tawag o message sa responders.")}</p></article>
       </section>
+      <Preparedness language={language} />
       <div className="notice"><Icon name="shield" /><div><h2>{t("Independent emergency reference", "Independent na gabay sa emergency")}</h2><p>{t("RescueNet provides contacts and safety guides. It cannot dispatch responders, monitor your emergency, or confirm that a call or message was received.", "May mga contact at gabay sa kaligtasan ang RescueNet. Direkta kang makikipag-ugnayan sa responder para humingi ng tulong at malaman kung natanggap ang tawag o message mo.")}</p><SourcesLink language={language} /></div></div>
       <EmergencyStrip language={language} />
     </div>
