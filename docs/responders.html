@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fil">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kilalanin ang RescueNet Team</title>
+<style>
+@font-face{font-family:Poppins;src:url(../src/app/fonts/Poppins_700Bold.ttf)}
+body{margin:0;background:#fff7e6;color:#172033;text-align:center;font-family:Poppins,sans-serif}
+main{background:url(../public/responders/barangay.webp) center bottom/100% 100% no-repeat;aspect-ratio:2;position:relative;overflow:hidden}
+h1{margin:0;padding-top:3vw;font-size:3.6vw;letter-spacing:-.16vw}
+span{color:#b91c1c}
+.team{position:absolute;inset:24% 12% 6%;display:flex;justify-content:center;align-items:end}
+button{position:relative;height:100%;width:20%;padding:0;background:none;border:0;cursor:pointer}
+button:before{content:"";position:absolute;inset:96% 7% -1%;background:#66351238;border-radius:50%;filter:blur(2px)}
+img{position:relative;width:100%;height:100%;object-fit:contain;object-position:center bottom;transform-origin:50% 98%;transition:transform .25s ease-out}
+button:nth-child(even) img{height:94%;top:6%}
+button:is(:hover,:focus) img{transform:translateY(-3%) rotate(-4deg)}
+button:nth-child(even):is(:hover,:focus) img{transform:translateY(-3%) rotate(4deg)}
+button:is(:hover,:focus){z-index:1}
+output{display:block;font-size:clamp(16px,1.5vw,24px);padding:1.25em}
+button:focus-visible{outline:3px solid #1d4ed8}
+@media(prefers-reduced-motion:reduce){button img{transform:none!important;transition:none}}
+</style>
+<main>
+<h1>Kilalanin ang <span>RescueNet</span> Team</h1>
+<div class="team">
+<button><img src="../public/responders/firefighter.webp" alt="Bumbero"></button>
+<button><img src="../public/responders/medic.webp" alt="Medical responder"></button>
+<button><img src="../public/responders/rescuer.webp" alt="Rescuer"></button>
+<button><img src="../public/responders/police.webp" alt="Pulis"></button>
+<button><img src="../public/responders/aap-roadside.webp" alt="AAP roadside assistance"></button>
+</div>
+</main>
+<output>Pumili ng responder para makilala siya.</output>
+<script>
+for (const button of document.querySelectorAll("button")) {
+  for (const event of ["focus", "pointerenter", "click"]) {
+    button.addEventListener(event, () => {
+      document.querySelector("output").textContent = button.querySelector("img").alt;
+    });
+  }
+}
+</script>
+</html>
