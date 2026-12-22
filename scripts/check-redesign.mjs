@@ -78,17 +78,37 @@ async function checkDirectory(page, width) {
   assert.equal(parseInt(await summary.textContent()), count);
   await page.locator(".directory-reset").click();
   await sizes.selectOption("100");
-  const last = width === 1440 ? records.length : 200;
-  for (let start = 0; start < last; start += 100) {
+  if (width === 390) {
+    const table = page.locator(".hotline-table-scroll");
+    assert.ok(await table.evaluate(el => {
+      el.scrollLeft = el.scrollWidth;
+      const moved = el.scrollLeft > 0;
+      el.scrollLeft = 0;
+      return moved;
+    }), "Mobile table should scroll horizontally");
+  }
+  const localized = await page.locator("html").getAttribute("lang") === "fil" ? {
+    Crime: "Pulis", Fire: "Sunog", "Medical Emergency": "Medical emergency",
+    "Power & Utilities": "Kuryente at iba pang utility", Rescue: "Rescue", Roadside: "Tulong sa kalsada",
+  } : {};
+  for (let start = 0; start < records.length; start += 100) {
     const n = start / 100 + 1;
     if (n > 1) await page.locator('button[aria-label="Page ' + n + '"]').click();
     await page.locator('button[aria-current="page"][aria-label="Page ' + n + '"]').waitFor();
     const actual = await rows.evaluateAll(items => items.map(row => [
       row.cells[0].firstChild.textContent,
+      row.cells[1].querySelector("strong").textContent,
+      row.cells[2].textContent,
       Array.from(row.querySelectorAll(".hotline-numbers li"), el => el.textContent),
       Array.from(row.querySelectorAll("a"), el => el.getAttribute("href")),
     ]));
-    const expected = records.slice(start, start + 100).map(r => [r.name, r.numbers, r.sources.map(s => s.url)]);
-    assert.deepEqual(actual, expected, "Contact, number or source mismatch on page " + n);
+    const expected = records.slice(start, start + 100).map(r => [
+      r.name,
+      r.locality || r.province || r.region,
+      localized[r.service] ?? r.service,
+      r.numbers,
+      r.sources.map(s => s.url),
+    ]);
+    assert.deepEqual(actual, expected, "Directory row mismatch on page " + n);
   }
 }
