@@ -5,7 +5,7 @@ import { sitePath, translator, type Language } from "./language";
 export function Steps({ language }: { language: Language }) {
   const t = translator(language);
   const steps = [
-    { icon: "pin", title: t("Choose your location", "Piliin ang lugar mo"), text: t("Pick an area manually or refresh your location for a suggestion. Confirm your district when prompted.", "Pumili ng lugar o i-refresh ang lokasyon para makakuha ng mungkahi. Kumpirmahin ang distrito kung hihingin ito.") },
+    { icon: "pin", title: t("Choose your location", "Piliin ang lugar mo"), text: t("Turn on GPS to detect your city. If a list slides up, choose your district. You can also select a location manually.", "I-on ang GPS para matukoy ang lungsod. Kung may lumabas na listahan, piliin ang distrito mo. Puwede ring pumili ng lugar nang manual.") },
     { icon: "list", title: t("Select a service", "Pumili ng serbisyo"), text: t("Choose the kind of help you need, such as fire, rescue, or medical emergency.", "Piliin ang tulong na kailangan mo, gaya ng sunog, rescue, o medical emergency.") },
     { icon: "phone", title: t("Review the contact", "Tingnan ang contact"), text: t("Check the number and service coverage before opening your phone app to place the call.", "Tingnan ang numero at ang sakop ng serbisyo bago tumawag.") },
   ] as const;

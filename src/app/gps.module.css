@@ -1,0 +1,42 @@
+.phone {
+  position:relative;
+  width:min(90%,306px);
+  border:7px solid #172033;
+  border-radius:30px;
+  overflow:hidden;
+  box-shadow:0 9px 0 #17203326;
+  background:white;
+  font-size:13px;
+  line-height:1.35;
+}
+.phone img { width:100%; height:auto; }
+.panel { position:absolute; inset:42% 0 33%; background:#f9fafb; padding:5px 9px; }
+.card { height:100%; background:white; border-radius:15px; box-shadow:0 3px 9px #17203326; padding:8px 12px; display:flex; flex-direction:column; justify-content:space-between; }
+.card small { font-weight:700; color:#495469; letter-spacing:.05em; text-transform:uppercase; font-size:11px; }
+.card strong { display:block; font-size:14px; }
+.card span { font-size:12px; }
+.actions { display:flex; gap:8px; }
+.actions button { min-height:44px; flex:1; display:flex; align-items:center; justify-content:center; gap:5px; background:var(--red); color:white; font-weight:600; border-radius:7px; }
+.actions button + button { color:var(--red-ink); background:white; border:1px solid #ddd; }
+.spinner { width:16px; height:16px; border-radius:50%; border:2px solid #ffffff75; border-top-color:white; }
+.overlay { position:absolute; inset:0; background:#0008; }
+.sheet { position:absolute; inset:auto 0 0; background:white; padding:10px 14px 12px; border-radius:20px 20px 0 0; max-height:100%; overflow:auto; }
+.sheet::before { content:""; display:block; margin:0 auto 12px; width:42px; height:4px; border-radius:5px; background:#cdd2d9; }
+.sheet h3 { font-size:15px; font-weight:700; padding-right:28px; }
+.sheet p { margin:7px 0; color:var(--muted); }
+.close { position:absolute; top:6px; right:2px; width:44px; height:44px; font-size:24px; }
+.option { display:flex; width:100%; min-height:44px; align-items:center; gap:10px; border-top:1px solid var(--line); font-weight:600; }
+.option svg { color:var(--red); }
+.option span { margin-left:auto; color:#155956; font-size:11px; }
+.option:hover,.option:focus-visible { background:var(--blush); }
+.phone :focus-visible { outline:3px solid #1769a7; outline-offset:-3px; }
+@media (prefers-reduced-motion:no-preference) {
+  .spinner { animation:spin .8s linear infinite; }
+  .sheet { animation:slide .3s ease-out; }
+  @keyframes spin { to { transform:rotate(360deg); } }
+  @keyframes slide { from { transform:translateY(100%); } }
+}
+@media(max-width:420px) {
+  .phone { width:min(94%,274px); }
+  .card { padding:5px 9px; }
+}

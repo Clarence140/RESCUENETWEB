@@ -1,5 +1,6 @@
 "use client";
 
+import { GpsDemo } from "./gps-demo";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { translator, type Language } from "./language";
@@ -33,9 +34,10 @@ const supplies = [
 export function Walkthrough({ language }: Props) {
   const t = translator(language);
   const [step, select] = useState(0);
+  const [district, choose] = useState<number | null>(null);
   const pages = [
-    ["home", "rescuer", t("Check your area", "Tingnan ang lugar mo"), t("On Home, check the district under Kasalukuyang Lokasyon. Tap Palitan to change it.", "Sa Home, tingnan ang distrito sa Kasalukuyang Lokasyon. Pindutin ang Palitan kung kailangan.")],
-    ["area", "police", t("Choose your district", "Piliin ang distrito"), t("Search or open a region. Choose your province if listed, then your city or town and district. Return to Home and choose a service, such as Sunog for fire.", "Maghanap o pumili ng rehiyon. Piliin ang probinsya kung mayroon, lungsod o bayan, at distrito. Sa Home, pumili ng serbisyo gaya ng Sunog.")],
+    ["home", "rescuer", t("Try GPS detection", "Subukan ang GPS"), t("Tap Turn On in the phone preview. In the app, allow location access. When the city is detected, choose your district if prompted. Use Change for manual selection.", "Pindutin ang I-on sa demo. Sa app, payagan ang paggamit ng lokasyon. Kapag natukoy ang lungsod, piliin ang distrito kung hihingin. Pindutin ang Palitan para pumili nang manual.")],
+    ["area", "police", t("Choose a location manually", "Pumili ng lugar nang manual"), t("Search or open a region. Choose your province if listed, then your city or town and district. Return to Home and choose a service, such as Sunog for fire.", "Maghanap o pumili ng rehiyon. Piliin ang probinsya kung mayroon, lungsod o bayan, at distrito. Sa Home, pumili ng serbisyo gaya ng Sunog.")],
     ["contact", "firefighter", t("Review a hotline", "Suriin ang hotline"), t("After the first steps screen, choose Magpatuloy sa Hotlines. Check the area, service and contact before calling. This preview cannot dial.", "Pagkatapos ng mga unang hakbang, piliin ang Magpatuloy sa Hotlines. Suriin ang lugar, serbisyo at contact bago tumawag. Hindi makakatawag sa preview na ito.")],
     ["tools", "aap-roadside", t("Explore the guides", "Buksan ang mga gabay"), t("Open Tools and scroll to Mga Mabilis na Gabay for local guides. For a list of details to prepare, choose Maghanda para sa mga Responder.", "Sa Tools, mag-scroll sa Mga Mabilis na Gabay para sa lugar mo. Piliin ang Maghanda para sa mga Responder para makita ang mga detalyeng ihahanda.")],
     ["prepare", "medic", t("Prepare the details", "Ihanda ang detalye"), t("Review the prompts for your location, what happened, people affected and nearby hazards. This list does not send a report.", "Tingnan ang mga tanong tungkol sa lokasyon, nangyari, mga apektado at panganib sa paligid. Walang ipinapadalang ulat ang listahan.")],
@@ -46,7 +48,7 @@ export function Walkthrough({ language }: Props) {
       <div className={s.copy}>
         <p className={s.label}>{t("Interactive tour", "Subukan ang app")}</p>
         <h2 id="tour-title">{t("Take a look inside RescueNet", "Silipin ang RescueNet")}</h2>
-        <p className={s.note}>{t("Explore Filipino app screens using Quezon City as an example.", "Quezon City ang halimbawa sa mga screen ng app.")}</p>
+        <p className={s.note}>{t("Try the buttons on the phone. This demo simulates Quezon City without using your location.", "Subukan ang mga button sa telepono. Halimbawa lang ang Quezon City. Hindi ginagamit ang tunay mong lokasyon.")}</p>
         <div className={s.steps}>
           {pages.map(([id, , name], i) => (
             <button key={id} type="button" aria-pressed={i === step} onClick={() => select(i)}>
@@ -56,14 +58,16 @@ export function Walkthrough({ language }: Props) {
         </div>
       </div>
       <div className={s.scene}>
+        {step === 0 ? <GpsDemo language={language} district={district} choose={choose} manual={() => select(1)} /> : <>
         <Image className={s.phone} src={"/walkthrough/" + screen + ".webp"} alt={title} width={540} height={1072} unoptimized />
         <Image key={character} className={s.person} src={"/responders/" + character + ".webp"} alt="" width={150} height={300} unoptimized />
+        </>}
       </div>
       <div className={s.instructions}>
         <div aria-live="polite" aria-atomic="true"><h3>{step + 1}. {title}</h3><p>{description}</p></div>
         <div className={s.nav}>
           <button type="button" className="button button-secondary" disabled={!step} onClick={() => select(step - 1)}>{t("Back", "Bumalik")}</button>
-          <button type="button" className="button button-primary" onClick={() => select((step + 1) % pages.length)}>{step === pages.length - 1 ? t("Start again", "Ulitin") : t("Next →", "Susunod →")}</button>
+          <button type="button" className="button button-primary" onClick={() => { if (step === pages.length - 1) choose(null); select((step + 1) % pages.length); }}>{step === pages.length - 1 ? t("Start again", "Ulitin") : t("Next →", "Susunod →")}</button>
         </div>
       </div>
     </section>
