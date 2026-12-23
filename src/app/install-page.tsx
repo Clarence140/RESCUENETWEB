@@ -68,7 +68,7 @@ export function InstallPage({ language }: { language: Language }) {
       </section>
       <section id="release-notes" className={s.notes}>
         <h2>{t("What’s new in", "Ano ang bago sa")} v{latestBuild.version}</h2>
-        {available && <p>{t("Build date", "Petsa ng build")} · {displayReleaseDate(latestBuild.date, language)}</p>}
+        {available && <p>{t("Release date", "Petsa ng paglabas")} · {displayReleaseDate(latestBuild.date, language)}</p>}
         <p>{latestBuild.notes[language].join(" ")}</p>
         <Link href={sitePath(language, "/updates")}>{t("Version history", "Mga nakaraang bersyon")} →</Link>
       </section>

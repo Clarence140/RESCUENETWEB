@@ -1,14 +1,14 @@
 {
   "published": null,
-  "certificate": "f6b11c893db7e887c81cac051c0e98f5444eaa5d0857d4f75105dbcd6ad7222f",
+  "certificate": "1eb1b5929f7f9d72811aebefd175ca69afb66e516bb5c29aac52d1f455cc1e5f",
   "builds": [
     {
       "version": "1.4.0",
       "date": "",
-      "bytes": 0,
+      "bytes": 113999613,
       "minimumAndroid": "7.0",
-      "url": "",
-      "sha256": "",
+      "url": "https://github.com/Clarence140/RESCUENETWEB/releases/download/v1.4.0/RescueNet-Android-v1.4.0-release.apk",
+      "sha256": "67e215c2304288a920b83df5e0a0b25f909dad8bcdfb9c5497fe68a4325d9611",
       "notes": {
         "en": [
           "Choose from 771 cities and municipalities across eight regions of Luzon, up from 66. Coverage now includes the Ilocos Region.",

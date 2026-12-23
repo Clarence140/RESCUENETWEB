@@ -85,9 +85,8 @@ export function HotlineSources({ language }: { language: Language }) {
           <h2 id="source-period">{t("About these sources", "Tungkol sa mga source")}</h2>
         </div>
         <div className="hotline-note-copy">
-          <p>{t("We checked public online sources for 2025–2026 without placing calls. Each listing shows when we checked the link and the source date if available.", "Sinuri namin ang mga pampublikong source online para sa 2025–2026. Makikita sa bawat listing kung kailan namin sinuri ang link at kung kailan ito na-publish, kung may petsa. Online lang ang pag-check ng mga numero.")}</p>
-          
-          <p>{t("Some locations and services have no confirmed contact.", "May mga lugar at serbisyong wala pang kumpirmadong numero.")}</p>
+          <p>{t("RescueNet groups phone numbers by location and service using public sources researched in 2025–2026. We are independent of the listed organizations and have not placed test calls. Contact details and availability can change.", "Pinangkat ng RescueNet ang mga numero ayon sa lugar at serbisyo batay sa mga pampublikong sangguniang sinaliksik noong 2025–2026. Wala kaming ugnayan sa mga nakalistang organisasyon at hindi namin sinubukang tawagan ang mga numero. Maaaring magbago ang mga numero at oras ng serbisyo.")}</p>
+          <p><strong>{t("In immediate danger, call 911 first.", "Kung may agarang panganib, tumawag muna sa 911.")}</strong>{" "}{t("If a line goes unanswered, try another appropriate contact for your area. Check each listing for its source and review date.", "Kung walang sumagot, subukan ang ibang angkop na numero sa lugar mo. Makikita sa bawat entry ang sanggunian at petsa ng pagsusuri.")}</p>
         </div>
       </aside>
       <details className={news.help}>
