@@ -1,5 +1,7 @@
 "use client";
 
+import { Assistance, ManualPicker } from "./assistance";
+import { sample, type Area, type Selection } from "./tour-places";
 import { GpsDemo } from "./gps-demo";
 import Image from "next/image";
 import { useEffect, useState } from "react";
@@ -31,14 +33,15 @@ const supplies = [
   ["papers", "Document copies and contact numbers", "Kopya ng mga dokumento at listahan ng numero"],
 ];
 
-export function Walkthrough({ language }: Props) {
+export function Walkthrough({ language, areas }: Props & { areas: Area[] }) {
   const t = translator(language);
   const [step, select] = useState(0);
-  const [district, choose] = useState<number | null>(null);
+  const [location, choose] = useState<Selection | null>(null);
+  const manual = () => select(1);
   const pages = [
     ["home", "rescuer", t("Try GPS detection", "Subukan ang GPS"), t("Tap Turn On in the phone preview. In the app, allow location access. When the city is detected, choose your district if prompted. Use Change for manual selection.", "Pindutin ang I-on sa demo. Sa app, payagan ang paggamit ng lokasyon. Kapag natukoy ang lungsod, piliin ang distrito kung hihingin. Pindutin ang Palitan para pumili nang manual.")],
-    ["area", "police", t("Choose a location manually", "Pumili ng lugar nang manual"), t("Search or open a region. Choose your province if listed, then your city or town and district. Return to Home and choose a service, such as Sunog for fire.", "Maghanap o pumili ng rehiyon. Piliin ang probinsya kung mayroon, lungsod o bayan, at distrito. Sa Home, pumili ng serbisyo gaya ng Sunog.")],
-    ["contact", "firefighter", t("Review a hotline", "Suriin ang hotline"), t("After the first steps screen, choose Magpatuloy sa Hotlines. Check the area, service and contact before calling. This preview cannot dial.", "Pagkatapos ng mga unang hakbang, piliin ang Magpatuloy sa Hotlines. Suriin ang lugar, serbisyo at contact bago tumawag. Hindi makakatawag sa preview na ito.")],
+    ["area", "police", t("Choose a location manually", "Pumili ng lugar nang manual"), t("Search or open a region. Choose your province if listed, then your city or town and district. Confirm the location to choose an emergency service.", "Maghanap o pumili ng rehiyon. Piliin ang probinsya kung mayroon, lungsod o bayan, at distrito. Kumpirmahin ang lugar para makapili ng serbisyo.")],
+    ["contact", "firefighter", t("Find emergency assistance", "Maghanap ng tulong"), t("Choose a service on the phone. For Rescue or Roadside, answer the follow-up questions. Continue to see sample contacts for your area. The demo cannot dial.", "Pumili ng serbisyo sa telepono. Para sa Rescue o tulong sa kalsada, sagutin ang mga tanong. Magpatuloy para makita ang mga halimbawa ng contact sa lugar mo. Hindi makakatawag sa demo.")],
     ["tools", "aap-roadside", t("Explore the guides", "Buksan ang mga gabay"), t("Open Tools and scroll to Mga Mabilis na Gabay for local guides. For a list of details to prepare, choose Maghanda para sa mga Responder.", "Sa Tools, mag-scroll sa Mga Mabilis na Gabay para sa lugar mo. Piliin ang Maghanda para sa mga Responder para makita ang mga detalyeng ihahanda.")],
     ["prepare", "medic", t("Prepare the details", "Ihanda ang detalye"), t("Review the prompts for your location, what happened, people affected and nearby hazards. This list does not send a report.", "Tingnan ang mga tanong tungkol sa lokasyon, nangyari, mga apektado at panganib sa paligid. Walang ipinapadalang ulat ang listahan.")],
   ];
@@ -48,7 +51,7 @@ export function Walkthrough({ language }: Props) {
       <div className={s.copy}>
         <p className={s.label}>{t("Interactive tour", "Subukan ang app")}</p>
         <h2 id="tour-title">{t("Take a look inside RescueNet", "Silipin ang RescueNet")}</h2>
-        <p className={s.note}>{t("Try the buttons on the phone. This demo simulates Quezon City without using your location.", "Subukan ang mga button sa telepono. Halimbawa lang ang Quezon City. Hindi ginagamit ang tunay mong lokasyon.")}</p>
+        <p className={s.note}>{t("Try the buttons on the phone. Simulate GPS in Quezon City or pick another area. Your real location stays private.", "Subukan ang mga button sa telepono. Subukan ang GPS sa Quezon City o pumili ng ibang lugar. Hindi ginagamit ang tunay mong lokasyon.")}</p>
         <div className={s.steps}>
           {pages.map(([id, , name], i) => (
             <button key={id} type="button" aria-pressed={i === step} onClick={() => select(i)}>
@@ -58,16 +61,19 @@ export function Walkthrough({ language }: Props) {
         </div>
       </div>
       <div className={s.scene}>
-        {step === 0 ? <GpsDemo language={language} district={district} choose={choose} manual={() => select(1)} /> : <>
-        <Image className={s.phone} src={"/walkthrough/" + screen + ".webp"} alt={title} width={540} height={1072} unoptimized />
-        <Image key={character} className={s.person} src={"/responders/" + character + ".webp"} alt="" width={150} height={300} unoptimized />
-        </>}
+        {step === 0 ? <GpsDemo language={language} location={location} choose={choose} manual={manual} />
+          : step === 1 ? <ManualPicker language={language} areas={areas} confirm={place => { choose(place); select(2); }} />
+          : step === 2 ? <Assistance language={language} selection={location ?? sample} manual={manual} sample={!location} />
+          : <>
+              <Image className={s.phone} src={"/walkthrough/" + screen + ".webp"} alt={title} width={540} height={1072} unoptimized />
+              <Image key={character} className={s.person} src={"/responders/" + character + ".webp"} alt="" width={150} height={300} unoptimized />
+              </>}
       </div>
       <div className={s.instructions}>
         <div aria-live="polite" aria-atomic="true"><h3>{step + 1}. {title}</h3><p>{description}</p></div>
         <div className={s.nav}>
           <button type="button" className="button button-secondary" disabled={!step} onClick={() => select(step - 1)}>{t("Back", "Bumalik")}</button>
-          <button type="button" className="button button-primary" onClick={() => { if (step === pages.length - 1) choose(null); select((step + 1) % pages.length); }}>{step === pages.length - 1 ? t("Start again", "Ulitin") : t("Next →", "Susunod →")}</button>
+          <button type="button" className="button button-primary" onClick={() => { if (step === pages.length - 1) choose(null); select(step === 0 && location ? 2 : (step + 1) % pages.length); }}>{step === pages.length - 1 ? t("Start again", "Ulitin") : step === 0 && location ? t("Choose service →", "Pumili ng serbisyo →") : t("Next →", "Susunod →")}</button>
         </div>
       </div>
     </section>

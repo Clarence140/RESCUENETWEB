@@ -1,3 +1,4 @@
+import { tourAreas } from "./tour-data";
 import news from "./community.module.css";
 import Image from "next/image";
 import { GuideLinks, Walkthrough, Preparedness } from "./guides";
@@ -50,7 +51,7 @@ export function HowItWorks({ language }: { language: Language }) {
     <div className="container interior">
       <PageHeading title={t("How it works", "Paano gamitin")} description={t("Choose your area, select a service, and review the contact card in RescueNet.", "Piliin ang lugar at serbisyong kailangan mo, tapos tingnan ang contact sa RescueNet.")} />
       <GuideLinks language={language} />
-      <Walkthrough language={language} />
+      <Walkthrough language={language} areas={tourAreas} />
       <section className={`details-grid ${guides.guides}`} aria-labelledby="using-rescuenet">
         <h2 id="using-rescuenet">{t("Using RescueNet", "Paggamit ng RescueNet")}</h2>
         <article className="card detail-card"><h3>{t("Location and Nearby District", "Lokasyon at kalapit na distrito")}</h3><p>{t("With permission, RescueNet can suggest a supported place from your device location. You can change it manually. If a district is needed, choose it yourself. When Nearby District appears, expand it to see contacts in nearby districts and check their coverage.", "Kung papayag ka, puwedeng magmungkahi ang RescueNet ng lugar gamit ang lokasyon ng device mo. Puwede mo itong palitan. Pumili ng distrito kung kailangan. Kapag lumabas ang Nearby District, buksan ito para makita ang mga contact sa kalapit na distrito at ang mga lugar na sakop nila.")}</p></article>

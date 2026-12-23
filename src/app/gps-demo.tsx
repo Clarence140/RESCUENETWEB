@@ -1,3 +1,4 @@
+import { sample, placeName, regionName, type Selection } from "./tour-places";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { Icon } from "./icons";
@@ -6,12 +7,12 @@ import s from "./gps.module.css";
 
 type Props = {
   language: Language;
-  district: number | null;
-  choose: (district: number) => void;
+  location: Selection | null;
+  choose: (location: Selection) => void;
   manual: () => void;
 };
 
-export function GpsDemo({ language, district, choose, manual }: Props) {
+export function GpsDemo({ language, location, choose, manual }: Props) {
   const t = translator(language);
   const [phase, setPhase] = useState<"home" | "search" | "pick">("home");
   const start = useRef<HTMLButtonElement>(null);
@@ -34,6 +35,7 @@ export function GpsDemo({ language, district, choose, manual }: Props) {
     start.current?.focus();
   }
 
+  const district = location?.locality === sample.locality ? Number(location.district.split(" ")[1]) : null;
   const label = t("District", "Distrito");
   return (
     <div className={s.phone} onKeyDown={e => {
@@ -45,7 +47,7 @@ export function GpsDemo({ language, district, choose, manual }: Props) {
           <small>{t("Current location", "Kasalukuyang lokasyon")}</small>
           <div role="status">
             {searching ? <strong>{t("Detecting your location…", "Hinahanap ang lokasyon…")}</strong>
-              : district ? <><strong>{label} {district}, Quezon City</strong><span>NCR</span></>
+              : location ? <><strong>{placeName(location, language === "fil")}</strong><span>{regionName(location.region)}</span></>
               : <strong>{t("Location is off", "Naka-off ang lokasyon")}</strong>}
           </div>
           <div className={s.actions}>
@@ -53,7 +55,7 @@ export function GpsDemo({ language, district, choose, manual }: Props) {
               aria-expanded={picking} aria-controls="demo-districts"
               onClick={() => setPhase(searching ? "home" : "search")}>
               {searching ? <span className={s.spinner} /> : <Icon name="pin" size={16} />}
-              {searching ? t("Cancel", "Kanselahin") : district ? t("Refresh", "I-refresh") : t("Turn On", "I-on")}
+              {searching ? t("Cancel", "Kanselahin") : location ? t("Refresh", "I-refresh") : t("Turn On", "I-on")}
             </button>
             {!searching && <button type="button" tabIndex={picking ? -1 : 0} onClick={manual}>{t("Change", "Palitan")}</button>}
           </div>
@@ -65,7 +67,7 @@ export function GpsDemo({ language, district, choose, manual }: Props) {
           <h3 id="district-title">{t("Select your legislative district", "Piliin ang iyong distrito")}</h3>
           <p id="district-note">{t("We detected Quezon City, NCR. Which district are you in?", "Quezon City, NCR ang natukoy. Saang distrito ka naroon?")}</p>
           {[1,2,3,4,5,6].map(n => (
-            <button type="button" className={s.option} key={n} onClick={() => { choose(n); close(); }}>
+            <button type="button" className={s.option} key={n} onClick={() => { choose({ ...sample, district: "District " + n }); close(); }}>
               <Icon name="pin" size={16} />{label} {n}
               {district === n && <span>{t("Selected", "Napili")}</span>}
             </button>

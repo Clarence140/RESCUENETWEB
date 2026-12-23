@@ -13,6 +13,7 @@
 .panel { position:absolute; inset:42% 0 33%; background:#f9fafb; padding:5px 9px; }
 .card { height:100%; background:white; border-radius:15px; box-shadow:0 3px 9px #17203326; padding:8px 12px; display:flex; flex-direction:column; justify-content:space-between; }
 .card small { font-weight:700; color:#495469; letter-spacing:.05em; text-transform:uppercase; font-size:11px; }
+.card [role="status"] { overflow:auto; }
 .card strong { display:block; font-size:14px; }
 .card span { font-size:12px; }
 .actions { display:flex; gap:8px; }
