@@ -11,17 +11,26 @@
       "sha256": "",
       "notes": {
         "en": [
-          "Expanded emergency contacts across Luzon, including the Ilocos Region.",
-          "Choose a panic alarm tone or record your own voice.",
-          "Browse eight emergency guide categories and prepare for arriving responders.",
-          "Improved GPS confirmation, roadside assistance and large-text layouts."
+          "Choose from 771 cities and municipalities across eight regions of Luzon, up from 66. Coverage now includes the Ilocos Region.",
+          "Pick a panic alarm tone, import audio or record your own voice.",
+          "Browse eight guide categories, including fire, typhoons, landslides and first aid.",
+          "Use Prepare for Responders to get ready while help is on the way.",
+          "Confirm your district after GPS detection when prompted. Roadside assistance now lets you specify the situation.",
+          "Improved large-text layouts and fixed alarm interruptions when the screen goes to sleep."
         ],
         "fil": [
-          "Pinalawak ang mga emergency contact sa Luzon, kasama ang Ilocos Region.",
-          "Pumili ng tunog ng alarma o i-record ang sarili mong boses.",
-          "Tingnan ang walong kategorya ng gabay at maghanda sa pagdating ng mga responder.",
-          "Pinahusay ang pagkumpirma ng lokasyon, tulong sa kalsada at layout para sa malalaking titik."
+          "Pumili sa 771 lungsod at bayan sa walong rehiyon ng Luzon, mula sa dating 66. Kasama na ang Ilocos Region.",
+          "Pumili ng tunog ng alarma, gumamit ng audio file o i-record ang sariling boses.",
+          "Tingnan ang walong kategorya ng gabay, kabilang ang sunog, bagyo, pagguho ng lupa at paunang lunas.",
+          "Gamitin ang Prepare for Responders habang hinihintay ang mga tutulong.",
+          "Kapag tinanong pagkatapos ng GPS detection, kumpirmahin ang distrito. Maaari na ring tukuyin ang sitwasyon sa kalsada.",
+          "Inayos ang layout para sa malaking teksto at ang paghinto ng alarma kapag natutulog ang screen."
         ]
+      },
+      "places": 771,
+      "title": {
+        "en": "Luzon coverage and emergency tools",
+        "fil": "Mga hotline sa Luzon at gamit sa emergency"
       }
     }
   ]

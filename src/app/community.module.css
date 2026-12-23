@@ -10,7 +10,7 @@
 .copy { padding: 28px 0 28px clamp(20px, 3vw, 42px); }
 .copy h1 { font-size: clamp(34px, 4vw, 54px); margin: 8px 0; }
 .copy p:last-child { color: #314955; max-width: 48ch; font-size: 15px; }
-.label, .timeline .label {
+.label {
   display: flex;
   align-items: center;
   gap: 6px;
@@ -23,50 +23,65 @@
 .landscape { width:38%; flex:none; align-self:stretch; background:linear-gradient(90deg,#d9f3ef,transparent 35%),url(/responders/barangay.webp) right bottom / cover; }
 .note { margin-top: 24px; }
 .help { margin: 16px 0 0; font-size: 14px; }
-.help summary, .previous summary { cursor: pointer; color: #165956; font-weight: 600; padding: 9px 0; }
+.help summary { cursor: pointer; color: #165956; font-weight: 600; padding: 9px 0; }
 .help p { color: var(--muted); max-width: 75ch; margin: 4px 0 10px; }
 .issue { background: #ffedbb; padding-right: 6%; }
-.issue img { width: 30%; max-width: 290px; height: auto; margin-block: 14px; }
+.issue img { width: 30%; max-width: 258px; height: auto; margin-block: 12px; }
 .issue .label { color: #98281b; }
-.columns { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 6%; align-items: start; margin-top: clamp(32px, 5vw, 64px); }
-.timeline { margin-left: 9px; border-left: 2px solid #b2d4d0; }
-.timeline article, .previous { position: relative; margin-left: 28px; border: none; padding: 0 0 26px; }
-.timeline article::before, .previous::before {
-  content: ""; position: absolute; left: -39px; top: 1px;
-  width: 20px; height: 20px; border-radius: 50%; background: var(--red);
-  border: 4px solid #fff; box-shadow: 0 0 0 2px #f2bbbb;
+.columns { display: grid; grid-template-columns: minmax(0,1.85fr) minmax(300px,1fr); gap: 32px; margin-top: 32px; }
+.feature, .chart, .previous, .about { padding: clamp(20px,2.4vw,34px); border: 1px solid var(--line); border-radius: 22px; background: white; }
+.row { display:flex; align-items:center; gap: 6px 14px; flex-wrap: wrap; }
+.row h2 { font-size: clamp(22px,2.2vw,30px); line-height:1.25; letter-spacing:-.03em; }
+.badge, .tag { display:inline-block; font-size:12px; font-weight:700; border-radius:20px; padding:4px 11px; }
+.badge { color:#98281b; background:#ffedbb; }
+.tag { color:#155956; background:#def5ed; margin-top:10px; }
+.subtitle { display:block; margin-top:5px; font-weight:500; color:var(--muted); }
+.whats { font-size:18px; margin:22px 0 10px; }
+.notes { padding-left:20px; list-style:disc; color:#354358; }
+.notes li { padding-left:4px; }
+.notes li::marker { color:#24766d; }
+.notes li + li { margin-top:10px; }
+.feature a { margin-top:24px; }
+.earlier { margin-top:36px; font-size:24px; }
+.context, .chart p, .about p { font-size:14px; color:var(--muted); margin-top:8px; }
+.previous { margin-top:14px; padding-block:0; }
+.previous[open] { padding-bottom:26px; }
+.previous summary { display:block; position:relative; padding:20px 32px 20px 0; cursor:pointer; }
+.previous summary::-webkit-details-marker { display:none; }
+.previous summary::after { content:""; width:10px; height:10px; border:solid #155956; border-width:0 2px 2px 0; transform:rotate(45deg); position:absolute; right:5px; top:30px; }
+.previous[open] summary::after { transform:rotate(225deg); }
+.previous[open] summary { border-bottom:1px solid var(--line); }
+.previous summary:hover strong { color:var(--red-ink); }
+.previous strong, .chart h2, .about h2 { font-size:20px; line-height:1.35; }
+.previous .row span { color:var(--muted); font-size:13px; }
+.chart { background:#e2f5ef; border-color:#cae8df; color:#114741; }
+.chart ol { margin:22px 0; }
+.chart li { display:grid; grid-template-columns: 54px 1fr 36px; align-items:center; gap:10px; font-size:14px; font-variant-numeric:tabular-nums; }
+.chart li + li { margin-top:14px; }
+.chart strong { text-align:right; }
+.track, .track span { height:9px; border-radius:10px; background:#c4e4dc; display:block; }
+.track span { min-width:2px; background:#23746c; }
+.chart li:first-child .track span { background:var(--red); }
+.chart a, .about a { display:flex; width:fit-content; margin-top:18px; }
+.about { margin-top:20px; }
+@media (prefers-reduced-motion:no-preference) {
+  .issue img, .previous summary::after { transition:transform .22s ease; }
+  .issue:hover img { transform:rotate(5deg) scale(1.04); }
 }
-.timeline h2 { font-size: 26px; }
-.timeline article a { justify-self: start; margin-top: 6px; }
-.timeline :global(.release-note-list) { padding: 14px 18px; background: #e2f5ef; color: #164f4d; list-style: none; border-radius: 12px; }
-.previous { border-top: 1px solid var(--line); padding-top: 12px; }
-.previous::before { background: #26736d; top: 27px; box-shadow: 0 0 0 2px #b2d4d0; }
-.previous summary { color: var(--ink); font-size: 20px; }
-.previous time { display: inline-block; margin-left: 12px; font-size: 13px; font-weight: 400; color: var(--muted); }
-.previous p, .about p { font-size: 14px; color: var(--muted); }
-.about { padding: 28px; background: white; border: 1px solid var(--line); border-radius: 20px; }
-.about h2 { font-size: 21px; }
-.about p, .about a { margin-top: 14px; }
-.about a { display: flex; width: fit-content; }
-@media (prefers-reduced-motion: no-preference) {
-  .issue img { transition: transform .25s ease; }
-  .issue:hover img { transform: rotate(5deg) scale(1.04); }
+@media (max-width:850px) {
+  .columns { grid-template-columns:1fr; gap:24px; }
+  .banner, .issue { gap:4px; }
+  .copy p:last-child { font-size:14px; }
 }
-@media (max-width: 800px) {
-  .columns { grid-template-columns: 1fr; gap: 24px; }
-  .banner, .issue { gap: 4px; }
-  .copy p:last-child { font-size: 14px; }
-}
-@media (max-width: 600px) {
-  .banner { display: block; }
-  .banner .copy { padding: 22px; }
-  .issue { position: relative; padding: 0; }
-  .issue .copy { padding: 24px 18px; }
-  .issue img { position: absolute; top: 0; right: 8px; width: 21%; }
-  .issue h1 { font-size: clamp(26px,7.4vw,36px); }
-  .issue .label { font-size: 10px; }
-  .previous time { display: block; margin: 4px 0 0; }
-  .timeline article, .previous { margin-left: 22px; }
-  .timeline article::before, .previous::before { left: -33px; }
-  .columns { margin-top: 28px; }
+@media (max-width:600px) {
+  .banner { display:block; }
+  .banner .copy { padding:22px; }
+  .issue { position:relative; padding:0; }
+  .issue .copy { padding:24px 18px; }
+  .issue img { position:absolute; top:4px; right:8px; width:21%; }
+  .issue h1 { font-size:clamp(24px,7vw,34px); }
+  .issue .label { font-size:10px; }
+  .columns { margin-top:20px; }
+  .row h2 { font-size:20px; }
+  .notes { font-size:14px; }
 }

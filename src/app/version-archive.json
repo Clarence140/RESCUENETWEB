@@ -1,13 +1,128 @@
 [
   {
     "version": "1.3.1",
-    "date": "",
+    "month": 4,
+    "places": 66,
+    "title": {
+      "en": "Emergency tools and local assistance",
+      "fil": "Mga gamit sa emergency at lokal na tulong"
+    },
     "notes": {
       "en": [
-        "Find local hotlines, share your location, use the SOS alarm and read quick safety guides."
+        "Added Boac, Cavite City, Mamburao and Romblon Town to the location picker.",
+        "Grouped Screen Flash, SOS Alarm, I'm Safe and Share Location in the Tools tab.",
+        "Improved how roadside assistance and emergency contacts are filtered by location.",
+        "Simplified selection for cities with just one district or citywide services.",
+        "Fixed the Back button when choosing an emergency subtype.",
+        "Updated Filipino translations and simplified Settings. The app version is still in More Settings."
       ],
       "fil": [
-        "Hanapin ang mga lokal na hotline, ibahagi ang lokasyon, gamitin ang SOS alarm at basahin ang mga gabay sa kaligtasan."
+        "Maaari nang piliin ang Boac, Cavite City, Mamburao at Romblon Town.",
+        "Pinagsama sa Tools ang Screen Flash, SOS Alarm, I'm Safe at Share Location.",
+        "Mas akma na sa napiling lugar ang mga hotline at tulong sa kalsada.",
+        "Pinadali ang pagpili sa mga lungsod na may iisang distrito o serbisyong sakop ang buong lungsod.",
+        "Inayos ang Back button sa pagpili ng partikular na uri ng emergency.",
+        "Inayos ang salin sa Filipino at pinasimple ang Settings. Makikita pa rin ang bersyon sa More Settings."
+      ]
+    }
+  },
+  {
+    "version": "1.3.0",
+    "month": 4,
+    "places": 62,
+    "title": {
+      "en": "More local responders",
+      "fil": "Mas maraming lokal na responder"
+    },
+    "notes": {
+      "en": [
+        "Added Pateros, Balanga City, Gapan City, Palayan City and Science City of Muñoz to the location picker.",
+        "Added volunteer rescue and ambulance contacts in parts of Metro Manila.",
+        "Added direct police station numbers and more national backup contacts.",
+        "You can now choose a more specific type of disaster before viewing assistance options.",
+        "Fixed missing rescue contacts and made multiple numbers easier to read."
+      ],
+      "fil": [
+        "Maaari nang piliin ang Pateros, Balanga City, Gapan City, Palayan City at Science City of Muñoz.",
+        "Nagdagdag ng mga numero ng volunteer rescue at ambulansya sa ilang lugar sa Metro Manila.",
+        "Nagdagdag ng mga direktang numero ng istasyon ng pulis at mga pambansang hotline.",
+        "Maaari nang tukuyin ang uri ng sakuna bago tingnan ang mga opsyon sa paghingi ng tulong.",
+        "Ibinalik ang mga nawawalang rescue contact at inayos ang pagpapakita ng maraming numero."
+      ]
+    }
+  },
+  {
+    "version": "1.2.0",
+    "month": 4,
+    "places": 57,
+    "title": {
+      "en": "Coverage beyond Metro Manila",
+      "fil": "Mga hotline sa labas ng Metro Manila"
+    },
+    "notes": {
+      "en": [
+        "Expanded to CALABARZON, Central Luzon, Cagayan Valley, CAR, Bicol and MIMAROPA.",
+        "Browse by region, province and city or municipality.",
+        "Improved GPS detection and the current location display on Home.",
+        "Highlighted 911 and grouped local responders separately from national backup services.",
+        "Fixed location display errors and contacts appearing outside their service area."
+      ],
+      "fil": [
+        "Lumawak ang sakop sa CALABARZON, Central Luzon, Cagayan Valley, CAR, Bicol at MIMAROPA.",
+        "Pumili ayon sa rehiyon, probinsya at lungsod o bayan.",
+        "Pinahusay ang GPS at ang pagpapakita ng lokasyon sa Home.",
+        "Mas madaling makita ang 911 at magkahiwalay na ang lokal at pambansang mga hotline.",
+        "Inayos ang maling lokasyon at mga contact na lumalabas sa labas ng sakop nila."
+      ]
+    }
+  },
+  {
+    "version": "1.1.0",
+    "month": 3,
+    "places": 16,
+    "title": {
+      "en": "Metro Manila expansion",
+      "fil": "Mas malawak na sakop sa Metro Manila"
+    },
+    "notes": {
+      "en": [
+        "Added 14 cities, including Caloocan, Las Piñas, Makati, Malabon, Mandaluyong and Marikina.",
+        "Coverage also reached Muntinlupa, Navotas, Parañaque, Pasay, Pasig, San Juan, Taguig and Valenzuela.",
+        "Updated emergency numbers for Quezon City.",
+        "Added screens for choosing a location and managing saved places.",
+        "Added language, accessibility and version history screens in Settings."
+      ],
+      "fil": [
+        "Nagdagdag ng 14 na lungsod, kabilang ang Caloocan, Las Piñas, Makati, Malabon, Mandaluyong at Marikina.",
+        "Kasama rin ang Muntinlupa, Navotas, Parañaque, Pasay, Pasig, San Juan, Taguig at Valenzuela.",
+        "In-update ang mga emergency number sa Quezon City.",
+        "Nagdagdag ng mga screen para sa pagpili ng lokasyon at pamamahala ng mga naka-save na lugar.",
+        "Idinagdag sa Settings ang wika, accessibility at kasaysayan ng mga bersyon."
+      ]
+    }
+  },
+  {
+    "version": "1.0.0",
+    "month": 1,
+    "places": 2,
+    "title": {
+      "en": "First Android build for production",
+      "fil": "Unang production build para sa Android"
+    },
+    "notes": {
+      "en": [
+        "Look up emergency contacts in Quezon City and Manila.",
+        "Follow action plans for fires, crime, floods, medical emergencies and utility problems.",
+        "Read disaster guides and use the Go Bag checklist to pack emergency supplies.",
+        "Sound the SOS alarm to attract attention.",
+        "Read safety information and FAQs in English or Filipino."
+      ],
+      "fil": [
+        "Maghanap ng mga emergency contact sa Quezon City at Maynila.",
+        "Sundin ang mga gabay para sa sunog, krimen, baha, medikal na emergency at problema sa kuryente o tubig.",
+        "Basahin ang mga gabay sa sakuna at gamitin ang Go Bag checklist sa paghahanda ng mga gamit.",
+        "Patunugin ang SOS alarm para makatawag ng pansin.",
+        "Basahin ang impormasyon sa kaligtasan at mga tanong at sagot sa Ingles o Filipino."
       ]
     }
   }

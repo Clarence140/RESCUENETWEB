@@ -8,8 +8,7 @@ import styles from "./home.module.css";
 import { PageHeading, SourcesLink } from "./content";
 import { Icon } from "./icons";
 import archive from "./version-archive.json";
-import releases from "./android-builds.json";
-import { androidRelease, latestBuild, available, displayReleaseDate } from "./release";
+import { latestBuild, available, displayReleaseDate } from "./release";
 import { sitePath, translator, type Language } from "./language";
 import { Directory } from "./hotline-sources/directory";
 import snapshot from "./hotline-sources/snapshot.json";
@@ -100,64 +99,87 @@ export function HotlineSources({ language }: { language: Language }) {
   );
 }
 
-function ReleaseChanges({ language }: { language: Language }) {
+function ReleaseChanges({ language, notes }: { language: Language; notes: string[] }) {
   return (
-    <ul className="release-note-list">
-      {latestBuild.notes[language].map((note) => <li key={note}>{note}</li>)}
-    </ul>
+    <>
+      <h3 className={news.whats}>{translator(language)("What’s new", "Ano ang bago")}</h3>
+      <ul className={news.notes}>
+        {notes.map(note => <li key={note}>{note}</li>)}
+      </ul>
+    </>
   );
 }
 
 export function Updates({ language }: { language: Language }) {
   const t = translator(language);
+  const months = new Intl.DateTimeFormat(language === "fil" ? "fil-PH" : "en-PH", { month: "long", year: "numeric" });
   return (
     <div className="container interior">
       <header className={news.issue}>
         <div className={news.copy}>
           <p className={news.label}>RescueNet · Android</p>
-          <h1>{t("Release notes", "Mga update")}</h1>
-          <p>{t("See what changed in each version of the app.", "Tingnan ang mga pagbabago sa bawat bersyon ng app.")}</p>
+          <h1>{t("Version history", "Mga bersyon")}</h1>
+          <p>{t("From two cities to eight regions of Luzon. See how the hotline directory and safety tools have changed.", "Mula sa dalawang lungsod hanggang sa walong rehiyon ng Luzon. Balikan ang mga pagbabago sa mga hotline at gabay sa kaligtasan.")}</p>
         </div>
         <Image src="/megaphone.webp" alt="" width={620} height={413} unoptimized />
       </header>
       <div className={news.columns}>
         <div className={news.timeline}>
-          <article className="release-entry" aria-labelledby="release-version">
-            <p className={news.label}>{available ? t("Latest release", "Pinakabagong bersyon") : t("Coming soon", "Malapit na")}</p>
-            <header className="release-entry-heading">
-              <h2 id="release-version">Version {latestBuild.version}</h2>
-              {available && <time dateTime={latestBuild.date}>{displayReleaseDate(latestBuild.date, language)}</time>}
-            </header>
-            <p>{t(
-              "RescueNet for Android provides emergency contacts and safety guides for all eight regions of Luzon. Available contacts vary by location and service.",
-              "May mga emergency contact at gabay sa kaligtasan ang RescueNet para sa walong rehiyon ng Luzon. Depende sa lugar at serbisyo ang mga numerong available.",
-            )}</p>
-            <ReleaseChanges language={language} />
-            <Link href={sitePath(language, "/download")} className="button button-primary"><Icon name="download" size={18} />{t("Installation guide", "Gabay sa pag-install")}</Link>
+          <article className={news.feature}>
+            <div className={news.row}>
+              <h2>RescueNet v{latestBuild.version}</h2>
+              <span className={news.badge}>{available ? t("Latest release", "Pinakabago") : t("Coming soon", "Malapit na")}</span>
+            </div>
+            {available && <time dateTime={latestBuild.date}>{displayReleaseDate(latestBuild.date, language)}</time>}
+            <p className={news.subtitle}>{latestBuild.title[language]}</p>
+            <ReleaseChanges language={language} notes={latestBuild.notes[language]} />
+            <Link href={sitePath(language, "/download")} className="button button-primary">{t("Installation guide", "Gabay sa pag-install")} <Icon name="arrow" size={16} /></Link>
           </article>
-          {[...releases.builds.slice(1), ...archive].map(build => (
-            <details key={build.version} className={news.previous} open={!androidRelease || build.version === androidRelease.version}>
+          <h2 className={news.earlier}>{t("Earlier versions", "Mga naunang bersyon")}</h2>
+          <p className={news.context}>{t("Months refer to build or development records. Public release dates may differ.", "Ang mga buwan ay batay sa mga tala ng build o development. Maaaring iba ang petsa ng paglabas sa publiko.")}</p>
+          {archive.map(build => (
+            <details key={build.version} className={news.previous} open={build.version === "1.3.1"}>
               <summary>
-                <span>Version {build.version}</span>
-                {build.date ? <time dateTime={build.date}>{displayReleaseDate(build.date, language)}</time> : <span>{t("Released", "Inilabas")}</span>}
+                <span className={news.row}>
+                  <strong>v{build.version}</strong>
+                  <span>{months.format(new Date(2026, build.month - 1, 1))}</span>
+                </span>
+                <span className={news.subtitle}>{build.title[language]}</span>
+                {build.version === "1.3.1" && <span className={news.tag}>{t("Previous public release", "Naunang pampublikong bersyon")}</span>}
+                {build.version === "1.2.0" && <span className={news.tag}>{t("Development milestone", "Yugto ng development")}</span>}
               </summary>
-              <p>{build.notes[language].join(" ")}</p>
+              <ReleaseChanges language={language} notes={build.notes[language]} />
             </details>
           ))}
         </div>
-        <section className={news.about} aria-labelledby="project-coverage">
-          <h2 id="project-coverage">{t("About RescueNet Philippines", "Tungkol sa RescueNet Philippines")}</h2>
-          <p>{t(
-            "Luzon is the first area covered. If feedback shows RescueNet is helping people, I may expand the directory to more parts of the Philippines as I find reliable sources.",
-            "Luzon muna ang sakop ng RescueNet. Kung makita ko sa feedback na nakakatulong ang app, puwede ko itong palawakin sa ibang bahagi ng Pilipinas kapag may maaasahang sources na.",
-          )}</p>
-          <p>{t(
-            "I look for updated hotline information every month. I maintain RescueNet on my own, so some changes take time to research and verify. Thank you for your patience.",
-            "Buwan-buwan akong naghahanap ng bagong impormasyon tungkol sa mga hotline. Mag-isa kong inaasikaso ang RescueNet, kaya may mga update na mas matagal saliksikin at i-check. Salamat sa pag-unawa.",
-          )}</p>
-          <Link href={sitePath(language, "/feedback")} className="text-link">{t("Share your feedback", "Magbigay ng feedback")}</Link>
-          <Link prefetch={false} href={sitePath(language, "/hotline-sources")} className="text-link">{t("Explore the directory", "Tingnan ang mga hotline")} <Icon name="arrow" size={16} /></Link>
-        </section>
+        <aside className={news.side}>
+          <section className={news.chart}>
+            <h2>{t("Location coverage", "Mga sakop na lugar")}</h2>
+            <p>{t("Cities and municipalities you can select in each version.", "Bilang ng mga lungsod at bayang mapipili sa bawat bersyon.")}</p>
+            <ol>
+              {[latestBuild, ...archive].map(build => (
+                <li key={build.version}>
+                  <span>v{build.version}</span>
+                  <span className={news.track} aria-hidden="true"><span style={{width: (100 * build.places / latestBuild.places) + "%"}} /></span>
+                  <strong>{build.places}</strong>
+                </li>
+              ))}
+            </ol>
+            <Link prefetch={false} href={sitePath(language, "/hotline-sources")} className="text-link">{t("Explore the directory", "Tingnan ang mga hotline")} <Icon name="arrow" size={16} /></Link>
+          </section>
+          <section className={news.about} aria-labelledby="project-coverage">
+            <h2 id="project-coverage">{t("About RescueNet Philippines", "Tungkol sa RescueNet Philippines")}</h2>
+            <p>{t(
+              "Luzon is the first area covered. If feedback shows RescueNet is helping people, I may expand the directory to more parts of the Philippines as I find reliable sources.",
+              "Luzon muna ang sakop ng RescueNet. Kung makita ko sa feedback na nakakatulong ang app, puwede ko itong palawakin sa ibang bahagi ng Pilipinas kapag may maaasahang sources na.",
+            )}</p>
+            <p>{t(
+              "I look for updated hotline information every month. I maintain RescueNet on my own, so some changes take time to research and verify. Thank you for your patience.",
+              "Buwan-buwan akong naghahanap ng bagong impormasyon tungkol sa mga hotline. Mag-isa kong inaasikaso ang RescueNet, kaya may mga update na mas matagal saliksikin at i-check. Salamat sa pag-unawa.",
+            )}</p>
+            <Link href={sitePath(language, "/feedback")} className="text-link">{t("Share your feedback", "Magbigay ng feedback")}</Link>
+          </section>
+        </aside>
       </div>
     </div>
   );
