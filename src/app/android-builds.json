@@ -1,52 +1,26 @@
 {
-  "published": "1.4.5",
+  "published": null,
   "certificate": "f6b11c893db7e887c81cac051c0e98f5444eaa5d0857d4f75105dbcd6ad7222f",
   "builds": [
     {
-      "version": "1.4.7",
-      "date": "2026-12-22",
-      "bytes": 113881446,
+      "version": "1.4.0",
+      "date": "",
+      "bytes": 0,
       "minimumAndroid": "7.0",
-      "url": "https://github.com/Clarence140/RESCUENETWEB/releases/download/v1.4.7/RescueNet-Android-v1.4.7-release.apk",
-      "sha256": "f98f0da2e888dff5a3856e56cc100e2b1904666c8afa5352b52788d0c9de7bd2",
+      "url": "",
+      "sha256": "",
       "notes": {
         "en": [
-          "Fixed the location dialog layout and simplified Settings."
+          "Expanded emergency contacts across Luzon, including the Ilocos Region.",
+          "Choose a panic alarm tone or record your own voice.",
+          "Browse eight emergency guide categories and prepare for arriving responders.",
+          "Improved GPS confirmation, roadside assistance and large-text layouts."
         ],
         "fil": [
-          "Inayos ang layout ng pagpili ng lokasyon at pinasimple ang Settings."
-        ]
-      }
-    },
-    {
-      "version": "1.4.6",
-      "date": "2026-12-22",
-      "bytes": 113888902,
-      "minimumAndroid": "7.0",
-      "url": "https://github.com/Clarence140/RESCUENETWEB/releases/download/v1.4.6/RescueNet-Android-v1.4.6-release.apk",
-      "sha256": "744fa34ba2dabf6ab1424bdf78ad91f0e385505f12f1d726ae853add1b2059cb",
-      "notes": {
-        "en": [
-          "Simplified the developer page and removed the donation link."
-        ],
-        "fil": [
-          "Pinasimple ang pahina ng developer at inalis ang link para sa donasyon."
-        ]
-      }
-    },
-    {
-      "version": "1.4.5",
-      "date": "2026-12-13",
-      "bytes": 113890066,
-      "minimumAndroid": "7.0",
-      "url": "https://github.com/Clarence140/RESCUENETWEB/releases/download/v1.4.5/RescueNet-Android-v1.4.5-release.apk",
-      "sha256": "5fc639f9d85e6026a07e91223ab963e04e2c021ced666e9f8f2c721098eebb35",
-      "notes": {
-        "en": [
-          "Clarified who handles privacy requests."
-        ],
-        "fil": [
-          "Nilinaw kung kanino ipapadala ang mga tanong tungkol sa privacy."
+          "Pinalawak ang mga emergency contact sa Luzon, kasama ang Ilocos Region.",
+          "Pumili ng tunog ng alarma o i-record ang sarili mong boses.",
+          "Tingnan ang walong kategorya ng gabay at maghanda sa pagdating ng mga responder.",
+          "Pinahusay ang pagkumpirma ng lokasyon, tulong sa kalsada at layout para sa malalaking titik."
         ]
       }
     }

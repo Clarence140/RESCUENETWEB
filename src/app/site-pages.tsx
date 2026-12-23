@@ -126,20 +126,20 @@ export function Updates({ language }: { language: Language }) {
             <p className={news.label}>{available ? t("Latest release", "Pinakabagong bersyon") : t("Coming soon", "Malapit na")}</p>
             <header className="release-entry-heading">
               <h2 id="release-version">Version {latestBuild.version}</h2>
-              <time dateTime={latestBuild.date}>{displayReleaseDate(latestBuild.date, language)}</time>
+              {available && <time dateTime={latestBuild.date}>{displayReleaseDate(latestBuild.date, language)}</time>}
             </header>
             <p>{t(
               "RescueNet for Android provides emergency contacts and safety guides for all eight regions of Luzon. Available contacts vary by location and service.",
               "May mga emergency contact at gabay sa kaligtasan ang RescueNet para sa walong rehiyon ng Luzon. Depende sa lugar at serbisyo ang mga numerong available.",
             )}</p>
             <ReleaseChanges language={language} />
-            <Link href={sitePath(language, "/download")} className="button button-primary"><Icon name="download" size={18} />{t("Download RescueNet", "I-download ang RescueNet")} v{androidRelease.version}</Link>
+            <Link href={sitePath(language, "/download")} className="button button-primary"><Icon name="download" size={18} />{t("Installation guide", "Gabay sa pag-install")}</Link>
           </article>
           {[...releases.builds.slice(1), ...archive].map(build => (
-            <details key={build.version} className={news.previous} open={build.version === androidRelease.version}>
+            <details key={build.version} className={news.previous} open={!androidRelease || build.version === androidRelease.version}>
               <summary>
                 <span>Version {build.version}</span>
-                <time dateTime={build.date}>{displayReleaseDate(build.date, language)}</time>
+                {build.date ? <time dateTime={build.date}>{displayReleaseDate(build.date, language)}</time> : <span>{t("Released", "Inilabas")}</span>}
               </summary>
               <p>{build.notes[language].join(" ")}</p>
             </details>

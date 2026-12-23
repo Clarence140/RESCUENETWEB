@@ -1,3 +1,5 @@
+> Historical planning only. See [current release status](android-version-history.md) before publishing.
+
 # RescueNet website redesign baseline
 
 Captured 2026-12-22 from local production build be28dbb89cb091b6a30d7de48dea3c5e5e2fe5a620e3691cd7a690adc2fb9153. Next.js 16.5.0, Node 22.19.0, Playwright 1.63.0 with desktop Chrome. The mobile pass uses a narrow viewport, not a physical phone.

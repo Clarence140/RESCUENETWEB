@@ -39,6 +39,11 @@ try {
     await page.reload();
     await page.locator("#go-bag input:checked").waitFor();
     await page.goto(base + prefix + "/download", { waitUntil: "networkidle" });
+    if (!metadata.published) {
+      assert.equal(await page.locator('form[action="/api/download"], input[type="file"]').count(), 0);
+      assert.deepEqual(errors, []);
+      continue;
+    }
     assert.ok((await page.locator('form[action="/api/download"] button').textContent()).includes(metadata.published));
     const requests = [];
     page.on("request", req => requests.push(req.method()));

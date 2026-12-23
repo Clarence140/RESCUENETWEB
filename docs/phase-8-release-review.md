@@ -1,3 +1,5 @@
+> Historical planning only. See [current release status](android-version-history.md) before publishing.
+
 # Phase 8 release review · 2026-12-23
 
 Website baseline 4a7b2a8. Local production build passed. Public download remains v1.4.5. The v1.4.7 public release is blocked on the GitHub asset.

@@ -10,7 +10,7 @@ import s from "./install.module.css";
 export function InstallPage({ language }: { language: Language }) {
   const t = translator(language);
   const steps = [
-    [t("Save the APK", "I-save ang APK"), t("Use the red button above. An APK is the file Android uses to install an app. Wait for the download to finish.", "Pindutin ang pulang button sa itaas. Ang APK ang file na ginagamit ng Android para mag-install ng app. Hintaying matapos ang download."), "Downloads", "RescueNet…apk", "download"],
+    [t("Save the APK", "I-save ang APK"), t("Once available, use the download button on this page. An APK is the file Android uses to install an app. Wait for the download to finish.", "Kapag available na, pindutin ang download button sa pahinang ito. Ang APK ang file na ginagamit ng Android para mag-install ng app. Hintaying matapos ang download."), "Downloads", "RescueNet…apk", "download"],
     [t("Check before opening", "Suriin muna ang file"), t("Use the checker on this page. If the file and version match your download, open the APK in Files → Downloads.", "Gamitin ang checker dito. Kung tugma ang file at bersyon, buksan ang APK sa Files → Downloads."), "SHA-256", t("Match", "Tugma"), "shield"],
     [t("Allow this source", "Payagan ang pinagmulan"), t("If prompted, open Settings. Allow installs only for the app you used to open this file, then go back. Never bypass a security block.", "Kung hihingin, buksan ang Settings. Payagan lang ang app na ginamit sa pagbukas ng APK, saka bumalik. Huwag pilitin kung na-block ng security."), "Settings", "Allow from this source", "list"],
     [t("Install and open", "I-install at buksan"), t("Tap Install or Update, then Open. Turn off the install permission you enabled. Choose your language and area in RescueNet.", "Pindutin ang Install o Update, saka Open. I-off ulit ang pahintulot sa pag-install na binuksan mo. Piliin ang wika at lugar mo sa RescueNet."), "RescueNet", "Install → Open", "pin"],
@@ -21,35 +21,34 @@ export function InstallPage({ language }: { language: Language }) {
         <div>
           <p className={s.tag}>Android {latestBuild.minimumAndroid}+ · APK</p>
           <h1>{t("Download RescueNet", "I-download ang RescueNet")}</h1>
-          <p><b>v{latestBuild.version}</b> · {(latestBuild.bytes / 1_000_000).toFixed(2)} MB · {available ? t("Available now", "Available na") : t("Coming soon", "Malapit na")}</p>
-          {!available && <p className={s.notice}>{t("The new file isn’t public yet. The button downloads the earlier version. If you already have a newer version, keep it.", "Hindi pa pampubliko ang bagong file. Naunang bersyon ang mada-download sa button. Kung mas bago na ang app mo, panatilihin ito.")}</p>}
-          <form action="/api/download" method="post">
+          <p><b>v{latestBuild.version}</b> · {available ? t("Available now", "Available na") : t("Coming soon", "Malapit na")}</p>
+          {androidRelease && <form action="/api/download" method="post">
             <button className="button button-primary"><Icon name="download" />{t("Download", "I-download ang")} v{androidRelease.version} · {(androidRelease.bytes / 1_000_000).toFixed(2)} MB</button>
-          </form>
+          </form>}
           <nav><a href="#verify">{t("Check APK", "Suriin ang APK")}</a><a href="#install">{t("How to install", "Paano i-install")}</a><a href="#release-notes">{t("What’s new", "Ano ang bago")}</a></nav>
         </div>
         <Image src="/install.webp" alt="" width={680} height={453} unoptimized loading="eager" />
       </header>
       <div className={s.split}>
-        <FileCheck language={language} />
+        {androidRelease ? <FileCheck language={language} /> : <section id="verify" className={s.check}><h2>{t("APK verification", "Pagsusuri ng APK")}</h2><p>{t("The download and SHA-256 checker will be available when the signed APK is published.", "Kapag nailabas na ang signed APK, puwede mo na itong i-download at suriin gamit ang SHA-256 checker.")}</p></section>}
         <section className={s.info} aria-labelledby="trust">
           <h2 id="trust">{t("Before you install", "Bago mag-install")}</h2>
           <p>{t("This app comes from GitHub, outside Google Play. Only install files from sources you trust. Stop if Android warns that the app may be harmful.", "Mula sa GitHub ang app, sa labas ng Google Play. Mag-install lang mula sa pinagkakatiwalaang source. Huwag ituloy kung may babala na mapanganib ang app.")}</p>
           <details><summary>{t("Why does the app ask for access?", "Bakit humihingi ng pahintulot?")}</summary>
             <p>{t("Location helps suggest an area or prepare a location to share. You can choose an area manually. The microphone records your own alarm message. You can use a built-in sound instead.", "Ginagamit ang lokasyon para magmungkahi ng lugar o ihanda ang lokasyong ibabahagi mo. Puwede kang pumili ng lugar nang mano-mano. Para sa sariling recording ng alarm ang mikropono. Puwede ring gamitin ang tunog na nasa app.")}</p>
           </details>
-          <details><summary>{t("Check manually on a computer", "Manual na pagsusuri sa computer")}</summary>
+          {androidRelease && <details><summary>{t("Check manually on a computer", "Manual na pagsusuri sa computer")}</summary>
             <p>{t("Open a terminal in Downloads. Replace FILE.apk with your file name, then compare all 64 characters with the matching version below.", "Buksan ang terminal sa Downloads. Palitan ang FILE.apk ng pangalan ng file mo. Ihambing ang lahat ng 64 na character sa tamang bersyon sa ibaba.")}</p>
             <code>Windows PowerShell · Get-FileHash &quot;FILE.apk&quot; -Algorithm SHA256</code>
             <code>macOS · shasum -a 256 &quot;FILE.apk&quot;</code>
             <code>Linux · sha256sum &quot;FILE.apk&quot;</code>
-          </details>
-          <details><summary>{t("File fingerprints and developer signature", "Mga fingerprint at pirma ng developer")}</summary>
+          </details>}
+          {androidRelease && <details><summary>{t("File fingerprints and developer signature", "Mga fingerprint at pirma ng developer")}</summary>
             {releases.builds.map(build => <code key={build.version}>v{build.version} · SHA-256<br />{build.sha256}</code>)}
             <code>Android ID · com.rescuenetmobile</code>
             <code>{t("Signing certificate", "Sertipiko ng lumagda")} · SHA-256<br />{releases.certificate}</code>
             <p>{t("The checker compares file hashes only. The certificate identifies the signing key.", "Hash ng file lang ang ikinukumpara ng checker. Ang sertipiko ang pagkakakilanlan ng signing key.")}</p>
-          </details>
+          </details>}
           <details><summary>{t("Installation didn’t work?", "Hindi ma-install?")}</summary>
             <p>{t("Check free space and Android version. For updates, keep your existing app and data. If the signature differs or security blocks installation, stop and ask for help.", "Tingnan ang libreng storage at bersyon ng Android. Sa pag-update, huwag burahin ang app at data mo. Kung iba ang pirma o na-block ang pag-install, huminto at humingi ng tulong.")}</p>
             <Link href={sitePath(language, "/feedback")}>{t("Ask the developer", "Magtanong sa developer")}</Link>
@@ -69,7 +68,7 @@ export function InstallPage({ language }: { language: Language }) {
       </section>
       <section id="release-notes" className={s.notes}>
         <h2>{t("What’s new in", "Ano ang bago sa")} v{latestBuild.version}</h2>
-        <p>{t("Build date", "Petsa ng build")} · {displayReleaseDate(latestBuild.date, language)}</p>
+        {available && <p>{t("Build date", "Petsa ng build")} · {displayReleaseDate(latestBuild.date, language)}</p>}
         <p>{latestBuild.notes[language].join(" ")}</p>
         <Link href={sitePath(language, "/updates")}>{t("Version history", "Mga nakaraang bersyon")} →</Link>
       </section>
