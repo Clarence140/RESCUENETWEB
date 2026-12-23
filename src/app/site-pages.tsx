@@ -33,7 +33,7 @@ export function Home({ language }: { language: Language }) {
       <nav className={"container " + styles.shortcuts} aria-label={t("Explore RescueNet", "Tuklasin ang RescueNet")}>
         <Link href={sitePath(language, "/how-it-works#walkthrough")}>
           <strong>{t("Explore the app", "Silipin ang app")} <span aria-hidden="true">→</span></strong>
-          {t("See how to find a contact in five steps.", "Hanapin ang tamang contact sa limang hakbang.")}
+          {t("Try finding a hotline and explore the safety tools.", "Subukang maghanap ng hotline at tingnan ang mga gabay.")}
         </Link>
         <Link href={sitePath(language, "/how-it-works#go-bag")}>
           <strong>{t("Pack your go bag", "Ihanda ang go bag mo")} <span aria-hidden="true">→</span></strong>

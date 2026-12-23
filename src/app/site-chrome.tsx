@@ -76,7 +76,7 @@ export function Header({ language }: { language: Language }) {
           <nav className="language-switch" aria-label={t("Website language", "Wika ng website")}>
             {(["en", "fil"] as const).map((option) => (
               <Link key={option} href={sitePath(option, pagePath)} onClick={closeMenu} hrefLang={option} lang={option} prefetch={false}
-                aria-label={option === "en" ? "English" : "Filipino"} aria-current={option === language ? "true" : undefined}>
+                aria-label={option === "en" ? "EN — English" : "FIL — Filipino"} aria-current={option === language ? "true" : undefined}>
                 {option === "en" ? "EN" : "FIL"}
               </Link>
             ))}

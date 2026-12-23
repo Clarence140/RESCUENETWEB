@@ -4,7 +4,7 @@ import { resolve } from "node:path";
 import { readFileSync } from "node:fs";
 
 const { chromium } = createRequire(import.meta.url)("playwright");
-const base = "http://127.0.0.1:" + (process.env.QA_PORT || "3480");
+const base = "http://127.0.0.1:" + (process.env.QA_PORT || "3440");
 const metadata = JSON.parse(readFileSync("src/app/android-builds.json", "utf8"));
 const browser = await chromium.launch({ channel: process.env.CHROME_CHANNEL || "chrome" });
 try {
@@ -42,6 +42,8 @@ try {
     if (!metadata.published) {
       assert.equal(await page.locator('form[action="/api/download"], input[type="file"]').count(), 0);
       assert.deepEqual(errors, []);
+      await page.close();
+      console.log(width, "passed with downloads pending");
       continue;
     }
     assert.ok((await page.locator('form[action="/api/download"] button').textContent()).includes(metadata.published));

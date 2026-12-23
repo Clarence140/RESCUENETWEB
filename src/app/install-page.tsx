@@ -11,7 +11,7 @@ export function InstallPage({ language }: { language: Language }) {
   const t = translator(language);
   const steps = [
     [t("Save the APK", "I-save ang APK"), t("Once available, use the download button on this page. An APK is the file Android uses to install an app. Wait for the download to finish.", "Kapag available na, pindutin ang download button sa pahinang ito. Ang APK ang file na ginagamit ng Android para mag-install ng app. Hintaying matapos ang download."), "Downloads", "RescueNet…apk", "download"],
-    [t("Check before opening", "Suriin muna ang file"), t("Use the checker on this page. If the file and version match your download, open the APK in Files → Downloads.", "Gamitin ang checker dito. Kung tugma ang file at bersyon, buksan ang APK sa Files → Downloads."), "SHA-256", t("Match", "Tugma"), "shield"],
+    [t("Check before opening", "Suriin muna ang file"), t("Once the APK is available, use the checker on this page. If the file and version match your download, open the APK in Files → Downloads.", "Kapag available na ang APK, gamitin ang checker dito. Kung tugma ang file at bersyon, buksan ang APK sa Files → Downloads."), "SHA-256", t("Match", "Tugma"), "shield"],
     [t("Allow this source", "Payagan ang pinagmulan"), t("If prompted, open Settings. Allow installs only for the app you used to open this file, then go back. Never bypass a security block.", "Kung hihingin, buksan ang Settings. Payagan lang ang app na ginamit sa pagbukas ng APK, saka bumalik. Huwag pilitin kung na-block ng security."), "Settings", "Allow from this source", "list"],
     [t("Install and open", "I-install at buksan"), t("Tap Install or Update, then Open. Turn off the install permission you enabled. Choose your language and area in RescueNet.", "Pindutin ang Install o Update, saka Open. I-off ulit ang pahintulot sa pag-install na binuksan mo. Piliin ang wika at lugar mo sa RescueNet."), "RescueNet", "Install → Open", "pin"],
   ] as const;
@@ -25,7 +25,7 @@ export function InstallPage({ language }: { language: Language }) {
           {androidRelease && <form action="/api/download" method="post">
             <button className="button button-primary"><Icon name="download" />{t("Download", "I-download ang")} v{androidRelease.version} · {(androidRelease.bytes / 1_000_000).toFixed(2)} MB</button>
           </form>}
-          <nav><a href="#verify">{t("Check APK", "Suriin ang APK")}</a><a href="#install">{t("How to install", "Paano i-install")}</a><a href="#release-notes">{t("What’s new", "Ano ang bago")}</a></nav>
+          <nav><a href="#verify">{androidRelease ? t("Check APK", "Suriin ang APK") : t("APK verification", "Pagsusuri ng APK")}</a><a href="#install">{t("How to install", "Paano i-install")}</a><a href="#release-notes">{t("What’s new", "Ano ang bago")}</a></nav>
         </div>
         <Image src="/install.webp" alt="" width={680} height={453} unoptimized loading="eager" />
       </header>

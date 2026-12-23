@@ -4,7 +4,8 @@ import { mkdirSync, readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { resolve } from "node:path";
 
-const baseline = "be28dbb89cb091b6a30d7de48dea3c5e5e2fe5a620e3691cd7a690adc2fb9153";
+const baseline = "49eed08792fe4404bd3e2a5cf9bfaa3c410da17c113eac3a47a11ba685458cd5"; // Phase 14, including download and tour APIs
+const base = "http://127.0.0.1:" + (process.env.QA_PORT || "3440");
 const snapshot = "src/app/hotline-sources/snapshot.json";
 const { records, areas } = JSON.parse(readFileSync(snapshot, "utf8"));
 assert.equal(areas.length, 779);
@@ -32,7 +33,7 @@ try {
       const prefix = lang === "fil" ? "/fil" : "";
       for (const slug of ["", "how-it-works", "download", "updates", "feedback", "hotline-sources"]) {
         const route = prefix + (slug ? "/" + slug : "") || "/";
-        const response = await page.goto("http://127.0.0.1:3417" + route);
+        const response = await page.goto(base + route);
         assert.equal(response.status(), 200, route);
         assert.equal(await page.locator("html").getAttribute("lang"), lang);
         await page.locator("main h1").waitFor();
