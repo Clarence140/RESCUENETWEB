@@ -1,6 +1,10 @@
 # RescueNet website
 
-Local preview for RescueNet Philippines and its Android release. The public pages are Home, How it works, Hotline Sources, Updates, Download, and Feedback.
+**RescueNet v1.4.0** was released on December 24, 2026 for Android 7.0 and later (versionCode 14).
+
+[Download and verify](https://rescuenetweb.vercel.app/download) · [Gabay sa Filipino](https://rescuenetweb.vercel.app/fil/download) · [What’s new](https://rescuenetweb.vercel.app/updates) · [GitHub release](https://github.com/Clarence140/RESCUENETWEB/releases/tag/v1.4.0)
+
+The public pages are Home, How it works, Hotline Sources, Updates, Download, and Feedback.
 
 ```text
 npm ci
@@ -42,7 +46,7 @@ The manifest contains a full Git `commit` hash and an `entries` array. Each entr
 
 ## Android release
 
-The Download and Updates pages share the release details in `src/app/release.ts`. For each new release, attach the approved signed APK to its own GitHub Release on the public distribution repo. Download the asset as a signed-out visitor and compare its SHA-256 with the signed build, then update the version-specific URL, app requirements, file size, and bilingual notes in the website release config together. APK packaging and signing are handled in the mobile project.
+The [release manifest](src/app/android-builds.json) supplies the version, file size, signing certificate, SHA-256 and bilingual notes. [release.ts](src/app/release.ts) selects the published build. See [download verification](docs/android-download.md) and [version history](docs/android-version-history.md) for the release procedure. The APK and checksum are hosted on GitHub Releases.
 
 ## Firebase admin, feedback, and downloads
 

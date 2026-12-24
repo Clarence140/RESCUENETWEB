@@ -1,6 +1,6 @@
 # Android version history
 
-The Updates page reads the latest build from src/app/android-builds.json and earlier versions from src/app/version-archive.json. Keep English and Filipino notes paired. Months refer to build or development records in 2026, not confirmed public release dates.
+[v1.4.0](https://github.com/Clarence140/RESCUENETWEB/releases/tag/v1.4.0) is the current public release. The [Updates page](https://rescuenetweb.vercel.app/updates) reads the latest notes from `src/app/android-builds.json` and prior milestones from `src/app/version-archive.json`. Earlier build months are historical evidence, not confirmed publication dates.
 
 | Version | Evidence | Selectable locations |
 | --- | --- | ---: |
@@ -13,4 +13,4 @@ The Updates page reads the latest build from src/app/android-builds.json and ear
 
 Count selectable cities and municipalities. Exclude coming-soon entries and province-level registry records. The old v1.2.0 claim of 77 cannot be reproduced. Its selector had 57 available and 6 coming soon.
 
-When adding a new candidate, move the previous version into the archive once, update its month and release status, and keep the download configuration separate from the historical notes.
+Keep English and Filipino notes paired. Archive each superseded public version once. Follow the [activation procedure](android-download.md) for the next release.
