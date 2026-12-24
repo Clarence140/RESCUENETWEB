@@ -5,26 +5,28 @@
     {
       "version": "1.4.0",
       "date": "",
-      "bytes": 113999613,
+      "bytes": 114024189,
       "minimumAndroid": "7.0",
       "url": "https://github.com/Clarence140/RESCUENETWEB/releases/download/v1.4.0/RescueNet-Android-v1.4.0-release.apk",
-      "sha256": "67e215c2304288a920b83df5e0a0b25f909dad8bcdfb9c5497fe68a4325d9611",
+      "sha256": "c23129d119f9073535d4f1bff3068a3861e701cec7d35d506576ad61df0b7391",
       "notes": {
         "en": [
-          "Choose from 771 cities and municipalities across eight regions of Luzon, up from 66. Coverage now includes the Ilocos Region.",
-          "Pick a panic alarm tone, import audio or record your own voice.",
-          "Browse eight guide categories, including fire, typhoons, landslides and first aid.",
-          "Use Prepare for Responders to get ready while help is on the way.",
-          "Confirm your district after GPS detection when prompted. Roadside assistance now lets you specify the situation.",
-          "Improved large-text layouts and fixed alarm interruptions when the screen goes to sleep."
+          "Find hotlines in 771 cities and municipalities across eight Luzon regions, up from 66 locations in v1.3.1. The directory now includes the Ilocos Region.",
+          "Confirm your district after GPS detection when prompted, or choose it manually. Search for Tondo I and Tondo II separately.",
+          "Choose the type of disaster to see relevant contacts where available. For roadside assistance, select the road type and what happened.",
+          "See what each agency does and where a number came from. Shared phone numbers now appear together.",
+          "Choose an alarm tone, import an audio file or record your own message. The alarm keeps playing when the screen locks.",
+          "Browse eight emergency guide categories and use Prepare for Responders while waiting for help.",
+          "Read clearer Filipino location prompts and use improved TalkBack labels and large-text layouts."
         ],
         "fil": [
-          "Pumili sa 771 lungsod at bayan sa walong rehiyon ng Luzon, mula sa dating 66. Kasama na ang Ilocos Region.",
-          "Pumili ng tunog ng alarma, gumamit ng audio file o i-record ang sariling boses.",
-          "Tingnan ang walong kategorya ng gabay, kabilang ang sunog, bagyo, pagguho ng lupa at paunang lunas.",
-          "Gamitin ang Prepare for Responders habang hinihintay ang mga tutulong.",
-          "Kapag tinanong pagkatapos ng GPS detection, kumpirmahin ang distrito. Maaari na ring tukuyin ang sitwasyon sa kalsada.",
-          "Inayos ang layout para sa malaking teksto at ang paghinto ng alarma kapag natutulog ang screen."
+          "Maghanap ng mga hotline sa 771 lungsod at bayan sa walong rehiyon ng Luzon, mula sa 66 na lugar sa v1.3.1. Kasama na ang Ilocos Region.",
+          "Kapag hiniling ng app, kumpirmahin ang distrito matapos matukoy ng GPS ang lungsod mo. Puwede ring pumili nang mano-mano at hanapin nang hiwalay ang Tondo I at Tondo II.",
+          "Piliin ang uri ng sakuna para makita ang mga kaugnay na numero kung mayroon. Para sa tulong sa kalsada, piliin ang uri ng daan at kung ano ang nangyari.",
+          "Alamin ang tungkulin ng bawat ahensya at ang pinagmulan ng numero. Pinagsama na ang mga entry na iisa ang numero.",
+          "Pumili ng tunog ng alarma, mag-import ng audio file o mag-record ng sariling mensahe. Tuloy ang alarma kahit naka-lock ang screen.",
+          "Tingnan ang walong kategorya ng gabay at gamitin ang Prepare for Responders habang hinihintay ang tulong.",
+          "Mas malinaw na ang mga mensahe sa Filipino tungkol sa lokasyon, mga label sa TalkBack at layout kapag malaki ang teksto."
         ]
       },
       "places": 771,
