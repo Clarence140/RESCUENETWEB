@@ -12,6 +12,7 @@ const pages = [
   ["/", "Home", "Home"],
   ["/how-it-works", "How it works", "Paano gamitin"],
   ["/hotline-sources", "Hotline Sources", "Mga Hotline"],
+  ["/tutorials/installation", "Videos", "Mga video"],
   ["/updates", "Updates", "Mga update"],
 ] as const;
 
@@ -86,7 +87,7 @@ export function Header({ language }: { language: Language }) {
           </button>
         </div>
         <nav id="main-navigation" aria-label={t("Main navigation", "Pangunahing menu")} className={open ? "nav open" : "nav"}>
-          {pages.map(([href, english, filipino]) => <Link key={href} prefetch={href === "/hotline-sources" ? false : null} href={sitePath(language, href)} aria-current={pagePath === href ? "page" : undefined} onClick={closeMenu}>{t(english, filipino)}</Link>)}
+          {pages.map(([href, english, filipino]) => <Link key={href} prefetch={href === "/hotline-sources" ? false : null} href={sitePath(language, href)} aria-current={(pagePath === href || (href.startsWith("/tutorials/") && pagePath.startsWith("/tutorials/"))) ? "page" : undefined} onClick={closeMenu}>{t(english, filipino)}</Link>)}
           <Link href={sitePath(language, "/download")} className="button button-primary nav-download" aria-current={pagePath === "/download" ? "page" : undefined} onClick={closeMenu}>{t("Download", "I-download")}</Link>
         </nav>
       </div>
@@ -115,6 +116,7 @@ export function Footer({ language }: { language: Language }) {
           <nav className="footer-links" aria-labelledby="footer-app-links">
             <h2 id="footer-app-links">Android app</h2>
             <Link href={sitePath(language, "/download")}>Download</Link>
+            <Link href={sitePath(language, "/tutorials/installation")}>{t("Video tutorials", "Mga video tutorial")}</Link>
             <Link href={sitePath(language, "/updates")}>{t("Updates", "Mga update")}</Link>
           </nav>
         </div>

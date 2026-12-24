@@ -29,6 +29,10 @@ export function InstallPage({ language }: { language: Language }) {
         </div>
         <Image src="/install.webp" alt="" width={680} height={453} unoptimized loading="eager" />
       </header>
+      <nav className="tutorial-links" aria-label={t("Video tutorials", "Mga video tutorial")}>
+        <Link className="text-link" href={sitePath(language, "/tutorials/installation")}>{t("Watch installation", "Panoorin ang pag-install")} · 1:16</Link>
+        <Link className="text-link" href={sitePath(language, "/tutorials/sha-256")}>{t("Watch SHA-256 verification", "Panoorin ang pagsusuri ng SHA-256")} · 1:21</Link>
+      </nav>
       <div className={s.split}>
         {androidRelease ? <FileCheck language={language} /> : <section id="verify" className={s.check}><h2>{t("APK verification", "Pagsusuri ng APK")}</h2><p>{t("The download and SHA-256 checker will be available when the signed APK is published.", "Kapag nailabas na ang signed APK, puwede mo na itong i-download at suriin gamit ang SHA-256 checker.")}</p></section>}
         <section className={s.info} aria-labelledby="trust">
