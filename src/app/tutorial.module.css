@@ -9,7 +9,7 @@
 .intro h1 { font-size:clamp(26px,4vw,40px); font-weight:700; letter-spacing:-.035em; line-height:1.2; margin:7px 0 10px; }
 .intro div { color:var(--muted); max-width:72ch; }
 .lesson { display:grid; grid-template-columns: 1fr 1fr; align-items:center; border-radius:22px; background:white; border:1px solid var(--line); overflow:hidden; }
-.screen { display:grid; place-items:center; background:#111d31; height:100%; }
+.screen { position:relative; display:grid; place-items:center; background:#111d31; height:100%; }
 .screen video { display:block; width:100%; aspect-ratio:9/16; max-height:min(74svh,660px); object-fit:contain; scroll-margin-top:calc(var(--site-header-height) + 8px); }
 .chapters { padding:24px 28px; }
 .chapters h2 { font-size:21px; font-weight:600; }
@@ -35,8 +35,13 @@
   .chapters { padding:18px; }
   .end > a { width:100%; }
 }
-.screen { position:relative; }
 .play { position:absolute; bottom:24%; left:50%; transform:translateX(-50%); background:var(--red-ink); color:#fff; font-size:15px; font-weight:600; padding:13px 24px; border-radius:32px; white-space:nowrap; box-shadow:0 3px 18px #0004; border:2px solid white; }
 .play span { margin-right:6px; }
 .play:hover { background:#991b1b; }
 .play:focus-visible { outline:3px solid #fff; outline-offset:4px; }
+
+/* The chapter list can be taller than the video on landscape phones. */
+@media (orientation: landscape) and (max-height: 540px) {
+  .play { bottom:50%; transform:translate(-50%, 50%); }
+  .screen video { max-height:min(74svh, calc(100svh - var(--site-header-height) - 16px)); }
+}
