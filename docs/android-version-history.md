@@ -1,10 +1,10 @@
 # Android version history
 
-The Updates page reads the upcoming build from src/app/android-builds.json and earlier versions from src/app/version-archive.json. Keep English and Filipino notes paired. Months refer to build or development records in 2026, not confirmed public release dates.
+The Updates page reads the latest build from src/app/android-builds.json and earlier versions from src/app/version-archive.json. Keep English and Filipino notes paired. Months refer to build or development records in 2026, not confirmed public release dates.
 
 | Version | Evidence | Selectable locations |
 | --- | --- | ---: |
-| 1.4.0 | Upcoming, code 14 | 771 |
+| 1.4.0 | Published December 24, 2026, code 14 | 771 |
 | 1.3.1 | April preview d8d48d3, owner-confirmed public release | 66 |
 | 1.3.0 | April preview 4a38c83 | 62 |
 | 1.2.0 | April Git milestone ce19a70, no EAS build found | 57 |

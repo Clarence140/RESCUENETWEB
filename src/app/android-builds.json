@@ -1,10 +1,10 @@
 {
-  "published": null,
+  "published": "1.4.0",
   "certificate": "1eb1b5929f7f9d72811aebefd175ca69afb66e516bb5c29aac52d1f455cc1e5f",
   "builds": [
     {
       "version": "1.4.0",
-      "date": "",
+      "date": "2026-12-24",
       "bytes": 114024189,
       "minimumAndroid": "7.0",
       "url": "https://github.com/Clarence140/RESCUENETWEB/releases/download/v1.4.0/RescueNet-Android-v1.4.0-release.apk",
