@@ -11,6 +11,26 @@ try {
   const page = await browser.newPage({ isMobile: true, hasTouch: true });
   page.setDefaultTimeout(10000);
   for (const prefix of ["/fil", ""]) {
+    // Navigate in-app so cached players remain mounted, unlike page.goto().
+    await page.goto(base + prefix + "/tutorials/installation");
+    for (const slug of ["installation", "sha-256", "walkthrough"]) {
+      const path = prefix + "/tutorials/" + slug;
+      if (slug !== "installation") {
+        await page.locator('main nav a:visible[href="' + path + '"]').tap();
+        await page.waitForURL(base + path);
+      }
+      await page.locator("main video:visible + button").tap();
+      await page.waitForFunction(() =>
+        [...document.querySelectorAll("video")].some(v => v.offsetWidth && v.currentTime > 0.2)
+      );
+      assert.equal(await page.locator("video").evaluateAll(videos =>
+        videos.filter(v => !v.paused).length
+      ), 1, path + " has overlapping playback");
+    }
+    await page.locator("main a.button-primary:visible").tap();
+    await page.waitForURL(base + prefix + "/how-it-works#walkthrough");
+    await page.waitForFunction(() => [...document.querySelectorAll("video")].every(v => v.paused));
+
     for (const [slug, count] of Object.entries(tutorials)) {
       const url = base + prefix + "/tutorials/" + slug;
       const response = await page.goto(url);

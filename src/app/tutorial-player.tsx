@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useLayoutEffect, useRef, useState } from "react";
 import { translator, type Language } from "./language";
 import s from "./tutorial.module.css";
 
@@ -18,6 +18,12 @@ export default function Player({ slug, language, title, chapters }: Props) {
   const [error, setError] = useState(false);
   const t = translator(language);
   const url = "/tutorials/" + slug;
+
+  // Next can hide a cached route without removing its video from the DOM.
+  useLayoutEffect(() => {
+    const player = video.current;
+    return () => player?.pause();
+  }, []);
 
   async function jump(time: number) {
     const player = video.current;
